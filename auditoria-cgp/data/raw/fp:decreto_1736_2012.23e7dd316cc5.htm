@@ -1,0 +1,801 @@
+	
+﻿<!doctype html>
+<html lang="es">
+<head>
+
+
+
+<!-- Required meta tags -->
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Decreto 1736 de 2012 - Gestor Normativo" />
+<meta property="og:description" content="Corrige unos yerros en la Ley 1564 del 12 de julio de 2012, "por medio de la cual se expide el Código General del Proceso¿ y se dictan otras disposiciones. 
+
+" />
+<meta property="og:image" content="https://www.funcionpublica.gov.co/documents/28587425/35428802/Logo_gestor_normativo_iconos.jpg/704e6daf-bdde-be35-374c-dee67809d4d1?t=1654122375247" />
+<meta name="description" content="">
+<meta name="author" content="">
+<meta name="keywords" content="corríjase,expresión,cuantía,yerro,promulgación,suspensión,médica,tipográfico,plenaria,corregido,códigos,código,general,proceso">    <meta itemprop="dateModified" content="2015-12-01">
+<title>Decreto 1736 de 2012 - Gestor Normativo - Función Pública</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="Expires" content="0">
+<!-- <meta> -->
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<link rel="stylesheet" href="css_nuevo/style_gn.css"/>
+<!--Fontawesome-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+
+
+
+<script>
+	//Cambiar tamaño fuente
+	function cambia_tamano_fuente(accion){
+		<!-- console.log('Entró a cambia_tamano_fuente'); -->
+		var vcontenido;
+		
+		//div que contiene el texto de la norma
+		var divspag = document.getElementsByTagName('div'); //descripcion-contenido
+		for ( var j = 0; j < divspag.length; j++) {
+			<!-- console.log('className: ' + divspag[j].className); -->
+			if(divspag[j].className == 'descripcion-contenido'){
+				vcontenido = divspag[j];
+			}
+		}
+		
+		<!-- console.log('ENCONTRADO!!!!: ' + vcontenido.className); -->
+		
+		
+		var elementos_parrafo = vcontenido.getElementsByTagName('p');
+		var tam_actual;
+		for ( var i = 0; i < elementos_parrafo.length; i++) {
+			<!-- console.log(elementos_parrafo[i].style.fontSize); -->
+			tam_actual = parseInt(elementos_parrafo[i].style.fontSize.replace('px',''));
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(Number.isNaN(tam_actual))
+				tam_actual = 16;
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(accion=='aumenta'){
+					elementos_parrafo[i].style.fontSize = (tam_actual + 1) + 'px';
+			}
+			if(accion=='reduce'){
+					elementos_parrafo[i].style.fontSize = (tam_actual - 1) + 'px';
+			}
+		}
+	}
+	
+	
+
+	
+</script>
+<style>
+p {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+</style>
+
+</head>
+<body>
+
+  
+
+
+<!--header-->
+<header class="header" style="margin-top:-28px;">
+  <div class="header-top d-none d-lg-block">
+    <div class="container logo-nav-container"> <a href="https://www.gov.co/home/" class="img-fluid"><img src="img_nuevo/logo-gov1.png" alt="Logo gov.co"/></a>
+      <nav class="navigation accesibilidad">
+        <ul>
+          <li class="mr-5" style="font-size: 15px;"><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">INGRESAR A LA INTRANET</a></li>
+          <li class="mr-1"> <button href="https://www.funcionpublica.gov.co/rss" type="button" role="button" class="btn btn-white" alt="Página principal de Función Pública"><i class="fa fa-rss pr-1 pl-1" aria-hidden="true"></i></button> </li>
+          <li class="mr-1">
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('aumenta')">A+</button>
+          </li>
+          <li>
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('reduce')">A-</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <!-- 
+  <div class="navbar-right">
+		<div id="iconos_barra">
+			<a class="navbar-link link-intranet" href="/web/intranet/inicio" title="Ingresar a la intranet">INGRESAR A LA INTRANET</a>
+			<a class="opcion" href="/rss" aria-label="Rss" target="_blank"><i class="icon-rss" aria-hidden="true"></i><span class="sr-only">RSS</span></a>
+			<a class="opcion" onclick="aumentarTexto()">A+</a>
+			<a class="opcion" onclick="reducirTexto()">A-</a>
+			<a title="Reestablecer el tama?o de la fuente" class="opcion" onclick="reducirTexto()"><i class="fa fa-refresh" aria-hidden="true"></i></a>
+		</div>					
+	</div> -->
+  
+  
+  <!--Reemplazar img Banner acÃ¡-->
+  <!-- <div class="banner  d-none d-lg-block"><a href="#"><img src="img_nuevo/banner1.png" alt="" width="1440" class="img-fluid" height="120" border="0"/></a></div> -->
+  <!--fin banner--> 
+  <!--logo y buscador-->
+  <div class="container ">
+    <div class="row align-items-center logo2-search">
+      <div class="col-lg-4 col-md-6"> 
+		<a href="https://www.funcionpublica.gov.co" class="logo">
+			<!--<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-CP-2023.png/63ca9626-0978-03ad-1312-b0050ab726b0?t=1684959039170" width="285px" class="img-fluid" alt="Logo Función Pública"/>-->
+			<img src="https://www.funcionpublica.gov.co/image/layout_set_logo?img_id=224510&t=1718837174316" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a> 
+	  </div>
+      <div class="col-lg-4 col-md-6"> 
+		<!--<a href="https://www.funcionpublica.gov.co/" class="logo">
+			<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/layout_set_logo_FP.png/0587270b-880a-4f78-9b74-aaf988700c87?t=1659904736491" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a>--> 
+	  </div>      
+	  <form action="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath=%2Fsearch.jsp&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_redirect=http%3A%2F%2Fwww.funcionpublica.gov.co%2Fweb%2Feva%2Fcurso-para-veedurias-ciudadanas%3Fp_p_id%3Dcom_liferay_portal_search_web_portlet_SearchPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview" class="form " data-fm-namespace="_com_liferay_portal_search_web_portlet_SearchPortlet_" id="_com_liferay_portal_search_web_portlet_SearchPortlet_fm" method="get" name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"> 
+	  <div class="col d-none d-lg-block  mt-md-4 align-self-end "> <span name="btnsearch" style="cursor: pointer;" class="g-pos-abs g-right-20 d-block g-width-50 h-100"> <i class="admin-search g-absolute-centered"></i> </span>
+	    <input class="field form-control" id="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" name="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" value="1535491536559" type="hidden"> 
+		<input name="p_p_id" value="com_liferay_portal_search_web_portlet_SearchPortlet" type="hidden">
+		<input name="p_p_lifecycle" value="0" type="hidden">
+		<input name="p_p_state" value="maximized" type="hidden">
+		<input name="p_p_mode" value="view" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath" value="/search.jsp" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_redirect" value="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=normal&amp;p_p_mode=view" type="hidden"> 
+        <input name="_com_liferay_portal_search_web_portlet_SearchPortlet_keywords" class="form-control mr-sm-2 buscador_fp" type="search" placeholder="Buscar..." aria-label="Search">
+		</div>
+	  </form>
+      
+    </div>
+  </div>
+  
+  <!--menu principal-->
+  <div class="container">
+  
+
+  
+  
+  
+  
+    <nav class="navbar navbar-expand-lg navbar-light"> <a class="navbar-brand" href="https://www.funcionpublica.gov.co/web/eva">EVA</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item "> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/publicaciones">Publicaciones </a> </li>
+          <li class="nav-item active"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/red">Red de servidores</a> </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Cursos virtuales </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown"> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-integridad">Curso de integridad</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/programa-de-induccion-y-reinduccion">Programa de inducción y reinducción</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-para-veedurias-ciudadanas">Curso para Veedurías Ciudadanas</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-gerentes-publicos">Curso para Gerentes PÃºblicos</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-mipg">Curso MIPG</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-de-empleo-publico">Curso de Empleo PÃºblico</a> </div>
+          </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/es/formatos-administracion-publica">Formatos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/contactenos">Contáctenos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/preguntas-frecuentes">Preguntas frecuentes</a> </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  
+  <!---breadcrumb-->
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb"  id="spanmiga" >
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>
+		<li class="breadcrumb-item active" aria-current="page">Normas de la Función Pública</li>
+      </ol>
+    </nav>
+  </div>
+  </div>
+  <!-- End Breadcrumbs --> 
+
+</header>
+
+<!---End header-->
+	
+	<script>
+	
+
+
+	
+	
+	
+	function Scrolldown() {
+			window.scroll(0,-30); 
+	}
+	function eliminateDuplicates(arr) {
+				//console.log(arr);
+			  var i,
+				  len=arr.length,
+				  out=[],
+				  obj={};
+
+			  for (i=len-1;i>=0;i--) {
+					obj[arr[i]]=0;
+			  }
+			  //console.log(obj);
+			  for (i in obj) {
+					out.push(i);
+					//console.log(i);
+			  }
+			  out.reverse();
+			  return out;
+	}
+		
+	function mostrar_ocultar_jurisprudencia(iddiv){
+		if(document.getElementById("juris"+iddiv).style.display=='none'){
+			document.getElementById("juris"+iddiv).style.display='block';
+		}else{
+			document.getElementById("juris"+iddiv).style.display='none';
+		}
+	}
+	
+	if (sessionStorage.migapan) {
+				sessionStorage.migapan = sessionStorage.migapan + '+Decreto 1736/12|48893';
+				var normas = sessionStorage.migapan.split('+');
+				normas = eliminateDuplicates(normas);
+				sessionStorage.migapan = normas.join('+');
+	} else {
+				sessionStorage.migapan = 'Decreto 1736/12|48893';
+	}
+	var migadepan = sessionStorage.migapan.split("+");
+	var txt_miga='<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>'+
+        '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>'+
+	    '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/consulta_avanzada.php">Consulta</a></li>';
+	for (j=0;j<migadepan.length;j++) {
+		var xnorma=migadepan[j].split("|");
+		txt_miga+='<li class="breadcrumb-item"><a href="/eva/gestornormativo/norma.php?i='+xnorma[1]+'">'+xnorma[0]+'</a></li>'; 
+	}
+	document.getElementById("spanmiga").innerHTML=txt_miga;
+	//document.getElementById("result").innerHTML = "You have clicked the button " +
+	//sessionStorage.migapan + " time(s) in this session.";
+
+	function mostrarMensajeNoDisponible() {
+		alert("Esta funcionalidad no está disponible por el momento.");
+	}
+	
+	</script>
+	<style>
+		h2,h3,h4 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.titulo-norma{
+			  font-size: 2.441em;
+			  text-align: left;
+			}
+		h1 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.jurisprudencia a {
+			color: #007bff!important;
+		}
+		ol {
+			padding-inline-start: 20px;
+		}
+	</style>
+  	
+  <main class="main"> 
+  <!-- Breadcrumbs -->
+  
+  <!-- getRealIP 0.0.0.0, 0.0.0.0-->  <!-- cache: cache/48893-20151201000000.fp -->  
+  
+  <div class="container">
+    <h2 class="titulo-norma"><strong>Decreto 1736 de 2012</strong></h2>  
+  <div class="row" style="margin-top: 4rem">
+  <!--col left-->
+        <div class="col-lg-3 col-md-12">
+							
+		<a href="norma_pdf.php?i=48893" target="_blank">
+		<!--<a href="#" onclick="mostrarMensajeNoDisponible(); return false;" target="_blank">-->
+			<button type="button" class="btn btn-yellow">Descargar PDF</button>
+		</a>
+					 <!--accordion-->
+      <div class="accordion" id="accordion">
+	  <div class="card-accordion">
+	  <div class="card-header" id="headingOne">
+	  <h5 class="mb-0">
+	  <button class="btn btn-link collapsed  btn-accordion" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+          Fechas
+        </button>
+	  </h5>
+	  </div>
+	  <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
+      <div class="card-body">
+			<p>Fecha de Expedición: 17 de agosto de 2012</p>
+			<p class="subrayado2"></p>
+			<p>Fecha de Entrada en Vigencia: 17 de agosto de 2012</p>
+			<p class="subrayado2"></p>
+			<p>Medio de Publicación: Diario Oficial 48525 de agosto 17 de 2012.</p>
+			<p class="subrayado2"></p>
+      </div>
+    </div>
+	  </div>
+	  
+	  <div class="card-accordion">
+			<div class="card-header" id="headingTwo">
+			  <h5 class="mb-0">
+				<button class="btn btn-link collapsed ; btn-accordion" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+				 Temas (1)
+				</button>
+			  </h5>
+			</div>
+			
+			<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+			  <div class="card-body">
+			  				  <h5 class="txt-18">CÓDIGOS</h5> 
+				  <h6>- Subtema: Código General del Proceso</h6>
+				  
+				  				  <p>Corrige unos yerros en la Ley 1564 del 12 de julio de 2012, "por medio de la cual se expide el Código General del Proceso¿ y se dictan otras disposiciones. 
+
+</p>
+										
+								  			  </div>
+			</div>
+	</div>
+	  
+		
+	
+	 <div class="card-accordion">
+    <div class="card-header" id="headingThree">
+      <h5 class="mb-0">
+		<button class="btn btn-link collapsed; btn-accordion" data-toggle="collapse" data-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+          Vigencias(1)
+        </button>
+      </h5>
+    </div>
+    <div id="collapseThree" class="collapse  show" aria-labelledby="headingThree" data-parent="#accordion">
+      <div class="card-body">
+	  <p><a href="norma.php?i=48425#">Modifica Ley 1564 de 2012</a></p>	  <p class="subrayado2"></p>
+      </div>
+    </div>
+  </div> 
+
+  </div>
+	   <!--end accordion-->
+	  </div>
+	  
+	  <!--end col left-->
+
+<!--col right-->
+<div class="col-lg-9 col-md-12">
+
+			
+											
+						
+						
+											<div class="alert alert-dismissible alert-info">
+												  <!-- <button type="button" class="close" data-dismiss="alert">X</button> -->
+												  <p ><small>Los datos publicados tienen propósitos exclusivamente informativos. El Departamento Administrativo de la Función Pública no se hace responsable de la vigencia de la presente norma. Nos encontramos en un proceso permanente de actualización de los contenidos.</small></p>
+											</div>
+
+
+	<div class="descripcion-contenido">
+		<B><FONT face=Arial>
+<P align=center>DECRETO 1736 DE 2012</P>
+<P align=center>Por el que se corrigen unos yerros en la Ley 1564 del 12 de julio de 2012, "por medio de la cual se expide el Código General del Proceso y se dictan otras disposiciones".</P>
+<P align=center>EL PRESIDENTE DE LA REPÚBLICA DE COLOMBIA</B>,</P><B>
+<P align=center>en ejercicio de sus facultades constitucionales y legales, en especial de las que le confiere el numeral 10 del artículo 189 de la Constitución Política y el artículo 45 de la Ley 4ª de 1913, y</P>
+<P align=center>CONSIDERANDO:</P></B>
+<P align=justify>Que una vez publicado el texto definitivo de la Ley 1564 de 2012, <I>"por medio de la cual se expide el Código General del Proceso y se dictan otras disposiciones", </I>se detectaron yerros en los artículos 18 numeral 1 inciso 1°; 20 numeral 1 inciso 1°; 20 numeral 9; 137; 163; 338 inciso 1°; 390 numeral 1; 393; 397 título; 420 numerales 6 y 7; 455 inciso 3°; 490 parágrafo 2°; 625 numeral 4; 625 numeral 7; 625 numeral 9; 626 literal a); 626 literal c); y 627 literal a); 626 literal c); y 627 numeral 1 de la mencionada ley; </P>
+<P align=justify>Que el artículo 45 de la Ley 4ª de 1913, Código de Régimen Político y Municipal, señala que: <I>"Los yerros caligráficos o tipográficos en las citas o referencias de unas leyes a otras no perjudicarán, y deberán ser modificados por los respectivos funcionarios, cuando no quede duda en cuanto a la voluntad del legislador"; </P></I>
+<P align=justify>Que el artículo 18 numeral 1 de la Ley 1564 de 2012, dispuso que los jueces civiles municipales deben conocer en primera instancia de los procesos contenciosos de menor cuantía. Que dicho numeral 1 contiene dos alusiones específicas a los procesos de responsabilidad médica, tanto en el inciso 1° como en el inciso 2°, siendo lo correcto, una sola alusión, la del inciso 2°; </P>
+<P align=justify>Que no queda duda alguna que el legislador quiso incorporar una regla diferente y autónoma en relación con la competencia para conocer de los procesos de responsabilidad médica. Que en virtud de lo anterior, en Sesión Plenaria del honorable Senado de la República del 30 de mayo de 2012, se aprobó la inclusión de un nuevo inciso al artículo 18 numeral 1 que establece una regla específica de competencia de los jueces civiles municipales para conocer de los procesos contenciosos de menor cuantía por responsabilidad médica. </P>
+<P align=justify>La voluntad del Legislador de crear una regla diferente y específica, se colige del informe de ponencia para segundo debate (cuarto debate) ante la Plenaria del honorable Senado de la República, publicado en la <B><I>Gaceta del Congreso </B></I>número 261 del 23 de mayo de 2012, que expresó: </P><I>
+<P align=justify>"Artículo 17. Competencia de los jueces civiles municipales en única instancia. </FONT><U><FONT size=2 face=Arial>Se realizan ajustes al numeral 1, para definir que la competencia para los procesos de responsabilidad médica contractual o extracontractual corresponde a la jurisdicción especializada en lo civil. Con ello se busca resolver un conflicto de competencia recurrente con la especialidad laboral, por el conocimiento de este tipo de procesos, cuando ellos tienen origen en el Sistema de Seguridad Social en Salud. </P></U></FONT><FONT face=Arial>
+<P align=justify>Artículo 18. Competencia de los jueces civiles municipales en primera instancia. </FONT><U><FONT size=2 face=Arial>Se realizan ajustes al numeral 1, en el mismo sentido de la modificación propuesta para el numeral </U></FONT><FONT face=Arial>primero del artículo 17". </I>(Subrayas fuera de texto); </P>
+<P align=justify>Que el yerro que aquí se corrige, consistió dejar dos alusiones al caso de responsabilidad médica. La del inciso primero del numeral 1 del artículo 18 y la del inciso 2° del mismo numeral. El error consiste entonces que, cuando se introduce la regla específica en el inciso 2° del numeral 1 del artículo 18, no se elimina la alusión <I>"o responsabilidad médica" </I>del inciso 1°, que antes era un inciso único; </P>
+<P align=justify>Que se trata de un error de concordancia del texto aprobado, que implica eliminar la expresión <I>"o de responsabilidad médica" </I>del inciso 1° del numeral 1 del artículo 18 de la Ley 1564 de 2012; </P>
+<P align=justify>Que en relación con el artículo 20 numeral 1 de la Ley 1564 de 2012, que establece la competencia de los jueces civiles del circuito en primera instancia, debe corregirse el mismo error descrito respecto del inciso 1° del numeral 1 del artículo 18, con el fin de que concuerden con el numeral 1 del artículo 17 ibídem. </P>
+<P align=justify>La voluntad del legislador en ese sentido, también se colige del informe de ponencia para segundo debate (cuarto debate) ante la Plenaria del honorable Senado de la República, publicado en la Gaceta del Congreso número 261 de 23 de mayo de 2012, que expresó: </P><I>
+<P align=justify>"Artículo 20. Competencia de los jueces civiles del circuito en primera instancia. Se realizan ajustes al numeral </FONT><U><FONT size=2 face=Arial>1, en el mismo sentido de los propuestos para el artículo 17". </I></U></FONT><FONT face=Arial>(Subrayas fuera de texto): </P>
+<P align=justify>Que se trata de un error de concordancia del texto aprobado, que implica eliminar la expresión <I>"o de responsabilidad médica" </I>del inciso 1° del numeral 1 del artículo 20 de la Ley 1564 de 2012; </P>
+<P align=justify>Que, en relación con el mismo artículo 20 de la Ley 1564 de 2012, este dispuso, entre otras cosas, que el factor determinante de la competencia para los asuntos relacionados con los derechos de los consumidores era el factor naturaleza del asunto, mientras que el artículo 390 de la misma ley estableció como factor determinante de la misma competencia otro factor, el actor objetivo-cuantía. </P>
+<P align=justify>Que no queda duda alguna que la intención del legislador consistía en que el factor determinante para determinar la competencia en asuntos relacionados con los derechos de los consumidores sea el factor objetivo-cuantía que establece el artículo 390 de la Ley 1564 de 2012 y no el factor naturaleza del asunto que establece el artículo 20 de la misma ley. </P>
+<P align=justify>Lo anterior se hace evidente en el informe de ponencia para segundo debate (cuarto debate) ante la Plenaria del honorable Senado de la República, publicado en la Gaceta del Congreso número 261 de 23 de mayo de 2012, que expresó: </P><I>
+<P align=justify>"(...) los asuntos que versen sobre protección a los derechos de los consumidores deben tramitarse de acuerdo con las mismas reglas que se predican de los jueces ordinarios, y su trámite debe seguir los procedimientos verbal o verbal sumario, </FONT><U><FONT size=2 face=Arial>según las reglas generales que toman como base la cuantía de las pretensiones. </P></U></FONT><FONT face=Arial>
+<P align=justify>(&#8230;) </P>
+<P align=justify>Se añade, por último un parágrafo 3°, en el que se aclara el criterio de lo expresado respecto de las acciones de protección al consumidor, según se explicó arriba. (...)"</I>. (Subrayas fuera de texto); </P>
+<P align=justify>Que el yerro que aquí se corrige, consistió en modificar la regla de competencia mediante la introducción de un parágrafo 3° en el artículo 390, sin eliminar una regla precedente y contraria plasmada en el artículo 20; </P>
+<P align=justify>Que se trata de un error de concordancia o referencia del texto aprobado, que implica aclarar que la competencia asignada en el numeral 9 del artículo 20 de la Ley 1564 de 2012 a los jueces civiles del circuito en primera instancia aplica en procesos de mayor cuantía; </P>
+<P align=justify>Que en el artículo 137 de la Ley 1564 de 2012, al regular los casos en los que el juez debe poner en conocimiento de la parte afectada la existencia de nulidades procesales, se prevé que ella procede <I>"Cuando se originen en las causales </FONT><U><FONT size=2 face=Arial>4, 6 y 7 </U></FONT><FONT face=Arial>del artículo 133"; </P></I>
+<P align=justify>Que la anterior remisión contiene un error de concordancia, puesto que la numeración del artículo 133 varió al momento de presentarse la ponencia para primer debate (tercer debate) en Senado de la República, según consta en el informe de ponencia publicado en la Gaceta del Congreso número 114 del 28 de marzo de 2012, en el cual se cambió la numeración correspondiente a los numerales 6 y 7, que se integraron en el nuevo numeral 8, según se lee en el citado informe: </P><I>
+<P align=justify>"En el numeral 8 del artículo se fusionan las causales de nulidad previstas en los numerales 6 y 7 del texto aprobado en segundo debate"; </P></I>
+<P align=justify>Que a pesar del cambio en la numeración del artículo 133, no se actualizó la referencia contenida en el artículo 137 incurriendo en un claro yerro de referencia, que se corregirá sustituyendo en este último la expresión <I>"las causales 4, </FONT><U><FONT size=2 face=Arial>6 </I>y <I>7 </U></FONT><FONT face=Arial>del artículo 133" </I>por <I>"las causales 4 </FONT><U><FONT size=2 face=Arial>y 8 </U></FONT><FONT face=Arial>del artículo 133"; </P></I>
+<P align=justify>Que el inciso 3° del artículo 163 de la Ley 1564 de 2012 dispone la forma en que <I>"La suspensión del proceso ejecutivo por secuestro del ejecutado operará por el tiempo en que permanezca secuestrado más un período adicional igual a este. En todo caso la suspensión no podrá extenderse más allá del término de un (1) año contado a partir de la fecha en que el ejecutado recuperó su libertad"; </P></I>
+<P align=justify>Que el citado inciso fue agregado en la ponencia para primer debate (tercer debate) en la Comisión Primera del honorable Senado de la República, junto con la causal tercera de suspensión del proceso del artículo 161, a la que se refería, según consta en el informe de ponencia respectivo, publicado en la <B><I>Gaceta del Congreso </B></I>número 114 del 28 de marzo de 2012; </P>
+<P align=justify>Que la causal tercera de suspensión del proceso fue eliminada en la ponencia para segundo debate (cuarto debate) en la Plenaria del honorable Senado de la República, según consta en el informe de ponencia respectivo, publicado en la Gaceta del Congreso número 261 del 23 de mayo de 2012, que expresó: </P><I>
+<P align=justify>"<B>Artículo 161. Suspensión del proceso. </B>Se elimina el numeral 3, pues la hipótesis allí descrita es imposible jurídicamente. En efecto, de acuerdo con lo dispuesto en el artículo 12 de la Ley 986 de </I>2005, <I>el secuestro tiene como efecto la inoperancia de la exigibilidad de las obligaciones a plazo de la persona privada de la libertad, razón por la cual no puede existir una mora causada con ocasión del secuestro". </I>(Subrayas fuera de texto); </P>
+<P align=justify>Que el mantenimiento del inciso 3° es un evidente error de referencia, y siendo clara la voluntad del Legislador de que no exista una causal de suspensión del proceso por mora ocasionada por el secuestro, debe ser corregido reiterando el contenido del artículo con la eliminando el inciso 3° del artículo 163 ya mencionado;</P>
+<P align=justify>Que el inciso 1° del artículo 338 de la Ley 1564 de 2012, al referirse a la cuantía del interés para recurrir en casación, expresa que <I>"Se excluye la cuantía del interés para recurrir cuando se trate de sentencias dictadas dentro de las acciones </FONT><U><FONT size=2 face=Arial>populares y </U></FONT><FONT face=Arial>de grupo, y las que versen sobre el estado civil" </I>(subrayas fuera de texto), cuando las acciones populares no están incluidas dentro del listado de casos en los que procede el recurso extraordinario de casación de acuerdo con el artículo 334 de la misma ley; </P>
+<P align=justify>Que se encuentra que la voluntad inequívoca del legislador era la de excluir del recurso extraordinario de casación a las sentencias que se profieran en las acciones populares, tal como se observa en el informe de ponencia para primer debate (tercer debate) en la Comisión Primera del honorable Senado de la República, publicado en la Gaceta del Congreso número 114 dle 28 de marzo de 2012: </P><I>
+<P align=justify>"En el numeral 2 del artículo </I>[334] </FONT><I><U><FONT size=2 face=Arial>se eliminan las acciones populares como susceptibles de recurso de casación, </U></FONT><FONT face=Arial>en los términos previstos en la Ley 472 de 1998. En efecto, el artículo 67 de esta ley establece que serán susceptibles de casación las sentencias dictadas en los procesos adelantados en ejercicio de las acciones de grupo, mas no así en las acciones populares". </I>(Subrayas fuera del texto); </P>
+<P align=justify>Que, en consecuencia, existe un error de referencia en el artículo 338, que debe ser corregido eliminando la alusión a las acciones populares; </P>
+<P align=justify>Que el numeral 1 del artículo 390 de la Ley 1564 de 2012, por un error tipográfico, se refiere en singular a los artículos 18 y 58 de la Ley 675 de 2001 así: "1. Controversias sobre propiedad horizontal de que tratan </FONT><U><FONT size=2 face=Arial>el artículo </U></FONT><FONT face=Arial>18 y 58 de la Ley 675 de 2001". (Subrayas fuera de texto); </P>
+<P align=justify>Que es obvio el yerro tipográfico por cuanto el Legislador aludía a dos artículos de una ley y no a uno, razón por la cual se corregirá <I>"el artículo" </I>por "<I>los artículos" </I>en el numeral 1 del artículo 390 de la Ley 1564 de 2012; </P>
+<P align=justify>Que el artículo 393 de la Ley 1564 de 2012, al regular el procedimiento de lanzamiento por ocupación de hecho de predios rurales, contiene una referencia a la figura del "juez agrario"; </P>
+<P align=justify>Que la especialidad jurisdiccional agraria fue suprimida por la misma Ley 1564 de 2012, que en el literal c) del artículo 626 derogó en su totalidad el Decreto número 2303 de 1989; </P>
+<P align=justify>Que las competencias atribuidas por el Decreto número 2303 de 1989 a los jueces agrarios fueron asignadas por el Código General del Proceso a los jueces civiles municipales y del circuito, de acuerdo con las reglas generales sobre competencia y cuantía; </P>
+<P align=justify>Que, en consecuencia, existe un yerro de transcripción en el artículo 393, en el que se hace referencia a una categoría de jueces inexistente, y que debe ser corregido suprimiendo la calificación "agrario" de la norma; </P>
+<P align=justify>Que el artículo 397 de la misma Ley 1564 de 2012 tiene por título <I>"Alimentos a favor del mayor de edad". </I>Que el mismo artículo contiene reglas que no corresponden al mencionado título, pues en su parágrafo 2° dispuso un inciso y dos numerales aplicables a los procesos de alimentos a favor de menores de edad. </P>
+<P align=justify>Es evidente la voluntad del Legislador de comprender dentro de un mismo artículo todos los procedimientos sobre alimentos, sin importar que estos fueran a favor de un mayor o de un menor de edad. Por tanto, existe un yerro de concordancia en el título, que debe ser corregido incluyendo, en el título del artículo, la referencia al beneficiario menor de edad; </P>
+<P align=justify>Que el artículo 420 de la Ley 1564 de 2012, por un error tipográfico, contiene dos numerales identificados con el cardinal "6", de manera que el artículo contiene ocho numerales, así: 1, 2, 3, 4, 5, 6, 6 y 7; </P>
+<P align=justify>Que es evidente que lo anterior se debió a un error de digitación, y es clara la voluntad del Legislador de seguir una secuencia lógica de numerales del uno al ocho, así: 1, 2, 3, 4, 5, 6, 7 y 8, razón por la cual resulta necesario corregir la nomenclatura de los dos últimos numerales del artículo señalado; </P>
+<P align=justify>Que en el inciso 3° del artículo 455 de la Ley 1564 de 2012 se prevé que "<I>Cumplidos los deberes previstos en el inciso 1° </FONT><U><FONT size=2 face=Arial>del artículo anterior </U></FONT><FONT face=Arial>el juez aprobará el remate </I>(&#8230;)"; </P>
+<P align=justify>Que los deberes a los que se refiere la mencionada norma no se encuentran en el artículo 454, sino en el 453, en cuyo inciso 1° se dispone que <I>"El rematante deberá consignar el saldo del precio dentro de los cinco (5) días siguientes a la diligencia a órdenes del juzgado de conocimiento, descontada la suma que depositó para hacer postura, y presentar el recibo de pago del impuesto del remate si existiere el impuesto"; </P></I>
+<P align=justify>Que se trata de un error de referencia, que se ocasionó como consecuencia de la inclusión, para el primer debate (tercer debate) en Senado de la República, de un nuevo artículo intermedio entre las dos normas relacionadas, que reglamenta el remate por comisionado, según consta en el informe de ponencia publicado en la Gaceta del Congreso número 114 del 28 de marzo de 2012; </P>
+<P align=justify>Que dicho error debe ser corregido sustituyendo la expresión <I>"del artículo anterior" </I>por <I>"del artículo 453"; </P></I>
+<P align=justify>Que el parágrafo 2° del artículo 490 de la Ley 1564 de 2012 dispone que <I>"El Registro Nacional de Apertura de Procesos de Sucesión deberá estar disponible en </FONT><U><FONT size=2 face=Arial>el página </U></FONT><FONT face=Arial>web del Consejo Superior de la Judicatura". </I>(Subrayas fuera del texto); </P>
+<P align=justify>Que lo anterior corresponde a un evidente error tipográfico en la escritura del citado parágrafo, que será corregido para concordar el género del artículo con el del sustantivo <I>"la página"; </P></I>
+<P align=justify>Que en el numeral 4 del artículo 625 de la Ley 1564 de 2012, que regula el tránsito de legislación de los procesos ejecutivos en curso a la entrada en vigencia del procedimiento previsto en el Código General del Proceso, contiene tres incisos y dos numerales, estos últimos identificados con los literales b) y c); </P>
+<P align=justify>Que el texto de la ponencia para primer debate (tercer debate) ante el Senado de la República, en el numeral 4 del mencionado artículo contenía tres literales, a), b) y c), en los que se preveían tres hipótesis de tránsito de legislación para los procesos ejecutivos, dependiendo de las circunstancias del proceso; </P>
+<P align=justify>Que para el segundo debate (cuarto debate) ante el Senado de la República, se sustituyó el primero de los literales mencionados por dos incisos, en los que se regulan todas las posibles hipótesis de tránsito de legislación en los procesos ejecutivos, tomando dos puntos de referencia: el vencimiento del término de traslado para proponer excepciones de mérito y la providencia que ordene seguir adelante con la ejecución. Que a pesar de lo anterior, se mantuvo, por error el texto de los literales b) y c), que regulan de forma distintas situaciones similares y que debían ser sustituidos por los dos referidos incisos. En consecuencia, los literales b) y c) deben ser eliminados; </P>
+<P align=justify>Que en el numeral 7 del mismo artículo 625 de la Ley 1564 de 2012 se previó que los plazos para aplicar las reglas del desistimiento tácito de que trata el artículo 317 en los procesos en curso se aplicaría <I>"a partir de la promulgación de esta ley", </I>lo que constituye un error de referencia, pues de acuerdo con el numeral 4 del artículo 627 de la misma ley, el citado artículo 317 solo entraría en vigencia a partir del primero (1°) de octubre de dos mil doce (2012); </P>
+<P align=justify>Que al tratarse un yerro de referencia, debe ser corregido, sustituyendo la expresión "a partir de la promulgación de esta ley", por "a partir de su entrada en vigencia"; </P>
+<P align=justify>Que en el mismo artículo 625 se incluyó un numeral 9 en el que se dispuso la entrada en vigencia inmediata, al momento de su promulgación de la prórroga del plazo de duración del proceso previsto en el artículo 121. Que dicho numeral 9 es idéntico en su contenido al numeral 2 del artículo 627 de la misma ley, sobre las reglas de entrada en vigencia del Código; </P>
+<P align=justify>Que el citado numeral 9 del artículo 625 no contiene una regla sobre tránsito de legislación, sino que se trata de una norma sobre la entrada en vigencia del inciso quinto del artículo 121 de la Ley 1564 de 2012; </P>
+<P align=justify>Que el yerro que aquí se corrige, consistió en repetir en el numeral 9 del artículo 625 una regla de entrada en vigencia que ya se encontraba incorporada en el artículo 627 de la misma ley, que trata específicamente sobre la entrada en vigor de las normas de la Ley 1564 de 2012; </P>
+<P align=justify>Que al tratarse de un evidente error de transcripción en el texto aprobado, es procedente eliminar el numeral 9 del artículo 625 de la Ley 1564 de 2012; </P>
+<P align=justify>Que en el literal c) del artículo 626 de la Ley 1564 de 2012 contiene un yerro tipográfico en relación con la referencia que hace al numeral 4 del artículo 627 de la misma ley; </P>
+<P align=justify>Que dicho error tiene origen en una inconsistencia que se presenta entre el pliego de modificaciones presentado para segundo debate (cuarto debate) ante la Plenaria del honorable Senado de la República y el cuadro a doble columna del informe de ponencia presentado para el mismo debate; </P>
+<P align=justify>Que mientras en el Pliego de modificaciones presentado para segundo debate (cuarto debate) ante la Plenaria del honorable Senado de la República, el artículo 627 contenía seis numerales identificados consecutivamente (1, 2, 3, 4, 5 y 6), en el cuadro a doble columna del informe de ponencia presentado para el mismo debate el artículo 627 contenía seis numerales identificados como 1, 2, 3, <B>4</B>, 5 y <B>4</B>; es decir, contenía dos numerales identificados con el número 4, debiendo ser el segundo 4, obviamente un numeral 6; </P>
+<P align=justify>Que por error de transcripción durante el trámite legislativo, no se guardó correspondencia entre la derogatoria de las normas dispuestas en el literal c) del artículo 626 de la Ley 1564 de 2012 y la remisión al numeral 6 del artículo 627 de la misma ley que contiene la fecha en que esta debe operar; </P>
+<P align=justify>Que se hace necesario subsanar este error tipográfico, indicando entonces, en el literal c) del artículo 626, que <I>"c) A partir de la entrada en vigencia de esta ley, en los términos del numeral </FONT><U><FONT size=2 face=Arial>6 </U></FONT><FONT face=Arial>del artículo 627, queda derogado (...)"; </P></I>
+<P align=justify>Que en el mismo artículo 626 de la Ley 1564 de 2012 se incluyeron dos reglas diferentes para la derogatoria del artículo 148 de la Ley 446 de 1998, en los literales a) y c) respectivamente; </P>
+<P align=justify>Que habiéndose dispuesto la derogatoria del artículo 148 de la Ley 446 de 1998 a partir de la promulgación de la ley, y teniendo que dicha regla está directamente relacionada con la entrada en vigencia inmediata del artículo 24 de la Ley 1564 de 2012, sobre el mismo tema, se advierte que la voluntad inequívoca del legislador fue la de excluir del ordenamiento jurídico el artículo 148 de la Ley 446 de 1998 en la oportunidad prevista en el literal a) del artículo 626; </P>
+<P align=justify>Que la referencia que se hace al artículo 148 de la Ley 446 de 1998 en el literal c) del artículo 626 de la Ley 1564 de 2012, es un error de concordancia o referencia del texto aprobado; </P>
+<P align=justify>Que el yerro que aquí se corrige, consistió en incluir dos reglas de derogatoria sobre el mismo artículo y por lo tanto, se elimina la referencia al "artículo 148 salvo los parágrafos 1° y 2°" de la Ley 446 de 1998 contenida en el literal c) del artículo 626 de la Ley 1564 de 2012, y se incluye en el literal a) del mismo artículo 626; </P>
+<P align=justify>Que en el artículo 627 numeral 1 y 4 de la Ley 1564 de 2012 existe una inconsistencia en relación con la entrada en vigencia del artículo 30 numeral 8 y parágrafo, pues mientras el numeral 1 establece que este entrará a regir a partir de la promulgación de esta ley, el numeral 4 establece que entrará a regir a partir del primero (1°) de octubre de dos mil doce (2012); </P>
+<P align=justify>Que no queda duda alguna de que se trata de un yerro tipográfico y que la voluntad del legislador consistía en que el artículo 30 numeral 8 y parágrafo entrarán a regir a partir del primero (1°) de octubre de dos mil doce (2012). Lo anterior se colige de la unidad temática y mutua correlación entre las disposiciones contenidas en los artículos 30 numeral 8 y parágrafo, 31 numeral 6 y parágrafo, 32 numeral 5 y parágrafo, que reglamentaban lo relativo a las solicitudes de cambio de radicación y que fueron modificadas en sesión Plenaria del honorable Senado de la República del 30 de mayo de 2012 y que conforme al numeral 4 del artículo 627 deben entrar en vigencia en la misma fecha, ello es, el día primero (1°) de octubre de dos mil doce (2012); </P>
+<P align=justify>Que a pesar de la anterior modificación, por error, no se elimina la regla del numeral 1 del artículo 627 que fijaba la entrada en vigencia del artículo 30 numeral 8 y parágrafo a partir de la promulgación de la ley; </P>
+<P align=justify>Que se trata de un error de concordancia o referencia del texto aprobado, que implica la exclusión del artículo 30 numeral 8, del numeral 1 del artículo 627; </P>
+<P align=justify>Que por todo lo expuesto, se hace necesario corregir el contenido de los artículos ya referidos de la Ley 1564 de 2012, <I>"por medio de la cual se expide el Código General del Proceso y se dictan otras disposiciones"; </P></I>
+<P align=justify>Que en mérito de lo expuesto, </P><B>
+<P align=center>DECRETA:</P></B>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp1 name=1>&nbsp;</A>1°.</STRONG> Corríjase el inciso 1° del numeral <A href="norma.php?i=48425#18.1*">1</A> del artículo 18 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 18. </B>(...) </P>
+<P align=justify>1. De los procesos contenciosos de menor cuantía, incluso los originados en relaciones de naturaleza agraria, salvo los que correspondan a la jurisdicción contencioso administrativa. </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp2 name=2>&nbsp;</A>2°.</STRONG> Corríjase el inciso 1° del numeral <A href="norma.php?i=48425#1.20*">1</A> del artículo 20 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 20. </B>(...) </P>
+<P align=justify>1. De los contenciosos de mayor cuantía, incluso los originados en relaciones de naturaleza agraria salvo los que le correspondan a la jurisdicción contencioso administrativa. </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp3 name=3>&nbsp;</A>3°.</STRONG> Corríjase el numeral <A href="norma.php?i=48425#9.20">9</A> del artículo 20 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 20. </B>(...) </P>
+<P align=justify>9. De los procesos de mayor cuantía relacionados con el ejercicio de los derechos de los consumidores. </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp4 name=4>&nbsp;</A>4°.</STRONG> Corríjase el artículo <A href="norma.php?i=48425#137">137</A> de la Ley 1564 de 2012, el cual quedará así: </P><B><I>
+<P align=justify>"Artículo 137. Advertencia de la nulidad. </B>En cualquier estado del proceso el juez ordenará poner en conocimiento de la parte afectada las nulidades que no hayan sido saneadas. Cuando se originen en las causales 4 y 8 del artículo 133 el auto se le notificará al afectado de conformidad con las reglas generales previstas en los artículos 291 y 292. Si dentro de los tres (3) días siguientes al de la notificación dicha parte no alega la nulidad, esta quedará saneada y el proceso continuará su curso; en caso contrario el juez la declarará". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp5 name=5>&nbsp;</A>5°.</STRONG> Corríjase el artículo <A href="norma.php?i=48425#163">163</A> de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 163. Reanudación del proceso. </B>La suspensión del proceso por prejudicialidad durará hasta que el juez decrete su reanudación, para lo cual deberá presentarse copia de la providencia ejecutoriada que puso fin al proceso que le dio origen; con todo, si dicha prueba no se aduce dentro de dos (2) años siguientes a la fecha en que empezó la suspensión, el juez de oficio o a petición de parte, decretará la reanudación del proceso, por auto que se notificará por aviso. </P>
+<P align=justify>Vencido el término de la suspensión solicitada por las partes se reanudará de oficio el proceso. También se reanudará cuando las partes de común acuerdo lo soliciten&#8230;". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp6 name=6>&nbsp;</A>6°.</STRONG> Corríjase el inciso 1° del artículo <A href="norma.php?i=48425#338.1">338</A> de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 338. Cuantía del interés para recurrir. </B>Cuando las pretensiones sean esencialmente económicas, el recurso procede cuando el valor actual de la resolución desfavorable al recurrente sea superior a un mil salarios mínimos legales mensuales vigentes (1000 smlmv). Se excluye la cuantía del interés para recurrir cuando se trate de sentencias dictadas dentro de las acciones de grupo y las que versen sobre el estado civil. </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp7 name=7>&nbsp;</A>7°.</STRONG> Corríjase el numeral <A href="norma.php?i=48425#390.1">1</A> del artículo 390 numeral 1 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 390. </B>(...) </P>
+<P align=justify>1. Controversias sobre propiedad horizontal de que tratan los artículos 18 y 58 de la Ley 675 de 2001. </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp8 name=8>&nbsp;</A>8°.</STRONG> Corríjase el artículo <A href="norma.php?i=48425#393">393</A> de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 393. Lanzamiento por ocupación de hecho de predios rurales. </B>Sin perjuicio de lo previsto en el artículo 984 del Código Civil, la persona que explote económicamente un predio rural que hubiere sido privada de hecho, total o parcialmente, de la tenencia material del mismo, sin que haya mediado su consentimiento expreso o tácito u orden de autoridad competente, ni exista otra causa que lo justifique, podrá pedir al respectivo juez que efectúe el lanzamiento del ocupante". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp9 name=9>&nbsp;</A>9°.</STRONG> Corríjase el título del artículo <A href="norma.php?i=48425#397">397</A> de la Ley 1564 de 2012, el cual quedará así: </P><B><I>
+<P align=justify>"Artículo 397. Alimento a favor del mayor y menor de edad. </P></B>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp10 name=10>&nbsp;</A>10.</STRONG> Corríjanse los siguientes numerales del artículo <A href="norma.php?i=48425#420.7">420</A> de la Ley 1564 de 2012, los cuales quedarán así: </P><I>
+<P align=justify>"<B>Artículo 420</B>. (...) </P>
+<P align=justify>7. El lugar y las direcciones físicas y electrónicas donde el demandado recibirá notificaciones. </P>
+<P align=justify>8. Los anexos pertinentes previstos en la parte general de este código. </P>
+<P align=justify>(&#8230;)": </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp11 name=11>&nbsp;</A>11.</STRONG> Corríjase el inciso <A href="norma.php?i=48425#455.3">3°</A> del artículo 455 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 455. Saneamiento de nulidades y aprobación del remate. </B>(&#8230;) </P>
+<P align=justify>Cumplidos los deberes previstos en el inciso 1° del artículo 453, el juez aprobará el remate dentro de los cinco (5) días siguientes, mediante auto en el que dispondrá: </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp12 name=12>&nbsp;</A>12. </STRONG>Corríjase el parágrafo <A href="norma.php?i=48425#490.P.2">2°</A> del artículo 490 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 490. </B>(...) </P><B>
+<P align=justify>Parágrafo 2°. </B>El Registro Nacional de Apertura de Procesos de Sucesión deberá estar disponible en la página web del Consejo Superior de la Judicatura. </P>
+<P align=justify>(&#8230;)". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp13 name=13>&nbsp;</A>13.</STRONG> Corríjase el numeral <A href="norma.php?i=48425#625.4">4</A> del artículo 625 de la Ley 1564 de 2012, quedará así: </P><I>
+<P align=justify>"<B>Artículo 625. </B>(...) </P>
+<P align=justify>4. Para los procesos ejecutivos: </P>
+<P align=justify>Los procesos ejecutivos en curso, se tramitarán hasta el vencimiento del término para proponer excepciones con base en la legislación anterior. Vencido dicho término el proceso continuará su trámite conforme a las reglas establecidas en el Código General del Proceso. </P>
+<P align=justify>En aquellos procesos ejecutivos en curso en los que, a la entrada en vigencia de este código, hubiese precluido el traslado para proponer excepciones, el trámite se adelantará con base en la legislación anterior hasta proferir la sentencia o auto que ordene seguir adelante la ejecución. Dictada alguna de estas providencias, el proceso se seguirá conforme a las reglas establecidas en el Código General del Proceso". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp14 name=14>&nbsp;</A>14.</STRONG> Corríjase el numeral <A href="norma.php?i=48425#625.7">7</A> del artículo 625 de la Ley 1564 de 2012, quedará así: </P><I>
+<P align=justify>"<B>Artículo 625. </B>(...) </P>
+<P align=justify>7. El desistimiento tácito previsto en el artículo 317 será aplicable a los procesos en curso, pero los plazos previstos en sus dos numerales se contarán a partir de su entrada en vigencia". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp15 name=15>&nbsp;</A>15.</STRONG> Corríjase en artículo&nbsp;626&nbsp;(sic) de la Ley 1564 de 2012 y en consecuencia, elimínese el numeral&nbsp;<A href="norma.php?i=48425#625.9">9</A>. </P>
+<P align=left><STRONG>NOTA:</STRONG> <STRONG>Ver en la parte final de esta norma la Fe de erratas.</STRONG></P>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp16 name=16>&nbsp;</A>16.</STRONG> Corríjase el literal <A href="norma.php?i=48425#626.a">a</A>) del artículo 626 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 626</B>. (...) </P>
+<P align=justify>a) A partir de la promulgación de esta ley quedan derogados: artículos 126, 128, la expresión "y a recibir declaración a los testigos indicados por los solicitantes" del 129, 130, 133, la expresión "practicadas las diligencias indicadas en el artículo 130" del 134, las expresiones "y no hubiere por este tiempo de practicar las diligencias de que habla el artículo 130" y "sin tales formalidades" del 136 y 202 del Código Civil; artículos 9° y 21 del Decreto número 2651 de 1991; los artículos 8° inciso 2° parte final, 209 A y 209 B de la Ley 270 de 1996; el artículo 148 salvo los parágrafos 1° y 2° de la Ley 446 de 1998; 211 y 544 del Código de Procedimiento Civil; el numeral 1 del artículo 19 y la expresión "por sorteo público" del artículo 67 inciso 1° de la Ley 1116 de 2006; el inciso 2° del artículo 40 de la Ley 1258 de 2008; la expresión "que requerirá presentación personal" del artículo 71, el inciso 1° del artículo 215 y el inciso segundo del artículo 309 de la Ley 1437 de 2011; la expresión "No se requerirá actuar por intermedio de abogado" del artículo 58 numeral 4, el literal e) del numeral 5 del artículo 58 y el numeral 8 del artículo 58 de la Ley 1480 de 2011; el artículo 34 del Decreto-ley 19 de 2012; y, cualquier norma que sea contraria a las que entran en vigencia a partir de la promulgación de esta ley"</I>. </P>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp17 name=17>&nbsp;</A>17.</STRONG> Corríjase el literal&nbsp;a)&nbsp;(sic) del artículo 626 de la Ley 1564 de 2012, el cual quedará así: </P>
+<P align=justify>"<B>Artículo 626</B>. (...) </P><I>
+<P align=justify><A href="norma.php?i=48425#626.c">c</A>) A partir de la entrada en vigencia de esta ley, en los términos del numeral 6 del artículo 627, queda derogado el Código de Procedimiento Civil expedido mediante los Decretos números 1400 y 2019 de 1970 y las disposiciones que lo reforman; el Decreto número 508 de 1974; artículos 151, 157 a 159, las expresiones "mediante prueba científica" y "en atención a lo consagrado en la Ley 721 de 2001" del 214 la expresión "En el respectivo proceso el juez establecerá el valor probatorio de la prueba científica u otras si así lo considera" del 217, 225 al 230, 402, 404, 405, 409, 410, la expresión "mientras no preceda" y los numerales 1 y 2 del artículo 757, el 766 inciso final, y 1434 del Código Civil; artículos 6°, 8°, 9°, 68 a 74, 804 inciso 1°, 805 a 816, 1006, las expresiones "según las condiciones de la correspondiente póliza" y "de manera seria y fundada" del numeral 3 del artículo 1053, y artículos 2027 al 2032 del Código de Comercio; artículo 88 delDecreto número 1778 de 1954; artículos 11, 14 y 16 a 18 de la Ley 75 de 1968; artículo 69 del Decreto número 2820 de 1974; el Decreto número 206 de 1975; artículo 25 de la Ley 9ª de 1989; artículo 36 del Decreto número 919 de 1989; el Decreto número 2272 de 1989; el Decreto número 2273 de 1989; el Decreto número 2303 de 1989; artículos 139 al 147 y 320 a 325 del Decreto-ley 2737 de 1989; la expresión "Los procesos de disolución y liquidación de sociedad patrimonial entre compañeros permanentes, se tramitará por el procedimiento establecido en el Título XXX del Código de Procedimiento Civil y serán del conocimiento de los jueces de familia, en primera instancia" del artículo 7° y 6° parágrafo de la Ley 54 de 1990; artículos 10, 11, 21, 23, 24, 41, 46 al 48, 50, 51, 56 y 58 del Decreto número 2651 de 1991; artículos 7° y 8° de la Ley 25 de 1992; artículos 24 al 30, y 32 de la Ley 256 de 1996; artículo 54 inciso 4° de la Ley 270 de 1996, el artículo 62 y 94 de la Ley 388 de 1997; artículos 2° a 6°, 9°, 10 al 15, 17, 19, 20, 22, 23, 25 a 29, 103 y 137; artículos 43 a 45 de la Ley 640 de 2001; artículo 49 inciso 2°, el parágrafo 3° del artículo 58, y la expresión "Será aplicable para efectos del presente artículo, el procedimiento consagrado en el artículo 194 del Código de Comercio o en las normas que lo modifiquen, adicionen o complementen" del artículo 62 inciso 2° de la Ley 675 de 2001; artículos 7° y 8° de la Ley 721 de 2001; la Ley 794 de 2003; artículos 35 a 40 de la Ley 820 de 2003; el artículo 5° de la Ley 861 de 2003; artículo 111 numeral 5 Ley 1098 de 2006; artículo 25 de la Ley 1285 de 2009; artículos 40 a 45 y 108 de la Ley 1306 de 2009; artículos 1 a 39, 41, 42, 44, 113, 116, 117, 120 y 121 de la Ley 1395 de 2010; el artículo 80 de la Ley 1480 de 2011; y las demás disposiciones que le sean contrarias". </P></I>
+<P align=justify><STRONG>Artículo&nbsp;<A id=sp18 name=18>&nbsp;</A>18.</STRONG> Corríjase el numeral <A href="norma.php?i=48425#627.1">1</A> del artículo 627 de la Ley 1564 de 2012, el cual quedará así: </P><I>
+<P align=justify>"<B>Artículo 627. </B>(...) </P>
+<P align=justify>1. Los artículos 24, 31 numeral 2, 33 numeral 2, 206, 467, 610 a 627 entrarán a regir a partir de la promulgación de esta ley". </P></I>
+<P align=justify><STRONG>Artículo 19.</STRONG> El presente decreto deberá entenderse incorporado a la Ley 1564 del 12 de julio de 2012, <I>"por medio de la cual se expide el Código General del Proceso y se dictan otras disposiciones". </P></I>
+<P align=justify><STRONG>Artículo 20.</STRONG> El presente decreto rige a partir de la fecha de su publicación y modifica en lo pertinente la Ley 1564 del 12 de julio de 2012, <I>"por medio de la cual se expide el Código General del Proceso y se dictan otras disposiciones". </P></I><B>
+<P align=center>Publíquese <I>y </I>cúmplase.</P>
+<P align=center>Dado en Bogotá, D. C., a 17 de agosto de 2012.</P>
+<P align=center>JUAN MANUEL SANTOS CALDERÓN</P>
+<P align=center>El Viceministro de Promoción de la Justicia encargado de las funciones Despacho de la Ministra de Justicia y del Derecho,</P><I>
+<P align=center>Pablo Felipe Robledo del Castillo.</P></I></FONT><FONT size=2 face=Arial>
+<P align=justify>NOTA: Publicado en el Diario Oficial 48525 de agosto 17 de 2012.</P></FONT><FONT face=Arial>
+<P align=center>FE DE ERRATAS </P></B>
+<P align=justify>En el <B><I>Diario Oficial </B></I>48.525 del viernes 17 de agosto de 2012 (página 5) se publicó el Decreto número 1736 de 17 de agosto de 2012, <I>por el que se corrigen unos yerros en la Ley 1564 del 12 de julio de 2012, por medio de la cual se expide el Código General del Proceso y se dictan otras disposiciones. </P></I>
+<P align=justify>En la página 5 del mencionado Diario se presentó un error tipográfico en el artículo 15 de este Decreto que dice: "Corríjase en el artículo 626 de la Ley 1564 de 2012 y en consecuencia, elimínese el numeral 9" cuando lo correcto es: "Corríjase en el artículo 625 de la Ley 1564 de 2012 y en consecuencia, elimínese el numeral 9". </P>
+<P>(La Ley 4a de 1913 en su artículo 45 reza: "Los yerros caligráficos o tipográficos en las citas o referencias de unas leyes a otras no perjudicarán, y deberán ser modificados por los respectivos funcionarios, cuando no quede duda en cuanto a la voluntad del legislador", esta ley autoriza a la Imprenta Nacional de Colombia a publicar las Fe de Erratas que por yerros tipográficos aparezcan en las normas).</P></FONT><B><FONT size=2 face=Arial>
+<P>NOTA: Publicado en el Diario Oficial 48530 de agosto 22 de 2012.</P></B></FONT><FONT size=2></FONT>	</div>
+	
+		
+</div>
+<!--end col right-->
+	  
+  </div>
+    </div>
+  
+  </main>
+	
+	
+    <div class="container">
+
+		<style type="text/css">
+		.stl-1-white-blue-second {
+			background-color: transparent;
+			border: 2px solid #1E3559 !important;
+			color: #1E3559;
+			transition-duration: .4s;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-size: 1.0em;
+			font-weight: 700;
+			display: inline-block;
+		}
+
+		.stl-1-white-blue-second:hover {
+			background-color: #1E3559;
+			color: #fff;
+			border: 2px solid #1E3559;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-weight: 700;
+			text-decoration: none;
+		}
+
+		.stl-1-white-blue-second:active {
+			background-color: #bfbfbf;
+			color: white;
+		}
+
+		</style>
+		<a href="javascript:history.back(1)">
+			<div class="col-md-4"><button type="submit" class="stl-1-white-blue-second mtop20">Volver Atrás</button>
+			</div>
+		</a>
+</div>
+
+
+<footer class="footer">
+  <div class="menu-gobierno">
+    <div class="container">
+      <div class="row" style="align-items: center">
+        <div class="col-lg-4 col-md-12 text-center mb-5"> <a href="https://www.presidencia.gov.co/" class="logo img-fluid"><img width="40%" src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-gobierno.png/af775a00-cdd7-3268-7e00-d2d89fabf76b?t=1659904736649" alt="Gobierno de Colombia"/></a> </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <!-- <li><a href="https://www.presidencia.gov.co/">Presidencia</a></li> -->
+            <li><a href="https://www.vicepresidencia.gov.co/">Vicepresidencia</a></li>
+            <li><a href="https://www.minjusticia.gov.co/">MinJusticia</a></li>
+            <li><a href="https://www.mindefensa.gov.co/irj/portal/Mindefensa">MinDefensa</a></li>
+            <li><a href="https://www.mintrabajo.gov.co/web/guest/inicio">MinTrabajo</a></li>
+            <li><a href="https://www.mininterior.gov.co/">MinInterior</a></li>
+            <li><a href="https://minciencias.gov.co/">MinCiencias</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.cancilleria.gov.co/">MinRelaciones</a></li>
+            <li><a href="https://www.minhacienda.gov.co/">MinHacienda</a></li>
+            <li><a href="https://www.minsalud.gov.co/portada-covid-19.html">MinSalud</a></li>
+            <li><a href="https://www.minenergia.gov.co/">MinEnergía</a></li>
+            <li><a href="https://www.mincit.gov.co/">MinComercio</a></li>
+            <li><a href="https://www.mindeporte.gov.co/">MinDeporte</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintic.gov.co/portal/inicio/">MinTIC</a></li>
+            <li><a href="https://www.mineducacion.gov.co/portal/">MinEducacion</a></li>
+            <li><a href="https://www.mincultura.gov.co/Paginas/Inicio.aspx">MinCultura</a></li>
+            <li><a href="https://www.minagricultura.gov.co/paginas/default.aspx">MinAgricultura</a></li>
+            <li><a href="https://www.minambiente.gov.co">MinAmbiente</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintransporte.gov.co/">MinTransporte</a></li>
+            <li><a href="http://www.minvivienda.gov.co/">MinVivienda</a></li>
+            <li><a href="https://www.urnadecristal.gov.co/">Urna de Cristal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-menu">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-2">
+          <div class="row text-center align-items-center">
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="https://www.funcionpublica.gov.co/o/Fpublica-2021-theme/images/logos/logofinal_gov.png" class="img-fluid p-2" alt="Logo gov.co"/></a></p>
+            </div>
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="img_nuevo/colombia-co.png" class="img-fluid" alt="Logo Marca Pais Colombia"/></a></p>
+            </div>
+          </div>
+          <div class="d-none d-lg-block">
+            <p style="text-align: left; text-transform: uppercase; font-size: 17px;">entidad del sector</p>
+            <p class="subrayado1"></p>
+            <br>
+            <br>
+            <p><a haref="#"><img src="img_nuevo/logo-esap.png" class="img-fluid" alt="Logo ESAP"/></a></p>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-7">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">función publica</p>
+          <p class="subrayado1"></p>
+          <!--direccion-->
+          <div style="background-image: url(img_nuevo/map2.png); background-repeat: no-repeat;background-position: center top;">
+            <div class="d-flex">
+              <div class="mr-2"> <i class="fa fa-map-marker bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1">Carrera 6 # 12-62,<br>
+                Bogotá D.C.</p>
+            </div>
+            <!--phone-->
+            <div class="d-flex mt-1">
+              <div class="mr-2"> <i class="fa fa-phone bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1"><strong>Código Postal: </strong>111711<br>
+                <strong>Teléfono Conmutador::</strong> (+57) 601 5956600 <br>
+                <strong>Línea gratuita nacional:</strong> 018000931186 <br>
+              </p>
+            </div>
+          </div>
+          <!--url-->
+          <div class="d-flex">
+            <div class="mr-2"> <i class="fa fa-globe bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+            <p class="ml-1" style="word-wrap: break-word"><a href="#">www.funcionpublica.gov.co</a> <br>
+              Correo de Contacto: <a href="mailto:eva@funcionpublica.gov.co">eva@funcionpublica.gov.co</a><br>
+              <span class="d-none d-lg-block d-lg-block d-md-block"> Notificaciones judiciales:<br>
+              <a style="word-wrap: break-word" href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">notificacionesjudiciales@funcionpublica.gov.co</a></span> <br>
+            </p>
+          </div>
+          <p class="mt-2" style="text-align: left; text-transform: uppercase; font-size: 17px;">contacto</p>
+          <p class="subrayado1"></p>
+          <p>Horario de atención presencial grupo de Servicio al ciudadano:<br>
+            Lunes a Viernes, 7:30 a.m a 6:00 p.m</p>
+          <p class="border-footer"></p>
+          <p>Recepción de correspondencia:<br>
+            Lunes a viernes, 8:00 am a 4:00 pm Jornada Continua</p>
+          <p class="subrayado2"></p>
+          <!--<p>Línea gratuita nacional: 018000917770</p>-->
+          <p class="subrayado2"></p>
+        </div>
+        <div class="col-lg-4 col-md-5">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">servicios al ciudadano</p>
+          <p class="subrayado1"></p>
+          <p><a href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">Notificaciones judiciales</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="mailto:actosadministrativos@funcionpublica.gov.co?Subject=Notificaciones o comunicaciones de acto administrativo" target="_top">Notificación de actos administrativos</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/notificaciones-a-terceros" target="_top">Notificaciones a terceros</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/denuncias-por-actos-de-corrupci%C3%B3n">Denuncias por actos de corrupción</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/web/intranet/registrosyencuestas">Participación ciudadana</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/preguntas-frecuentes">Preguntas frecuentes</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/formule-su-peticion">Formule su petición PQRS</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/mapa-del-sitio">Mapa del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://mail.office365.com/">Ingreso correo institucional</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/estadisticas-sitio">Estadísticas del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">Acceder</a></p>
+          <p class="subrayado2"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--redes sociales-->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 col-lg-6"> <a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso">Política de Privacidad &nbsp; | &nbsp; </a><a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso"> Términos y condiciones de uso</a> </div>
+        <div class="col-sm-4 col-lg-6 text-left  text-md-right text-xl-right">
+          <nav class="navigation">
+            <ul>
+              <li class="mr-2"><a href="https://www.facebook.com/FuncionPublica" target="_blank" title="Icono facebook"> <i class="fa fa-facebook fa-2x g-color-white-opacity-0_6 link-footer-img"></i></a></li>
+              <li class="mr-2"><a href="https://www.linkedin.com/company/departamento-administrativo-de-la-funci%C3%B3n-p%C3%BAblica" target="_blank" title="Icono Linkedin"> <i class="fa fa-linkedin fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li class="mr-2"><a href="https://twitter.com/dafp_colombia"  target="_blank" title="Icono Twitter"> <i class="fa fa-twitter fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li><a href="https://www.instagram.com/funcionpublicacolombia/" target="_blank" title="Icono Instagram"> <i class="fa fa fa-instagram fa-2x g-color-white-opacity-0_6 link-footer-img"></i> </a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Optional JavaScript --> 
+<!-- jQuery first, then Popper.js, then Bootstrap JS --> 
+<!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script> -->
+<!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>  -->
+<!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script> 
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>  -->
+
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+  <!-- Script para mostrar el modal al cargar la página -->
+  <script>
+    $(document).ready(function(){
+      // Verificar si el sessionStorage tiene la fecha guardada
+      var modalShownTime = sessionStorage.getItem('modalShownTime');
+      if (!modalShownTime) {
+        // Si no hay fecha guardada, guardar la fecha actual
+        sessionStorage.setItem('modalShownTime', new Date().getTime());
+      } else {
+        // Si hay fecha guardada, verificar si han pasado 2 minutos desde entonces
+        var currentTime = new Date().getTime();
+		sessionStorage.setItem('modalShownTimeresta', (currentTime - modalShownTime));
+        if ((currentTime - modalShownTime) < (15 * 1000)) {
+          // Si han pasado menos de 2 minutos, no mostrar el modal
+          return;
+        }
+      }
+      // Verificar si el modal existe antes de mostrarlo
+      if ($('#exampleModal').length) {
+        $('#exampleModal').modal('show');
+		sessionStorage.setItem('modalShownTime', new Date().getTime());
+		
+      }
+    });
+  </script>
+  <!-- Lupa del buscador del Header -->
+<script>
+	 $('[name="btnsearch"]').click(function(){
+	  $('[name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"]').submit();
+	});
+</script>
+
+<!-- 
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'anteriorUA-///71957172-1', 'anteriorUA-///71957172-1');
+  ga('send', 'pageview');
+
+</script>
+-->
+
+			
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DVZ2E88S6R"></script>
+<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-DVZ2E88S6R');
+</script>
+
+
+
+
+</body>
+</html>

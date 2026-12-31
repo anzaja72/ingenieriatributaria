@@ -1,0 +1,546 @@
+{
+ "problemas": [
+  {
+   "clave": "pension-sentencia-interdiccion",
+   "titulo": "Entidades de pensiones siguen pidiendo la sentencia de interdicción",
+   "impacto": "medio",
+   "entidad": "FONPRECON, FONCEP y Alcaldía de Cartago",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T678",
+   "que_dice": "copia auténtica de la sentencia de interdicción, debidamente ejecutoriada",
+   "que_pasa": "La Ley 1996 de 2019 prohibió iniciar interdicciones y también pedir esa sentencia para empezar un trámite público o privado. La ficha de FONPRECON la pide «cuando lo requiera» y no menciona los apoyos. Las de FONCEP y Cartago sí mencionan el acuerdo de apoyo, pero conservan además la sentencia de interdicción en la lista. Una sentencia anterior a la ley puede seguir existiendo mientras no se revise; las fichas no hacen esa distinción.",
+   "como_te_afecta": "Pedís la pensión de sobrevivientes para tu hermano mayor de edad con discapacidad. La ficha te pide una sentencia que hoy ningún juez puede iniciar. Podés invocar el artículo 53 de la Ley 1996 y, si hace falta apoyo, presentar un acuerdo de apoyos o una adjudicación judicial, pero perdés tiempo discutiéndolo.",
+   "correccion": "Quitar la sentencia de interdicción de los requisitos. Decir que la persona puede actuar por sí misma o, si usa apoyos, con el acuerdo o la sentencia de adjudicación de apoyos, y tratar aparte las interdicciones anteriores al 26 de agosto de 2019.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "53",
+     "cita": "o solicitar la sentencia de interdicción o inhabilitación para dar inicio a cualquier trámite público o privado a partir de la promulgación de la presente ley."
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "6",
+     "cita": "En ningún caso la existencia de una discapacidad podrá ser motivo para la restricción de la capacidad de ejercicio de una persona."
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "9",
+     "cita": "1. A través de la celebración de un acuerdo de apoyos entre la persona titular del acto jurídico y las personas naturales mayores de edad o personas jurídicas que prestarán apoyo en la celebración del mismo;"
+    }
+   ],
+   "otras_paginas": [
+    {
+     "url": "https://www.gov.co/ficha-tramites-y-servicios/T30336",
+     "que_dice": "copia auténtica de la sentencia que declara la interdicción y nombra curador"
+    },
+    {
+     "url": "https://www.gov.co/ficha-tramites-y-servicios/T29800",
+     "que_dice": "Registro civil de nacimiento del interdicto con inscripción de la sentencia de interdicción."
+    },
+    {
+     "url": "https://www.gov.co/ficha-tramites-y-servicios/T85907",
+     "que_dice": "Sentencia de Interdicción"
+    }
+   ]
+  },
+  {
+   "clave": "legalapp-convalidacion-120-dias",
+   "titulo": "LegalApp explica al revés los 120 días de la convalidación de acuerdos privados",
+   "impacto": "medio",
+   "entidad": "Ministerio de Justicia (LegalApp)",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-una-persona-natural-no-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+   "que_dice": "se encuentra en cesación de pagos por más de 120 días podrá presentar una solicitud de convalidación de acuerdo privado",
+   "que_pasa": "El artículo 562 del CGP mira hacia adelante: sirve a quien prevé dejar de pagar dentro de los siguientes 120 días. La página exige llevar ya más de 120 días sin pagar. También dice «mínimo el 60%», cuando la ley pide más del 60 %. La mora ya ocurrida, de más de 90 días y con otras condiciones, es el supuesto de la negociación de deudas (art. 538).",
+   "como_te_afecta": "Perdés el empleo y ya acordaste con la mayoría de tus acreedores. Leés la página y esperás cuatro meses de mora antes de pedir la convalidación, aunque la ley te la permitía antes de caer en mora.",
+   "correccion": "Decir: «si prevés que dejarás de pagar dentro de los próximos 120 días y tenés un acuerdo con acreedores que suman más del 60 % del capital». Separar la negociación de deudas, que usa la mora de más de 90 días.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "562",
+     "cita": "que se traduzcan en una cesación de pagos dentro de los siguientes 120 días, podrá solicitar que se convalide el acuerdo privado"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "562",
+     "cita": "que representen más del sesenta por ciento (60%)"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "538",
+     "cita": "por más de noventa (90) días"
+    }
+   ]
+  },
+  {
+   "clave": "legalapp-convalidacion-suspende-cobros",
+   "titulo": "LegalApp promete que se frenan los embargos al pedir la convalidación",
+   "impacto": "medio",
+   "entidad": "Ministerio de Justicia (LegalApp)",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-una-persona-natural-no-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+   "que_dice": "Al acudir a este procedimiento, no podrán perseguir su patrimonio judicialmente",
+   "que_pasa": "La página describe la convalidación de un acuerdo privado. En ese trámite, aceptar la solicitud no suspende los procesos ejecutivos: el efecto llega solo con la providencia que convalida el acuerdo. La suspensión desde la aceptación es propia de la negociación de deudas.",
+   "como_te_afecta": "Pedís la convalidación creyendo que el embargo de tu cuenta se frena ese día. El banco sigue el proceso ejecutivo hasta que el acuerdo quede convalidado, y vos no te defendiste a tiempo.",
+   "correccion": "Aclarar que en la convalidación los cobros solo se suspenden desde la providencia que convalida el acuerdo, y que en la negociación de deudas se suspenden desde la aceptación.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "562",
+     "cita": "3. La aceptación de la solicitud de convalidación no producirá los efectos previstos en los numerales 1, 2 y 5 del artículo 545, ni los dispuestos en el artículo 547. Estos efectos sólo se producirán a partir de la providencia que lo convalide."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "545",
+     "cita": "no podrán iniciarse contra el deudor nuevos procesos o trámites públicos o privados de ejecución"
+    }
+   ]
+  },
+  {
+   "clave": "legalapp-prorroga-insolvencia",
+   "titulo": "LegalApp dice que una sola parte puede pedir la prórroga en insolvencia",
+   "impacto": "medio",
+   "entidad": "Ministerio de Justicia (LegalApp)",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-un-peque%C3%B1o-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+   "que_dice": "por solicitud del deudor o de cualquiera de los acreedores podrá ampliarse por 90 días más",
+   "que_pasa": "El artículo 544 del CGP exige solicitud conjunta del deudor y un acreedor para los 30 días adicionales. Para el deudor comerciante, los otros 90 días requieren el voto favorable de la mayoría. La página del pequeño comerciante omite ese voto y la del no comerciante también cambia «conjunta» por «o».",
+   "como_te_afecta": "Tenés una tienda y estás negociando tus deudas. Contás con 90 días más porque la página dice que basta tu solicitud, pero sin el voto de la mayoría el plazo se acaba.",
+   "correccion": "Decir: 30 días más por solicitud conjunta del deudor y un acreedor; para el comerciante, hasta otros 90 con el voto favorable de la mayoría.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "544",
+     "cita": "A solicitud conjunta del deudor y de cualquiera de los acreedores"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "544",
+     "cita": "para el deudor comerciante, con el voto favorable de la Mayoría de los votos se podrá prorrogar hasta por otros noventa (90) días."
+    }
+   ],
+   "otras_paginas": [
+    {
+     "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-una-persona-natural-no-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+     "que_dice": "por solicitud del deudor o de cualquiera de los acreedores podrá ampliarse por 30 días más"
+    }
+   ]
+  },
+  {
+   "clave": "legalapp-inasistencia-conciliacion-familia",
+   "titulo": "LegalApp todavía exceptúa a familia de una consecuencia por faltar a la conciliación",
+   "impacto": "medio",
+   "entidad": "Ministerio de Justicia (LegalApp)",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Como-puedo-presentar-una-solicitud-de-conciliacion.aspx",
+   "que_dice": "Salvo en materias laboral, policiva y de familia, si las partes o alguna de ellas no comparece",
+   "que_pasa": "La página copia la regla del artículo 22 de la Ley 640 de 2001, derogada desde el 30 de diciembre de 2022, y cita esa ley como normativa. La Ley 2220 ya no exceptúa a familia: si la conciliación es requisito para demandar, faltar sin justificación puede ser indicio grave y trae multa. Los alimentos y las visitas están en esa lista.",
+   "como_te_afecta": "Te citan a conciliar la cuota de alimentos y no vas ni te excusás, porque la página dice que en familia no hay indicio grave. Luego te demandan y el juez puede usar tu ausencia en tu contra, además de la multa.",
+   "correccion": "Reemplazar la Ley 640 por la Ley 2220 de 2022 y explicar que el indicio grave y la multa de hasta 2 salarios mínimos aplican siempre que la conciliación sea requisito de procedibilidad, también en familia.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "59",
+     "cita": "siempre que la conciliación constituya requisito de procedibilidad, su conducta podrá ser considerada como indicio grave en contra de sus pretensiones o de sus excepciones de mérito"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "69",
+     "cita": "2. Asuntos relacionados con las obligaciones alimentarias."
+    },
+    {
+     "norma": "ley_0640_2001",
+     "articulo": "22",
+     "cita": "<Ley derogada a partir del 30 de diciembre de 2022 por el artículo 146 de la Ley 2220 de 2022> Salvo en materias laboral, policiva y de familia"
+    }
+   ]
+  },
+  {
+   "clave": "legalapp-tope-40-centros",
+   "titulo": "LegalApp pone un tope de 40 salarios mínimos a todos los centros de conciliación",
+   "impacto": "medio",
+   "entidad": "Ministerio de Justicia (LegalApp)",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/solicitud-de-conciliaci%C3%B3n.aspx",
+   "que_dice": "no mayores a 40 SMMLV",
+   "que_pasa": "La página dice que los centros de conciliación atienden asuntos civiles de hasta 40 salarios mínimos. La Ley 2220 no pone ese tope a los centros en general. El límite de cuantía es solo para los centros de consultorios jurídicos universitarios, y es de 50. La lista de normas de la página no incluye la Ley 2220.",
+   "como_te_afecta": "Tenés un conflicto por un contrato que vale 100 salarios mínimos. Descartás el centro de conciliación por ese tope, aunque sí podía atenderte.",
+   "correccion": "Quitar el tope general y aclarar que solo los centros de consultorios jurídicos universitarios tienen límite: 50 salarios mínimos.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "8",
+     "cita": "Los centros de conciliación de los consultorios jurídicos universitarios no podrán atender casos de una cuantía mayor a los cincuenta (50) salarios mínimos legales mensuales vigentes."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "11",
+     "cita": "podrá ser adelantada ante los conciliadores de los centros de conciliación"
+    }
+   ]
+  },
+  {
+   "clave": "icbf-primera-copia-alimentos",
+   "titulo": "El ICBF pide la «primera copia» del acta para cobrar alimentos",
+   "impacto": "medio",
+   "entidad": "ICBF",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T3421",
+   "que_dice": "indicando que es primera copia y presta merito ejecutivo",
+   "que_pasa": "La ficha, sin cambios desde 2020, se apoya en la Ley 640 de 2001 y en el artículo 498 del Código de Procedimiento Civil, ambos derogados. Hoy el acta de conciliación presta mérito ejecutivo y su copia tiene el mismo valor probatorio. Para una sentencia, el CGP pide constancia de ejecutoria, no que sea la primera copia.",
+   "como_te_afecta": "Vas a cobrar las cuotas de alimentos atrasadas y perdiste la primera copia del acta. La ficha te hace creer que no podés demandar, cuando te sirve otra copia.",
+   "correccion": "Pedir copia del acta de conciliación o de la sentencia con constancia de ejecutoria, y citar la Ley 2220 de 2022 (art. 64) y el CGP (arts. 114 y 431).",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "64",
+     "cita": "Las partes podrán solicitar copia del acta de conciliación, la cual tendrá el mismo valor probatorio."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "114",
+     "cita": "2. Las copias de las providencias que se pretendan utilizar como título ejecutivo requerirán constancia de su ejecutoria."
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "498",
+     "cita": "<Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012."
+    }
+   ]
+  },
+  {
+   "clave": "supersociedades-conciliacion-ley-640",
+   "titulo": "Supersociedades sustenta su conciliación en la Ley 640, ya derogada",
+   "impacto": "bajo",
+   "entidad": "Superintendencia de Sociedades",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T706",
+   "que_dice": "Ley 640 de 2001. artículos: Todos.",
+   "que_pasa": "La ficha se modificó en enero de 2024, más de un año después de la derogatoria, y no cita la Ley 2220. Además presenta los tres meses como plazo para programar la audiencia, cuando son el plazo para que la conciliación se surta; la audiencia debe hacerse dentro de los 30 días siguientes a la admisión.",
+   "como_te_afecta": "Pedís conciliar con tu socio y te parece normal que la audiencia se fije para dentro de tres meses. La ley da un plazo más corto y podés pedir que se cumpla.",
+   "correccion": "Citar la Ley 2220 de 2022 y explicar sus plazos: audiencia dentro de los 30 días siguientes a la admisión y trámite completo en 3 meses, prorrogables por acuerdo.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "146",
+     "cita": "la Ley 640 de 2001;"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "55",
+     "cita": "la cual deberá realizarse dentro de los treinta (30) días siguientes a la fecha de admisión de la solicitud."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "60",
+     "cita": "la conciliación extrajudicial en derecho tendrá que surtirse dentro de los tres (3) meses siguientes a la presentación de la solicitud."
+    }
+   ]
+  },
+  {
+   "clave": "supersociedades-poder-decreto-806",
+   "titulo": "Supersociedades presenta el poder por correo como una regla de emergencia",
+   "impacto": "bajo",
+   "entidad": "Superintendencia de Sociedades",
+   "url": "https://www.supersociedades.gov.co/documents/guest/Servicio_Ciudadano/Documentos/preguntas%20frecuente%20mercantiles.pdf",
+   "que_dice": "No obstante, el Decreto 806 de 2020 trae un régimen de",
+   "que_pasa": "La respuesta sobre poderes en procesos mercantiles cita el Decreto 806 de 2020 como régimen de emergencia. Ese decreto regía por dos años; la Ley 2213 de 2022 volvió permanente la regla. La conclusión práctica sigue siendo correcta: el poder se puede dar por mensaje de datos.",
+   "como_te_afecta": "Demandás ante la Superintendencia y dudás si todavía podés dar el poder por correo, porque la emergencia terminó. Sí podés, y sin presentación personal.",
+   "correccion": "Citar el artículo 5 de la Ley 2213 de 2022 y quitar la mención al régimen de emergencia.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "1",
+     "cita": "Esta ley tiene por objeto adoptar como legislación permanente las normas contenidas en el Decreto ley 806 de 2020"
+    },
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "5",
+     "cita": "Los poderes especiales para cualquier actuación judicial se podrán conferir mediante mensaje de datos, sin firma manuscrita o digital"
+    },
+    {
+     "norma": "decreto_0806_2020",
+     "articulo": "16",
+     "cita": "estará vigente durante los dos (2) años siguientes a partir de su expedición."
+    }
+   ]
+  },
+  {
+   "clave": "superfinanciera-monto-2018",
+   "titulo": "La Superfinanciera muestra el tope para ir sin abogado en pesos de 2018",
+   "impacto": "bajo",
+   "entidad": "Superintendencia Financiera",
+   "url": "https://www.superfinanciera.gov.co/preguntas-frecuentes/23/23-accion-jurisdiccional-de-proteccion-al-consumidor-financiero/",
+   "que_dice": "en 2018 son $31.249.680",
+   "que_pasa": "El límite de 40 salarios mínimos es correcto, pero la cifra en pesos es de 2018. La cuantía se mide con el salario mínimo vigente el día en que se presenta la demanda. La página avisa que el dato es de 2018, por lo que el error se puede notar.",
+   "como_te_afecta": "Demandás a tu banco por una suma un poco mayor que esa cifra y pagás un abogado que quizá no necesitabas.",
+   "correccion": "Quitar la cifra en pesos o actualizarla cada año, aclarando que cuenta el salario mínimo vigente al presentar la demanda.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "25",
+     "cita": "El salario mínimo legal mensual a que se refiere este artículo, será el vigente al momento de la presentación de la demanda."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "25",
+     "cita": "no excedan el equivalente a cuarenta salarios mínimos legales mensuales vigentes (40 smlmv)."
+    }
+   ]
+  },
+  {
+   "clave": "normativa-derogada-familia",
+   "titulo": "Guías de familia citan como vigentes el Código de Procedimiento Civil, la Ley 640 y el Decreto 806",
+   "impacto": "bajo",
+   "entidad": "Ministerio de Justicia (LegalApp y MASC) e ICBF",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-hacer-para-repartir-los-bienes-adquiridos-en-el-matrimonio-si-mi-esposo--no-est%C3%A1-de-acuerdo.aspx",
+   "que_dice": "Código de Procedimiento Civil artículo 445 y 691.",
+   "que_pasa": "La guía de separación de bienes cita dos artículos del Código de Procedimiento Civil, derogado por el CGP, y la Ley 640. Otras guías de alimentos, custodia, residencia separada y conciliación en equidad citan la Ley 640, y la de patria potestad cita el Decreto 806. Son citas viejas: por sí solas no cambian el trámite, porque la conciliación previa sigue exigiéndose en la Ley 2220.",
+   "como_te_afecta": "Buscás la norma para preparar tu demanda de separación de bienes y llegás a artículos que ya no rigen. Tenés que buscar por tu cuenta las reglas actuales.",
+   "correccion": "Cambiar el CPC por el CGP (art. 598 para las medidas cautelares), la Ley 640 por la Ley 2220 de 2022 (art. 69) y el Decreto 806 por la Ley 2213 de 2022.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "445",
+     "cita": "<Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012."
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "691",
+     "cita": "<Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "146",
+     "cita": "la Ley 640 de 2001;"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "69",
+     "cita": "7. Separación de bienes y de cuerpos."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "598",
+     "cita": "1. Cualquiera de las partes podrá pedir embargo y secuestro de los bienes que puedan ser objeto de gananciales y que estuvieran en cabeza de la otra."
+    }
+   ],
+   "otras_paginas": [
+    {
+     "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-debo-hacer-si-quiero-acordar-o-fijar-la-cuota-de-alimentos-de-mi-hijo.aspx",
+     "que_dice": "artículo 31 sobre la conciliación en temas de familia."
+    },
+    {
+     "url": "https://www.minjusticia.gov.co/programas-co/MASC/Paginas/conciliacion-en-equidad.aspx",
+     "que_dice": "artículo 40 de la ley 640 de 2001"
+    },
+    {
+     "url": "https://www.gov.co/ficha-tramites-y-servicios/T700",
+     "que_dice": "Ley 640 de 2001. artículos: Artículo 31-32, 35 y 40"
+    },
+    {
+     "url": "https://www.gov.co/ficha-tramites-y-servicios/T7694",
+     "que_dice": "Ley 640 de 2001. artículos: Artículos 31, 32 y 40"
+    },
+    {
+     "url": "https://www.gov.co/ficha-tramites-y-servicios/T721",
+     "que_dice": "Decreto 806 de 2020. artículos: Completo."
+    }
+   ]
+  }
+ ],
+ "revisadas": [
+  {
+   "titulo": "LegalApp: discapacidad y apoyos",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-debo-hacer-para-proteger-la-integridad-y-los-bienes-de-una-persona-con-discapacidad-mental.aspx",
+   "resultado": "Correcta en lo esencial: explica que no se puede pedir interdicción (Ley 1996). Conserva texto transitorio de 2019-2021."
+  },
+  {
+   "titulo": "LegalApp: conciliación administrativa",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1ndo-debo-adelantar-una-conciliaci%C3%B3n-en-un-proceso-administrativo.aspx",
+   "resultado": "Cita la Ley 2220. En Alternativas aparece un texto sobre impugnación de comparendos que parece de otra página; no se contó como problema procesal."
+  },
+  {
+   "titulo": "LegalApp: sucesión intestada",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1l-es-el-tr%C3%A1mite-de-una-sucesi%C3%B3n-intestada.aspx",
+   "resultado": "Sin citas procesales viejas."
+  },
+  {
+   "titulo": "LegalApp: minuta de sucesión intestada",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Minutas/Demanda%20sucesi%C3%B3n%20intestada.doc",
+   "resultado": "Cita el CGP (arts. 22, 28, 487); sin citas al CPC."
+  },
+  {
+   "titulo": "LegalApp: declaración de pertenencia",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Declaraci%C3%B3n-de-pertenencia.aspx",
+   "resultado": "Cita bien el CGP, art. 375."
+  },
+  {
+   "titulo": "LegalApp: proceso divisorio",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/proceso-divisorio.aspx",
+   "resultado": "Cita bien el CGP, arts. 406 a 418."
+  },
+  {
+   "titulo": "MinJusticia: conciliación en derecho",
+   "url": "https://www.minjusticia.gov.co/programas-co/MASC/Paginas/que-es-la-conciliacion-en-derecho.aspx",
+   "resultado": "Sin citas viejas."
+  },
+  {
+   "titulo": "SIC: protección al consumidor",
+   "url": "https://www.sic.gov.co/tema/asuntos-jurisdiccionales/proteccion-al-consumidor",
+   "resultado": "Usa 40 salarios mínimos sin cifra vencida."
+  },
+  {
+   "titulo": "SIC: sede electrónica, demandas",
+   "url": "https://sedeelectronica.sic.gov.co/temas/asuntos-jurisdiccionales/demandas-y-gestion-de-expedientes",
+   "resultado": "Sin citas viejas."
+  },
+  {
+   "titulo": "DIAN: remate virtual",
+   "url": "https://www.dian.gov.co/Transaccional/Remate-virtual-de-bienes/Paginas/Requisitos-para-participar.aspx",
+   "resultado": "Porcentajes y plazo contrastados; sin contradicción encontrada."
+  },
+  {
+   "titulo": "SUIT T2437 Fogafín",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T2437",
+   "resultado": "Distingue bien la Ley 1996."
+  },
+  {
+   "titulo": "SUIT T1401 UGPP",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T1401",
+   "resultado": "Limita la interdicción a sentencias anteriores al 26-08-2019."
+  },
+  {
+   "titulo": "SUIT T417 MinJusticia",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T417",
+   "resultado": "Cita la Ley 2220, pero conserva la Ley 640 y el art. 91 de la Ley 446, derogados. Cita vieja inocua."
+  },
+  {
+   "titulo": "SUIT T231 MinJusticia",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T231",
+   "resultado": "Igual que T417: cita vieja inocua."
+  },
+  {
+   "titulo": "SUIT T86518 MinJusticia, insolvencia",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T86518",
+   "resultado": "Ficha de febrero de 2024, anterior a la Ley 2445; el título no menciona al pequeño comerciante. No se demostró efecto práctico."
+  },
+  {
+   "titulo": "SUIT T452 FNA",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T452",
+   "resultado": "Menciona el Decreto 806 solo para decir que no aplica a sus poderes. Cita vieja; la conclusión no se probó errada."
+  },
+  {
+   "titulo": "SUIT T117 Banco Agrario",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T117",
+   "resultado": "Cita el Decreto 1400 de 1970 (CPC), derogado. Cita vieja inocua."
+  },
+  {
+   "titulo": "la_insolv.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-una-persona-natural-no-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+   "resultado": "Con problema: legalapp-convalidacion-120-dias, legalapp-convalidacion-suspende-cobros, legalapp-prorroga-insolvencia"
+  },
+  {
+   "titulo": "la_peqcom.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-un-peque%C3%B1o-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+   "resultado": "Con problema: legalapp-prorroga-insolvencia"
+  },
+  {
+   "titulo": "la_concil.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Como-puedo-presentar-una-solicitud-de-conciliacion.aspx",
+   "resultado": "Con problema: legalapp-inasistencia-conciliacion-familia"
+  },
+  {
+   "titulo": "la_concil2.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/solicitud-de-conciliaci%C3%B3n.aspx",
+   "resultado": "Con problema: legalapp-tope-40-centros"
+  },
+  {
+   "titulo": "ss_faq.txt",
+   "url": "https://www.supersociedades.gov.co/documents/guest/Servicio_Ciudadano/Documentos/preguntas%20frecuente%20mercantiles.pdf",
+   "resultado": "Con problema: supersociedades-poder-decreto-806"
+  },
+  {
+   "titulo": "sf_faq.txt",
+   "url": "https://www.superfinanciera.gov.co/preguntas-frecuentes/23/23-accion-jurisdiccional-de-proteccion-al-consumidor-financiero/",
+   "resultado": "Con problema: superfinanciera-monto-2018"
+  },
+  {
+   "titulo": "la_alim.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-debo-hacer-si-quiero-acordar-o-fijar-la-cuota-de-alimentos-de-mi-hijo.aspx",
+   "resultado": "Con problema: normativa-derogada-familia"
+  },
+  {
+   "titulo": "la_bienes.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-hacer-para-repartir-los-bienes-adquiridos-en-el-matrimonio-si-mi-esposo--no-est%C3%A1-de-acuerdo.aspx",
+   "resultado": "Con problema: normativa-derogada-familia"
+  },
+  {
+   "titulo": "masc_equidad.txt",
+   "url": "https://www.minjusticia.gov.co/programas-co/MASC/Paginas/conciliacion-en-equidad.aspx",
+   "resultado": "Con problema: normativa-derogada-familia"
+  },
+  {
+   "titulo": "suit_T700.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T700",
+   "resultado": "Con problema: normativa-derogada-familia"
+  },
+  {
+   "titulo": "suit_T7694.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T7694",
+   "resultado": "Con problema: normativa-derogada-familia"
+  },
+  {
+   "titulo": "suit_T706.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T706",
+   "resultado": "Con problema: supersociedades-conciliacion-ley-640"
+  },
+  {
+   "titulo": "suit_T3421.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T3421",
+   "resultado": "Con problema: icbf-primera-copia-alimentos"
+  },
+  {
+   "titulo": "suit_T721.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T721",
+   "resultado": "Con problema: normativa-derogada-familia"
+  },
+  {
+   "titulo": "suit_T30336.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T30336",
+   "resultado": "Con problema: pension-sentencia-interdiccion"
+  },
+  {
+   "titulo": "suit_T85907.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T85907",
+   "resultado": "Con problema: pension-sentencia-interdiccion"
+  },
+  {
+   "titulo": "suit_T678.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T678",
+   "resultado": "Con problema: pension-sentencia-interdiccion"
+  },
+  {
+   "titulo": "suit_T29800.json",
+   "url": "https://www.gov.co/ficha-tramites-y-servicios/T29800",
+   "resultado": "Con problema: pension-sentencia-interdiccion"
+  }
+ ],
+ "bloqueos": [
+  {
+   "url": "https://www.legalapp.gov.co/",
+   "motivo": "Sin respuesta (curl 000). Se usó la versión publicada en minjusticia.gov.co."
+  },
+  {
+   "url": "https://www.icbf.gov.co/",
+   "motivo": "Sin respuesta (curl 000). Del ICBF solo se revisaron fichas SUIT."
+  },
+  {
+   "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Como-se-tramita-un-proceso-de-sucesion-cuando-los-herederos-no-est%C3%A1n-de-acuerdo-en-la-distribuci%C3%B3n-de-los-bienes.aspx",
+   "motivo": "HTTP 404 al consultarla; no se revisó."
+  }
+ ]
+}

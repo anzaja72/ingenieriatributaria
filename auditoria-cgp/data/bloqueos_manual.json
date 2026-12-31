@@ -1,0 +1,4 @@
+[{"sitio":"suin-juriscol.gov.co","motivo":"Rechazó los pedidos automáticos (HTTP 403). No se insistió ni se eludió el control."},
+{"sitio":"normograma.dian.gov.co","motivo":"No publica en esa compilación varias leyes procesales, entre ellas la 2445 y la 2452 de 2025 (HTTP 404). Se usó la Secretaría del Senado."},
+{"sitio":"funcionpublica.gov.co","motivo":"Falló la verificación del certificado con el programa inicial. Se bajó después validando el certificado con el almacén del sistema."},
+{"sitio":"legalapp.gov.co e icbf.gov.co","motivo":"No respondieron. Las guías de LegalApp se leyeron en minjusticia.gov.co; del ICBF solo se revisaron fichas de trámites."}]

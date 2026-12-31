@@ -1,0 +1,91 @@
+ley_1116_2006 126 659 {None: 117, 'modificado': 7, 'derogado': 2}
+ley_1564_2012 634 3447 {None: 593, 'parcial': 2, 'modificado': 34, 'derogado': 5}
+ley_1437_2011 321 1646 {None: 239, 'modificado': 68, 'parcial': 10, 'inexequible': 2, 'derogado': 2}
+ley_1395_2010 122 507 {'derogado': 55, None: 64, 'inexequible': 3}
+ley_0527_1999 47 208 {None: 42, 'modificado': 3, 'derogado': 2}
+decreto_0019_2012 237 939 {None: 215, 'modificado': 11, 'derogado': 8, 'decaido': 1, 'inexequible': 2}
+ley_0599_2000 605 1905 {None: 434, 'parcial': 4, 'modificado': 130, 'derogado': 7, 'inexequible': 16, 'sustituido': 14}
+ley_0906_2004 590 2100 {None: 510, 'modificado': 72, 'inexequible': 5, 'parcial': 3}
+constitucion_politica_1991 496 1919 {None: 426, 'modificado': 56, 'derogado': 3, 'parcial': 7, 'inexequible': 3, 'reubicado': 1}
+ley_0388_1997 140 726 {None: 122, 'parcial': 1, 'inexequible': 1, 'modificado': 11, 'derogado': 5}
+ley_1480_2011 84 522 {None: 82, 'inexequible': 1, 'derogado': 1}
+estatuto_tributario 1305 5537 {None: 707, 'modificado': 342, 'parcial': 37, 'derogado': 199, 'sustituido': 6, 'decaido': 8, 'inexequible': 6}
+senado:ley_2445_2025 45 336 {None: 45}
+senado:codigo_civil 2684 5056 {None: 1891, 'derogado': 629, 'inexequible': 10, 'modificado': 114, 'sustituido': 31, 'parcial': 9}
+senado:ley_2452_2025 331 1795 {None: 331}
+senado:codigo_comercio 2044 4534 {None: 1756, 'derogado': 201, 'modificado': 18, 'sustituido': 67, 'parcial': 2}
+senado:ley_2540_2025 40 253 {None: 40}
+senado:ley_1561_2012 27 144 {None: 27}
+senado:ley_1563_2012 118 504 {None: 118}
+senado:ley_1996_2019 63 298 {None: 63}
+senado:ley_2220_2022 146 806 {None: 146}
+senado:ley_2213_2022 15 86 {None: 15}
+senado:ley_0222_1995 242 941 {None: 101, 'parcial': 1, 'modificado': 2, 'derogado': 137, 'inexequible': 1}
+senado:ley_1676_2013 91 416 {None: 91}
+senado:ley_0820_2003 43 234 {None: 37, 'derogado': 5, 'parcial': 1}
+senado:ley_0675_2001 87 379 {None: 84, 'modificado': 1, 'parcial': 1, 'derogado': 1}
+senado:ley_1579_2012 104 328 {None: 104}
+senado:codigo_procesal_trabajo 164 462 {'derogado': 139, 'modificado': 5, None: 18, 'inexequible': 2}
+senado:decreto_0806_2020 16 194 {'sustituido': 13, None: 3}
+senado:decreto_2591_1991 55 145 {None: 52, 'inexequible': 3}
+senado:ley_0588_2000 11 53 {None: 11}
+senado:decreto_0960_1970 233 465 {'derogado': 16, None: 197, 'modificado': 10, 'inexequible': 9, 'sustituido': 1}
+senado:codigo_sustantivo_trabajo 504 1640 {None: 295, 'modificado': 122, 'sustituido': 18, 'derogado': 63, 'inexequible': 6}
+senado:decreto_1400_1970 702 3045 {'derogado': 694, 'sustituido': 2, None: 3, 'modificado': 3}
+senado:ley_0136_1994 203 823 {None: 156, 'modificado': 31, 'sustituido': 3, 'inexequible': 8, 'parcial': 1, 'derogado': 4}
+senado:ley_2430_2024 93 631 {None: 93}
+senado:ley_0270_1996 238 1115 {'modificado': 68, None: 161, 'parcial': 1, 'derogado': 5, 'sustituido': 1, 'decaido': 2}
+senado:ley_2080_2021 87 589 {None: 85, 'inexequible': 2}
+senado:ley_1448_2011 217 1168 {None: 172, 'modificado': 43, 'parcial': 1, 'inexequible': 1}
+senado:ley_0472_1998 87 376 {None: 85, 'derogado': 2}
+senado:ley_1801_2016 248 1603 {None: 194, 'modificado': 25, 'inexequible': 28, 'parcial': 1}
+senado:ley_1098_2006 218 926 {None: 193, 'parcial': 1, 'modificado': 18, 'derogado': 6}
+senado:ley_0446_1998 167 643 {None: 66, 'derogado': 95, 'inexequible': 5, 'modificado': 1}
+senado:decreto_0663_1993 346 3724 {None: 259, 'modificado': 39, 'derogado': 25, 'inexequible': 11, 'parcial': 4, 'sustituido': 8}
+senado:ley_0640_2001 50 203 {'derogado': 39, None: 6, 'inexequible': 5}
+senado:ley_0721_2001 13 57 {None: 10, 'derogado': 3}
+senado:decreto_2106_2019 158 846 {None: 153, 'inexequible': 5}
+senado:ley_1394_2010 15 59 {None: 15}
+senado:ley_0080_1993 84 432 {None: 65, 'modificado': 7, 'derogado': 10, 'parcial': 2}
+senado:ley_1367_2009 9 47 {None: 8, 'derogado': 1}
+senado:ley_0005_1992 433 2728 {None: 379, 'derogado': 2, 'modificado': 35, 'inexequible': 8, 'parcial': 3, 'sustituido': 6}
+senado:ley_1551_2012 50 419 {None: 47, 'modificado': 1, 'inexequible': 2}
+senado:decreto_1818_1998 232 467 {'derogado': 193, None: 31, 'inexequible': 3, 'nulo': 5}
+senado:ley_1150_2007 33 255 {None: 27, 'modificado': 3, 'derogado': 3}
+senado:ley_1306_2009 120 452 {'derogado': 56, None: 64}
+senado:ley_0794_2003 70 528 {'derogado': 70}
+senado:ley_1412_2010 15 270 {None: 14, 'derogado': 1}
+senado:ley_1618_2013 32 310 {None: 32}
+senado:ley_1266_2008 24 209 {None: 22, 'modificado': 1, 'parcial': 1}
+senado:ley_1285_2009 28 169 {None: 27, 'derogado': 1}
+senado:decreto_2651_1991 62 199 {None: 48, 'derogado': 13, 'inexequible': 1}
+senado:ley_0256_1996 33 85 {None: 25, 'derogado': 8}
+senado:ley_1231_2008 10 59 {None: 9, 'modificado': 1}
+senado:ley_0550_1999 79 486 {None: 76, 'derogado': 2, 'inexequible': 1}
+senado:ley_1712_2014 35 1655 {None: 32, 'inexequible': 2, 'modificado': 1}
+senado:ley_2242_2022 8 64 {None: 8}
+senado:ley_0590_2000 47 157 {None: 23, 'modificado': 15, 'derogado': 9}
+senado:ley_1429_2010 65 321 {None: 50, 'modificado': 3, 'derogado': 11, 'inexequible': 1}
+senado:ley_0964_2005 86 517 {None: 82, 'modificado': 1, 'parcial': 1, 'derogado': 2}
+senado:ley_0861_2003 6 30 {None: 5, 'derogado': 1}
+senado:ley_2099_2021 59 255 {None: 56, 'modificado': 1, 'derogado': 1, 'parcial': 1}
+senado:ley_1258_2008 46 144 {None: 45, 'parcial': 1}
+senado:ley_1743_2014 25 111 {None: 20, 'modificado': 5}
+senado:ley_2113_2021 20 122 {None: 20}
+senado:ley_1123_2007 112 413 {None: 112}
+senado:ley_0025_1992 15 63 {None: 14, 'derogado': 1}
+senado:decreto_0001_1984 285 1075 {'derogado': 276, 'inexequible': 6, None: 1, 'modificado': 2}
+alt:ley_0075_1968 67 221 {None: 52, 'derogado': 14, 'modificado': 1}
+alt:ley_0153_1887 327 619 {None: 289, 'derogado': 36, 'modificado': 2}
+alt:ley_0009_1989 128 338 {'derogado': 39, 'sustituido': 17, None: 61, 'modificado': 3, 'parcial': 7, 'inexequible': 1}
+alt:ley_0023_1982 262 597 {None: 232, 'modificado': 12, 'inexequible': 1, 'derogado': 16, 'parcial': 1}
+alt:decreto_1069_2015 1609 6964 {None: 1420, 'parcial': 3, 'modificado': 132, 'derogado': 12, 'nulo': 9, 'sustituido': 33}
+alt:ley_0028_1932 10 33 {None: 8, 'parcial': 1, 'derogado': 1}
+alt:decreto_1056_1953 43 199 {None: 33, 'modificado': 8, 'parcial': 2}
+alt:ley_0057_1887 31 105 {None: 25, 'modificado': 2, 'derogado': 4}
+fp:ley_0054_1990 9 150 Ley 54 de 1990
+fp:decreto_1736_2012 41 245 Decreto 1736 de 2012
+fp:ley_0023_1991 139 578 Ley 23 de 1991
+fp:decreto_0919_1989 86 571 DECRETO 919 DE 1989
+fp:decreto_2820_1974 71 279 Decreto 2820 de 1974
+ley_0685_2001 363 700 {None: 353, 'parcial': 1, 'inexequible': 4, 'modificado': 3, 'derogado': 2}

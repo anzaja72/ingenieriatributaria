@@ -1,0 +1,330 @@
+{
+ "errores_extractor": [
+  {
+   "id": 119,
+   "destino_correcto": "ley_1996_2019 art. 11",
+   "motivo": "El art. 396 CGP reproduce el texto del art. 38 de la Ley 1996 de 2019; «la presente ley» es la Ley 1996. Su art. 11 regula la valoración de apoyos; el art. 11 del CGP trata de interpretación procesal."
+  },
+  {
+   "id": 120,
+   "destino_correcto": "ley_1996_2019 art. 34",
+   "motivo": "Igual que el 119: el art. 34 de la Ley 1996 fija los criterios de la actuación judicial en adjudicación de apoyos; el 34 del CGP regula la competencia funcional de los jueces de familia."
+  },
+  {
+   "id": 71,
+   "destino_correcto": "ninguno (no es remisión del CGP)",
+   "motivo": "El fragmento sale de una cita de jurisprudencia del Consejo de Estado que el compilador pegó en el art. 365; no es texto de la ley."
+  },
+  {
+   "id": 67,
+   "destino_correcto": "ley_1564_2012 art. 355 nums. 1, 2, 3, 4, 5, 6 y 9",
+   "motivo": "El artículo es correcto, pero el programa solo registró los numerales 1 y 6 del rango «1 a 6 o 9»."
+  },
+  {
+   "id": 27,
+   "destino_correcto": "ley_1564_2012 art. 133 nums. 4 y 8",
+   "motivo": "El artículo es correcto, pero se perdieron las «causales 4 y 8»."
+  }
+ ],
+ "sin_problema": [
+  {
+   "ids": [
+    98
+   ],
+   "motivo": "El art. 257 del Código Civil aparece «parcial» solo porque el Decreto 2820 de 1974 modificó su inciso segundo. Los incisos segundo y tercero existen y regulan los gastos de los hijos, como dice el art. 389 CGP."
+  },
+  {
+   "ids": [
+    27,
+    28,
+    29
+   ],
+   "motivo": "El art. 137 ya fue corregido por el Decreto 1736 de 2012: las causales 4 y 8 del art. 133 y los arts. 291 y 292 corresponden."
+  },
+  {
+   "ids": [
+    67,
+    68
+   ],
+   "motivo": "Las causales de revisión citadas en el art. 359 coinciden con el art. 355: la 7 es indebida representación o falta de notificación, la 8 es nulidad originada en la sentencia y la 4 es dictamen de perito condenado."
+  },
+  {
+   "ids": [
+    145
+   ],
+   "motivo": "Los numerales 7, 8 y 10 del art. 595 (semovientes o bienes en bodega, establecimientos y empresas, cosechas) son los bienes que producen renta; corresponde al pago con productos del art. 444."
+  },
+  {
+   "ids": [
+    52
+   ],
+   "motivo": "El art. 50 se titula «Exclusión de la lista», pero también contiene multas para el secuestre que no entrega los bienes. La remisión del art. 308 sirve."
+  },
+  {
+   "ids": [
+    50
+   ],
+   "motivo": "El art. 203 de la Ley 1437 sigue vigente y regula la notificación de sentencias. Que ese artículo cite a su vez el CPC es asunto de otra norma."
+  },
+  {
+   "ids": [
+    64
+   ],
+   "motivo": "El art. 89 sigue vigente. Las copias físicas perdieron utilidad práctica con el art. 6 de la Ley 2213 de 2022, pero la remisión no lleva a un lugar equivocado."
+  },
+  {
+   "ids": [
+    122,
+    123
+   ],
+   "motivo": "El parágrafo del art. 447 (Ley 2541 de 2025) regula la entrega anticipada de títulos y el art. 6 de la Ley 2242 de 2022 crea la libranza por alimentos. El 397A menciona solo la sentencia y la Ley 2242 también la conciliación, pero la remisión no la excluye."
+  },
+  {
+   "ids": [
+    133
+   ],
+   "motivo": "El art. 436 fija cuándo procede la firma forzada por el juez; corresponde a lo que anuncia el art. 434."
+  },
+  {
+   "ids": [
+    118
+   ],
+   "motivo": "El art. 61 del Código Civil tiene apartes inexequibles, pero sigue vigente como regla sobre qué parientes se oyen."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "casacion-causal-cuarta-por-quinta",
+   "titulo": "La ley de casación manda «rehacer lo anulado» cuando gana la causal equivocada",
+   "impacto": "medio",
+   "origen": "CGP art. 349, inciso 2",
+   "destino": "CGP art. 336, numeral 4 (debió ser el numeral 5)",
+   "que_pasa": "El art. 349 dice que si prospera la causal cuarta se rehace la actuación anulada. Pero la causal cuarta del art. 336 es haber empeorado la situación del apelante único; la de nulidad es la quinta. Leído al pie de la letra, el artículo ordena rehacer un proceso que nadie anuló y, en cambio, dictar sentencia de reemplazo cuando el proceso sí está viciado.",
+   "como_te_afecta": "Apelás vos solo, el tribunal te empeora la condena y ganás la casación por eso. Lo lógico es que la Corte dicte la sentencia correcta, pero el texto literal habla de devolver el proceso para rehacerlo. Tenés que explicar el error de numeración para evitar esa discusión.",
+   "vigencia_y_transicion": "Los arts. 336 y 349 están vigentes y no registran corrección en las notas consultadas; el Decreto 1736 de 2012 no los corrigió. La salida es interpretar por el contenido: solo la causal quinta habla de nulidad. El CPC derogado lo confirma, porque su art. 375 ataba la nulidad al numeral 5 del art. 368.",
+   "correccion": "En el art. 349, cambiar «Si prospera la causal cuarta del artículo 336» por «Si prospera la causal quinta del artículo 336».",
+   "confianza": "alta",
+   "ids": [
+    63
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "349",
+     "cita": "Si prospera la causal cuarta del artículo 336, dispondrá que según el momento en que ocurrió el vicio la autoridad competente rehaga la actuación anulada"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "336",
+     "cita": "4. Contener la sentencia decisiones que hagan más gravosa la situación del apelante único."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "336",
+     "cita": "5. Haberse dictado sentencia en un juicio viciado de algunas de las causales de nulidad consagradas en la ley"
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "375",
+     "cita": "Si la causal que prospera es la consagrada en el numeral 5. del artículo 368, la sala decretará la nulidad"
+    }
+   ]
+  },
+  {
+   "clave": "notificacion-entidades-publicas-612-derogado",
+   "titulo": "Para notificar a una entidad pública, el CGP te manda a un artículo derogado",
+   "impacto": "medio",
+   "origen": "CGP art. 291, numeral 1",
+   "destino": "CGP art. 612 (derogado por el art. 87 de la Ley 2080 de 2021)",
+   "que_pasa": "El art. 291 ordena notificar a las entidades públicas «en la forma prevista en el artículo 612». Ese artículo solo servía para reescribir el art. 199 de la Ley 1437 de 2011 y fue derogado. La versión nueva del art. 199 cambió la cuenta: ya no hay 25 días comunes de espera, sino dos días hábiles después del envío del mensaje.",
+   "como_te_afecta": "Demandás a un municipio ante un juez civil, o sos quien lo defiende. Si seguís la remisión y contás los 25 días del texto derogado, calculás mal desde cuándo corre el plazo para contestar.",
+   "vigencia_y_transicion": "El art. 612 está derogado desde la vigencia de la Ley 2080 (enero de 2021). La vía razonable es leer la remisión hacia el art. 199 de la Ley 1437, modificado por el art. 48 de la Ley 2080, y tener en cuenta el art. 8 de la Ley 2213 de 2022 sobre notificación personal por mensaje de datos. El art. 86 de la Ley 2080 deja bajo la ley anterior las notificaciones y términos que ya estaban en curso. No se encontró una norma que actualice expresamente el art. 291.",
+   "correccion": "En el art. 291, numeral 1, cambiar «en el artículo 612 de este código» por «en el artículo 199 de la Ley 1437 de 2011, o la norma que lo modifique o sustituya».",
+   "confianza": "alta",
+   "ids": [
+    49
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "291",
+     "cita": "1. Las entidades públicas se notificarán personalmente en la forma prevista en el artículo 612 de este código."
+    },
+    {
+     "norma": "ley_2080_2021",
+     "articulo": "87",
+     "cita": "los artículos 612 y 616 de la Ley 1564 de 2012"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "612",
+     "cita": "sólo comenzarán a correr al vencimiento del término común de veinticinco (25) días después de surtida la última notificación"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "199",
+     "cita": "El traslado o los términos que conceda el auto notificado solo se empezarán a contabilizar a los dos (2) días hábiles siguientes al del envío del mensaje"
+    }
+   ]
+  },
+  {
+   "clave": "derechos-autor-243-derogado",
+   "titulo": "El proceso rápido para ciertos cobros de derechos de autor apunta a un artículo que ya no existe",
+   "impacto": "medio",
+   "origen": "CGP art. 390, numeral 5",
+   "destino": "Ley 23 de 1982, art. 243 (derogado por el art. 37 de la Ley 1915 de 2018)",
+   "que_pasa": "El art. 390 manda por proceso verbal sumario los asuntos de derechos de autor «previstos en el artículo 243 de la Ley 23 de 1982». Ese artículo, hoy derogado, cubría los cobros por representación y ejecución pública de obras. Ya no hay texto vigente que diga qué asuntos entran en el numeral 5.",
+   "como_te_afecta": "Sos compositor y demandás a un bar que pone tu música sin pagarte. Puede discutirse si va por el proceso sumario, que es de única instancia, o por el verbal ante juez del circuito, con posibilidad de apelar.",
+   "vigencia_y_transicion": "La derogatoria es de julio de 2018. La nota del compilador remite al art. 29 de la Ley 1915, que deja estos asuntos en la jurisdicción ordinaria o en autoridades administrativas con funciones jurisdiccionales, pero no fija el trámite. Hay salida interpretativa: art. 20, numeral 2 (propiedad intelectual ante el circuito en primera instancia) y art. 368 (trámite verbal por defecto). Los asuntos de mínima cuantía son verbales sumarios por el encabezado del art. 390. Además, el juez debe dar el trámite correcto aunque la demanda indique otro (art. 90).",
+   "correccion": "Eliminar el numeral 5 del art. 390 o describir los asuntos directamente, por ejemplo: «Los relativos al pago de la remuneración por representación y ejecución pública de obras», y ajustar la competencia.",
+   "confianza": "alta",
+   "ids": [
+    110
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "390",
+     "cita": "Los relacionados con los derechos de autor previstos en el artículo 243 de la Ley 23 de 1982."
+    },
+    {
+     "norma": "ley_0023_1982",
+     "articulo": "243",
+     "cita": "<Artículo derogado por el artículo 37 de la Ley 1915 de 2018>"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "390",
+     "cita": "PARÁGRAFO 1o. Los procesos verbales sumarios serán de única instancia."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "20",
+     "cita": "2. De los relativos a propiedad intelectual que no estén atribuidos a la jurisdicción contencioso administrativa"
+    }
+   ]
+  },
+  {
+   "clave": "cobro-honorarios-peritos-remite-a-cauciones",
+   "titulo": "El cobro de honorarios de peritos y secuestres remite a reglas hechas para cobrar cauciones",
+   "impacto": "medio",
+   "origen": "CGP art. 363, inciso 6",
+   "destino": "CGP art. 441 y «artículo precedente» (art. 362)",
+   "que_pasa": "El art. 363 dice que los honorarios se cobran «en la forma regulada por el artículo 441», que regula el cobro de cauciones a bancos, aseguradoras y garantes. Ese artículo ya no prevé mandamiento ejecutivo, aunque el propio 363 habla de uno y limita las excepciones. Además, el plazo de pago «indicado en el artículo precedente» no está en el art. 362, que trata del arancel, sino en el mismo art. 363.",
+   "como_te_afecta": "Sos perito y no te pagan. Presentás la demanda ejecutiva y no queda claro qué pasos del art. 441 se aplican a tu caso, así que podés perder tiempo discutiendo el trámite. El derecho a cobrar no está en duda.",
+   "vigencia_y_transicion": "Ambos artículos están vigentes. La remisión viene del CPC: su art. 391 citaba el art. 508, también de cauciones, pero ese sí preveía mandamiento ejecutivo contra el garante. El CGP copió la remisión y cambió el procedimiento de destino. La salida es aplicar el art. 441 solo en lo compatible, con el mandamiento y las excepciones de pago y prescripción del art. 363, y contar los tres días que fija el mismo art. 363.",
+   "correccion": "En el art. 363, cambiar «en el artículo precedente» por «en el inciso tercero de este artículo» y reemplazar la remisión al art. 441 por una al proceso ejecutivo, conservando el límite de excepciones.",
+   "confianza": "media",
+   "ids": [
+    69
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "363",
+     "cita": "Si la parte deudora no cancela, reembolsa o consigna los honorarios en la oportunidad indicada en el artículo precedente, el acreedor podrá formular demanda ejecutiva ante el juez de primera instancia, la cual se tramitará en la forma regulada por el artículo 441."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "363",
+     "cita": "Contra el mandamiento ejecutivo no procede apelación, ni excepciones distintas a las de pago y prescripción."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "441",
+     "cita": "Cuando en un proceso se hubiere prestado caución bancaria o de compañía de seguros con cualquier fin"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "362",
+     "cita": "Cada dos (2) años el Consejo Superior de la Judicatura regulará el arancel judicial"
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "391",
+     "cita": "en la oportunidad indicada en el artículo 388"
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "508",
+     "cita": "el juez librará mandamiento ejecutivo contra el garante"
+    }
+   ]
+  },
+  {
+   "clave": "apoyos-presente-ley-ambigua",
+   "titulo": "En el proceso de apoyos, «la presente ley» no es el CGP sino la Ley 1996",
+   "impacto": "bajo",
+   "origen": "CGP art. 396, numerales 3 y 7",
+   "destino": "Ley 1996 de 2019, arts. 11 y 34 (no los arts. 11 y 34 del CGP)",
+   "que_pasa": "La Ley 1996 reescribió el art. 396 del CGP y dejó dentro las frases «artículo 11 de la presente ley» y «artículo 34 de la presente ley». Quien lee el CGP puede ir a sus propios arts. 11 y 34, que tratan de interpretación procesal y de competencia. Los correctos son los de la Ley 1996, sobre valoración de apoyos y criterios para el juez.",
+   "como_te_afecta": "Pedís apoyos para un familiar y buscás quién hace la valoración. Si abrís el art. 11 del CGP no encontrás nada sobre eso; está en el art. 11 de la Ley 1996.",
+   "vigencia_y_transicion": "El texto rige desde el 26 de agosto de 2021. El contenido de los artículos permite identificar la ley correcta, por lo que no debería afectar derechos.",
+   "correccion": "Cambiar en ambos numerales «de la presente ley» por «de la Ley 1996 de 2019».",
+   "confianza": "alta",
+   "ids": [
+    119,
+    120
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "396",
+     "cita": "en concordancia con el artículo 11 de la presente ley"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "396",
+     "cita": "en concordancia con el artículo 34 de la presente ley"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "11",
+     "cita": "La valoración de apoyos podrá ser realizada por entes públicos o privados"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "34",
+     "cita": "En el proceso de adjudicación de apoyos, el juez de familia deberá tener presente"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "34",
+     "cita": "COMPETENCIA FUNCIONAL DE LOS JUECES DE FAMILIA"
+    }
+   ]
+  },
+  {
+   "clave": "dictamen-escrito-interdiccion-eliminada",
+   "titulo": "La regla del dictamen escrito todavía menciona la interdicción, que ya está prohibida",
+   "impacto": "bajo",
+   "origen": "CGP art. 231, inciso 2",
+   "destino": "CGP art. 228, parágrafo",
+   "que_pasa": "El art. 231 exige que el perito vaya a la audiencia, salvo en los casos del parágrafo del art. 228. Ese parágrafo nombra filiación, interdicción e inhabilitación. La Ley 1996 de 2019 prohibió iniciar las dos últimas, así que la excepción quedó útil solo para filiación.",
+   "como_te_afecta": "Leés el CGP y creés que todavía podés pedir la interdicción de un familiar. No se puede: el camino es el proceso de adjudicación de apoyos.",
+   "vigencia_y_transicion": "La prohibición rige desde la promulgación de la Ley 1996, el 26 de agosto de 2019. En filiación la excepción sigue funcionando. Para apoyos, el art. 396 tiene su propio traslado del informe de valoración, de diez días.",
+   "correccion": "En el parágrafo del art. 228, eliminar la mención a interdicción e inhabilitación y dejar «En los procesos de filiación».",
+   "confianza": "alta",
+   "ids": [
+    47
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "231",
+     "cita": "el perito siempre deberá asistir a la audiencia, salvo lo previsto en el parágrafo del artículo 228"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "228",
+     "cita": "En los procesos de filiación, interdicción por discapacidad mental absoluta e inhabilitación por discapacidad mental relativa, el dictamen podrá rendirse por escrito."
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "53",
+     "cita": "Queda prohibido iniciar procesos de interdicción o inhabilitación"
+    }
+   ]
+  }
+ ]
+}

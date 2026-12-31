@@ -1,0 +1,1150 @@
+	
+﻿<!doctype html>
+<html lang="es">
+<head>
+
+
+
+<!-- Required meta tags -->
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Decreto Ley 919 de 1989 - Gestor Normativo" />
+<meta property="og:description" content="Funcionamiento, manejo, Junta Consultora, art. 70." />
+<meta property="og:image" content="https://www.funcionpublica.gov.co/documents/28587425/35428802/Logo_gestor_normativo_iconos.jpg/704e6daf-bdde-be35-374c-dee67809d4d1?t=1654122375247" />
+<meta name="description" content="">
+<meta name="author" content="">
+<meta name="keywords" content="atención,desastres,prevención,desastre,comité,comités,calamidades,coordinación,elaboración,calamidad,comites,nacionales,operativo,nacional,la,defensa,civil,colombiana, ,ep,estructura,orgánica,expropiación,inmuebles,fondos,fondo,amenaza,ruina,emergencias,comisiones,ocupación,demolición,reglamentación,sistemas,sistema">    <meta itemprop="dateModified" content="2015-12-01">
+<title>Decreto Ley 919 de 1989 - Gestor Normativo - Función Pública</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="Expires" content="0">
+<!-- <meta> -->
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<link rel="stylesheet" href="css_nuevo/style_gn.css"/>
+<!--Fontawesome-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+
+
+
+<script>
+	//Cambiar tamaño fuente
+	function cambia_tamano_fuente(accion){
+		<!-- console.log('Entró a cambia_tamano_fuente'); -->
+		var vcontenido;
+		
+		//div que contiene el texto de la norma
+		var divspag = document.getElementsByTagName('div'); //descripcion-contenido
+		for ( var j = 0; j < divspag.length; j++) {
+			<!-- console.log('className: ' + divspag[j].className); -->
+			if(divspag[j].className == 'descripcion-contenido'){
+				vcontenido = divspag[j];
+			}
+		}
+		
+		<!-- console.log('ENCONTRADO!!!!: ' + vcontenido.className); -->
+		
+		
+		var elementos_parrafo = vcontenido.getElementsByTagName('p');
+		var tam_actual;
+		for ( var i = 0; i < elementos_parrafo.length; i++) {
+			<!-- console.log(elementos_parrafo[i].style.fontSize); -->
+			tam_actual = parseInt(elementos_parrafo[i].style.fontSize.replace('px',''));
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(Number.isNaN(tam_actual))
+				tam_actual = 16;
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(accion=='aumenta'){
+					elementos_parrafo[i].style.fontSize = (tam_actual + 1) + 'px';
+			}
+			if(accion=='reduce'){
+					elementos_parrafo[i].style.fontSize = (tam_actual - 1) + 'px';
+			}
+		}
+	}
+	
+	
+
+	
+</script>
+<style>
+p {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+</style>
+
+</head>
+<body>
+
+  
+
+
+<!--header-->
+<header class="header" style="margin-top:-28px;">
+  <div class="header-top d-none d-lg-block">
+    <div class="container logo-nav-container"> <a href="https://www.gov.co/home/" class="img-fluid"><img src="img_nuevo/logo-gov1.png" alt="Logo gov.co"/></a>
+      <nav class="navigation accesibilidad">
+        <ul>
+          <li class="mr-5" style="font-size: 15px;"><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">INGRESAR A LA INTRANET</a></li>
+          <li class="mr-1"> <button href="https://www.funcionpublica.gov.co/rss" type="button" role="button" class="btn btn-white" alt="Página principal de Función Pública"><i class="fa fa-rss pr-1 pl-1" aria-hidden="true"></i></button> </li>
+          <li class="mr-1">
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('aumenta')">A+</button>
+          </li>
+          <li>
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('reduce')">A-</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <!-- 
+  <div class="navbar-right">
+		<div id="iconos_barra">
+			<a class="navbar-link link-intranet" href="/web/intranet/inicio" title="Ingresar a la intranet">INGRESAR A LA INTRANET</a>
+			<a class="opcion" href="/rss" aria-label="Rss" target="_blank"><i class="icon-rss" aria-hidden="true"></i><span class="sr-only">RSS</span></a>
+			<a class="opcion" onclick="aumentarTexto()">A+</a>
+			<a class="opcion" onclick="reducirTexto()">A-</a>
+			<a title="Reestablecer el tama?o de la fuente" class="opcion" onclick="reducirTexto()"><i class="fa fa-refresh" aria-hidden="true"></i></a>
+		</div>					
+	</div> -->
+  
+  
+  <!--Reemplazar img Banner acÃ¡-->
+  <!-- <div class="banner  d-none d-lg-block"><a href="#"><img src="img_nuevo/banner1.png" alt="" width="1440" class="img-fluid" height="120" border="0"/></a></div> -->
+  <!--fin banner--> 
+  <!--logo y buscador-->
+  <div class="container ">
+    <div class="row align-items-center logo2-search">
+      <div class="col-lg-4 col-md-6"> 
+		<a href="https://www.funcionpublica.gov.co" class="logo">
+			<!--<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-CP-2023.png/63ca9626-0978-03ad-1312-b0050ab726b0?t=1684959039170" width="285px" class="img-fluid" alt="Logo Función Pública"/>-->
+			<img src="https://www.funcionpublica.gov.co/image/layout_set_logo?img_id=224510&t=1718837174316" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a> 
+	  </div>
+      <div class="col-lg-4 col-md-6"> 
+		<!--<a href="https://www.funcionpublica.gov.co/" class="logo">
+			<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/layout_set_logo_FP.png/0587270b-880a-4f78-9b74-aaf988700c87?t=1659904736491" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a>--> 
+	  </div>      
+	  <form action="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath=%2Fsearch.jsp&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_redirect=http%3A%2F%2Fwww.funcionpublica.gov.co%2Fweb%2Feva%2Fcurso-para-veedurias-ciudadanas%3Fp_p_id%3Dcom_liferay_portal_search_web_portlet_SearchPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview" class="form " data-fm-namespace="_com_liferay_portal_search_web_portlet_SearchPortlet_" id="_com_liferay_portal_search_web_portlet_SearchPortlet_fm" method="get" name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"> 
+	  <div class="col d-none d-lg-block  mt-md-4 align-self-end "> <span name="btnsearch" style="cursor: pointer;" class="g-pos-abs g-right-20 d-block g-width-50 h-100"> <i class="admin-search g-absolute-centered"></i> </span>
+	    <input class="field form-control" id="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" name="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" value="1535491536559" type="hidden"> 
+		<input name="p_p_id" value="com_liferay_portal_search_web_portlet_SearchPortlet" type="hidden">
+		<input name="p_p_lifecycle" value="0" type="hidden">
+		<input name="p_p_state" value="maximized" type="hidden">
+		<input name="p_p_mode" value="view" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath" value="/search.jsp" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_redirect" value="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=normal&amp;p_p_mode=view" type="hidden"> 
+        <input name="_com_liferay_portal_search_web_portlet_SearchPortlet_keywords" class="form-control mr-sm-2 buscador_fp" type="search" placeholder="Buscar..." aria-label="Search">
+		</div>
+	  </form>
+      
+    </div>
+  </div>
+  
+  <!--menu principal-->
+  <div class="container">
+  
+
+  
+  
+  
+  
+    <nav class="navbar navbar-expand-lg navbar-light"> <a class="navbar-brand" href="https://www.funcionpublica.gov.co/web/eva">EVA</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item "> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/publicaciones">Publicaciones </a> </li>
+          <li class="nav-item active"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/red">Red de servidores</a> </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Cursos virtuales </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown"> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-integridad">Curso de integridad</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/programa-de-induccion-y-reinduccion">Programa de inducción y reinducción</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-para-veedurias-ciudadanas">Curso para Veedurías Ciudadanas</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-gerentes-publicos">Curso para Gerentes PÃºblicos</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-mipg">Curso MIPG</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-de-empleo-publico">Curso de Empleo PÃºblico</a> </div>
+          </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/es/formatos-administracion-publica">Formatos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/contactenos">Contáctenos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/preguntas-frecuentes">Preguntas frecuentes</a> </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  
+  <!---breadcrumb-->
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb"  id="spanmiga" >
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>
+		<li class="breadcrumb-item active" aria-current="page">Normas de la Función Pública</li>
+      </ol>
+    </nav>
+  </div>
+  </div>
+  <!-- End Breadcrumbs --> 
+
+</header>
+
+<!---End header-->
+	
+	<script>
+	
+
+
+	
+	
+	
+	function Scrolldown() {
+			window.scroll(0,-30); 
+	}
+	function eliminateDuplicates(arr) {
+				//console.log(arr);
+			  var i,
+				  len=arr.length,
+				  out=[],
+				  obj={};
+
+			  for (i=len-1;i>=0;i--) {
+					obj[arr[i]]=0;
+			  }
+			  //console.log(obj);
+			  for (i in obj) {
+					out.push(i);
+					//console.log(i);
+			  }
+			  out.reverse();
+			  return out;
+	}
+		
+	function mostrar_ocultar_jurisprudencia(iddiv){
+		if(document.getElementById("juris"+iddiv).style.display=='none'){
+			document.getElementById("juris"+iddiv).style.display='block';
+		}else{
+			document.getElementById("juris"+iddiv).style.display='none';
+		}
+	}
+	
+	if (sessionStorage.migapan) {
+				sessionStorage.migapan = sessionStorage.migapan + '+Decreto Ley 919/89|13549';
+				var normas = sessionStorage.migapan.split('+');
+				normas = eliminateDuplicates(normas);
+				sessionStorage.migapan = normas.join('+');
+	} else {
+				sessionStorage.migapan = 'Decreto Ley 919/89|13549';
+	}
+	var migadepan = sessionStorage.migapan.split("+");
+	var txt_miga='<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>'+
+        '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>'+
+	    '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/consulta_avanzada.php">Consulta</a></li>';
+	for (j=0;j<migadepan.length;j++) {
+		var xnorma=migadepan[j].split("|");
+		txt_miga+='<li class="breadcrumb-item"><a href="/eva/gestornormativo/norma.php?i='+xnorma[1]+'">'+xnorma[0]+'</a></li>'; 
+	}
+	document.getElementById("spanmiga").innerHTML=txt_miga;
+	//document.getElementById("result").innerHTML = "You have clicked the button " +
+	//sessionStorage.migapan + " time(s) in this session.";
+
+	function mostrarMensajeNoDisponible() {
+		alert("Esta funcionalidad no está disponible por el momento.");
+	}
+	
+	</script>
+	<style>
+		h2,h3,h4 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.titulo-norma{
+			  font-size: 2.441em;
+			  text-align: left;
+			}
+		h1 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.jurisprudencia a {
+			color: #007bff!important;
+		}
+		ol {
+			padding-inline-start: 20px;
+		}
+	</style>
+  	
+  <main class="main"> 
+  <!-- Breadcrumbs -->
+  
+  <!-- getRealIP 0.0.0.0, 0.0.0.0-->  <!-- cache: cache/13549-20151201000000.fp -->  
+  
+  <div class="container">
+    <h2 class="titulo-norma"><strong>Decreto Ley 919 de 1989</strong></h2>  
+  <div class="row" style="margin-top: 4rem">
+  <!--col left-->
+        <div class="col-lg-3 col-md-12">
+							
+		<a href="norma_pdf.php?i=13549" target="_blank">
+		<!--<a href="#" onclick="mostrarMensajeNoDisponible(); return false;" target="_blank">-->
+			<button type="button" class="btn btn-yellow">Descargar PDF</button>
+		</a>
+					 <!--accordion-->
+      <div class="accordion" id="accordion">
+	  <div class="card-accordion">
+	  <div class="card-header" id="headingOne">
+	  <h5 class="mb-0">
+	  <button class="btn btn-link collapsed  btn-accordion" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+          Fechas
+        </button>
+	  </h5>
+	  </div>
+	  <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
+      <div class="card-body">
+			<p>Fecha de Expedición: 01 de mayo de 1989</p>
+			<p class="subrayado2"></p>
+			<p>Fecha de Entrada en Vigencia: 01 de mayo de 1989</p>
+			<p class="subrayado2"></p>
+			<p>Medio de Publicación: Diario Oficial 38799 Bis de mayo 1 de 1989</p>
+			<p class="subrayado2"></p>
+      </div>
+    </div>
+	  </div>
+	  
+	  <div class="card-accordion">
+			<div class="card-header" id="headingTwo">
+			  <h5 class="mb-0">
+				<button class="btn btn-link collapsed ; btn-accordion" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+				 Temas (10)
+				</button>
+			  </h5>
+			</div>
+			
+			<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+			  <div class="card-body">
+			  				  <h5 class="txt-18">COMITES NACIONALES</h5> 
+				  <h6>- Subtema: Comité Nacional para la Atención y Prevención de Desastres</h6>
+				  
+				  				  <p>  Se crea el Comité Nacional para la Atención y Prevención de desastres, integración, funciones, art. 53 y 54.</p>
+										
+								  				  <h5 class="txt-18">COMITES NACIONALES</h5> 
+				  <h6>- Subtema: Comité Operativo Nacional para Atención de Desastres</h6>
+				  
+				  				  <p>  Funcionamiento del Comité Operativo Nacional para Atención de Desastres, art. 56 y 57.</p>
+										
+								  				  <h5 class="txt-18">DEFENSA CIVIL COLOMBIANA. - EP.</h5> 
+				  <h6>- Subtema: Estructura Orgánica</h6>
+				  
+				  				  <p>Por el cual se organiza el Sistema Nacional para la Prevención y Atención de Desastres y se dictan otras disposiciones</p>
+										
+								  				  <h5 class="txt-18">EXPROPIACIÓN</h5> 
+				  <h6>- Subtema: Inmuebles</h6>
+				  
+				  				  <p>  Se organiza el Sistema Nacional para la Prevención y Atención de Desastres, art. 1 a 17. Ocupación temporal y demolición de inmuebles, art. 30 a 34. Imposición de servidumbres y resolución de conflictos, art. 35 y 36. Adquisición y expropiación. Si en un término prudencial, calificado por la Oficina Nacional para Atención de Desastres, o por el Comité Regional o Local para la Prevención y Atención de Desastres, según el carácter de la situación de desastre declarada, no se puede llevar a cabo la negociación directa, la entidad pública correspondiente podrá decretar la expropiación del inmueble y promover el proceso correspondiente art. 37 a 40.</p>
+										
+								  				  <h5 class="txt-18">FONDOS NACIONALES</h5> 
+				  <h6>- Subtema: Fondo Nacional de Calamidades</h6>
+				  
+				  				  <p>  Funcionamiento, manejo, Junta Consultora, art. 70.</p>
+										
+								  				  <h5 class="txt-18">INMUEBLES</h5> 
+				  <h6>- Subtema: Amenaza de Ruina</h6>
+				  
+				  				  <p>  Se organiza el Sistema Nacional para la Prevención y Atención de Desastres, art. 1 a 17. Ocupación temporal y demolición de inmuebles, procedimiento y condiciones, orden de demolición, art. 30 y 31. Los alcaldes de los municipios comprendidos dentro de las áreas geográficas determinadas en la declaratoria de una situación de desastre, podrán ordenar la demolición de toda edificación que amenace ruina o que por su estado de deterioro ponga en peligro la seguridad o salubridad de los habitantes de la misma o de otras personas, art. 32.</p>
+										
+								  				  <h5 class="txt-18">PREVENCIÓN Y ATENCIÓN DE EMERGENCIAS</h5> 
+				  <h6>- Subtema: Comités, Comisiones y Fondos</h6>
+				  
+				  				  <p>  Se crea el Comité Nacional para la Atención y Prevención de desastres, integración, funciones, art. 53 y 54. Comité Técnico Nacional, Comité Operativo Nacional para Atención de Desastres, funciones, art. 55 a 58. Comités Regionales para la Prevención y Atención de Desastres, funciones, art. 60 y 61. Fondo Nacional de Calamidades,  continuará funcionando como una cuenta especial de la Nación, con independencia patrimonial, administrativa, contable y estadística, art. 70.</p>
+										
+								  				  <h5 class="txt-18">PREVENCIÓN Y ATENCIÓN DE EMERGENCIAS</h5> 
+				  <h6>- Subtema: Ocupación y Demolición de Inmuebles</h6>
+				  
+				  				  <p>  Se organiza el Sistema Nacional para la Prevención y Atención de Desastres, planeación, aspectos generales, integrantes del sistema, participación, medidas de protección, art. 1 a 17. Ocupación temporal y demolición de inmuebles, art. 30 a 34. Imposición de servidumbres y resolución de conflictos, art. 35 y 36. Adquisición y expropiación, art. 37 a 40.</p>
+										
+								  				  <h5 class="txt-18">PREVENCIÓN Y ATENCIÓN DE EMERGENCIAS</h5> 
+				  <h6>- Subtema: Reglamentación</h6>
+				  
+				  				  <p>  Planeación regional, departamental y municipal, componente de prevención de desastres en los planes de desarrollo de las entidades territoriales, sistema integrado de información, análisis de vulnerabilidad, medidas de protección, sistemas y equipos de información, planeamiento de operaciones en caso de situaciones de desastre, elementos del planeamiento de operaciones, planes de contingencia, aspectos sanitarios, sistemas de alarma y de comunicaciones, aspectos prioritarios de la prevención, primeros auxilios, art. 1 a 17. Definición de desastre, declaratoria, plan de acción especifico, dirección, coordinación y control, participación de entidades públicas y privadas. Declaratoria de retorno a la normalidad, régimen normativo especial, art. 18 a 24.</p>
+										
+								  				  <h5 class="txt-18">SISTEMAS NACIONALES</h5> 
+				  <h6>- Subtema: Sistema Nacional para la prevención y atención de desastres</h6>
+				  
+				  				  <p>  Se organiza el Sistema Nacional para la Prevención y Atención de Desastres, planeación, aspectos generales, integrantes del sistema, participación, medidas de protección, art. 1 a 17. Régimen de las situaciones de desastre, definiciones, declaración, art. 18 a 24. Régimen de contratación, art. 25 a 29. Ocupación temporal y demolición de inmuebles, art. 30 a 34. Imposición de servidumbres y resolución de conflictos, art. 35 y 36. Adquisición y expropiación, art. 37 a 40. Moratoria o refinanciación de deudas, art. 41 a 44. Control fiscal, art. 45. Donaciones, art. 46 y 47. Situaciones de calamidad pública, art. 48 a52. Aspectos institucionales, comités, funciones, art. 53 a 67. Defensa Civil, Cruz Roja Colombiana. Fondo Nacional de Calamidades, art. 53 a 74.</p>
+										
+								  			  </div>
+			</div>
+	</div>
+	  
+		
+	
+	 <div class="card-accordion">
+    <div class="card-header" id="headingThree">
+      <h5 class="mb-0">
+		<button class="btn btn-link collapsed; btn-accordion" data-toggle="collapse" data-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+          Vigencias(0)
+        </button>
+      </h5>
+    </div>
+    <div id="collapseThree" class="collapse  show" aria-labelledby="headingThree" data-parent="#accordion">
+      <div class="card-body">
+	  	  <p class="subrayado2"></p>
+      </div>
+    </div>
+  </div> 
+
+  </div>
+	   <!--end accordion-->
+	  </div>
+	  
+	  <!--end col left-->
+
+<!--col right-->
+<div class="col-lg-9 col-md-12">
+
+			
+											
+						
+						
+											<div class="alert alert-dismissible alert-info">
+												  <!-- <button type="button" class="close" data-dismiss="alert">X</button> -->
+												  <p ><small>Los datos publicados tienen propósitos exclusivamente informativos. El Departamento Administrativo de la Función Pública no se hace responsable de la vigencia de la presente norma. Nos encontramos en un proceso permanente de actualización de los contenidos.</small></p>
+											</div>
+
+
+	<div class="descripcion-contenido">
+		
+
+
+
+
+
+
+
+
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DECRETO 919 DE 1989</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>(Mayo 01)</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><A href="norma.php?i=47141#96">Derogado por el art. 96, Ley 1523 de 2012</A></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><A href="norma.php?i=5277#0">Reglamentado por el Decreto Nacional 976 de 1997</A>&nbsp;,&nbsp;<A href="norma.php?i=4963#0">Reglamentado por el Decreto Nacional 2015 de 2001</A>,&nbsp;<A href="norma.php?i=38076#0">Reglamentado Parcialmente por el Decreto Nacional 4550 de 2009</A></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B><I style="mso-bidi-font-style: normal">"Por el cual se organiza el Sistema Nacional para la Prevención y Atención de Desastres y se dictan otras disposiciones".</I></B><I style="mso-bidi-font-style: normal"></I></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL PRESIDENTE DE LA REPÚBLICA DE COLOMBIA,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>En ejercicio de sus atribuciones constitucionales y legales y en especial de las facultades extraordinarias conferidas por la Ley 46 de 1988,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><A href="norma.php?i=1175#0">Ver la Ley 9 de 1989</A>&nbsp;,&nbsp;<A href="norma.php?i=1686#0">Ver el Decreto Distrital 723 de 1999 </A><B>&nbsp;,&nbsp;</B><A href="norma.php?i=39321#0">Ver la Resolución del Min. de Protección Social 1220 de 2010</A><B></B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DECRETA:</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO I</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>PLANEACIÓN Y ASPECTOS GENERALES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 1º.</B>&nbsp;SISTEMA NACIONAL PARA LA PREVENCIÓN Y ATENCIÓN DE DESASTRES. El Sistema Nacional para la Prevención y Atención de Desastres está constituido por el conjunto de entidades públicas y privadas que realizan planes, programas, proyectos y acciones específicas, para alcanzar los siguientes objetivos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Definir las responsabilidades y funciones de todos los organismos y entidades públicas, privadas y comunitarias, en las fases de prevención, manejo, rehabilitación, reconstrucción y desarrollo a que dan lugar las situaciones de desastre o de calamidad;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Integrar los esfuerzos públicos y privados para la adecuada prevención y atención de las situaciones de desastre o de calamidad;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Garantizar un manejo oportuno y eficiente de todos los recursos humanos, técnicos, administrativos, y económicos que sean indispensables para la prevención y atención de las situaciones de desastre o calamidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 2º.</B>&nbsp;INTEGRANTES DEL SISTEMA NACIONAL PARA LA PREVENCIÓN Y ATENCIÓN DE DESASTRES. Forman parte del Sistema Nacional para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. El Comité Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Los Comités Regionales y Locales para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. La Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. El Comité Técnico Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. El Comité Operativo Nacional para Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Los ministerios y departamentos administrativos, en cuanto sus competencias y funciones tengan relación con las actividades de prevención y atención de desastres y, en particular, el Ministerio de Gobierno, el Ministerio de Defensa Nacional, el Ministerio de Salud, el Ministerio de Obras Públicas y Transporte, el Ministerio de Educación Nacional, el Ministerio de Agricultura, el Ministerio de Comunicaciones y el Departamento Nacional de Planeación.&nbsp;<A href="norma.php?i=1501#31">Ver el art. 31, Decreto Nacional 1088 de 1993</A>&nbsp;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">7. Las entidades descentralizadas del orden nacional, en cuanto sus competencias y funciones tengan relación con las actividades de prevención y atención de desastres y, en particular, el Instituto Nacional Geológico y Minero, Ingeominas; la Defensa Civil Colombiana; el Instituto de Hidrología, Meteorología y Adecuación de Tierras, Himat; el Instituto de Mercadeo Agropecuario, Idema; la Empresa Nacional de Telecomunicaciones, Telecom; el Servicio Nacional de Aprendizaje, SENA; el Instituto Geográfico Agustín Codazzi, IGAC; el Instituto de Crédito Territorial, ICT; el Instituto Nacional de Recursos Naturales Renovables y de Protección del Medio Ambiente, Inderena; las Corporaciones Autónomas Regionales; y la Sociedad Fiduciaria La Previsora Limitada, en cuanto administradora del Fondo Nacional de Calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">8. Las entidades territoriales y sus entidades descentralizadas en cuanto sus competencias y funciones tengan relación con las actividades de prevención y atención de desastres y calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">9. La sociedad nacional de la Cruz Roja Colombiana.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">10. Las entidades y personas privadas que por su objeto y funciones tengan relación con las actividades de prevención y atención de desastres y calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 3º.</B>&nbsp;PLAN NACIONAL PARA LA PREVENCIÓN Y ATENCIÓN DE DESASTRES. La Oficina Nacional para la Atención de Desastres elaborará un Plan Nacional para la Prevención y Atención de Desastres, el cual, una vez aprobado por el Comité Nacional para la Prevención y Atención de Desastres, será adoptado mediante decreto del Gobierno Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Plan incluirá y determinará todas las políticas, acciones y programas, tanto de carácter sectorial como del orden nacional, regional y local que se refieran, entre otros, a los siguientes aspectos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Las fases de prevención, atención inmediata, reconstrucción y desarrollo en relación con los diferentes tipos de desastres y calamidades públicas;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Los temas de orden económico, financiero, comunitario, jurídico e institucional;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) La educación, capacitación y participación comunitaria;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Los sistemas integrados de información y comunicación a nivel nacional, regional y local;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) La coordinación interinstitucional e intersectorial;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) La investigación científica y los estudios técnicos necesarios;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Los sistemas y procedimientos de control y evaluación de los procesos de prevención y atención.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><A href="norma.php?i=3454#3">Ver el Decreto Nacional 93 de 1998</A>&nbsp;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 4º.</B>&nbsp;PARTICIPACIÓN DE LAS ENTIDADES Y ORGANISMOS PÚBLICOS Y PRIVADOS EN LA ELABORACIÓN Y EJECUCIÓN DEL PLAN. Todas las entidades y organismos a los cuales la Oficina Nacional para la Atención de Desastres solicite colaboración a fin de elaborar y ejecutar el plan a que se refiere el artículo precedente, estarán obligados a prestarla dentro del ámbito de su competencia. La renuencia o retraso en la prestación de la colaboración será causal de mala conducta del funcionario o empleado responsable y será sancionable con destitución.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Así mismo, las entidades privadas deberán colaborar en las solicitudes que les eleve la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Para los efectos de lo previsto en este artículo cada Ministerio, Departamento Administrativo, las entidades territoriales y descentralizadas o las personas jurídicas de que trata esta norma deberán designar la dependencia y/o persona a quien se le confiere específicamente la responsabilidad de realizar las actividades indispensables para asegurar su participación en la elaboración y ejecución del plan.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 5º.</B>&nbsp;PLANEACIÓN REGIONAL, DEPARTAMENTAL Y MUNICIPAL. Los organismos de planeación del orden territorial, tendrán en cuenta las orientaciones y directrices señaladas en el Plan Nacional para la Prevención y Atención de Desastres, y contemplarán las disposiciones y recomendaciones específicas sobre la materia, en especial en lo que hace relación a los planes de desarrollo regional de que trata la Ley 76 de 1985, los planes y programas de desarrollo departamental de que trata el Decreto 1222 de 1986 y los planes de desarrollo municipal regulados por el Decreto 1333 de 1986 y las demás disposiciones que las reglamentan o complementan.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 6º.</B>&nbsp;EL COMPONENTE DE PREVENCIÓN DE DESASTRES EN LOS PLANES DE DESARROLLO DE LAS ENTIDADES TERRITORIALES. Todas las entidades territoriales tendrán en cuenta en sus planes de desarrollo, el componente de prevención de desastres y, especialmente, disposiciones relacionadas con el ordenamiento urbano, las zonas de riesgo y los asentamientos humanos, así como las apropiaciones que sean indispensables para el efecto en los presupuestos anuales. Cuando sobre estas materias se hayan previsto normas en los planes de contingencia, de orientación para la atención inmediata de emergencias y en los planes preventivos del orden nacional, regional o local, se entenderá que forman parte de los planes de desarrollo y que modifican o adicionan su contenido.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO 1º.</B>&nbsp;Para los efectos de lo dispuesto en este artículo, todas las entidades públicas y privadas que financien estudios para la formulación y elaboración de planes, programas y proyectos de desarrollo regional y urbano, incluirán en los contratos respectivos la obligación de considerar el componente de prevención de riesgos y las disposiciones de que trata este artículo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO 2º.</B>&nbsp;A fin de asegurar el cumplimiento de lo previsto en este artículo,<B>&nbsp;l</B>as entidades territoriales crearán en las oficinas de planeación o en las que hagan sus veces, dependencias o cargos técnicos encargados de preparar el componente de prevención de los planes de desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 7º.</B>&nbsp;SISTEMA INTEGRADO DE INFORMACIÓN. Corresponde a la Oficina Nacional para la Atención de Desastres, organizar y mantener un sistema integrado de información que permita conocer y ubicar territorialmente los riesgos existentes en el país, así como los correspondientes análisis de vulnerabilidad. Para estos efectos, el Gobierno Nacional dispondrá que las entidades correspondientes establezcan los sistemas y equipos necesarios para detectar, medir, evaluar, controlar, transmitir y comunicar las informaciones, así como realizar las acciones a que haya lugar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 8º.</B>&nbsp;ANALISIS DE VULNERABILIDAD. Para los efectos del Sistema Integrado de Información, todas las entidades públicas o privadas encargadas de la prestación de servicios públicos, que ejecuten obras civiles de gran magnitud o que desarrollen actividades industriales o de cualquier naturaleza que sean peligrosas o de alto riesgo, así como las que específicamente determine la Oficina Nacional para la Atención de Desastres, deberán realizar análisis de vulnerabilidad, que contemplen y determinen la probabilidad de la presentación de desastres en sus áreas de jurisdicción o de influencia, o que puedan ocurrir con ocasión o a causa de sus actividades, y las capacidades y disponibilidades en todos los órdenes para atenderlos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 9º.</B>&nbsp;MEDIDAS DE PROTECCION. Todas las entidades a que se refiere el artículo precedente, deberán tornar las medidas de protección aplicables como resultado del análisis de vulnerabilidad. La Oficina Nacional para la Atención de Desastres fijará los plazos y las condiciones mínimas de protección.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 10º</B>. SISTEMAS Y EQUIPOS DE INFORMACIÓN. La Oficina Nacional para la Atención de Desastres señalará orientaciones y criterios sobre los sistemas y equipos de información que deben utilizarse para el diagnóstico y la prevención de los riesgos y, en especial, los métodos de medición de variables, los procedimientos de análisis y recopilación de datos, y los demás factores que aseguren uniformidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 11</B>. PLANEAMIENTO DE OPERACIONES EN CASO DE SITUACIONES DE DESASTRE. Las entidades o personas obligadas a realizar análisis de vulnerabilidad deberán participar en las operaciones en caso de situaciones de desastre, conforme a los planes específicos de acción, y de acuerdo con la naturaleza de su objeto y funciones, y su área de jurisdicción o influencia.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 12</B>. ELEMENTOS DEL PLANEAMIENTO DE OPERACIONES EN CASO DE SITUACIONES DE DESASTRE. En el planeamiento de las operaciones en caso de situaciones de desastre se tendrán en cuenta, principalmente, los siguientes aspectos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Tipos de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Autoridades responsables.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Funciones de las entidades, organismos y personas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Identificación de la amenaza, es decir de la probabilidad de que ocurra un desastre en un momento y en un lugar determinado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Análisis de la vulnerabilidad de la población, los bienes y el medio ambiente amenazados, o sea la determinación de la magnitud en que son susceptibles de ser afectados por las amenazas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Evaluación del riesgo, mediante la relación que se establezca entre amenaza y condiciones de vulnerabilidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Preparación de planes de contingencia.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Formulación de programas de educación y capacitación con participación comunitaria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">i) Inclusión de la dimensión de prevención en los planes de desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">j) Provisión de suministros.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">k) Lugares utilizables durante el desastre y formas de utilización.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">l) Los demás que señale la Oficina Nacional para la Atención de desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 13</B>. PLANES DE CONTINGENCIA. El Comité Técnico Nacional y los Comités Regionales y Locales para la Prevención y Atención de Desastres, según el caso, elaborarán, con base en los análisis de vulnerabilidad, planes de contingencia para facilitar la prevención o para atender adecuada y oportunamente los desastres probables. Para este efecto, la Oficina Nacional para la Atención de Desastres preparará un modelo instructivo para la elaboración de los planes de contingencia.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 14</B>. ASPECTOS SANITARIOS DE LOS PLANES DE CONTINGENCIA. El Ministerio de Salud coordinará los programas de entrenamiento y capacitación para planes de contingencia en los aspectos de orden sanitaria, bajo la vigilancia y control del Comité Técnico Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 15</B>. SISTEMAS DE ALARMA Y DE COMUNICACIONES. Los sistemas de alarma que se utilicen como mecanismos de información para desastres y calamidades, cumplirán las orientaciones sobre normas y requisitos que decida impartir la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La utilización de los sistemas y medios de comunicación en caso de desastres y calamidades se regirá por las reglamentaciones que para el efecto dicte el Ministerio de Comunicaciones.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 16</B>. ASPECTOS PRIORITARIOS DE LA PREVENCIÓN. Los planes y actividades de prevención de desastres y calamidades otorgarán prioridad a la salud y al saneamiento ambiental.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 17</B>. PRIMEROS AUXILIOS. Los primeros auxilios en situaciones de desastre deberán ser prestados por cualquier persona o entidad, bajo la coordinación y control de las entidades y organismos del Sistema Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO II</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>REGIMEN DE LAS SITUACIONES DE DESASTRE.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 18</B>. DEFINICIÓN DE DESASTRE. Para efectos del presente estatuto, se entiende por desastre el daño grave o la alteración grave de las condiciones normales de vida en un área geográfica determinada, causada por fenómenos naturales y por efectos catastróficos de la acción del hombre en forma accidental, que requiera por ello de la especial atención de los organismos del Estado y de otras entidades de carácter humanitario o de servicio social.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 19</B>. DECLARATORIA DE SITUACIÓN DE DESASTRE. El Presidente de la República declarará mediante Decreto y previo concepto del Comité Nacional para la Prevención y Atención de Desastres, la existencia de una situación de desastre, y en el mismo acto la clasificará según su magnitud y efectos, como de carácter nacional, departamental, intendencial, comisarial, distrital o municipal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La declaratoria de una situación de desastre podrá producirse hasta tres (3) meses después de haber ocurrido los hechos que la constituyen. De igual manera, mientras no se haya declarado que la situación ha vuelto a la normalidad, el Presidente de la República podrá modificar la calificación que le haya dado a la situación de desastre y las disposiciones del régimen especial que pueden ser aplicadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Producida la declaratoria de situación de desastre se aplicarán las normas pertinentes propias del régimen especial para situaciones de desastre, que el Decreto ordene y específicamente determine. Las autoridades administrativas, según el caso, ejercerán las competencias que legalmente les correspondan y, en particular, las previstas en las normas del régimen especial que se determinen, hasta tanto se disponga que ha retornado la normalidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 20</B>. PLAN DE ACCIÓN ESPECÍFICO PARA LA ATENCIÓN DE DESASTRES. Declarada una situación de desastre de carácter nacional, la Oficina Nacional para la Atención de Desastres procederá a elaborar, con base en el plan nacional, un plan de acción específico para el manejo de la situación de desastre declarada, que será de obligatorio cumplimiento por todas las entidades públicas o privadas que deban contribuir a su ejecución, en los términos señalados en el decreto de declaratoria, o en los que lo modifiquen. Cuando se trate de situaciones calificadas como departamentales, intendenciales, comisariales, distritales o municipales, el plan de acción específico será elaborado y coordinado en su ejecución por el Comité Regional o Local respectivo, de acuerdo con las orientaciones establecidas en el decreto de declaratoria o en los que lo modifiquen, y con las instrucciones que impartan el Comité Nacional, los Comités Técnico y Operativo Nacionales y la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 21</B>. DIRECCIÓN, COORDINACIÓN Y CONTROL. La dirección, coordinación y control de todas las actividades administrativas y operativas que sean indispensables para atender la situación de desastre, corresponderán a la Oficina Nacional para la Atención de Desastres, de acuerdo con las orientaciones que señale el Comité Nacional para la Prevención y Atención de Desastres, si la situación ha sido calificada como nacional, o al Gobernador, Intendente, Comisario, Alcalde del Distrito Especial de Bogotá o Alcalde Municipal, con la asesoría y orientación del respectivo Comité Regional o Local para la Prevención y Atención de Desastres, según la calificación hecha, y contando con el apoyo del Comité Nacional y la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Cuando una situación de desastre sea calificada como regional, las actividades y operaciones de los Comités Locales y de las autoridades municipales, se subordinarán a la dirección, coordinación y control del Gobernador, Intendente o Comisario, en desarrollo de las directrices trazadas por el respectivo Comité Regional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 22</B>. PARTICIPACIÓN DE ENTIDADES PÚBLICAS Y PRIVADAS DURANTE LA SITUACIDN DE DESASTRE. En el mismo decreto que declare la situación de desastre, se señalarán, según su naturaleza, las entidades y organismos que estarán obligados a participar en la ejecución del plan específico, las labores que deberán desarrollar y la forma como se someterán a la dirección, coordinación y control por parte de la entidad o funcionario competente. Igualmente, se determinará la forma y modalidades de participación de las entidades y personas privadas y los mecanismos para que se sometan a la dirección, coordinación y control por parte de la entidad o funcionario competente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 23</B>. DECLARATORIA DE RETORNO A LA NORMALIDAD. El Presidente de la República, oído el concepto del Comité Nacional para la Prevención y Atención de Desastres, decretará que ha cesado la situación de desastre y que ha retornado la normalidad. Sin embargo, podrá disponer en el mismo decreto que continuarán aplicándose, total o parcialmente, las mismas normas especiales de que trata el artículo 19, durante la ejecución de las tareas de rehabilitación, reconstrucción y desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Durante las fases de rehabilitación, reconstrucción y desarrollo podrán variarse, mediante Decreto del Gobierno Nacional, las normas especiales que sean aplicables.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 24</B>. REGIMEN NORMATIVO ESPECIAL PARA SITUACIONES DE DESASTRE. Declarada una situación de desastre conforme a lo dispuesto en el artículo 19 de este estatuto, en el mismo Decreto se determinará, de acuerdo con su carácter, magnitud y efectos, las normas legales aplicables en materia de contratos, control fiscal de recursos, adquisición y expropiación, ocupación y demolición, imposición de servidumbres, solución de conflictos, moratoria o refinanciación de deudas, incentivos de diverso orden para la rehabilitación, la reconstrucción y el desarrollo, administración y destinación de donaciones, y autorización, control, vigilancia e inversión de los bienes donados, de que tratan los artículos subsiguientes, que específicamente se elijan y precisen.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los órganos competentes de las entidades territoriales dictarán, igualmente, las disposiciones especiales que deban regir en caso de que sea declarada una situación de desastre nacional, regional o local.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Mediante la declaratoria de retorno a la normalidad de que trata el artículo 23 de este estatuto, se podrá disponer que continúen aplicándose las mismas normas, o algunas de ellas, de que trata el presente artículo y que se hayan determinado en el decreto de declaratoria o en los que lo hayan modificado, durante cierto tiempo en las fases posteriores de rehabilitación, reconstrucción y desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN I</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CONTRATOS.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 25</B>. RÉGIMEN DE CONTRATACIÓN.&nbsp;<A href="norma.php?i=41463#3">Modificado por el art. 3º, Decreto Nacional 146 de 2011</A>. Salvo lo dispuesto sobre contratos de empréstito en el artículo siguiente, la Nación y sus entidades descentralizadas podrán celebrar contratos con personas o entidades privadas o públicas, cuyo objeto tenga inmediata relación con la atención de la situación de desastre declarada, previa autorización dada para cada caso, proyecto o programa, por el Comité Nacional para la Prevención y Atención de Desastres o por el organismo o entidad en el cual ella delegue esta función, sujetándose únicamente a los requisitos y formalidades que exige la ley para la contratación entre particulares. Sin embargo, en ellos deberán pactarse las cláusulas obligatorias previstas en el Decreto extraordinario 222 de 1983 o en las normas que lo modifiquen, adicionen o reformen y la sujeción de los pagos a las apropiaciones presupuestales, así como llevarse a cabo el registro presupuestal y la publicación en el DIARIO OFICIAL.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Para garantizar la debida ejecución de tales contratos, las juntas o consejos directivos de las entidades descentralizadas del orden nacional podrán autorizar traslados presupuestales con cargo a sus recursos propios e informarán de ello al Ministerio de Hacienda y al Departamento Nacional de Planeación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los órganos competentes de las entidades territoriales regularán en qué forma y bajo qué condiciones, ellas mismas o sus entidades descentralizadas podrán celebrar contratos cuyo objeto tenga inmediata relación con la atención de las situaciones de desastre declaradas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 26</B>. CONTRATACIÓN DE EMPRESTITOS POR PARTE DE LA NACIÓN. Los contratos de empréstito externo o interno que requiera celebrar la Nación para atender la situación de desastre declarada, sólo necesitarán para su celebración y validez, el concepto previo del Consejo Nacional de Política Económica y Social, CONPES, y las firmas del representante de la entidad prestamista y del Presidente de la República, quien podrá delegar la correspondiente suscripción en los Ministros o Jefes de Departamento Administrativo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 27</B>. CONTRATACIÓN DE EMPRESTITOS POR PARTE DE LAS ENTIDADES DESCENTRALIZADAS DEL ORDEN NACIONAL. Los contratos de empréstito que requieran celebrar las entidades descentralizadas del orden nacional, para atender la situación de desastre declarada, a los cuales se les aplica ordinariamente el régimen del Decreto extraordinario 222 de 1983, requerirán para su celebración y validez lo siguiente:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">A. EMPRESTITOS EXTERNOS.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Autorización previa a la entidad contratante para Iniciar gestiones otorgada por el Ministerio de Hacienda y Crédito Público, previo el cumplimiento de los siguientes requisitos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Solicitud presentada a través del Ministro o Jefe del Departamento Administrativo, al cual esté adscrita o vinculada la entidad;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Autorización al representante legal de la entidad, expedida por el organismo competente;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Concepto favorable de la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El empréstito gestionado podrá celebrarse con base en la minuta aprobada para tales fines por el Ministerio de Hacienda y Crédito Público - Dirección General de Crédito Público, previa autorización al representante legal para celebrar el contrato expedida por el organismo competente. El contrato sólo será válido y podrá ejecutarse si las condiciones financieras pactadas están comprendidas dentro de la autorización otorgada para su gestión.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">B. EMPRESTITOS INTERNOS.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Autorización previa a la entidad para celebrar el contrato, otorgada por el Ministerio de Hacienda y Crédito Público mediante resolución, previo el cumplimiento de los siguientes requisitos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Solicitud presentada a través del Ministro o Jefe de Departamento Administrativo al cual esté adscrita o vinculada la entidad;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Autorización al representante legal de la entidad contratante para contratar y otorgar las garantías, expedida por el organismo competente;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Concepto favorable de la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Carta de intención de la entidad prestamista;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Certificado de libertad de las garantías ofrecidas expedido por la autoridad competente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El empréstito gestionado podrá celebrarse con base en la minuta aprobada para tales fines por el Ministerio de Hacienda y Crédito Público - Dirección General de Crédito Público, previa autorización al representante legal para celebrar el contrato expedida por el organismo competente. El contrato sólo será válido y podrá ejecutarse si las condiciones financieras pactadas están comprendidas dentro de la autorización otorgada para su celebración.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Cuando se trate de emisiones de bonos u otros documentos de deuda pública interna, además de los requisitos señalados en las letras a), b) y c) del punto 1, sólo se requerirá el esquema o proyecto de la emisión.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Cuando los contratos de empréstito a que se refiere este artículo sean con garantía de la Nación, se requerirá, además, el cumplimiento de las siguientes formalidades:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Concepto previo favorable del Consejo Nacional de Política Económica y Social, CONPES.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Firma del Presidente de la República, quien podrá delegar la suscripción en el Ministro o Jefe de Departamento Administrativo correspondiente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 28</B>. PERFECCIONAMIENTO DE LOS CONTRATOS DE EMPRESTITO. Los contratos de empréstito de que tratan los artículos precedentes se perfeccionarán mediante su publicación en el DIARIO OFICIAL, requisito que se entiende cumplido en la fecha de pago de los derechos correspondientes o de la orden de publicación impartida por el Ministerio de Hacienda y Crédito Público - Dirección General de Crédito Público.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 29</B>. CONTRATOS DE EMPRESTITO DE LAS ENTIDADES TERRITORIALES O SUS ENTIDADES DESCENTRALIZADAS. Los órganos competentes de las entidades territoriales regularán el régimen especial que puede aplicarse para la contratación de empréstitos externos o internos por parte de ellas o de sus entidades descentralizadas, en caso de declaratoria de desastre nacional, regional o local, pero en caso de empréstitos externos se aplicará en todo caso el procedimiento señalado para las entidades descentralizadas del orden nacional en el artículo 27 de este Decreto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN II</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>OCUPACIÓN TEMPORAL Y DEMOLICIÓN DE INMUEBLES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 30</B>. OBLIGACIÓN DE PERMITIR LA OCUPACIÓN. En desarrollo del principio constitucional de la función social de la propiedad, los propietarios, poseedores y tenedores de inmuebles, predios y mejoras en las áreas geográficas determinadas en la declaratoria de una situación de desastre, están obligados a permitir la ocupación temporal de los mismos, por parte de cualquier entidad pública, cuando ello fuere necesario para atender la situación de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En todo caso, la entidad pública requerirá para el efecto autorización previa dada por la Oficina Nacional de Atención de Desastres, o por el Presidente del Comité Regional o Local, según sea el carácter de la situación de desastre declarada. La ocupación temporal deberá limitarse al espacio y tiempo estrictamente indispensables y causar el menor daño posible.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 31</B>. PROCEDIMIENTO Y CONDICIONES DE LA OCUPACION. La ocupación temporal de inmuebles, predios y mejoras se regirá por las siguientes reglas:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. La entidad pública respectiva comunicará por escrito al propietario o poseedor del inmueble la necesidad de la ocupación temporal, la extensión requerida y el tiempo probable de duración de la misma, así como la estimación del valor de los perjuicios que probablemente se causarán y que ofrece pagar. La comunicación se dirigirá, si es posible, a la dirección conocida del propietario o poseedor y, en todo caso, se fijará en lugar público de la Alcaldía municipal del lugar por el término de tres días. Contra la comunicación no procederá recurso alguno por la vía gubernativa.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. En la misma comunicación se indicará al propietario o poseedor el plazo para manifestar si consiente en la ocupación y acepta el valor estimado de los perjuicios, o si por la urgencia del caso la ocupación se efectuará en forma inmediata.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Si no se obtuviere el consentimiento para la ocupación temporal o no hubiere acuerdo sobre el valor estimado de los perjuicios que se causarán, dentro del plazo señalado en la comunicación se procederá a llevar a cabo la ocupación, con el concurso de las autoridades de policía.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Cuando se haya advertido en la comunicación escrita que por la urgencia del caso la ocupación se efectuará en forma inmediata, el interesado podrá igualmente consentir en ella y aceptar el valor de la estimación de los perjuicios con posterioridad a la ocupación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Los propietarios o poseedores afectados por la ocupación temporal, que no consientan expresamente en ella o que habiéndola aceptado y convenido con la entidad pública el pago del valor de los perjuicios, consideren que la estimación del valor del daño fue insuficiente, podrán ejercer en todo caso las acciones contencioso-administrativas a que haya lugar, dentro del término previsto en el Código Contencioso Administrativo, contado a partir de la fecha en que concluya la ocupación temporal. Las mismas acciones serán procedentes cuando en la comunicación escrita se haya advertido que la ocupación se efectuará en forma inmediata.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. La ocupación temporal de inmuebles en ningún caso podrá ser superior a un (1) año. Por consiguiente, transcurrido un año sin que la ocupación haya terminado el propietario o poseedor podrá iniciar, dentro del término previsto en el Código Contencioso Administrativo, acción contencioso-administrativa para demandar la restitución del bien y la reparación del daño causado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">7. Las autoridades de policía prestarán todo su concurso a las entidades públicas que requieran ocupar temporalmente bienes inmuebles, para lo cual podrán desalojar físicamente a quienes se encontraren en los inmuebles y trasladar sus pertenencias a otro lugar. El incumplimiento de estas obligaciones por parte de las autoridades de policía configura el delito de prevaricato por omisión previsto en el Código Penal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">8. En virtud de la orden de ocupación terminarán todos los contratos de tenencia precaria que se hayan celebrado sobre el inmueble.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los tenedores estarán obligados, igualmente, a cumplir la orden de ocupación temporal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>La competencia para adelantar el procedimiento de que trata este artículo podrá ser delegada por la entidad pública respectiva en cualquier otra entidad del mismo carácter.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 32</B>. ORDEN DE DEMOLICIÓN. Sin perjuicio de lo dispuesto en los artículos 11 y 216 del Decreto 1355 de 1970 (Código Nacional de Policía), los alcaldes de los municipios comprendidos dentro de las áreas geográficas determinadas en la declaratoria de una situación de desastre, podrán ordenar la demolición de toda edificación que amenace ruina o que por su estado de deterioro ponga en peligro la seguridad o salubridad de los habitantes de la misma o de otras personas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La orden será impartida mediante resolución motivada que será notificada al dueño, o al poseedor y al tenedor del respectivo inmueble, dentro de los tres (3) días siguientes a la fecha de su expedición. Copia de la resolución a que hace referencia el inciso anterior será fijada por el mismo término en el inmueble cuya demolición se ordene, fijación, que suplirá la notificación personal si ella no puede realizarse.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Contra la resolución que ordene la demolición de un inmueble sólo cabe el recurso de reposición, el cual deberá interponerse dentro de los cinco (5) días siguientes a la fecha de notificación personal o de conclusión del término de fijación de la resolución en el inmueble, y se resolverá de plano por el alcalde respectivo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En casos de especial urgencia la resolución que ordene la demolición podrá advertir expresamente que ella se llevará a cabo en forma inmediata, caso en el cual no se procederá la notificación alguna, sino que simplemente copia de la resolución se fijará en la misma fecha de su expedición y durante diez días hábiles, en el despacho de la alcaldía respectiva. El interesado podrá ejercer las acciones contencioso-administrativas a que haya lugar dentro del término previsto en el Código Contencioso Administrativo, contado desde la fecha en que se haya efectuado la demolición.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 33</B>. EJECUCIÓN DE LA DEMOLICIÓN. Ejecutoriada la resolución que ordene la demolición por haberse decidido negativamente el recurso de reposición o por haber transcurrido el lapso legal sin que el recurso se hubiere interpuesto, se procederá a la inmediata demolición del inmueble.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Cuando por circunstancias de especial urgencia se haya prescindido del régimen de notificación y recursos en la vía gubernativa, la autoridad podrá proceder a la demolición en forma inmediata.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>La competencia para ordenar y ejecutar la demolición de que trata el presente artículo y el precedente, podrá ser delegada por los alcaldes municipales en cualquiera otra autoridad pública municipal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 34</B>. ESTUDIOS SOBRE LOCALIZACIÓN DE ASENTAMIENTOS HUMANOS Y EDIFICACIONES. La Oficina Nacional para la Atención de Desastres o los Comités Regionales Locales, según sea el caso promoverán la realización de estudios por parte de las entidades Públicas correspondientes, tendientes a determinar las áreas de la zona a que se refiere la declaratoria de una situación de desastres en las cuales no se deben ubicar asentamientos humanos ni construir edificaciones, por razones ambientales de peligro o de riesgo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Con base en estos estudios los alcaldes municipales ordenarán la reubicación de las comunidades dentro de plazos prudenciales, vencidos los cuales ordenarán las demoliciones a que haya lugar, con arreglo a los procedimientos legales pertinentes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN III</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>IMPOSICIÓN DE SERVIDUMBRES Y RESOLUCIÓN DE CONFLICTOS</B>.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 35</B>. IMPOSICIÓN DE SERVIDUMBRES. Los predios de propiedad particular en las áreas geográficas determinadas en la declaratoria de una situación de desastre, deberán soportar todas las servidumbres legales que sean necesarias para la realización de todas las acciones, procesos y obras por parte de las entidades públicas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La imposición de las servidumbres se hará mediante acto administrativo motivado, en el cual se fijará el valor de la indemnización correspondiente, y se notificará en forma ordinaria al propietario o poseedor del inmueble, quien podrá interponer solamente recurso de reposición. El acto de imposición de la servidumbre podrá ejecutarse aunque no se haya efectuado la notificación o no se haya aún ejecutoriado el acto. Contra el acto procederán las acciones contencioso administrativas correspondientes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 36</B>. COMPETENCIA Y PROCEDIMIENTO.&nbsp;<A href="norma.php?i=48425#626.c">Derogado por el literal c), art. 626, Ley 1564 de 2012</A>. Conocerán de los procesos referentes a conflictos entre particulares relativos a servidumbres, medianería, propiedad horizontal, contratos de ejecución de obras, arrendamiento y los demás que se relacionen con las actividades que haya que desarrollar en razón de la situación de desastre declarada, los jueces municipales del respectivo municipio, conforme al procedimiento verbal previsto en los artículos 443 a 448, inclusive, del Código de Procedimiento Civil, con las siguientes modificaciones:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. La fecha de la audiencia a que se refiere el inciso 1º del artículo 445 del Código de Procedimiento Civil, deberá tener lugar a más tardar dentro de los tres (3) días siguientes al vencimiento del término de traslado de la demanda.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El aplazamiento de la audiencia a que se refiere el numeral 1º del artículo 445 del Código de Procedimiento Civil, no podrá extenderse a más de tres (3) días hábiles.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. La nueva audiencia a que se refiere el numeral 6º del artículo 445 del Código de Procedimiento Civil, no podrá tener lugar, si fuere el caso, después de los tres (3) días hábiles siguientes a la fecha de aquella en que así se dispuso.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. En ningún caso la totalidad de las audiencias propias del proceso, podrán tener lugar en más de cinco (5) sesiones, incluida la prórroga a que se refieren los numerales 6º, 7º y 8º del artículo 445 del Código de Procedimiento Civil.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. El incumplimiento de los términos por parte de los funcionarios judiciales, en estos procesos, será causal de mala conducta.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN IV</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>ADQUISICION Y EXPROPIACIÓN.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 37</B>. ENTIDADES AUTORIZADAS PARA ADQUIRIR O EXPROPIAR. Declarada una situación de desastre conforme a lo dispuesto en el artículo 19 de este Decreto y hasta tanto se declare el retorno a la normalidad, la Nación a través de cualquiera de sus ministerios o departamentos administrativos, las entidades territoriales y las entidades descentralizadas de cualquier nivel administrativo, previamente autorizadas por la Oficina Nacional para la Atención de Desastres o por el Presidente del Comité Regional o Local, según se trate de un desastre calificado como nacional, regional o local, respectivamente, podrán adquirir total o parcialmente los inmuebles que sean indispensables para adelantar el plan de acción específico para la atención del desastres por negociación directa con los propietarios o mediante el procedimiento de expropiación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 38</B>. NEGOCIACIÓN DIRECTA. En caso de negociación directa las entidades públicas aplicarán las normas previstas en el Capítulo VIII del Título VIII del Decreto extraordinario 222 de 1983, pero el precio máximo de adquisición será el que determine un avalúo comercial especial practicado por el Instituto Geográfico Agustín Codazzi.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En caso de que el Instituto Geográfico Agustín Codazzi no practique el avalúo dentro de los diez (10) días calendario siguientes a la solicitud, el precio máximo de adquisición será el determinado mediante avalúo efectuado por la respectiva entidad pública adquirente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>El avalúo a que se refiere este artículo se practicará, teniendo exclusivamente en cuenta los factores y variables correspondientes a la época anterior a la declaratoria de la situación de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 39</B>. EXPROPIACIÓN. Si en un término prudencial, calificado por la Oficina Nacional para Atención de Desastres, o por el Comité Regional o Local para la Prevención y Atención de Desastres, según el carácter de la situación de desastre declarada, no se puede llevar a cabo la negociación directa, la entidad pública correspondiente podrá decretar la expropiación del inmueble y promover el proceso correspondiente, que se surtirá conforme a los artículos 451 y siguientes del Código de Procedimiento Civil, pero la entidad demandante tendrá derecho solicitar al juez que en el auto admisorio de la demanda se ordene la entrega anticipada del inmueble cuya expropiación se demanda, siempre y cuando se acredite haber consignado a órdenes del respectivo juzgado una suma equivalente al cincuenta por ciento (50%) del avalúo practicado para los efectos de la negociación directa.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Contra el auto admisorio de la demanda y las demás providencias que dicte el juez dentro del proceso de expropiación, excepto la sentencia, sólo procederá el recurso de reposición.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>La resolución de expropiación se notificará personalmente al propietario dentro de los tres (3) días hábiles siguientes al de su expedición. Si no pudiere efectuarse la notificación personal, se notificará por edicto, el cual será fijado el día hábil siguiente en un lugar visible de la sede de la entidad y en la de la alcaldía del lugar de ubicación del inmueble. El edicto será desfijado dos días hábiles después.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Contra la Resolución que ordene la expropiación sólo procede el recurso de reposición, el cual deberá interponerse dentro de los tres (3) días hábiles siguientes a su notificación. La presentación del recurso no suspenderá los efectos de la resolución de expropiación. Transcurrido un mes sin que se hubiere resuelto el recurso se entenderá negado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 40</B>. DECLARATORIA DE UTILIDAD PÚBLICA E INTERES SOCIAL. Para todos los efectos relativos al procedimiento de expropiación de que trata este Decreto entiéndese que existen motivos de utilidad pública e interés social para la adquisición mediante expropiación de todos los bienes indispensables para la ejecución de los planes de acción específicos para la atención de situaciones de desastre administrativamente declaradas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN V</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>MORATORIA O REFINANCIACIÓN DE DEUDAS</B>.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 41</B>. REFINANCIACIÓN. Las entidades públicas del orden nacional, adoptarán los programas de refinanciación de las obligaciones que tengan contraídas con ellos las personas afectadas por la situación de desastre que haya sido declarada, dispuestos en las normas que para el efecto se dicten, que podrán consistir, entre otras, en las siguientes reglas:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. La refinanciación se aplicará únicamente para las obligaciones contraídas antes de la fecha de ocurrencia de la situación de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El nuevo plazo no podrá ser superior al doble del plazo pendiente, ni exceder de veinte años.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Las condiciones de las obligaciones refinanciadas no podrán ser más gravosas que las originales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. La solicitud deberá ser presentada por el deudor antes de los plazos que determine la autoridad competente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. No habrá lugar a intereses moratorios durante el lapso comprendido entre la fecha de declaratoria del desastre y aquella en que se perfeccione la renegociación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. La refinanciación no implica novación de las correspondientes obligaciones y, por consiguiente, no se requerirá formalidad alguna para que se opere la renovación de garantías hipotecarias o prendarias existentes, ni para que subsista la responsabilidad de los codeudores, subsidiarios o solidarios y de los fiadores, según los casos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">7. Si se trata de créditos de amortización gradual y el nuevo plazo implica variaciones en las cuotas periódicas, se suscribirán las respectivas adiciones en los mismos documentos en que consten las obligaciones, sin perjuicio de que se opte por otorgar nuevos documentos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 42</B>. SUSPENSIÓN DE PROCESOS EJECUTIVOS. Durante los primeros seis (6) meses contados desde la declaratoria de la situación de desastre, los procesos de ejecución singular, mixtos o con título hipotecario o prendario, entablados por las entidades de que trata el artículo anterior contra personas afectadas por el desastre, por obligaciones contraídas antes de la fecha en que ocurrió la situación de desastre declarada, se suspenderán hasta por seis (6) meses si así lo solicita el deudor, desde el momento en que adquiera firmeza el auto que disponga el remate de bienes debidamente embargados, secuestrados y avaluados, o antes de efectuar la nueva subasta, en el evento en que aquella providencia ya se hubiere dictado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La solicitud de suspensión se presentará con las pruebas necesarias para que el juez pueda resolver con suficiente conocimiento de causa. Ejecutoriada la providencia que decrete la suspensión, se producirán los efectos señalados por los artículos 168 y 171 del Código de Procedimiento Civil.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Si el deudor hiciere uso del derecho que por el presente artículo se le otorga y hubiere bienes embargados que producen frutos, rendimientos o beneficios de cualquier clase, podrá el juez, sin perjuicio de la suspensión decretada, disponer que esos productos se vayan entregando al ejecutante para imputarlos a la obligación cobrada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 43</B>. INAPLICABILIDAD DEL REGIMEN SOBRE FINANCIACION Y JUICIOS EJECUTIVOS. El régimen de que tratan los dos artículos precedentes no tendrá aplicación respecto de obligaciones existentes a favor de la Nación, de los Departamentos, las Intendencias, Comisarías, los Municipios y el Distrito Especial de Bogotá y a cargo de los deudores o de los responsables de sus respectivos tesoros, por concepto de impuestos y contribuciones, así como tampoco respecto de los procesos de ejecución por jurisdicción coactiva que adelanten por el mismo concepto las entidades territoriales enumeradas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 44</B>. AFECTADOS. Para los efectos previstos en los artículos 41 y 42 del presente Decreto, entiéndese por afectados los usuarios de crédito contraído antes de la declaratoria de la situación de desastre, para adelantar cualquier tipo de actividades en la zona o área de influencia de la situación de desastre. Todas las condiciones y modalidades de la renegociación se establecerán en las normas que para el efecto se dicten, y se aplicarán previo estudio de cada caso, teniendo en cuenta la naturaleza y cuantía de las respectivas obligaciones, conforme al reglamento que para ese fin debe dictar la entidad acreedora.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La condición de afectado será reconocida por la misma entidad acreedora o por el juez, según el caso.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN VI</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CONTROL FISCAL.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 45</B>. CONTROL FISCAL POSTERIOR. Todas las operaciones de gasto realizadas por la Nación o por las entidades descentralizadas del orden Nacional a partir de la declaratoria de una situación de desastre y mientras no se haya dispuesto la declaratoria de retorno a la normalidad, que tengan relación con el cumplimiento del plan de acción específico para la atención del desastre, se someterán únicamente a control fiscal posterior.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SECCIÓN VII</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DONACIONES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 46</B>. DESTINACION Y ADMINISTRACION. Los bienes de cualquier naturaleza donados a entidades públicas para atender una situación de desastre declarada se destinarán, en cuanto sea posible, conforme a lo dispuesto en el plan de acción específico. La administración de los bienes donados corresponderá a la entidad administradora del Fondo Nacional de Calamidades, para lo cual se contará con la colaboración de la Oficina Nacional de Atención de Desastres o el Comité Regional o Local, según el carácter de la situación de desastre declarada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 47</B>. CONTROL Y VIGILANCIA. Corresponde a la Oficina Nacional de Atención de Desastres o el Comité Regional o Local, según el carácter de la situación de desastre declarada, ejercer control y vigilancia de la destinación y buena administración de los bienes donados, sin perjuicio del control fiscal correspondiente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO III</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SITUACIONES DE CALAMIDAD PÚBLICA.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 48</B>. SITUACIONES DE CALAMIDAD. Todas las situaciones que no revistan las características de gravedad de que trata el artículo 18 de este Decreto, producidas por las mismas causas allí señaladas, se considerarán como situaciones de calamidad pública, cuya ocurrencia será declarada por la Oficina Nacional de Atención de Desastres mediante acto administrativo en el cual se determinará si su carácter es nacional, departamental, intendencial, comisarial, distrital o municipal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 49</B>. EFECTOS DE LA DECLARATORIA DE SITUACION DE CALAMIDAD. Declarada una situación de calamidad, se aplicarán, en cuanto sean compatibles, las disposiciones previstas en los artículos 20, 21 y 22 sobre plan de acción específico; dirección, coordinación y control; y participación de entidades públicas y privadas durante la situación de calamidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 50</B>. DECLARATORIA DE RETORNO A LA NORMALIDAD. El Jefe de la Oficina de Atención de Desastres o el Presidente del Comité Regional o Local, según se trate de una situación de calamidad declarada del orden nacional, regional o local, dispondrá cuando así lo considere conveniente el retorno a la normalidad, pero podrá disponer cómo continuarán participando las entidades públicas y privadas durante las fases de rehabilitación, reconstrucción y desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 51</B>. MODIFICACIÓN DE LA DECLARATORIA. Declarada una situación de calamidad, podrá ser modificada dentro de los tres (3) meses siguientes para calificarla como situación de desastre, mediante Decreto del Presidente de la República conforme a lo dispuesto en el artículo 19 de este Decreto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 52</B>. REGIMEN PARA SITUACIONES DE DESASTRE O CALAMIDAD DE LAS ENTIDADES TERRITORIALES. Independientemente del régimen previsto en este Decreto, los órganos competentes de las entidades territoriales podrán adoptar un régimen propio sobre situaciones de desastre o calamidad en sus respectivos territorios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO IV</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>ASPECTOS INSTITUCIONALES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 53</B>. COMITÉ NACIONAL PARA LA ATENCIÓN Y PREVENCION DE DESASTRES. El Comité Nacional para la Atención y Prevención de desastres estará integrado de la siguiente manera:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><A id=sp53.a name=53.a>&nbsp;</A>a) <A href="norma.php?i=11315#30">Derogado por el Artículo 30 del Decreto Ley 1680 de 1991</A>.&nbsp;El Presidente de la República o su delegado, quien lo presidirá.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Los Ministros de Gobierno, Hacienda y Crédito Público, Defensa Nacional, Salud, Comunicaciones y Obras Públicas y Transporte.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) El Jefe del Departamento Nacional de Planeación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Los Directores de la Defensa Civil y de la Cruz Roja Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) El Jefe de la Oficina Nacional para la Atención de Desastres, y</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Los representantes del Presidente de la República, escogidos de las asociaciones gremiales, profesionales o comunitarias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Los Ministros del Despacho que, de acuerdo con el presente artículo, conforman el Comité Nacional para la Atención y Prevención de Desastres, podrán delegar su asistencia únicamente en los Viceministros o en los Secretarios Generales de los respectivos Ministerios. En el caso del Ministro de Defensa Nacional, éste podrá delegar en el Comandante General de las Fuerzas Militares. En el caso del Jefe del Departamento Nacional de Planeación podrá delegar en el Subjefe del mismo Departamento. Actuará como Secretario del Comité el Jefe de la Oficina Nacional para la Atención de desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Cuando la naturaleza del desastre así lo aconseje podrán ser invitados al Comité Nacional para la Atención y Prevención de desastres otros Ministros o Jefes de Departamento Administrativo, o Directores, Presidentes o Gerentes de entidades descentralizadas del orden nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 54</B>. FUNCIONES DEL COMITÉ NACIONAL PARA LA ATENCIÓN Y PREVENCIÓN DE DESASTRES. Son funciones del Comité Nacional para la Atención y Prevención de Desastres las siguientes:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. En relación con el Plan Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Señalar pautas y orientaciones para su elaboración por parte de la Oficina Nacional para la Atención Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Aprobar el Plan Nacional para la Prevención y Atención de Desastres, para su posterior adopción mediante Decreto del Gobierno Nacional. Los programas y proyectos de inversión derivados del Plan serán sometidos a la aprobación del Consejo Nacional de Política Económica y Social, CONPES, antes de la adopción del Plan por el Gobierno Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Definir los principales mecanismos para la ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Aprobar los planes nacionales de contingencia y de orientación para la atención inmediata de desastres, según el carácter y gravedad de éstos, y señalar pautas para su elaboración por parte de los Comités Regionales y Locales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Aprobar los planes nacionales preventivos de las emergencias y recomendar y orientar su elaboración por parte de los Comités Regionales y Locales y de las entidades públicas o privadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Integrar grupos especiales de trabajo para los efectos del ejercicio de las funciones anteriores.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. En relación con el Sistema Integrado de Información, como parte del Plan Nacional para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Señalar pautas y orientaciones para la organización y mantenimiento del Sistema Integrado de Información, dirigidas a la Oficina Nacional, a los Comités Regionales y Locales y a las entidades públicas y privadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Promover estudios e investigaciones históricas sobre la ocurrencia de desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Impulsar y orientar estudios sobre amenazas, análisis de condiciones de vulnerabilidad y de evaluación de riesgos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Determinar los principales sistemas y procedimientos para el suministro de información y para la operación de los estados de alarma y alerta por parte de la Oficina Nacional para la Atención de Desastres y los Comités Regionales y Locales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Promover y coordinar, a través de la Oficina Nacional para la Atención de Desastres, programas de capacitación, educación e información pública, con participación de la comunidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. En relación con las situaciones de desastre:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Brindar al Gobierno Nacional toda la información y el apoyo indispensables para los fines de la declaratoria de situaciones de desastre, y la determinación de su calificación y carácter.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Rendir concepto previo sobre la declaratoria de una situación de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Recomendar al Gobierno Nacional la declaratoria de retorno a la normalidad, cuando la situación de desastre haya sido superada, y sugerir cuáles normas especiales para situaciones de desastre declaradas deben continuar operando durante las fases de rehabilitación, reconstrucción y desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. En relación con los planes de acción específicos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Señalar las pautas para la elaboración de los planes de acción específicos por parte de la Oficina Nacional para la Atención de Desastres o los Comités Regionales y Locales, según el caso;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Determinar las orientaciones básicas para la atención de desastres nacionales, incluidas las fases de rehabilitación, reconstrucción y desarrollo;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Apoyar a los Comités Regionales y Locales y a las autoridades públicas correspondientes en la atención de situaciones de desastre regional o local, incluidas las fases de rehabilitación y recuperación y los componentes de prevención en los procesos de desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 55</B>. COMITÉ TECNICO NACIONAL. Como organismo de carácter asesor y coordinador funcionará un Comité Técnico Nacional conformado por los funcionarios designados como responsables de la coordinación de emergencias en las siguientes entidades: Ministerio de Defensa Nacional, Ministerio de Salud, Ministerio de Obras Públicas y Transporte, Ministerio de Agricultura, Departamento Nacional de Planeación, Departamento Administrativo de Intendencias y Comisarías, Policía Nacional, Defensa Civil, Instituto de Hidrología, Meteorología y Adecuación de Tierras, HIMAT; Empresa Nacional de Telecomunicaciones, TELECOM; Instituto de Mercadeo Agropecuario, IDEMA; Instituto de Crédito Territorial, ICT; Instituto Nacional de los Recursos Naturales Renovables y del Medio Ambiente, INDERENA; Servicio Nacional de Aprendizaje, SENA; Instituto Nacional Geológico y Minero, INGEOMINAS; Instituto Geográfico Agustín Codazzi, IGAC; y Cruz Roja Colombiana.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Comité Técnico podrá invitar a las personas o entidades que sea necesario escuchar para el mejor cumplimiento de sus funciones.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Comité Técnico Nacional podrá ejercer, en virtud de delegación, las funciones que corresponden al Comité Nacional para la Prevención y Atención de Desastres, salvo las previstas en el artículo 55 de este Decreto en las letras a) y b) del punto 1 y en las letras a), b) y c) del punto 3, que son indelegables.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Comité Técnico Nacional será presidido por el Jefe de la Oficina Nacional para la Atención de Desastres y la secretaría estará a cargo de un funcionario de la misma.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>El Comité Técnico Nacional organizará, para los efectos de la prevención y atención de desastres y calamidades, una Junta Nacional de Coordinación de los Cuerpos de Bomberos oficiales y voluntarios, de la cual formarán parte tres miembros del Comité designados por el mismo y representantes de los Cuerpos de Bomberos Oficiales y Voluntarios, elegidos conforme al procedimiento que establezca igualmente el Comité. Corresponderá a la Junta Nacional de Coordinación dictar las reglamentaciones administrativas, técnicas y operativas a las cuales deben someterse los Cuerpos de Bomberos en su organización y funcionamiento.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 56</B>. COMITÉ OPERATIVO NACIONAL PARA ATENCIÓN DE DESASTRES. En todos los casos en que se declare una situación de desastre, funcionará un Comité Operativo Nacional para Atención de Desastres, conformado por:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. El Director de la Defensa Civil o su delegado, quien lo presidirá.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El Director de la Oficina Nacional para la Atención de Desastres o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Un delegado del Ministerio de Salud.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Un delegado de la Cruz Roja Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Delegados de otras entidades públicas del orden nacional, con voz pero sin voto, que sean invitadas por la Oficina Nacional para la Atención de Desastres, en razón de la naturaleza y características del desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La secretaría de este Comité estará a cargo de un funcionario de la Defensa Civil.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 57</B>. FUNCIONES DEL COMITÉ OPERATIVO NACIONAL PARA ATENCIÓN DE DESASTRES. Corresponde al Comité Operativo Nacional para Atención de Desastres la coordinación general de las acciones para enfrentar las situaciones de desastre, en desarrollo de la cual adelantará las siguientes actividades:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Definición de soluciones sobre alojamiento temporal;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Realización de censos;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Diagnóstico inicial de los daños;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Atención primaria o básica a las personas afectadas;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Provisión de suministros básicos de emergencia, tales como alimentos, medicamentos, menajes y similares;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Restablecimiento de las condiciones mínimas o básicas de saneamiento ambiental;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Transporte y comunicaciones de emergencia y solución de los puntos de interrupción vial;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Definición, establecimiento y operación de alertas y alarmas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 58</B>. OFICINA NACIONAL PARA LA PREVENCIÓN Y ATENCIÓN DE DESASTRES. Créase en el Departamento Administrativo de la Presidencia de la República, la Oficina Nacional para Atención de Desastres. El Jefe de esta Oficina será un funcionario de libre nombramiento y remoción del Presidente de la República, con remuneración y régimen prestacional igual al de los Viceministros.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La oficina contará con un equipo técnico integrado por funcionarios calificados para dirigir y orientar las áreas de estudio técnico, científico, económico, de financiamiento, comunitario, jurídico e institucional y con el concurso de las personas naturales, o jurídicas públicas o privadas, que sean contratadas como asesores o consultores con cargo a los recursos del Fondo Nacional de Calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En la planta de personal correspondiente se preverá el cargo de Subjefe de la Oficina Nacional para la Atención de Desastres, que tendrá como funciones básicas suplir las ausencias temporales del Jefe, asesorarlo, ejercer las atribuciones que éste le delegue, y coordinar y orientar todas las acciones que debe adelantar la Oficina, especialmente, las relacionadas con el Plan Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 59</B>. FUNCIONES DE LA OFICINA NACIONAL PARA LA ATENCIÓN DE DESASTRES. Son funciones de la Oficina Nacional para la Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. En relación con el Plan Nacional para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Elaborar el Plan Nacional para la Prevención y Atención de Desastres, con base en las pautas y orientaciones definidas por el Comité Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Impulsar y coordinar la ejecución del Plan Nacional para la Prevención y Atención de desastres y efectuar su seguimiento y evaluación;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Solicitar a las entidades y organismos públicos y privados, colaboración para la elaboración del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Solicitar a las entidades y organismos públicos y privados colaboración para la ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Orientar y coordinar las actividades de las entidades y organismos públicos para la elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Solicitar a las autoridades competentes la sanción de los funcionarios públicos que incurran en mala conducta por no prestar la colaboración debida, previo el cumplimiento de los procedimientos legales;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Dirigir y coordinar los grupos de apoyo integrados por el Comité Nacional para la Prevención y Atención de Desastres o por la propia Oficina Nacional para la Atención de Desastres, para la elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Velar por el cumplimiento de las disposiciones del Plan Nacional para la Prevención y Atención de Desastres por parte de los Comités Regionales y Locales, de las entidades territoriales y en general por las entidades públicas y privadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. En relación con el Sistema Integrado de Información como parte del Plan Nacional para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Impulsar y promover el Sistema Integrado de Información y asegurar su actualización y mantenimiento, con la colaboración de los Comités Regionales y Locales y de las entidades públicas y privadas;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Promover estudios e investigaciones históricos sobre la ocurrencia de desastres, tanto a nivel nacional como en los niveles regionales y locales;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Adelantar estudios sobre amenazas, análisis de condiciones de vulnerabilidad y de evaluación de riesgos, con el apoyo de otras entidades públicas y privadas y de los Comités Regionales y Locales;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Suministrar información a la opinión y a las comunidades y personas interesadas, y coordinar los sistemas de alarma y alerta, en coordinación con los Comités Regionales y Locales y las entidades técnicas correspondientes;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Preparar las decisiones que debe adoptar el Gobierno Nacional sobre los sistemas y equipos que deben establecer las entidades públicas para los efectos del Sistema Integrado de Información;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Promover y coordinar programas de capacitación, educación e información pública, con participación de la comunidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. En relación con las situaciones de desastre:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Preparar la documentación indispensable para que el Comité Nacional para la Atención y Prevención de Desastres pueda rendir el concepto previo a la declaratoria de una situación de desastre;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Someter al Comité Nacional para la Atención y Prevención de Desastres los estudios necesarios para recomendar la declaratoria de retorno a la normalidad cuando la situación de desastre haya sido superada y para sugerir cuáles normas especiales para situaciones de desastre declaradas deben continuar operando durante las fases de rehabilitación, reconstrucción y desarrollo;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Asumir la coordinación de todas las actividades necesarias para atender una situación de desastre nacional declarada, con la colaboración de los Comités Regionales y Locales y de las entidades públicas y privadas que deban participar;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Apoyar a los Comités Regionales y Locales en las labores de dirección y coordinación de las actividades necesarias para atender situaciones de desastre de carácter regional o local;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Coordinar la ejecución de los planes de contingencia y de orientación para la atención inmediata de desastres que hayan sido aprobados por el Comité Nacional para la Atención y Prevención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Vigilar la elaboración y ejecución por parte de los Comités Regionales y Locales de los Planes de Contingencia y de orientación para la atención inmediata de desastres, de acuerdo con las pautas trazadas por el Comité Nacional para la Atención y Prevención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Ejecutar los planes preventivos de las situaciones de desastre aprobados por el Comité Nacional para la Atención y Prevención de Desastres y asegurar que se elaboren y ejecuten por parte de los Comités Regionales y Locales;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Procurar la inclusión del componente de prevención de riesgos en los planes de desarrollo regional de que trata la Ley 76 de 1985, en los planes y programas de desarrollo departamental, intendencial o comisarial y en los planes de desarrollo distrital, metropolitano y municipal, así como de las disposiciones sobre ordenamiento urbano, zonas de riesgo y asentamientos humanos que se hayan previsto en los planes de contingencia, de orientación para la atención inmediata, de desastres y en los planes preventivos del orden nacional, regional o local.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Como parte esencial del componente de prevención de riesgos se dispondrá la reserva de tierras para reubicar aquellos asentamientos que presentan graves riesgos para la salud e integridad personal de sus habitantes, de que tratan el numeral 4º del artículo 2º y el artículo 34 del Decreto-ley 1333 de 1986, con las modificaciones que le fueron introducidas por la Ley 9ª de 1989;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">i) Velar por la aplicación estricta de las normas que entran a regir con ocasión de la declaratoria de situaciones de desastre o que deben continuar rigiendo durante las fases de rehabilitación, recuperación y desarrollo;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">j) Sin perjuicio de las funciones que legalmente corresponden a la División de Cooperación Técnica Internacional del Departamento Nacional de Planeación, y en estrecha coordinación con ella, realizar todas las acciones indispensables para obtener la cooperación de organismos internacionales y países extranjeros en caso de situaciones de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. En relación con los planes de acción específicos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Elaborar los planes de acción específicos para situaciones de desastre de carácter nacional, con la colaboración de los respectivos Comités Regionales y Locales y entidades técnicas, y de acuerdo con las pautas trazadas por el Comité Nacional para la Atención y Prevención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Apoyar la elaboración y ejecución de los planes de acción específicos para situaciones de desastre de carácter regional y local, por parte de los respectivos Comités Regionales y Locales, de acuerdo con las pautas trazadas por el Comité Nacional para la Atención y Prevención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Apoyar a los Comités Regionales y Locales y a las entidades públicas y privadas correspondientes en la atención de situaciones de desastre regional o local, incluidas las fases de rehabilitación, recuperación y los componentes de prevención en los procesos de desarrollo;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Asegurar el obligatorio cumplimiento por parte de las entidades públicas o privadas de las actividades que se les asignen en el Decreto de declaratoria de situación de desastre y solicitar, si es el caso, la imposición de las sanciones a que haya lugar con arreglo a los procedimientos legales vigentes;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Dar instrucciones a los Comités Regionales y Locales sobre la forma como deben dirigir y coordinar los planes de acción específicos en caso de situaciones de desastre regionales o locales declaradas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. En relación con otras entidades del sistema:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Llevar a la consideración del Comité Nacional para la Atención y Prevención de Desastres, del Comité Operativo Nacional para Atención de Desastres y de la Junta Consultora del Fondo Nacional de Calamidades, estudios y propuestas relacionadas con el ejercicio de sus respectivas funciones;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Dirigir y orientar las actividades del Comité Técnico Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Para el ejercicio de las funciones a que se refiere este artículo, el Jefe de la Oficina organizará grupos especiales internos de trabajo, teniendo en cuenta las distintas clases de ellas y el contenido del Plan Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Para la adopción de la planta de personal se considerará, para efectos de nomenclatura y clasificación de empleos, la especial naturaleza de las funciones que corresponden a la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 60</B>. COMITÉS REGIONALES Y LOCALES PARA LA PREVENCIÓN Y ATENCIÓN DE DESASTRES. Créanse Comités Regionales para la Prevención y Atención de Desastres en cada uno de los Departamentos, Intendencias y Comisarías, y Comités Locales para la Prevención y Atención de Desastres en el Distrito Especial de Bogotá y en cada uno de los municipios del país, los cuales estarán conformados por:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Gobernador, intendente, comisario o alcalde, según el caso, quien lo presidirá;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) El comandante de Brigada o Unidad Militar existente en el área correspondiente;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) El Director del Servicio Seccional de Salud para los Comités Regionales o el Jefe de la respectiva unidad de salud para los Comités Locales;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) El Comandante de la Policía Nacional en la respectiva jurisdicción;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Un representante de la Defensa Civil y uno de la Cruz Roja Colombiana;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Dos representantes del gobernador, intendente, comisario o alcalde, escogidos de las corporaciones autónomas regionales o de las asociaciones gremiales, profesionales o comunitarias;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) El alcalde de la ciudad capital en el Comité Regional respectivo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Jefe de Planeación de la entidad territorial correspondiente o quien haga sus veces, actuará como Secretario del Comité Regional o Local respectivo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Actuará como coordinador operativo, para la debida ejecución de las decisiones del Comité, el representante de la Defensa Civil en el respectivo territorio.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>El respectivo Comité regional o local podrá, por decisión suya, convocar a representantes o delegados de organizaciones tales como el Cuerpo de Bomberos, las juntas de acción comunal, la Cámara de Comercio o, en general, organizaciones cívicas, o a personas de relevancia social en el respectivo territorio.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 61</B>. FUNCIONES DE LOS COMITÉS REGIONALES Y LOCALES PARA LA PREVENCIÓN Y ATENCIÓN DE DESASTRES. Son funciones de los Comités Regionales y Locales para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. En relación con el Plan Nacional para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Prestar apoyo y brindar colaboración al Comité Nacional para la Atención y Prevención de Desastres y a la Oficina Nacional para la Atención de Desastres en el ejercicio de sus funciones relativas a la elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Solicitar apoyo y asistencia a las entidades públicas y privadas para las actividades de elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Orientar y coordinar las actividades de las entidades y organismos públicos a los cuales se les solicite apoyo y asistencia para la elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Solicitar a las autoridades competentes la sanción de los funcionarios públicos que incurran en mala conducta por no prestar la colaboración debida, previo el cumplimiento del procedimiento legal vigente;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Contribuir al funcionamiento de los grupos especiales integrados por el Comité Nacional para la Prevención y Atención de Desastres para la elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Velar por el cumplimiento de las disposiciones del Plan Nacional para la Prevención y Atención de Desastres por parte de las entidades territoriales y, en general, por las entidades públicas y privadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. En relación con el Sistema Integrado de Información como parte del Plan Nacional para la Prevención y Atención de Desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Contribuir a la organización del Sistema Integrado de Información, y a asegurar su actualización y mantenimiento;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Efectuar estudios e investigaciones históricos sobre la ocurrencia de desastres, de acuerdo con las pautas trazadas por la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Adelantar estudios sobre amenazas, análisis de condiciones de vulnerabilidad y de evaluación de riesgos, con el apoyo de otras entidades públicas y bajo la orientación y coordinación de la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Suministrar información a la opinión y a las comunidades y personas interesadas, y coordinar y manejar los sistemas de alarma y alerta, de acuerdo con las reglas fijadas por la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Velar en el orden regional o local por el cumplimiento de las normas sobre sistemas y equipos que deben establecer las entidades públicas para los efectos del Sistema Integrado de Información;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Realizar, promover y coordinar programas de capacitación, educación e información pública, con participación de la comunidad, bajo la orientación y coordinación de la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Organizar centros de información y documentación, de acuerdo con las instrucciones impartidas por la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. En relación con las situaciones de desastre:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Colaborar con la Oficina Nacional para la Atención de Desastres en la preparación de la documentación indispensable para que el Comité Nacional para la Atención y Prevención de Desastres pueda rendir el concepto previo a la declaratoria de una situación de desastre o para recomendar el retorno a la normalidad;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Asumir la dirección y coordinación de todas las actividades necesarias para atender una situación de desastre regional o local declarada, con la colaboración de las entidades públicas y privadas que deban participar, de acuerdo con las pautas trazadas por la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Ejecutar los planes de contingencia y de orientación para la atención inmediata de desastres que hayan sido aprobados por el Comité Nacional para la Atención y Prevención de Desastres, bajo la coordinación y con el apoyo de la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Ejecutar los planes sobre prevención de riesgos aprobados por el Comité Nacional para la Atención y Prevención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Procurar la inclusión de la dimensión de prevención de riesgos en los planes de desarrollo regional de que trata la Ley 76 de 1985, en los planes y programas de desarrollo departamental, intendencial o comisarial y en los planes de desarrollo distrital, metropolitano y municipal, así como de las disposiciones sobre ordenamiento urbano, zonas de riesgo y asentamientos humanos que se hayan previsto en los planes de contingencia, de orientación para la atención inmediata de desastres y en los planes preventivos del orden nacional, regional o local;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Velar por la aplicación estricta de las normas que entran a regir con ocasión de la declaratoria de situaciones de desastre o que deben continuar rigiendo durante las fases de rehabilitación, reconstrucción y desarrollo;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Identificar los recursos institucionales, administrativos, financieros y jurídicos, públicos y privados, relacionados con la prevención y atención de desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Velar por el cumplimiento de las funciones y los procedimientos por parte de las entidades públicas y privadas que participan en la prevención y atención de desastres, en armonía con el Comité Nacional para la Atención y Prevención de Desastres y la Oficina Nacional para la Atención de Desastres;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">i) Aplicar los programas de educación, capacitación e información pública que se establezcan;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">j) Garantizar una respuesta rápida y eficaz para el pronto retorno a la normalidad;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">k) Organizar comités o grupos operativos regionales o locales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. En relación con los planes de acción específicos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Elaborar y ejecutar los planes de acción específicos para situaciones de desastre de carácter regional o local, con la colaboración de la Oficina Nacional para la Atención de Desastres y de acuerdo con las pautas trazadas por el Comité Nacional para la Atención y Prevención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Atender las situaciones de desastre regional o local, incluidas las fases de rehabilitación, recuperación y los componentes de prevención en los procesos de desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Contribuir a la elaboración y ejecución de los planes de acción específicos para situaciones de desastre de carácter nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Asegurar el obligatorio cumplimiento, por parte de las entidades públicas o privadas, de las actividades que se les asignen en el decreto de declaratoria de situación de desastre y solicitar, si es el caso, la imposición de las sanciones a que haya lugar con arreglo al procedimiento legal vigente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Actuará como coordinador administrativo del Comité Regional o Local, un delegado designado para el efecto por el Gobernador, Intendente, Comisario o Alcalde, según el caso, y como coordinador operativo el delegado de la Defensa Civil. Los Comités Regionales y Locales podrán ejercer por delegación funciones de la Oficina Nacional para la Atención de Desastres o de los Comités Operativo y Técnico Nacionales para la atención de desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 62</B>. FUNCIONES DE LAS ENTIDADES TERRITORIALES. Son funciones de las entidades territoriales en relación con la prevención y atención de desastres:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Exigir a las entidades públicas o privadas que realicen obras de gran magnitud en el territorio de su jurisdicción, estudios previos sobre los posibles efectos de desastre que pueden provocar u ocasionar y la manera de prevenirlos, en los casos que determine la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Dirigir, coordinar y controlar, por intermedio del jefe de la respectiva administración, todas las actividades administrativas y operativas indispensables para atender las situaciones de desastre regional o local.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Prestar apoyo al Comité Nacional para la Atención y Prevención de Desastres, a la Oficina Nacional para la Atención de Desastres y a los Comités Regionales y Locales, en las labores necesarias para la preparación, elaboración, ejecución, seguimiento y evaluación del Plan Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Designar a los funcionarios o dependencias responsables de atender las funciones relacionadas con el Plan Nacional para la Prevención y Atención de Desastres, los planes de contingencia, de atención inmediata de situaciones de desastre, los planes preventivos y los planes de acción específicos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Colaborar con la actualización y mantenimiento del Sistema Integrado de información, de acuerdo con las directrices trazadas por los Comités Regionales y Locales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) Establecer los procedimientos y los equipos para el Sistema Integrado de Información que disponga el Gobierno Nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Cumplir las normas que entran a regir con ocasión de la declaratoria de situaciones de desastre o que deben continuar rigiendo durante las fases de rehabilitación, reconstrucción y desarrollo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Atender las recomendaciones que en materia de prevención, atención y rehabilitación les formulen los Comités Regionales y Locales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">i) Dictar normas especiales para facilitar las actividades de reparación y reconstrucción de las edificaciones afectadas por la situación de desastre declarada, y para establecer el control fiscal posterior del gasto destinado a la ejecución de actividades previstas en el plan de acción específico para la atención de una situación de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">j) Evaluar, por intermedio de las secretarías de salud, los aspectos de salud, la coordinación de las acciones médicas, el transporte de víctimas, la clasificación de heridos (triage), la provisión de suministros médicos, el saneamiento básico, la atención médica en albergues, la vigilancia nutricional, así como la vigilancia y el control epidemiológico.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">k) Preparar, por intermedio de las Secretarías de Educación, a la comunidad en la prevención, atención y recuperación en situaciones de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">l) Desarrollar, por intermedio de las Secretarías de Obras Públicas, actividades relacionadas con los servicios de transporte, las obras de infraestructura, la evaluación de daños, y las labores de demolición y limpieza.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">ll) Preparar y elaborar, por intermedio de las Oficinas de Planeación, los planes, en armonía con las normas y planes sobre prevención y atención de situaciones de desastre, y coordinar a las instituciones en materias programáticas y presupuestales en lo relativo a desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 63</B>. FUNCIONES DE LAS DEPENDENCIAS Y ORGANISMOS DE LA ADMINISTRACIÓN CENTRAL. Son funciones especiales de las dependencias y organismos de la Administración Central para los efectos de la prevención y atención de desastres, las siguientes:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Corresponderá a las Fuerzas Militares el aislamiento y la seguridad del área del desastre, el control aéreo, y la identificación y atención de puertos y helipuertos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Competerá a la Policía Nacional:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Prevenir y afrontar las perturbaciones de la seguridad, la tranquilidad y la salubridad públicas, así como colaborar en la protección de los recursos naturales y el medio ambiente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Velar por la seguridad del área afectada, garantizando la protección de la vida, honra y bienes de las personas afectadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Proporcionar la colaboración y el apoyo requeridos por las entidades públicas comprometidas en las labores de atención y control de las áreas afectadas por el desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Velar por el cumplimiento de las disposiciones del Gobierno Nacional y de las demás entidades y organismos públicos en relación con la prevención, el manejo, la rehabilitación y la reconstrucción.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Colaborar en la evacuación de heridos y afectados que requieran asistencia inmediata.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Asistir al Cuerpo Técnico de Policía Judicial en las tareas de identificación de cadáveres y en la elaboración de las actas de levantamiento.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">7. Determinar las áreas estratégicas para la instalación de los servicios y auxilios que se requieran y prestar la vigilancia necesaria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">8. En general, la conservación del orden público, y la coordinación del levantamiento y la inhumación de cadáveres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Corresponderá al Ministerio de Salud la evaluación de los aspectos de salud, la coordinación de las acciones médicas, el transporte de víctimas, la clasificación de heridos (triage), la provisión de suministros médicos, el saneamiento básico, la atención médica en albergues, la vigilancia nutricional, la vigilancia y el control epidemiológico.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Será función del Ministerio de Obras Públicas y Transporte, adelantar las actividades relacionadas con los servicios de transporte, las obras de infraestructura, la evaluación de daños y las labores de demolición y limpieza.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Competerá al Ministerio de Educación Nacional la preparación de la comunidad en la prevención, atención y recuperación en situaciones de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) El Ministerio de Comunicaciones deberá dictar las medidas especiales sobre el control y manejo de la información sobre las situaciones de desastre declaradas, así como reglamentaciones específicas sobre la utilización de frecuencias, sistemas y medios de comunicación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) Corresponderá al Departamento Nacional de Planeación presentar para la aprobación del Consejo Nacional de Política Económica y Social, CONPES, los programas y proyectos de inversión derivados del Plan Nacional para la Atención de Desastres, así como coordinar, en armonía con la Oficina Nacional para la Prevención y Atención de Desastres, a las instituciones públicas en todo lo relacionado con los aspectos programáticos y presupuestales sobre atención y prevención de desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) Los Consejos Regionales de Planificación creados por la Ley 76 de 1985, velaran por la inclusión del componente de prevención de riesgos en los planes regionales que deban incluirse en el Plan Nacional de Desarrollo Económico y Social.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 64</B>. FUNCIONES DE LAS ENTIDADES DESCENTRALIZADAS DEL ORDEN NACIONAL. Son funciones especiales de las entidades descentralizadas del orden nacional para los efectos de la prevención y atención de desastres las siguientes:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) El Instituto Nacional Geológico y Minero, INGEOMINAS, es la máxima autoridad en riesgos geológicos y tiene como funciones especiales preparar los mapas de amenaza potencial, y la observación y estudio de los volcanes del país, y las que se deriven de lo previsto en el Plan Nacional para la Prevención y Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) La Defensa Civil realizará las labores de búsqueda y rescate y primeros auxilios; establecerá el sistema inicial de clasificación de heridos (triage); atenderá el transporte de víctimas y apoyará las acciones de seguridad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) El Instituto de Hidrología, Meteorología y Adecuación de Tierras, HIMAT, es la máxima autoridad en riesgos hidrometeorológicos y preparará los mapas de amenaza de ese carácter.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) El Instituto de Mercadeo Agropecuario, IDEMA, es responsable del abastecimiento de alimentos no perecederos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) El Servicio Nacional de Aprendizaje, SENA, preparará a la comunidad para la prevención, atención y recuperación en caso de situaciones de desastre.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">f) El Instituto Geográfico Agustín Codazzi, IGAIC, suministrará la cartografía y las aerofotografías para los estudios y la toma de decisiones.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">g) El Instituto de Crédito Territorial, ICT, y el Banco Central Hipotecario adoptaran programas especiales de crédito para estimular procesos de reubicación preventiva de asentamientos humanos, previo concepto técnico favorable de la Oficina Nacional para la Atención de Desastres, contribuirán a definir la política de vivienda en los asentamientos humanos; y coordinarán y participarán en la atención de los daños causados en las viviendas, las instalaciones comunitarias y las redes básicas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">h) El Fondo Nacional de Calamidades prestará el apoyo económico indispensable para las labores de prevención, atención y recuperación en caso de situaciones de desastre y calamidad, administrará los aportes en dinero, y supervisará el manejo y control del inventario de los centros de reserva para emergencias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">i) El Instituto Nacional de los Recursos Naturales Renovables y del Medio Ambiente, INDERENA, y las Corporaciones Autónomas Regionales serán las entidades encargadas del manejo ambiental.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">j) El Fondo Nacional de Caminos Vecinales proveerá los recursos para la ejecución de las obras previstas en los planes específicos de acción para la atención de desastres y calamidades, sin el requisito de cofinanciación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">k) La Empresa Nacional de Telecomunicaciones, TELECOM, mediante decisión de su Junta Directiva y con el voto favorable del Ministro de Comunicaciones, podrá disponer la prestación de uno o varios de sus servicios en forma gratuita, en beneficio de las personas, organismos o autoridades que deban desarrollar actividades directamente relacionadas con la prevención y atención de desastres. Estas autorizaciones se restringen exclusivamente a los beneficiarios, para los fines que en ellas mismas se indiquen y por el tiempo que igualmente se señale.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">l) Las Corporaciones Autónomas Regionales asesorarán y colaborarán con las entidades territoriales para los efectos de que trata el artículo 6º, mediante la elaboración de inventarios y análisis de zonas de alto riesgo y el diseño de mecanismos de solución.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 65</B>. REDES NACIONALES. La Oficina Nacional para la Atención de Desastres promoverá la organización y funcionamiento de la red nacional de comunicaciones en situaciones de desastre o calamidad, de la red sísmica y vulcanológica nacional, de la red de alertas hidrometeorológicas, de la red nacional de centros de reserva, de la red nacional de información y de las demás redes que técnicamente se consideren necesarias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 66</B>. FONDOS. Las entidades y organismos de la administración central y sus entidades descentralizadas podrán confiar recursos en administración fiduciaria para los efectos de la prevención y atención de desastres y calamidades, y para las actividades de las fases de rehabilitación, reconstrucción o desarrollo, previa autorización de la Oficina Nacional para la Atención de Desastres, que podrá estar subordinada a la inclusión en el contrato respectivo de la facultad de intervención de esa misma Oficina en orden a asegurar la estricta destinación de los recursos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En caso de que el 30 de septiembre del respectivo año fiscal la entidad u organismo no haya afectado los recursos destinados a los mencionados objetivos podrán, confiarlos en administración fiduciaria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Los órganos competentes de las entidades territoriales podrán reglamentar sistemas de administración fiduciaria, para el manejo de sus recursos o los de sus entidades descentralizadas, destinados a la prevención y atención de desastres y calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 67</B>. APROPIACIONES PARA PREVENCIÓN DE DESASTRES. Todos los organismos y dependencias de la administración central y todas las entidades descentralizadas del orden nacional incluirán en sus presupuestos, apropiaciones especiales para prevención y atención de desastres. Estos recursos se manejarán en la forma prevista en el artículo precedente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO V</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DISPOSICIONES VARIAS.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 68</B>. DEFENSA CIVIL. Los siguientes artículos del Decreto extraordinario 2341 de 1971, con las modificaciones que le fueron introducidas por el Decreto extraordinario 2068 de 1984, quedarán así:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 2º</B> La Defensa Civil tiene su domicilio en la ciudad de Bogotá, D. E., y ejerce sus funciones en todo el territorio nacional, para lo cual puede organizar unidades o dependencias seccionales o regionales".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 3º</B> Corresponde a la Defensa Civil Colombiana, como integrante del Sistema Nacional para la Prevención y Atención de Desastres, ejecutar los planes, programas, proyectos y acciones específicas que se le atribuyan en el Plan Nacional para la Prevención y Atención de Desastres, así como participar en las actividades de atención de desastres o calamidades declaradas, en los términos que se definan en las declaratorias correspondientes y, especialmente, en la fase primaria de atención y control".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 4º.</B> La Defensa Civil Colombiana cumple las siguientes funciones:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Prevenir y controlar las situaciones de desastre y calamidad en la fase primaria de prevención inminente y de atención inmediata y, cuando ellas hayan sido declaradas, actuar en los términos definidos en los actos administrativos de declaratoria de tales situaciones.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Colaborar en la conservación de la seguridad interna y en el mantenimiento de la soberanía nacional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Promover, entrenar y organizar a la comunidad para los efectos de las funciones señaladas en este artículo".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 69</B>. SOCORRO NACIONAL DE LA CRUZ ROJA COLOMBIANA. La Cruz Roja Colombiana, como entidad de carácter privado, sin ánimo de lucro, reconocida legalmente como institución de asistencia pública y auxiliar del Ejército de Colombia, organizará una dependencia suya, que podrá denominarse, Socorro Nacional, en armonía con sus principios fundamentales y sus objetivos, para cumplir las funciones y realizar las actividades que le sean asignadas en el Plan Nacional para la Prevención y Atención de Desastres y en los actos administrativos de declaratoria de situaciones de desastre y calamidad. En consecuencia, quedan derogados expresamente los artículos 1º, 2º, excepto su parágrafo 1º, el artículo 3º, y lo referente a medidas para asegurar el suministro de vehículos y combustible previsto en el artículo 4º de la Ley 49 de 1948.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>Para los efectos de este artículo, la Nación, Departamento Administrativo de la Presidencia de la República, podrá celebrar con la Sociedad Nacional de la Cruz Roja Colombiana, convenios en virtud de los cuales se regule la forma y modalidades para el cumplimiento de las funciones y la realización de las actividades relacionadas con la prevención y atención de desastres y calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 70</B>. FONDO NACIONAL DE CALAMIDADES. El Fondo Nacional de Calamidades, creado por el Decreto 1547 de 1984, continuará funcionando como una cuenta especial de la Nación, con independencia patrimonial, administrativa, contable y estadística, administrado conforme a lo dispuesto por dicho decreto.&nbsp;<A href="norma.php?i=5244#0">Ver el Decreto Nacional 2378 de 1997</A>,&nbsp;<A href="norma.php?i=44600#29">Ver el art. 29, Decreto Nacional 4147 de 2011</A>&nbsp;(<B>Modificación de la conformación de la Junta Directiva del Fondo de Calamidades</B>)&nbsp;<A href="norma.php?i=47141#96">Este inciso mantiene su vigencia, art. 96, ley 1523 de 2012</A></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Sin embargo, los siguientes artículos del Decreto 1547 de 1984, quedaran así:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 1º -</B>De la creación del Fondo Nacional de Calamidades. Créase el Fondo Nacional de Calamidades como una cuenta especial de la Nación, con independencia patrimonial, administrativa, contable y estadística, con fines de interés público y asistencia social y dedicado a la atención de las necesidades que se originen en situaciones de desastre o de calamidad o de naturaleza similar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La Junta Consultora del Fondo podrá definir como situaciones de naturaleza similar, las relacionadas con siniestros de magnitud e intensidad tales que puedan enmarcarse dentro del ámbito cubierto por una póliza general de desastres. Esta póliza incluirá, entre otras, coberturas para proteger pérdidas en cultivos, infraestructura básica, vivienda y personas, entre otros. Los amparos de una póliza general de desastres deberán cubrir, como mínimo, los siguientes aspectos: inundaciones, sequías, heladas, vientos huracanados, terremoto, maremoto, incendio, erupciones volcánicas, avalanchas, deslizamientos y riesgos tecnológicos en las zonas declaradas como de desastre".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B>ARTÍCULO 2º</B>&nbsp;-De los objetivos del Fondo. Para los efectos previstos en el artículo precedente, los recursos del Fondo se destinarán, entre otros, a los siguientes objetivos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Prestar el apoyo económico que sea requerido para la atención de desastres y calamidades declarados, dando prioridad a la producción, conservación y distribución de alimentos, drogas y alojamientos provisionales;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Controlar los efectos de los desastres y calamidades, especialmente los relacionados con la aparición y propagación de epidemias;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Mantener durante las fases de rehabilitación, reconstrucción y desarrollo, el saneamiento ambiental de la comunidad afectada;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Financiar la instalación y operación de los sistemas y equipos de información adecuados para la prevención, diagnóstico y atención de situaciones de desastre o de calamidad, especialmente de los que integren la red nacional sismográfica;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Tomar las medidas necesarias para prevenir los desastres o para atenuar sus efectos, las cuales podrán consistir, entre otras, en pólizas de seguros tomadas con compañías legalmente establecidas en el territorio colombiano y buscando mecanismos para cubrir total o parcialmente el costo de las primas".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B>ARTÍCULO 3º</B>&nbsp;-El Fondo Nacional de Calamidades será manejado por la Sociedad Fiduciaria La Previsora Limitada, empresa industrial y comercial del Estado, vinculada al Ministerio de Hacienda y Crédito Público.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los bienes y derechos de la Nación integrantes del Fondo Nacional de Calamidades constituyen un patrimonio autónomo destinado específicamente al cumplimiento de las finalidades señaladas por el presente decreto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Dichos bienes y derechos se manejarán y administrarán por la Sociedad Fiduciaria La Previsora Limitada en forma completamente separada del resto de los activos de la misma Sociedad, así como también de los que integren otros fideicomisos que esa entidad reciba en administración.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Para todos los efectos legales la representación de dicho Fondo la llevará la mencionada Sociedad Fiduciaria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Por la gestión fiduciaria que cumpla, la Sociedad percibirá, a título de comisión, la retribución que corresponde en los términos que señale la Superintendencia Bancaria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Fondo Nacional de Calamidades se tendrá como un fideicomiso estatal de creación legal. En consecuencia, la administración de los bienes y recursos que lo conforman se regirán, en todo lo aquí no previsto, por las reglamentaciones que para el efecto expida el Gobierno Nacional".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B>ARTÍCULO 6º</B>&nbsp;De la Junta Consultora. Para la administración de los recursos del Fondo Nacional de Calamidades, la sociedad fiduciaria mencionada, contará con una Junta Consultora integrada en la siguiente forma:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. El Ministro de Gobierno o como su delegado el Viceministro de Gobierno, quien la presidirá.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El Ministro de Hacienda y Crédito Público o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. El Ministro de Salud o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. El Ministro de Obras Públicas y Transporte o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. El Ministro de Agricultura o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. El Superintendente Bancario o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">7. El Secretario General de la Presidencia de la República, o como su delegado el Jefe de la Oficina Nacional para la Atención de Desastres.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">8. El Director de la Defensa Civil o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">9. El Director de la Cruz Roja Colombiana o su delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO 1</B>º Los ministros que conforman la Junta Consultora únicamente podrán delegar su participación en ella en los Viceministros, en los secretarios generales y en los directores generales. A las sesiones de la Junta Consultora podrán ser invitados delegados de otras entidades públicas o privadas que, a juicio de su Presidente, puedan aportar elementos de juicio sobre las materias o asuntos que deban ser decididos por la Junta.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO 2</B>º Actuará como Secretario de la Junta Consultora el representante legal de la sociedad fiduciaria administradora del Fondo Nacional de Calamidades, o su delegado".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO TRANSITORIO</B>&nbsp;<A href="norma.php?i=41001#2">Adicionado por el Decreto Nacional 4702 de 2010</A></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B>ARTÍCULO 7º</B>&nbsp;-De las funciones de la Junta Consultora. La Junta Consultora tendrá las siguientes funciones:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Señalar las políticas generales de manejo e inversión de los recursos del Fondo y velar por su seguridad, adecuado manejo y óptimo rendimiento.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Velar por el cumplimiento e implementación de los objetivos del Fondo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. <A href="norma.php?i=41066#2">Modificado por el art. 2, Decreto Nacional 4830 de 2010</A>. Indicar, de acuerdo con lo previsto en el artículo 3º del presente Decreto, la destinación de los recursos y el orden de prioridades conforme al cual serán atendidos los objetivos del Fondo frente a las disponibilidades financieras del mismo, existentes en cada caso.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Recomendar los sistemas idóneos para atender situaciones de naturaleza similar, calificadas por la propia Junta, de acuerdo con lo dispuesto en el artículo 1º de este Decreto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Absolver las consultas sobre las materias relacionadas con el objeto y objetivos del Fondo que le formule el Gobierno Nacional o la sociedad fiduciaria administradora del Fondo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Determinar, cuando las circunstancias lo requieran y teniendo en cuenta el objeto y objetivos del Fondo, los casos en los cuales los recursos pueden transferirse a título gratuito y no recuperable.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 9º</B> -De la destinación de los recursos del Fondo. La destinación de los recursos del Fondo se someterá a las orientaciones y directrices que establezca el Plan Nacional para la Prevención y Atención de Desastres y a las previsiones especiales que contemplen los planes de acción específicos para la atención de desastres y calamidades declarados".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 11.</B> Del régimen de contratación. Los contratos que celebre la sociedad fiduciaria para la administración de los bienes, derechos e intereses del Fondo se someterán al régimen aplicable a las empresas industriales y comerciales del Estado. Sin embargo, mientras se encuentre vigente una situación de desastre declarada o en las fases de rehabilitación, reconstrucción y desarrollo de la misma, si así lo prevé el decreto que disponga el retorno a la normalidad, se aplicarán las normas de contratación establecidas como parte del régimen especial para situaciones de desastre declaradas".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">"<B style="mso-bidi-font-weight: normal">ARTÍCULO 14.</B> De la transferencia de recursos. Corresponderá a la Junta Consultora reglamentar todo lo relativo a la transferencia de recursos del Fondo Nacional de Calamidades a otras entidades públicas o privadas, y al control de su utilización".</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 71</B>. PERSONAL PARAMEDICO. Para los efectos de su participación en las labores de atención de situaciones de desastre o calamidad, pertenecen al personal paramédico los siguientes profesionales de carácter técnico y auxiliar que apoyan la labor del médico:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) Enfermeros profesionales con formación universitaria y autorización del Ministerio de Salud para ejercer la correspondiente profesión;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) Tecnólogos de enfermería formados en instituciones de educación superior, autorizados por el Ministerio de Salud para ejercer su profesión:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Auxiliares de enfermería capacitados en programas aprobados por los Ministerios de Salud y Educación, autorizados por el Ministerio de Salud para ejercer su ocupación;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">d) Promotores de saneamiento ambiental formados en programas aprobados y reconocidos por el Ministerio de Salud;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">e) Voluntarios calificados y reconocidos por la Defensa Civil Colombiana y por la sociedad nacional de la Cruz Roja.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.&nbsp;</B>El personal paramédico intervendrá en las labores de atención de situaciones de desastre y calamidad, bajo la responsabilidad y con la orientación de las personas o entidades públicas o privadas que se indiquen en el Plan Nacional para la Prevención de Desastres y en los planes de acción específicos para la atención de desastres y calamidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 72</B>. SUSTITUCIÓN DE LAS NORMAS DEL TITULO VIII DE LA LEY 09 DE 1979. Los artículos 1º a 23, inclusive, del presente Decreto, sustituyen integralmente los artículos 491 a 514, Título VIII de la Ley 09 de 1979.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 73</B>. EFECTOS DE CODIFICACIÓN. El presente Decreto codifica todas las normas vigentes relativas prevención y atención de desastres, incluidas las correspondientes de la Ley 46 de 1988. En consecuencia, quedan derogadas todas las normas sobre la misma materia que han sido codificadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 74</B>. LEYES SOBRE OTRAS MATERIAS. Continuarán haciendo parte de los estatutos legales correspondientes las normas que esta codificación tomó de leyes que no se refieren exclusivamente a las materias tratadas en el presente Decreto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 75</B>. VIGENCIA. El presente Decreto rige a partir de la fecha de su publicación y deroga todas las disposiciones que le sean contrarias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>PUBLÍQUESE Y CÚMPLASE.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>Dado en Bogotá, D. E., a los 1º días del mes de mayo de 1989.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>VIRGILIO BARCO</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL MINISTRO DE GOBIERNO,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>RAUL OREJUELA BUENO;</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL MINISTRO DE HACIENDA Y CRÉDITO PÚBLICO,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>LUIS FERNANDO ALARCÓN MANTILLA;</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL MINISTRO DE DEFENSA NACIONAL,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>GENERAL MANUEL JAIME GUERRERO PAZ;</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL MINISTRO DE EDUCACIÓN NACIONAL ENCARGADO DE LAS FUNCIONES DEL DESPACHO DEL MINISTRO DE SALUD,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>MANUEL FRANCISCO BECERRA BARNEY;</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL MINISTRO DE COMUNICACIONES,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CARLOS LEMOS SIMMONDS;</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL JEFE DEL DEPARTAMENTO ADMINISTRATIVO DE LA PRESIDENCIA DE LA REPÚBLICA,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>GERMAN MONTOYA;</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>LA JEFE DEL DEPARTAMENTO NACIONAL DE PLANEACIÓN,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>MARIA MERCEDES CUELLAR DE MARTÍNEZ.</B></P>
+<P class=MsoNormal style="BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>NOTA: Publicado en el Diario Oficial No. 38.799 &#8211; BIS de 1º de Mayo de 1989.</B></P>	</div>
+	
+		
+</div>
+<!--end col right-->
+	  
+  </div>
+    </div>
+  
+  </main>
+	
+	
+    <div class="container">
+
+		<style type="text/css">
+		.stl-1-white-blue-second {
+			background-color: transparent;
+			border: 2px solid #1E3559 !important;
+			color: #1E3559;
+			transition-duration: .4s;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-size: 1.0em;
+			font-weight: 700;
+			display: inline-block;
+		}
+
+		.stl-1-white-blue-second:hover {
+			background-color: #1E3559;
+			color: #fff;
+			border: 2px solid #1E3559;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-weight: 700;
+			text-decoration: none;
+		}
+
+		.stl-1-white-blue-second:active {
+			background-color: #bfbfbf;
+			color: white;
+		}
+
+		</style>
+		<a href="javascript:history.back(1)">
+			<div class="col-md-4"><button type="submit" class="stl-1-white-blue-second mtop20">Volver Atrás</button>
+			</div>
+		</a>
+</div>
+
+
+<footer class="footer">
+  <div class="menu-gobierno">
+    <div class="container">
+      <div class="row" style="align-items: center">
+        <div class="col-lg-4 col-md-12 text-center mb-5"> <a href="https://www.presidencia.gov.co/" class="logo img-fluid"><img width="40%" src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-gobierno.png/af775a00-cdd7-3268-7e00-d2d89fabf76b?t=1659904736649" alt="Gobierno de Colombia"/></a> </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <!-- <li><a href="https://www.presidencia.gov.co/">Presidencia</a></li> -->
+            <li><a href="https://www.vicepresidencia.gov.co/">Vicepresidencia</a></li>
+            <li><a href="https://www.minjusticia.gov.co/">MinJusticia</a></li>
+            <li><a href="https://www.mindefensa.gov.co/irj/portal/Mindefensa">MinDefensa</a></li>
+            <li><a href="https://www.mintrabajo.gov.co/web/guest/inicio">MinTrabajo</a></li>
+            <li><a href="https://www.mininterior.gov.co/">MinInterior</a></li>
+            <li><a href="https://minciencias.gov.co/">MinCiencias</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.cancilleria.gov.co/">MinRelaciones</a></li>
+            <li><a href="https://www.minhacienda.gov.co/">MinHacienda</a></li>
+            <li><a href="https://www.minsalud.gov.co/portada-covid-19.html">MinSalud</a></li>
+            <li><a href="https://www.minenergia.gov.co/">MinEnergía</a></li>
+            <li><a href="https://www.mincit.gov.co/">MinComercio</a></li>
+            <li><a href="https://www.mindeporte.gov.co/">MinDeporte</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintic.gov.co/portal/inicio/">MinTIC</a></li>
+            <li><a href="https://www.mineducacion.gov.co/portal/">MinEducacion</a></li>
+            <li><a href="https://www.mincultura.gov.co/Paginas/Inicio.aspx">MinCultura</a></li>
+            <li><a href="https://www.minagricultura.gov.co/paginas/default.aspx">MinAgricultura</a></li>
+            <li><a href="https://www.minambiente.gov.co">MinAmbiente</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintransporte.gov.co/">MinTransporte</a></li>
+            <li><a href="http://www.minvivienda.gov.co/">MinVivienda</a></li>
+            <li><a href="https://www.urnadecristal.gov.co/">Urna de Cristal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-menu">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-2">
+          <div class="row text-center align-items-center">
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="https://www.funcionpublica.gov.co/o/Fpublica-2021-theme/images/logos/logofinal_gov.png" class="img-fluid p-2" alt="Logo gov.co"/></a></p>
+            </div>
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="img_nuevo/colombia-co.png" class="img-fluid" alt="Logo Marca Pais Colombia"/></a></p>
+            </div>
+          </div>
+          <div class="d-none d-lg-block">
+            <p style="text-align: left; text-transform: uppercase; font-size: 17px;">entidad del sector</p>
+            <p class="subrayado1"></p>
+            <br>
+            <br>
+            <p><a haref="#"><img src="img_nuevo/logo-esap.png" class="img-fluid" alt="Logo ESAP"/></a></p>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-7">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">función publica</p>
+          <p class="subrayado1"></p>
+          <!--direccion-->
+          <div style="background-image: url(img_nuevo/map2.png); background-repeat: no-repeat;background-position: center top;">
+            <div class="d-flex">
+              <div class="mr-2"> <i class="fa fa-map-marker bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1">Carrera 6 # 12-62,<br>
+                Bogotá D.C.</p>
+            </div>
+            <!--phone-->
+            <div class="d-flex mt-1">
+              <div class="mr-2"> <i class="fa fa-phone bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1"><strong>Código Postal: </strong>111711<br>
+                <strong>Teléfono Conmutador::</strong> (+57) 601 5956600 <br>
+                <strong>Línea gratuita nacional:</strong> 018000931186 <br>
+              </p>
+            </div>
+          </div>
+          <!--url-->
+          <div class="d-flex">
+            <div class="mr-2"> <i class="fa fa-globe bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+            <p class="ml-1" style="word-wrap: break-word"><a href="#">www.funcionpublica.gov.co</a> <br>
+              Correo de Contacto: <a href="mailto:eva@funcionpublica.gov.co">eva@funcionpublica.gov.co</a><br>
+              <span class="d-none d-lg-block d-lg-block d-md-block"> Notificaciones judiciales:<br>
+              <a style="word-wrap: break-word" href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">notificacionesjudiciales@funcionpublica.gov.co</a></span> <br>
+            </p>
+          </div>
+          <p class="mt-2" style="text-align: left; text-transform: uppercase; font-size: 17px;">contacto</p>
+          <p class="subrayado1"></p>
+          <p>Horario de atención presencial grupo de Servicio al ciudadano:<br>
+            Lunes a Viernes, 7:30 a.m a 6:00 p.m</p>
+          <p class="border-footer"></p>
+          <p>Recepción de correspondencia:<br>
+            Lunes a viernes, 8:00 am a 4:00 pm Jornada Continua</p>
+          <p class="subrayado2"></p>
+          <!--<p>Línea gratuita nacional: 018000917770</p>-->
+          <p class="subrayado2"></p>
+        </div>
+        <div class="col-lg-4 col-md-5">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">servicios al ciudadano</p>
+          <p class="subrayado1"></p>
+          <p><a href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">Notificaciones judiciales</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="mailto:actosadministrativos@funcionpublica.gov.co?Subject=Notificaciones o comunicaciones de acto administrativo" target="_top">Notificación de actos administrativos</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/notificaciones-a-terceros" target="_top">Notificaciones a terceros</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/denuncias-por-actos-de-corrupci%C3%B3n">Denuncias por actos de corrupción</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/web/intranet/registrosyencuestas">Participación ciudadana</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/preguntas-frecuentes">Preguntas frecuentes</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/formule-su-peticion">Formule su petición PQRS</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/mapa-del-sitio">Mapa del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://mail.office365.com/">Ingreso correo institucional</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/estadisticas-sitio">Estadísticas del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">Acceder</a></p>
+          <p class="subrayado2"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--redes sociales-->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 col-lg-6"> <a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso">Política de Privacidad &nbsp; | &nbsp; </a><a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso"> Términos y condiciones de uso</a> </div>
+        <div class="col-sm-4 col-lg-6 text-left  text-md-right text-xl-right">
+          <nav class="navigation">
+            <ul>
+              <li class="mr-2"><a href="https://www.facebook.com/FuncionPublica" target="_blank" title="Icono facebook"> <i class="fa fa-facebook fa-2x g-color-white-opacity-0_6 link-footer-img"></i></a></li>
+              <li class="mr-2"><a href="https://www.linkedin.com/company/departamento-administrativo-de-la-funci%C3%B3n-p%C3%BAblica" target="_blank" title="Icono Linkedin"> <i class="fa fa-linkedin fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li class="mr-2"><a href="https://twitter.com/dafp_colombia"  target="_blank" title="Icono Twitter"> <i class="fa fa-twitter fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li><a href="https://www.instagram.com/funcionpublicacolombia/" target="_blank" title="Icono Instagram"> <i class="fa fa fa-instagram fa-2x g-color-white-opacity-0_6 link-footer-img"></i> </a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Optional JavaScript --> 
+<!-- jQuery first, then Popper.js, then Bootstrap JS --> 
+<!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script> -->
+<!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>  -->
+<!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script> 
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>  -->
+
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+  <!-- Script para mostrar el modal al cargar la página -->
+  <script>
+    $(document).ready(function(){
+      // Verificar si el sessionStorage tiene la fecha guardada
+      var modalShownTime = sessionStorage.getItem('modalShownTime');
+      if (!modalShownTime) {
+        // Si no hay fecha guardada, guardar la fecha actual
+        sessionStorage.setItem('modalShownTime', new Date().getTime());
+      } else {
+        // Si hay fecha guardada, verificar si han pasado 2 minutos desde entonces
+        var currentTime = new Date().getTime();
+		sessionStorage.setItem('modalShownTimeresta', (currentTime - modalShownTime));
+        if ((currentTime - modalShownTime) < (15 * 1000)) {
+          // Si han pasado menos de 2 minutos, no mostrar el modal
+          return;
+        }
+      }
+      // Verificar si el modal existe antes de mostrarlo
+      if ($('#exampleModal').length) {
+        $('#exampleModal').modal('show');
+		sessionStorage.setItem('modalShownTime', new Date().getTime());
+		
+      }
+    });
+  </script>
+  <!-- Lupa del buscador del Header -->
+<script>
+	 $('[name="btnsearch"]').click(function(){
+	  $('[name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"]').submit();
+	});
+</script>
+
+<!-- 
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'anteriorUA-///71957172-1', 'anteriorUA-///71957172-1');
+  ga('send', 'pageview');
+
+</script>
+-->
+
+			
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DVZ2E88S6R"></script>
+<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-DVZ2E88S6R');
+</script>
+
+
+
+
+</body>
+</html>

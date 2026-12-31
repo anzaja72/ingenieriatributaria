@@ -1,0 +1,403 @@
+{
+ "errores_extractor": [
+  {
+   "id": 877,
+   "destino_correcto": "ley_1116_2006 art. 10 parágrafo (no existe hoy; inciso final)",
+   "motivo": "El programa perdió el «parágrafo» de la cita y la marcó vigente; debió decir FALTA par."
+  },
+  {
+   "id": 903,
+   "destino_correcto": "ley_1563_2012 art. 2",
+   "motivo": "El destino es correcto, pero la norma local no tiene artículo 2: la página de la Secretaría del Senado omite su encabezado y primeros incisos, y la regla de cuantía quedó pegada al artículo 1. El texto completo está en data/raw/ev:ley_1563_2012 (Función Pública)."
+  },
+  {
+   "id": 872,
+   "destino_correcto": "codigo_comercio art. 175 y, además, ley_0222_1995 art. 6",
+   "motivo": "La cita es «artículos 175 del Código de Comercio y 6o de la Ley 222 de 1995»; el paquete no trae la segunda remisión."
+  }
+ ],
+ "sin_problema": [
+  {
+   "ids": [
+    862,
+    863,
+    864,
+    866
+   ],
+   "motivo": "Ley 1116 art. 8 cita los incidentes del CPC (135 a 139), derogado. La materia sigue en el CGP, arts. 127 y siguientes, y el CGP cubre lo no regulado en asuntos comerciales y de autoridades con funciones jurisdiccionales (art. 1). Cita vieja con equivalente directo."
+  },
+  {
+   "ids": [
+    868,
+    869
+   ],
+   "motivo": "Los arts. 260 y 261 del Código de Comercio fueron subrogados por la Ley 222 de 1995, anterior a la Ley 1116: la cita ya apunta al texto nuevo y el contenido coincide."
+  },
+  {
+   "ids": [
+    883,
+    884,
+    885,
+    886
+   ],
+   "motivo": "Reglas de transición para concordatos y liquidaciones viejos: cita histórica."
+  },
+  {
+   "ids": [
+    851,
+    852,
+    853
+   ],
+   "motivo": "Lista de derogatorias de la Ley 1676: cita histórica que no exige que el destino siga vigente. No se abrió la Ley 24 de 1921, que no está en la base."
+  },
+  {
+   "ids": [
+    903
+   ],
+   "motivo": "Ley 2540 art. 11 remite al art. 2 de la Ley 1563, que solo distingue mayor (más de 400 smlmv) y menor cuantía; la propia Ley 2540 agrega la mínima (hasta 40). Se complementan."
+  },
+  {
+   "ids": [
+    933,
+    934,
+    935,
+    936,
+    937,
+    938,
+    939,
+    940
+   ],
+   "motivo": "Son del oficio de sanción anexo a la ley y sus notas, no reglas de la Ley 2540; además citan bien."
+  },
+  {
+   "ids": [
+    941
+   ],
+   "motivo": "CPACA art. 130 cita las causales del CPC art. 150; hoy están en el CGP art. 141. Equivalente directo."
+  },
+  {
+   "ids": [
+    956
+   ],
+   "motivo": "El parágrafo del art. 228 del CGP habla de filiación e interdicción, pero el CPACA art. 219 solo toma su mecánica (traslado escrito de tres días). La mención a la interdicción es un asunto del propio art. 228 del CGP."
+  },
+  {
+   "ids": [
+    957
+   ],
+   "motivo": "CPACA art. 233 cita los traslados del CPC art. 108; hoy se surten según el CPACA art. 201A y el CGP art. 110."
+  },
+  {
+   "ids": [
+    967
+   ],
+   "motivo": "Código Civil art. 423 cita el incidente del CPC art. 137. Hoy el cambio de cuota alimentaria tiene trámite propio en el CGP (arts. 390 y 397 num. 6); la remisión vieja no deja sin vía."
+  },
+  {
+   "ids": [
+    969,
+    970,
+    971,
+    972
+   ],
+   "motivo": "Ley 472 arts. 75 y 76 citan reglas probatorias del CPC con equivalente en el CGP (los informes, por ejemplo, en el art. 275). Sin efecto práctico demostrable."
+  },
+  {
+   "ids": [
+    975,
+    976
+   ],
+   "motivo": "Ley 820 arts. 7 y 17 citan el CPC art. 52 inc. 3; el CGP art. 62 (litisconsortes cuasinecesarios) repite la figura casi con las mismas palabras."
+  },
+  {
+   "ids": [
+    978,
+    979,
+    980,
+    981
+   ],
+   "motivo": "Ley 1448 arts. 91, 92 y 100 citan ejecución, revisión y allanamiento del CPC; siguen en el CGP arts. 306, 354 y siguientes, y 112 y 113."
+  },
+  {
+   "ids": [
+    876
+   ],
+   "motivo": "La exclusión de renta presuntiva remite bien al art. 191 del Estatuto Tributario; es un tema tributario sin efecto procesal."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "ley2540-remisiones-corridas",
+   "titulo": "La ley de arbitraje ejecutivo cita artículos con la numeración vieja del proyecto (dice 12 y 23; son 13 y 24)",
+   "impacto": "medio",
+   "origen": "Ley 2540 de 2025 arts. 24 (num. 1) y 31 (inc. final)",
+   "destino": "Ley 2540 arts. 12 pars. 1-3 y 23 num. 2, que no existen; los correctos son el art. 13 pars. 1-3 y el art. 24 num. 2",
+   "que_pasa": "El art. 24 reparte honorarios y gastos según los parágrafos 1, 2 y 3 «del artículo 12», pero el 12 trata de la designación de árbitros y no tiene parágrafos; las tres hipótesis están en los parágrafos del art. 13. El art. 31 conserva los embargos si el tribunal cesa por el «numeral 2 del artículo 23», pero el 23 no tiene numerales; la insolvencia está en el numeral 2 del 24. El origen es un corrimiento: en la ponencia para segundo debate en Cámara (Gaceta del Congreso 488 del 10 de abril de 2025), «Término y suspensión» era el art. 12 y «Cesación de funciones» el 23. La ley tiene un art. 1 «Objeto» que ese articulado no tenía, todo subió un número y estas citas no se actualizaron.",
+   "como_te_afecta": "Demandás en arbitraje ejecutivo, pagás los honorarios por adelantado y el tribunal no se instala en cuatro meses: la regla que ordena devolverte la plata apunta a un parágrafo inexistente y el centro puede discutirla. O tu deudor entra en insolvencia: la regla que impide levantar el embargo también cita un numeral inexistente, y te toca explicar que es el 24.",
+   "vigencia_y_transicion": "La Ley 2540 rige desde el 27 de febrero de 2026. En la copia oficial consultada no figura corrección ni nota sobre estas citas. No hay regla expresa que las corrija, pero el contenido permite identificar el destino: los tres supuestos coinciden uno a uno con los parágrafos del 13, y el art. 31 habla de «los procesos señalados en tal artículo», que son los de insolvencia del 24.",
+   "correccion": "En el art. 24 cambiar «artículo 12» por «artículo 13» (tres veces). En el art. 31 cambiar «numeral 2 del artículo 23» por «numeral 2 del artículo 24».",
+   "confianza": "alta",
+   "ids": [
+    909,
+    910,
+    911,
+    923
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "24",
+     "cita": "En el evento en que la cesación de funciones se deba a lo dispuesto en el parágrafo 1 del artículo 12 de esta ley, el Centro de Arbitraje reintegrará al acreedor ejecutante"
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "12",
+     "cita": "ARTÍCULO 12. DESIGNACIÓN DE LOS ÁRBITROS EJECUTORES Y ÁRBITRO DE MEDIDAS CAUTELARES PREVIAS EN EL PROCESO ARBITRAL EJECUTIVO."
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "13",
+     "cita": "PARÁGRAFO 1o. Los trámites previos a la audiencia de instalación del tribunal arbitral tendrán una duración máxima de cuatro (4) meses contados desde la radicación de la demanda."
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "13",
+     "cita": "PARÁGRAFO 2o. Emitido el auto que ordena seguir adelante la ejecución y vencido el término previsto en el inciso primero de este artículo"
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "13",
+     "cita": "PARÁGRAFO 3o. Vencido el término de duración del proceso sin que se haya proferido laudo ejecutivo"
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "31",
+     "cita": "En caso de la cesación de funciones del tribunal por razón de lo dispuesto en el numeral 2 del artículo 23, no se levantarán las medidas cautelares"
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "23",
+     "cita": "ARTÍCULO 23. AUDIENCIA DE PRUEBAS ALEGATOS Y LAUDO EJECUTIVO."
+    },
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "24",
+     "cita": "2. Cuando reciba la notificación de la admisión en procesos de insolvencia, convalidación de acuerdo privado, reorganización y liquidación de personas naturales y jurídicas."
+    }
+   ]
+  },
+  {
+   "clave": "ley2540-retracto-consumo-plazo",
+   "titulo": "El plazo para retractarte del arbitraje en compras de consumo remite a un artículo que no habla de garantías",
+   "impacto": "medio",
+   "origen": "Ley 2540 de 2025 art. 6 parágrafo",
+   "destino": "Ley 1480 de 2011 art. 47",
+   "que_pasa": "El parágrafo manda ejercer el retracto «dentro del plazo establecido en el artículo 47 de la Ley 1480 de 2011 para la garantía de bienes y servicios». El artículo 47 no regula la garantía: regula el retracto de la compra, con cinco días hábiles. La cita y su descripción no coinciden, y el inciso primero del mismo artículo da sesenta días a los consumidores de servicios financieros.",
+   "como_te_afecta": "Comprás a crédito en un almacén y firmás un pacto arbitral. Si creés que tenés el plazo de la garantía, o los sesenta días de los servicios financieros, y avisás al día veinte, la empresa puede decirte que ya vencieron los cinco días hábiles.",
+   "vigencia_y_transicion": "Rige desde el 27 de febrero de 2026. La lectura más segura es la del artículo citado por número: cinco días hábiles. El art. 6 también dice que, si el pacto no incluye expresamente el derecho, se entiende incluido sin limitación temporal hasta que venza el término para excepciones de mérito; eso puede ayudar a quien no fue informado.",
+   "correccion": "Decir «dentro del plazo establecido en el artículo 47 de la Ley 1480 de 2011 para el retracto», o fijar el plazo en la propia ley.",
+   "confianza": "media",
+   "ids": [
+    902
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2540_2025",
+     "articulo": "6",
+     "cita": "el derecho de retracto de que trata el presente artículo será ejercido dentro del plazo establecido en el artículo 47 de la Ley 1480 de 2011 para la garantía de bienes y servicios."
+    },
+    {
+     "norma": "ley_1480_2011",
+     "articulo": "47",
+     "cita": "El término máximo para ejercer el derecho de retracto será de cinco (5) días hábiles contados a partir de la entrega del bien o de la celebración del contrato en caso de la prestación de servicios."
+    }
+   ]
+  },
+  {
+   "clave": "ley472-perjuicios-60-a-30-dias",
+   "titulo": "En la acción popular, el incidente de perjuicios remite al Código derogado, que daba 60 días; hoy el CGP da 30",
+   "impacto": "medio",
+   "origen": "Ley 472 de 1998 art. 34",
+   "destino": "CPC art. 307 (derogado); hoy CGP art. 283",
+   "que_pasa": "La condena «in genere» se liquida «en el incidente previsto en el artículo 307 del C.P.C.», que daba sesenta días para promoverlo. El CPC está derogado y su equivalente, el art. 283 del CGP, da treinta días, exige estimación bajo juramento y extingue el derecho si se vence. Ante los jueces administrativos, el art. 193 del CPACA conserva sesenta días, así que el plazo cambia según el juez.",
+   "como_te_afecta": "Ganás una acción popular ante un juez civil y la condena en perjuicios a favor de la entidad afectada queda por liquidar. Si se cuentan los sesenta días del artículo que la Ley 472 todavía cita, el incidente puede llegar tarde.",
+   "vigencia_y_transicion": "El CPC quedó derogado desde el 1 de enero de 2014, de forma gradual (CGP arts. 626 y 627). El art. 44 de la Ley 472 completa sus vacíos con el código de la jurisdicción que corresponda: CGP ante el juez civil y CPACA ante el administrativo. Para no arriesgar, contá treinta días ante el juez civil.",
+   "correccion": "Reemplazar la cita por «el incidente previsto en el artículo 283 del Código General del Proceso o en el artículo 193 de la Ley 1437 de 2011, según la jurisdicción».",
+   "confianza": "media",
+   "ids": [
+    968
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_0472_1998",
+     "articulo": "34",
+     "cita": "La condena al pago de los perjuicios se hará \"in genere\" y se liquidará en el incidente previsto en el artículo 307 del C.P.C."
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "307",
+     "cita": "dentro de los sesenta días siguientes a la ejecutoria de aquél"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "283",
+     "cita": "dentro de los treinta (30) días siguientes a la ejecutoria de la providencia respectiva"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "283",
+     "cita": "Vencido el término señalado sin promoverse el incidente se extinguirá el derecho."
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "193",
+     "cita": "dentro de los sesenta (60) días siguientes a la ejecutoria de la sentencia"
+    }
+   ]
+  },
+  {
+   "clave": "cpaca209-frutos-60-a-30-dias",
+   "titulo": "Para cobrar frutos o perjuicios posteriores a la sentencia, el CPACA cita un artículo derogado de 60 días; el actual da 30",
+   "impacto": "medio",
+   "origen": "Ley 1437 de 2011 art. 209 num. 5",
+   "destino": "CPC art. 308 (derogado); hoy CGP art. 284",
+   "que_pasa": "El CPACA permite un incidente por los frutos o perjuicios causados entre la sentencia y la entrega de los bienes, «en los términos del artículo 308 del Código de Procedimiento Civil». Ese artículo daba sesenta días desde la entrega. Fue reemplazado por el art. 284 del CGP, que da treinta días, pide estimación bajo juramento y extingue el derecho si se vence.",
+   "como_te_afecta": "Ganás un proceso contra una entidad y te entregan el inmueble meses después de la sentencia. Si buscás el artículo que cita el CPACA, contás sesenta días para reclamar los frutos de esos meses, pero el juez puede aplicarte los treinta del CGP.",
+   "vigencia_y_transicion": "El CPC está derogado (CGP art. 626). La Ley 2080 de 2021 reformó otros artículos del CPACA, pero en el texto consultado este numeral sigue citando el CPC. Los sesenta días del art. 193 del CPACA son para la condena en abstracto, un supuesto distinto. Lo prudente es usar treinta días.",
+   "correccion": "Cambiar la cita por «artículo 284 del Código General del Proceso» o fijar el plazo en el propio CPACA.",
+   "confianza": "media",
+   "ids": [
+    955
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "209",
+     "cita": "en los términos del artículo 308 del Código de Procedimiento Civil"
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "308",
+     "cita": "el cual debe proponerse dentro de los sesenta días siguientes a la entrega"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "284",
+     "cita": "el cual debe proponerse dentro de los treinta (30) días siguientes a la entrega"
+    }
+   ]
+  },
+  {
+   "clave": "cpaca203-edicto-inexistente",
+   "titulo": "El CPACA manda notificar sentencias por un edicto que el CGP ya no contempla",
+   "impacto": "medio",
+   "origen": "Ley 1437 de 2011 art. 203 inc. 2",
+   "destino": "CPC art. 323 (derogado); hoy CGP art. 295",
+   "que_pasa": "A quien no se pueda notificar por vía electrónica, la sentencia se le notifica «por medio de edicto en la forma prevista en el artículo 323 del Código de Procedimiento Civil». Ese artículo está derogado y el CGP no recogió el edicto para sentencias: las que no se notifican de otra manera van por estado. El edicto se fijaba tres días y notificaba al desfijarse; el estado se fija un solo día.",
+   "como_te_afecta": "Sos parte en un proceso administrativo y no tenés correo registrado. Según el despacho use edicto o estado, el plazo para apelar empieza en días distintos, y podés perderlo si esperás los tres días del edicto.",
+   "vigencia_y_transicion": "El CPC está derogado. La nota oficial del editor remite al art. 295 del CGP (estados). El problema se limita a quien no puede ser notificado electrónicamente; para los demás rige el correo, con los arts. 203 y 205. Contá desde la fecha más temprana.",
+   "correccion": "Sustituir la frase por «se les notificará por estado, en la forma prevista en el artículo 295 del Código General del Proceso».",
+   "confianza": "media",
+   "ids": [
+    954
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "203",
+     "cita": "se les notificará por medio de edicto en la forma prevista en el artículo 323 del Código de Procedimiento Civil."
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "203",
+     "cita": "La notificación por edicto a que hacía referencia el artículo 323 del CPC no fue incluida como medio de notificación en el nuevo Código."
+    },
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "323",
+     "cita": "La notificación se entenderá surtida al vencimiento del término de fijación del edicto."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "295",
+     "cita": "Las notificaciones de autos y sentencias que no deban hacerse de otra manera se cumplirán por medio de anotación en estados"
+    }
+   ]
+  },
+  {
+   "clave": "constitucion116-inciso-corrido",
+   "titulo": "Dos leyes citan el inciso 3 del artículo 116 de la Constitución, pero hoy ese permiso está en el inciso 4",
+   "impacto": "bajo",
+   "origen": "Ley 1676 de 2013 art. 57 y Ley 1116 de 2006 art. 6",
+   "destino": "Constitución art. 116 inc. 4 (antes inc. 3)",
+   "que_pasa": "Ambas leyes apoyan las funciones de juez de la Superintendencia de Sociedades en el «inciso 3o del artículo 116» de la Constitución. El Acto Legislativo 3 de 2023 agregó un inciso segundo sobre la Jurisdicción Agraria y Rural. El inciso 3 pasó a ser el del Congreso, y el de las autoridades administrativas es ahora el cuarto.",
+   "como_te_afecta": "Leés la ley de insolvencia, buscás el inciso 3 en la Constitución actual y encontrás una frase sobre el Congreso. Es confuso, pero no le quita competencia a la Superintendencia.",
+   "vigencia_y_transicion": "El cambio rige desde el 24 de julio de 2023. El permiso constitucional sigue vigente con el mismo contenido; solo cambió de posición.",
+   "correccion": "Citar «el artículo 116 de la Constitución Política», sin número de inciso.",
+   "confianza": "alta",
+   "ids": [
+    816,
+    861
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1676_2013",
+     "articulo": "57",
+     "cita": "de conformidad con lo dispuesto en el inciso 3o del artículo 116 de la Constitución Política"
+    },
+    {
+     "norma": "ley_1116_2006",
+     "articulo": "6",
+     "cita": "de conformidad con lo dispuesto en el inciso 3o del artículo 116 de la Constitución Política"
+    },
+    {
+     "norma": "constitucion_politica_1991",
+     "articulo": "116",
+     "cita": "El órgano de cierre de la Jurisdicción Agraria y Rural será la Sala de Casación Civil, Agraria y Rural de la Corte Suprema de Justicia"
+    },
+    {
+     "norma": "constitucion_politica_1991",
+     "articulo": "116",
+     "cita": "El Congreso ejercerá determinadas funciones judiciales."
+    },
+    {
+     "norma": "constitucion_politica_1991",
+     "articulo": "116",
+     "cita": "Excepcionalmente la ley podrá atribuir función jurisdiccional en materias precisas a determinadas autoridades administrativas."
+    }
+   ]
+  },
+  {
+   "clave": "ley1116-art10-sin-paragrafo",
+   "titulo": "La ley de insolvencia cita un parágrafo del artículo 10 que desapareció en 2010",
+   "impacto": "bajo",
+   "origen": "Ley 1116 de 2006 art. 71",
+   "destino": "Ley 1116 art. 10, inciso final (antes parágrafo)",
+   "que_pasa": "El art. 71 da preferencia de pago a las facilidades «a que hace referencia el parágrafo del artículo 10». La Ley 1429 de 2010 reescribió el art. 10 y le quitó el parágrafo; la regla quedó en su último inciso.",
+   "como_te_afecta": "Tenés una facilidad de pago por aportes pensionales con una empresa en reorganización y buscás el parágrafo que respalda tu prioridad: no existe. La regla está en el último inciso del artículo.",
+   "vigencia_y_transicion": "Desde la Ley 1429 de 2010. La nota oficial del editor aclara la equivalencia. El nuevo inciso se refiere a los pasivos pensionales; el parágrafo original también cubría retenciones, descuentos a trabajadores y aportes a seguridad social.",
+   "correccion": "Cambiar «el parágrafo del artículo 10» por «el inciso final del artículo 10».",
+   "confianza": "alta",
+   "ids": [
+    877
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1116_2006",
+     "articulo": "71",
+     "cita": "los créditos por concepto de facilidades de pago a que hace referencia el parágrafo del artículo 10"
+    },
+    {
+     "norma": "ley_1116_2006",
+     "articulo": "71",
+     "cita": "El último inciso de la modificación introducida por el artículo 30 de la Ley 1429 de 2010 trata la materia que anteriormente estaba contemplada en el parágrafo del texto original del artículo 10 de esta ley."
+    },
+    {
+     "norma": "ley_1116_2006",
+     "articulo": "10",
+     "cita": "así como las facilidades de pago convenidas con antelación al inicio del proceso de reorganización serán pagadas de preferencia, inclusive sobre los demás gastos de administración."
+    }
+   ]
+  }
+ ]
+}

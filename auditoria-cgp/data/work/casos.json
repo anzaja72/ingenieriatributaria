@@ -1,0 +1,885 @@
+[
+ {
+  "caso": 0,
+  "tipo": "conflicto",
+  "origen": "ley_1564_2012",
+  "art_origen": "44",
+  "titulo_origen": "ARTÍCULO 44. PODERES CORRECCIONALES DEL JUEZ. Sin perjuicio de la acción disciplinaria a que haya lugar, el juez tendrá ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_0270_1996",
+  "art_destino": "59",
+  "cls": "vigente",
+  "link": [
+   "ley_0080_1993",
+   "59"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   17
+  ],
+  "ctx": [
+   "PARÁGRAFO. Para la imposición de las sanciones previstas en los cinco primeros numerales, el juez seguirá el procedimiento previsto en el »artículo 59 de la Ley Estatutaria de la Administración de Justicia«. El juez aplicará la respectiva sanción, teniendo en cuenta la gravedad de la falta."
+  ],
+  "destino_info": "ARTÍCULO 59. PROCEDIMIENTO. El magistrado o juez hará saber al infractor que su conducta acarrea la correspond | "
+ },
+ {
+  "caso": 1,
+  "tipo": "muerto",
+  "origen": "ley_1564_2012",
+  "art_origen": "291",
+  "titulo_origen": "ARTÍCULO 291. PRÁCTICA DE LA NOTIFICACIÓN PERSONAL. Para la práctica de la notificación personal se procederá así:",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_1564_2012",
+  "art_destino": "612",
+  "cls": "derogado",
+  "link": [
+   "ley_1564_2012",
+   "612"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   49
+  ],
+  "ctx": [
+   "1. Las entidades públicas se notificarán personalmente en la forma prevista en el »artículo 612 de este código«."
+  ],
+  "destino_info": "ARTÍCULO 612.  | <Artículo derogado por el artículo 87 de la Ley 2080 de 2021>"
+ },
+ {
+  "caso": 2,
+  "tipo": "muerto",
+  "origen": "ley_1564_2012",
+  "art_origen": "390",
+  "titulo_origen": "ARTÍCULO 390. ASUNTOS QUE COMPRENDE. Se tramitarán por el procedimiento verbal sumario los asuntos contenciosos de mínim",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_0023_1982",
+  "art_destino": "243",
+  "cls": "derogado",
+  "link": [
+   "ley_0023_1982",
+   "243"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   110
+  ],
+  "ctx": [
+   "5. <Ver Notas del Editor> Los relacionados con los derechos de autor previstos en el »artículo 243 de la Ley 23 de 1982«."
+  ],
+  "destino_info": "ARTICULO 243.  | <Artículo derogado por el artículo 37 de la Ley 1915 de 2018>"
+ },
+ {
+  "caso": 3,
+  "tipo": "conflicto",
+  "origen": "ley_1564_2012",
+  "art_origen": "583",
+  "titulo_origen": "ARTÍCULO 583. DECLARACIÓN DE AUSENCIA. Para la declaración de ausencia de una persona se observarán las siguientes regla",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_1306_2009",
+  "art_destino": "115",
+  "cls": "vigente",
+  "link": [
+   "ley_1564_2012",
+   "115"
+  ],
+  "sub": [
+   "num:5"
+  ],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   308
+  ],
+  "ctx": [
+   "5. Se decretará la terminación de la administración de bienes del ausente en los casos del »artículo 115, numeral 5, de la Ley 1306 de 2009«. La solicitud podrá formularla cualquier interesado o el Ministerio Público. Cuando haya lugar a la entrega de bienes, el juez la efectuará."
+  ],
+  "destino_info": "ARTÍCULO 115. REGLAS SOBRE LA ADMINISTRACIÓN DE BIENES DEL AUSENTE. La administración de bienes del ausente se | "
+ },
+ {
+  "caso": 4,
+  "tipo": "muerto",
+  "origen": "ley_1564_2012",
+  "art_origen": "625",
+  "titulo_origen": "ARTÍCULO 625. TRÁNSITO DE LEGISLACIÓN. Los procesos en curso al entrar a regir este código, se someterán a las siguiente",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "432",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   342,
+   344
+  ],
+  "ctx": [
+   "a) Una vez agotado el trámite que precede a la audiencia de que trata el »artículo 432 del Código de Procedimiento Civil«, se citará a la audiencia inicial prevista en el artículo 372 del Código General del Proceso, y continuará de conformidad con este.",
+   "b) Si la audiencia del »artículo 432 del Código de Procedimiento Civil« ya se hubiere convocado, el proceso se adelantará conforme a la legislación anterior. Proferida la sentencia, el proceso se tramitará conforme a la nueva legislación."
+  ],
+  "destino_info": "ARTÍCULO 432. TRAMITE DE LA AUDIENCIA.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 5,
+  "tipo": "muerto",
+  "origen": "ley_1564_2012",
+  "art_origen": "625",
+  "titulo_origen": "ARTÍCULO 625. TRÁNSITO DE LEGISLACIÓN. Los procesos en curso al entrar a regir este código, se someterán a las siguiente",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "439",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   345,
+   347
+  ],
+  "ctx": [
+   "a) Una vez agotado el trámite que precede a la audiencia de que trata el »artículo 439 del Código de Procedimiento Civil«, se citará a la audiencia inicial prevista en el artículo 392 del Código General del Proceso, y continuará de conformidad con este.",
+   "b) Si la audiencia del »artículo 439 del Código de Procedimiento Civil« ya se hubiere convocado, el proceso se adelantará conforme a la legislación anterior. Proferida la sentencia, el proceso se tramitará conforme a la nueva legislación."
+  ],
+  "destino_info": "ARTÍCULO 439. TRAMITE DE LA AUDIENCIA.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 6,
+  "tipo": "muerto",
+  "origen": "ley_2213_2022",
+  "art_origen": "13",
+  "titulo_origen": "ARTÍCULO 13. APELACIÓN EN MATERIA LABORAL. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas de Vigencia>",
+  "destino": "codigo_procesal_trabajo",
+  "art_destino": "83",
+  "cls": "derogado",
+  "link": [
+   "ley_1564_2012",
+   "83"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   483
+  ],
+  "ctx": [
+   "Si se decretan pruebas, se fijará la fecha de la audiencia para practicar las pruebas a que se refiere el »artículo 83 del Código Procesal del Trabajo y de la Seguridad Social«. En ella se oirán las alegaciones de las partes y se resolverá la apelación. "
+  ],
+  "destino_info": "ARTICULO 83. CASOS EN QUE EL TRIBUNAL PUEDE ORDENAR Y PRACTICAR PRUEBAS.  | <Código derogado a partir del 2 de abril de 2026 por el artículo 331 de la Ley 2452 de 2025> <Ver Notas del Editor> <Artículo modificado por el artículo 41 de la Ley 712 de 2001. El nuevo texto es el "
+ },
+ {
+  "caso": 7,
+  "tipo": "muerto",
+  "origen": "ley_1116_2006",
+  "art_origen": "8",
+  "titulo_origen": "ARTÍCULO 8o. INCIDENTES Y ACTOS DE TRÁMITE. Las cuestiones accesorias que se susciten en el curso del proceso de insolve",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "135",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   862
+  ],
+  "ctx": [
+   "ARTÍCULO 8o. INCIDENTES Y ACTOS DE TRÁMITE. Las cuestiones accesorias que se susciten en el curso del proceso de insolvencia se resolverán siguiendo el procedimiento previsto en los »artículos 135 a 139 del Código de Procedimiento Civil«."
+  ],
+  "destino_info": "ARTÍCULO 135. INCIDENTES Y OTRAS CUESTIONES ACCESORIAS.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 8,
+  "tipo": "muerto",
+  "origen": "ley_1116_2006",
+  "art_origen": "8",
+  "titulo_origen": "ARTÍCULO 8o. INCIDENTES Y ACTOS DE TRÁMITE. Las cuestiones accesorias que se susciten en el curso del proceso de insolve",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "139",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   863
+  ],
+  "ctx": [
+   "ARTÍCULO 8o. INCIDENTES Y ACTOS DE TRÁMITE. Las cuestiones accesorias que se susciten en el curso del proceso de insolvencia se resolverán siguiendo el procedimiento previsto en los »artículos 135 a 139 del Código de Procedimiento Civil«."
+  ],
+  "destino_info": "ARTÍCULO 139. CUESTIONES ACCESORIAS QUE SE SUSCITEN EN EL CURSO DE UN INCIDENTE.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 9,
+  "tipo": "sub_ausente",
+  "origen": "ley_1116_2006",
+  "art_origen": "71",
+  "titulo_origen": "ARTÍCULO 71. OBLIGACIONES POSTERIORES AL INICIO DEL PROCESO DE INSOLVENCIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1116_2006",
+  "art_destino": "10",
+  "cls": "vigente",
+  "link": [
+   "ley_1116_2006",
+   "10"
+  ],
+  "sub": [
+   "par:?"
+  ],
+  "subfalta": [
+   "par:?"
+  ],
+  "submuerta": [],
+  "ids": [
+   877
+  ],
+  "ctx": [
+   "ales de origen laboral, causadas antes y después del inicio del proceso de liquidación judicial. Igualmente tendrán preferencia en su pago, inclusive sobre los gastos de administración, los créditos por concepto de facilidades de pago a que hace referencia el »parágrafo del artículo 10« y el parágrafo 2o del artículo 34 de esta ley."
+  ],
+  "destino_info": "ARTÍCULO 10. OTROS PRESUPUESTOS DE ADMISIÓN.  | <Artículo modificado por el artículo 30 de la Ley 1429 de 2010. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 10,
+  "tipo": "sub_ausente",
+  "origen": "ley_2540_2025",
+  "art_origen": "24",
+  "titulo_origen": "ARTÍCULO 24. CESACIÓN DE FUNCIONES DEL TRIBUNAL. El tribunal cesará en sus funciones conforme con lo dispuesto en los nu",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_2540_2025",
+  "art_destino": "12",
+  "cls": "vigente",
+  "link": [
+   "ley_1563_2012",
+   "12"
+  ],
+  "sub": [
+   "par:1"
+  ],
+  "subfalta": [
+   "par:1"
+  ],
+  "submuerta": [],
+  "ids": [
+   909,
+   910,
+   911
+  ],
+  "ctx": [
+   "En el evento en que la cesación de funciones se deba a lo dispuesto en el »parágrafo 1 del artículo 12 de esta ley«, el Centro de Arbitraje reintegrará al acreedor ejecutante o a quien haya sufragado los gastos y honorarios las sumas pagadas por el proceso arbitral ejecutivo. ",
+   "Tratándose de la cesación de funciones por la razón prevista en el »parágrafo 2 del artículo 12 de esta ley«, previa remisión de las actuaciones al juez, el tribunal arbitral declarará causado el cincuenta por ciento 50% restante de sus honorarios. "
+  ],
+  "destino_info": "ARTÍCULO 12. DESIGNACIÓN DE LOS ÁRBITROS EJECUTORES Y ÁRBITRO DE MEDIDAS CAUTELARES PREVIAS EN EL PROCESO ARBI | "
+ },
+ {
+  "caso": 11,
+  "tipo": "sub_ausente",
+  "origen": "ley_2540_2025",
+  "art_origen": "31",
+  "titulo_origen": "ARTÍCULO 31. MEDIDAS CAUTELARES. El decreto, práctica y levantamiento de las medidas cautelares se someterán a las norma",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_2540_2025",
+  "art_destino": "23",
+  "cls": "vigente",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [
+   "num:2"
+  ],
+  "submuerta": [],
+  "ids": [
+   923
+  ],
+  "ctx": [
+   "En caso de la cesación de funciones del tribunal por razón de lo dispuesto en el »numeral 2 del artículo 23«, no se levantarán las medidas cautelares que se hayan dispuesto en contra de las personas involucradas en los procesos señalados en tal artículo, y se pondrá el proceso ejecutivo en su integralidad a"
+  ],
+  "destino_info": "ARTÍCULO 23. AUDIENCIA DE PRUEBAS ALEGATOS Y LAUDO EJECUTIVO. Cuando haya lugar a la práctica de pruebas, se r | "
+ },
+ {
+  "caso": 12,
+  "tipo": "muerto",
+  "origen": "ley_1437_2011",
+  "art_origen": "130",
+  "titulo_origen": "ARTÍCULO 130. CAUSALES. Los magistrados y jueces deberán declararse impedidos, o serán recusables, en los casos señalado",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "150",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   941
+  ],
+  "ctx": [
+   "ARTÍCULO 130. CAUSALES. Los magistrados y jueces deberán declararse impedidos, o serán recusables, en los casos señalados en el »artículo 150 del Código de Procedimiento Civil« y, además, en los siguientes eventos:"
+  ],
+  "destino_info": "ARTÍCULO 150. CAUSALES DE RECUSACION.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 13,
+  "tipo": "conflicto",
+  "origen": "ley_1437_2011",
+  "art_origen": "182A",
+  "titulo_origen": "ARTÍCULO 182A. SENTENCIA ANTICIPADA. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 42 de la Ley 2080 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "ley_1437_2011",
+  "art_destino": "181",
+  "cls": "vigente",
+  "link": [
+   "ley_1564_2012",
+   "181"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   947
+  ],
+  "ctx": [
+   "Cumplido lo anterior, se correrá traslado para alegar en la forma prevista en el »inciso final del artículo 181 de este código« y la sentencia se expedirá por escrito. "
+  ],
+  "destino_info": "ARTÍCULO 181. AUDIENCIA DE PRUEBAS.  | <Ver Notas del Editor>"
+ },
+ {
+  "caso": 14,
+  "tipo": "conflicto",
+  "origen": "ley_1437_2011",
+  "art_origen": "182A",
+  "titulo_origen": "ARTÍCULO 182A. SENTENCIA ANTICIPADA. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 42 de la Ley 2080 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "ley_1437_2011",
+  "art_destino": "179",
+  "cls": "vigente",
+  "link": [
+   "ley_1564_2012",
+   "179"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   948
+  ],
+  "ctx": [
+   "No obstante estar cumplidos los presupuestos para proferir sentencia anticipada con base en este numeral, si el juez o magistrado ponente considera necesario realizar la audiencia inicial podrá hacerlo, para lo cual se aplicará lo dispuesto en los »artículos 179 y 180 de este código«. "
+  ],
+  "destino_info": "ARTÍCULO 179. ETAPAS.  | <Artículo modificado por el artículo 39 de la Ley 2080 de 2021. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 15,
+  "tipo": "conflicto",
+  "origen": "ley_1437_2011",
+  "art_origen": "182A",
+  "titulo_origen": "ARTÍCULO 182A. SENTENCIA ANTICIPADA. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 42 de la Ley 2080 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "ley_1437_2011",
+  "art_destino": "180",
+  "cls": "vigente",
+  "link": [
+   "ley_1564_2012",
+   "180"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   949
+  ],
+  "ctx": [
+   "No obstante estar cumplidos los presupuestos para proferir sentencia anticipada con base en este numeral, si el juez o magistrado ponente considera necesario realizar la audiencia inicial podrá hacerlo, para lo cual se aplicará lo dispuesto en los »artículos 179 y 180 de este código«. "
+  ],
+  "destino_info": "ARTÍCULO 180. AUDIENCIA INICIAL. Vencido el término de traslado de la demanda o de la de reconvención según el | "
+ },
+ {
+  "caso": 16,
+  "tipo": "conflicto",
+  "origen": "ley_1437_2011",
+  "art_origen": "182A",
+  "titulo_origen": "ARTÍCULO 182A. SENTENCIA ANTICIPADA. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 42 de la Ley 2080 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "ley_1437_2011",
+  "art_destino": "176",
+  "cls": "vigente",
+  "link": [
+   "ley_1564_2012",
+   "176"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   950
+  ],
+  "ctx": [
+   "4. En caso de allanamiento o transacción de conformidad con el »artículo 176 de este código«. "
+  ],
+  "destino_info": "ARTÍCULO 176. ALLANAMIENTO A LA DEMANDA Y TRANSACCIÓN. Cuando la pretensión comprenda aspectos que por su natu | "
+ },
+ {
+  "caso": 17,
+  "tipo": "muerto",
+  "origen": "ley_1437_2011",
+  "art_origen": "203",
+  "titulo_origen": "ARTÍCULO 203. NOTIFICACIÓN DE LAS SENTENCIAS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "decreto_1400_1970",
+  "art_destino": "323",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   954
+  ],
+  "ctx": [
+   "<Ver Notas del Editor> A quienes no se les deba o pueda notificar por vía electrónica, se les notificará por medio de edicto en la forma prevista en el »artículo 323 del Código de Procedimiento Civil«. "
+  ],
+  "destino_info": "ARTÍCULO 323. NOTIFICACION DE SENTENCIAS POR EDICTO.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 18,
+  "tipo": "muerto",
+  "origen": "ley_1437_2011",
+  "art_origen": "209",
+  "titulo_origen": "ARTÍCULO 209. INCIDENTES. Solo se tramitarán como incidente los siguientes asuntos: ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "308",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   955
+  ],
+  "ctx": [
+   "5. La adición de la sentencia en concreto cuando entre la fecha definitiva y la entrega de los bienes se hayan causado frutos o perjuicios reconocidos en la sentencia, en los términos del »artículo 308 del Código de Procedimiento Civil«. "
+  ],
+  "destino_info": "ARTÍCULO 308. ADICION DE LA CONDENA EN CONCRETO.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 19,
+  "tipo": "muerto",
+  "origen": "ley_1437_2011",
+  "art_origen": "233",
+  "titulo_origen": "ARTÍCULO 233. PROCEDIMIENTO PARA LA ADOPCIÓN DE LAS MEDIDAS CAUTELARES. La medida cautelar podrá ser solicitada desde la",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "108",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   957
+  ],
+  "ctx": [
+   "ta decisión, que se notificará simultáneamente con el auto admisorio de la demanda, no será objeto de recursos. De la solicitud presentada en el curso del proceso, se dará traslado a la otra parte al día siguiente de su recepción en la forma establecida en el »artículo 108 del Código de Procedimiento Civil«."
+  ],
+  "destino_info": "ARTÍCULO 108. TRASLADOS.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 20,
+  "tipo": "conflicto",
+  "origen": "ley_1437_2011",
+  "art_origen": "268",
+  "titulo_origen": "ARTÍCULO 268. DESISTIMIENTO. ",
+  "estado_origen": "modificado",
+  "nota_origen": "<Artículo modificado por el artículo 76 de la Ley 2080 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "ley_1437_2011",
+  "art_destino": "159",
+  "cls": "vigente",
+  "link": [
+   "ley_1564_2012",
+   "159"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   960
+  ],
+  "ctx": [
+   "Cuando el recurrente sea una entidad, órgano u organismo estatal, el desistimiento deberá estar suscrito por el apoderado judicial con autorización previa y escrita de su representante, debidamente acreditado, según lo previsto en el »artículo 159 de este código«. "
+  ],
+  "destino_info": "ARTÍCULO 159. CAPACIDAD Y REPRESENTACIÓN. Las entidades públicas, los particulares que cumplen funciones públi | "
+ },
+ {
+  "caso": 21,
+  "tipo": "muerto",
+  "origen": "codigo_civil",
+  "art_origen": "423",
+  "titulo_origen": "ARTÍCULO 423. ",
+  "estado_origen": "modificado",
+  "nota_origen": "<FORMA Y CUANTIA DE LA PRESTACIÓN ALIMENTARIA> <Artículo modificado por el artículo 24 de la Ley 1a. de 1976. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1400_1970",
+  "art_destino": "137",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "137"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   967
+  ],
+  "ctx": [
+   "os cuales, conforme a la ley, se determine por mutuo acuerdo la cuantía de las obligaciones económicas; pero a solicitud de parte podrá ser modificada por el mismo juez, si cambiaren las circunstancias que la motivaron, previos los trámites establecidos en el »artículo 137 del Código de Procedimiento Civil«. "
+  ],
+  "destino_info": "ARTÍCULO 137. PROPOSICION, TRAMITE Y EFECTO DE LOS INCIDENTES.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 22,
+  "tipo": "muerto",
+  "origen": "ley_0472_1998",
+  "art_origen": "34",
+  "titulo_origen": "ARTICULO 34. SENTENCIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "decreto_1400_1970",
+  "art_destino": "307",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "307"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   968
+  ],
+  "ctx": [
+   "La condena al pago de los perjuicios se hará \"in genere\" y se liquidará en el incidente previsto en el »artículo 307 del C.P.C.«; en tanto, se le dará cumplimiento a las órdenes y demás condenas. Al término del incidente se adicionará la sentencia con la determinación de la correspondiente condena incluyéndose la del incentivo"
+  ],
+  "destino_info": "ARTÍCULO 307. PRINCIPIO GENERAL.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 23,
+  "tipo": "muerto",
+  "origen": "ley_0472_1998",
+  "art_origen": "75",
+  "titulo_origen": "ARTICULO 75. COLABORACION EN LA PRACTICA DE PRUEBAS. En los procesos de que trata esta ley, las partes de común acuerdo ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "273",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "273"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   969
+  ],
+  "ctx": [
+   "2. Si se trata de documento que deba ser reconocido, pueden presentar documento auténtico proveniente de quien deba reconocerlo, en el cual conste su reconocimiento en los términos del »artículo 273 del Código de Procedimiento Civil«. La declaración se entenderá allegada bajo juramento con el reconocimiento notarial o judicial o presentación personal. "
+  ],
+  "destino_info": "ARTÍCULO 273. DILIGENCIAS DE RECONOCIMIENTO.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 24,
+  "tipo": "muerto",
+  "origen": "ley_0472_1998",
+  "art_origen": "75",
+  "titulo_origen": "ARTICULO 75. COLABORACION EN LA PRACTICA DE PRUEBAS. En los procesos de que trata esta ley, las partes de común acuerdo ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "174",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "174"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   970
+  ],
+  "ctx": [
+   "Las pruebas aportadas en la forma mencionada en este artículo, serán apreciadas por el Juez en la respectiva decisión tal como lo dispone el »artículo 174 del Código de Procedimiento Civil« y en todo caso el Juez podrá dar aplicación al artículo 179 del mismo Código. "
+  ],
+  "destino_info": "ARTÍCULO 174. NECESIDAD DE LA PRUEBA.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 25,
+  "tipo": "muerto",
+  "origen": "ley_0472_1998",
+  "art_origen": "75",
+  "titulo_origen": "ARTICULO 75. COLABORACION EN LA PRACTICA DE PRUEBAS. En los procesos de que trata esta ley, las partes de común acuerdo ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "179",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "179"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   971
+  ],
+  "ctx": [
+   "Las pruebas aportadas en la forma mencionada en este artículo, serán apreciadas por el Juez en la respectiva decisión tal como lo dispone el artículo 174 del Código de Procedimiento Civil y en todo caso el Juez podrá dar aplicación al »artículo 179« del mismo Código. "
+  ],
+  "destino_info": "ARTÍCULO 179. PRUEBA DE OFICIO Y A PETICION DE PARTE.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 26,
+  "tipo": "muerto",
+  "origen": "ley_0472_1998",
+  "art_origen": "76",
+  "titulo_origen": "ARTICULO 76. COLABORACION PARA LA EVALUACION DE LA PRUEBA. Para la práctica de pruebas, además de las disposiciones gene",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "278",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "278"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   972
+  ],
+  "ctx": [
+   "4. Las personas naturales o jurídicas, sometidas a vigilancia estatal podrán presentar informes o certificaciones en la forma establecida en el »artículo 278 del Código de Procedimiento Civil«. "
+  ],
+  "destino_info": "ARTÍCULO 278. INFORMES DE BANCOS E INSTITUCIONES DE CREDITO.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 27,
+  "tipo": "muerto",
+  "origen": "ley_0820_2003",
+  "art_origen": "7",
+  "titulo_origen": "ARTÍCULO 7o. SOLIDARIDAD. Los derechos y las obligaciones derivadas del contrato de arrendamiento son solidarias, tanto ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "52",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "52"
+  ],
+  "sub": [
+   "inc:3"
+  ],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   975
+  ],
+  "ctx": [
+   "Los arrendadores que no hayan demandado y los arrendatarios que no hayan sido demandados, podrán ser tenidos en cuenta como intervinientes litisconsorciales, en los términos del »inciso tercero del artículo 52 del Código de Procedimiento Civil«."
+  ],
+  "destino_info": "ARTÍCULO 52. INTERVENCIONES ADHESIVAS Y LITISCONSORCIAL.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 28,
+  "tipo": "muerto",
+  "origen": "ley_0820_2003",
+  "art_origen": "17",
+  "titulo_origen": "ARTÍCULO 17. SUBARRIENDO Y CESIÓN. El arrendatario no tiene la facultad de ceder el arriendo ni de subarrendar, a menos ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "52",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "52"
+  ],
+  "sub": [
+   "inc:3"
+  ],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   976
+  ],
+  "ctx": [
+   "PARÁGRAFO. En caso de proceso judicial, cuando medie autorización expresa del arrendador para subarrendar, el subarrendatario podrá ser tenido en cuenta como interviniente litisconsorcial del arrendatario, en los términos del »inciso tercero del artículo 52 del Código de Procedimiento Civil«."
+  ],
+  "destino_info": "ARTÍCULO 52. INTERVENCIONES ADHESIVAS Y LITISCONSORCIAL.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 29,
+  "tipo": "muerto",
+  "origen": "ley_1448_2011",
+  "art_origen": "91",
+  "titulo_origen": "ARTÍCULO 91. CONTENIDO DEL FALLO. La sentencia se pronunciará de manera definitiva sobre la propiedad, posesión del bien",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "335",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "335"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   978
+  ],
+  "ctx": [
+   "En todo caso, el Juez o Magistrado mantendrá la competencia para garantizar el goce efectivo de los derechos del reivindicado en el proceso, prosiguiéndose dentro del mismo expediente las medidas de ejecución de la sentencia, aplicándose, en lo procedente, el »artículo 335 del Código de Procedimiento Civil«. Dicha competencia se mantendrá hasta tanto estén completamente eliminadas las causas de la amenaza sobre los derechos del reivindicado en el proceso. "
+  ],
+  "destino_info": "ARTÍCULO 335. EJECUCION.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 30,
+  "tipo": "muerto",
+  "origen": "ley_1448_2011",
+  "art_origen": "92",
+  "titulo_origen": "ARTÍCULO 92. RECURSO DE REVISIÓN DE LA SENTENCIA. Contra la sentencia se podrá interponer el recurso de revisión ante la",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "379",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "379"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   979
+  ],
+  "ctx": [
+   "ARTÍCULO 92. RECURSO DE REVISIÓN DE LA SENTENCIA. Contra la sentencia se podrá interponer el recurso de revisión ante la Sala de Casación Civil de la Corte Suprema de Justicia, en los términos de los »artículos 379 y siguientes del Código de Procedimiento Civil«. "
+  ],
+  "destino_info": "ARTÍCULO 379. PROCEDENCIA.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ },
+ {
+  "caso": 31,
+  "tipo": "muerto",
+  "origen": "ley_1448_2011",
+  "art_origen": "100",
+  "titulo_origen": "ARTÍCULO 100. ENTREGA DEL PREDIO RESTITUIDO. ",
+  "estado_origen": null,
+  "nota_origen": "<Aparte tachado INEXEQUIBLE>",
+  "destino": "decreto_1400_1970",
+  "art_destino": "113",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "113"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   980
+  ],
+  "ctx": [
+   "Si en el predio no se hallaran habitantes al momento de la diligencia de desalojo se procederá a practicar el allanamiento, de conformidad con los »artículos 113 y 114 del Código de Procedimiento Civil«. En este caso se realizará un inventario de los bienes, dejándolos al cuidado de un depositario. "
+  ],
+  "destino_info": "ARTÍCULO 113. PROCEDENCIA DEL ALLANAMIENTO.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 32,
+  "tipo": "muerto",
+  "origen": "ley_1448_2011",
+  "art_origen": "100",
+  "titulo_origen": "ARTÍCULO 100. ENTREGA DEL PREDIO RESTITUIDO. ",
+  "estado_origen": null,
+  "nota_origen": "<Aparte tachado INEXEQUIBLE>",
+  "destino": "decreto_1400_1970",
+  "art_destino": "114",
+  "cls": "derogado",
+  "link": [
+   "decreto_1400_1970",
+   "114"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   981
+  ],
+  "ctx": [
+   "Si en el predio no se hallaran habitantes al momento de la diligencia de desalojo se procederá a practicar el allanamiento, de conformidad con los »artículos 113 y 114 del Código de Procedimiento Civil«. En este caso se realizará un inventario de los bienes, dejándolos al cuidado de un depositario. "
+  ],
+  "destino_info": "ARTÍCULO 114. PRACTICA DEL ALLANAMIENTO.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627>"
+ }
+]
