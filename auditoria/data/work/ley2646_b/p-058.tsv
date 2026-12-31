@@ -1,0 +1,83 @@
+0.2966	0.0698	0.0736	0.0189	1.00	2646
+0.1793	0.1076	0.0713	0.0116	1.00	>31.000
+0.2644	0.1076	0.0276	0.0116	1.00	En
+0.2667	0.1206	0.0828	0.0116	1.00	adelante
+0.3793	0.1061	0.0391	0.0131	1.00	39%
+0.4828	0.1060	0.3333	0.0147	0.50	(Bose gravoble en UVT - 31.000 UVT) x
+0.4851	0.1192	0.1517	0.0131	1.00	39% + 10.385 UVT
+0.1632	0.1567	0.6943	0.0134	1.00	Parágrafo. El impuesto sobre la renta de los miembros de la Fuerza Pública se
+0.1632	0.1713	0.4207	0.0120	1.00	determinará de acuerdo con lo siguiente tabla:
+0.1770	0.2049	0.0575	0.0131	1.00	Desde
+0.1793	0.2195	0.0506	0.0131	0.30	(UVT)
+0.1700	0.2599	0.0600	0.0136	1.00	> 1.090
+0.2782	0.2049	0.0529	0.0116	1.00	Hasta
+0.2805	0.2195	0.0506	0.0131	0.30	(UVT)
+0.2805	0.2369	0.0506	0.0131	1.00	1.090
+0.2805	0.2587	0.0506	0.0131	1.00	1.700
+0.3885	0.2049	0.0529	0.0116	0.50	Tarifa
+0.3747	0.2195	0.0828	0.0131	1.00	marginal
+0.4000	0.2369	0.0299	0.0116	1.00	0%
+0.3954	0.2587	0.0391	0.0131	1.00	19%
+0.5724	0.2107	0.1517	0.0133	1.00	Impuesto en UVT
+0.4736	0.2587	0.3517	0.0147	0.50	(Base grovable en UVT - 1.090 UVT) ×
+0.1701	0.2878	0.0598	0.0131	1.00	>1.700
+0.2828	0.2892	0.0483	0.0116	1.00	4.100
+0.3954	0.2878	0.0391	0.0131	1.00	28%
+0.1701	0.3241	0.0598	0.0145	1.00	>4.100
+0.2792	0.3229	0.0532	0.0166	1.00	8.670
+0.3954	0.3241	0.0391	0.0131	1.00	33%
+0.1697	0.3621	0.0607	0.0144	1.00	>8.670
+0.2757	0.3630	0.0601	0.0124	1.00	18.970
+0.3954	0.3619	0.0391	0.0131	1.00	35%
+0.1701	0.3997	0.0690	0.0116	1.00	>18.970
+0.2759	0.3997	0.0598	0.0131	1.00	31.000
+0.3954	0.3997	0.0391	0.0131	1.00	37%
+0.1701	0.4374	0.0691	0.0119	1.00	>31.000
+0.2920	0.4375	0.0276	0.0116	1.00	En
+0.2644	0.4506	0.0828	0.0131	1.00	adelante
+0.3954	0.4360	0.0391	0.0131	1.00	39%
+0.4736	0.2863	0.3517	0.0145	0.50	(Base gravable en UVT - 1.700 UVT) ×
+0.4736	0.3007	0.1264	0.0133	0.50	28% + 116 UVT
+0.4736	0.3240	0.3517	0.0147	0.50	(Base gravable en UVT - 4.100 UVT) ×
+0.4736	0.3387	0.1264	0.0133	0.50	33% + 788 UVT
+0.4736	0.3619	0.3517	0.0147	0.50	(Base grovable en UVT - 8.670 UVT) ×
+0.4736	0.3765	0.1402	0.0131	0.50	35% + 2.296 UVT
+0.4736	0.3980	0.3540	0.0148	0.50	(Base gravable en UVT - 18.970 UVT) x
+0.4736	0.4127	0.1402	0.0133	0.50	37% + 5.901 UVT
+0.4736	0.4360	0.3517	0.0133	0.50	(Base gravable en UVT - 31.000 UVT) x
+0.4736	0.4506	0.1517	0.0116	1.00	39% + 10.352 UVT
+0.1402	0.4854	0.7174	0.0163	1.00	ARTÍCULO 49. Modifíquese el artículo 242 del Estatuto Tributario, el cual quedará así:
+0.1609	0.5145	0.6966	0.0148	1.00	Artículo 242. Tarifa especial para dividendos o participaciones recibidas por
+0.1632	0.5291	0.6920	0.0131	1.00	personas naturales residentes. Los dividendos y participaciones pagados o
+0.1632	0.5433	0.6920	0.0120	1.00	abonados en cuenta a personas naturales residentes y sucesiones ilíquidas de
+0.1632	0.5580	0.6943	0.0120	1.00	causantes que al momento de su muerte eran residentes del país, provenientes
+0.1632	0.5727	0.6920	0.0116	1.00	de distribución de utilidades que hubieren sido consideradas como ingreso no
+0.1632	0.5858	0.6943	0.0116	1.00	constitutivo de renta ni ganancia ocasional, conforme o lo dispuesto en el
+0.1609	0.6000	0.6966	0.0134	1.00	numeral 3 del artículo 49 de este Estatuto, estarán sujetas a la siguiente tarifa del
+0.1609	0.6147	0.2138	0.0120	1.00	impuesto sobre l renta:
+0.2115	0.6439	0.1333	0.0131	0.50	R1ngos en UVT
+0.2000	0.6584	0.1241	0.0116	1.00	Desde Hasta
+0.1977	0.6730	0.0253	0.0116	0.50	>0
+0.2713	0.6715	0.0345	0.0131	1.00	300
+0.2736	0.6875	0.0253	0.0116	1.00	En
+0.1977	0.6933	0.0460	0.0131	1.00	>300
+0.2734	0.7017	0.0830	0.0124	1.00	adelante
+0.3885	0.6424	0.0529	0.0131	0.50	Tarifa
+0.3747	0.6569	0.0828	0.0132	1.00	marginal
+0.4000	0.6715	0.0299	0.0131	1.00	0%
+0.3977	0.6933	0.0368	0.0131	1.00	10%
+0.6182	0.6501	0.0832	0.0113	1.00	Impuesto
+0.4713	0.6933	0.3678	0.0134	0.50	(Dividendos en UVT menos 300 UVT) x 10%
+0.1609	0.7293	0.6966	0.0120	1.00	Los dividendos y participaciones pagados o abonados en cuenta a personas
+0.1632	0.7427	0.6920	0.0120	1.00	naturales residentes y sucesiones ilíquidas de causantes que al momento de su
+0.1632	0.7573	0.6943	0.0116	1.00	muerte eran residentes del pais, provenientes de distribuciones de utilidades
+0.1631	0.7704	0.4645	0.0131	1.00	gravadas conforme o lo dispuesto en el parágrafo
+0.6437	0.7703	0.2115	0.0103	1.00	del artículo 49 de este
+0.1655	0.7847	0.4736	0.0120	1.00	Estatuto, estarán sujetos a la tarifa señalada en el artía
+0.6503	0.7809	0.2078	0.0172	1.00	lo 240 de este Estatuto,
+0.1609	0.7993	0.4943	0.0120	1.00	según el periodo grovable en que se paguen o abonen
+0.6598	0.7993	0.1954	0.0120	1.00	en cuenta, caso en el
+0.1632	0.8125	0.6920	0.0116	1.00	cual el impuesto señalado en el inciso anterior, se aplicará una vez disminuido
+0.1609	0.8253	0.6943	0.0148	1.00	este impuesto. A esta misma tarifa estarán gravados los dividendos y
+0.1609	0.8400	0.5701	0.0147	1.00	porticipaciones recibidos de sociedades y entidades extronjeras.
+0.8299	0.8692	0.0276	0.0145	1.00	58

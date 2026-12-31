@@ -1,0 +1,56 @@
+0.3638	0.0698	0.0732	0.0189	1.00	2646
+0.1578	0.1045	0.6958	0.0156	1.00	fiscal en Colombia objeto de consolidación por la sumatoria de la Utilidad
+0.1624	0.1188	0.6935	0.0143	1.00	Depurada (2UD) de cada contribuyente residente fiscal en Colombia cuyos
+0.1579	0.1337	0.4622	0.0131	1.00	estados financieros son objeto de consolidación, osí:
+0.1575	0.1607	0.1563	0.0164	0.50	TTDG = 2ID / 20D
+0.1579	0.1887	0.6979	0.0148	1.00	2.2. Si el resultado es inferior al quince por ciento (15%), se deberá calcular el
+0.1602	0.2033	0.6934	0.0133	1.00	Impuesto a Adicionar por el Grupo (IAG) a portir de la diferencia entre la
+0.1602	0.2180	0.6934	0.0117	1.00	sumatoria de la Utilidad Depurada (ZUD) multiplicada por el quince por ciento
+0.1602	0.2311	0.5195	0.0116	1.00	(15%) menos la sumatoria del Impuesto Depurado
+0.6796	0.2311	0.1739	0.0116	0.50	(ZUD) de cada
+0.1578	0.2433	0.5220	0.0174	1.00	contribuyente, cuyos estados finoncieros se consolidan, así:
+0.1579	0.2718	0.2059	0.0162	0.50	LAG = (ZUD * 15%) - 2ID
+0.1602	0.3007	0.6934	0.0133	1.00	2.3. Para calcular el Impuesto a Adicionar (IA) de cada contribuyente residente
+0.1602	0.3153	0.6934	0.0120	1.00	fiscal en Colombia, se deberá multiplicar el Impuesto a Adicionar por el Grupo
+0.1579	0.3299	0.6957	0.0134	1.00	(IAG) por el porcentaje que dé como resultado lo división de la Utilidad
+0.1578	0.3427	0.6958	0.0158	1.00	Depurada de cada contribuyente con utilidad depurada mayor a cero (UDB
+0.1579	0.3573	0.6957	0.0120	1.00	sobre la sumatoria de las Utilidades Depuradas de los contribuyentes con
+0.1602	0.3706	0.5309	0.0147	1.00	Utilidades Depuradas mayores a cero (ZUDB), así: Economía
+0.1579	0.3997	0.1991	0.0145	0.50	IA = IAG x (UDB/ZUDB)
+0.1579	0.4273	0.4188	0.0133	1.00	Lo dispuesto en este porágrafo no, aplica para:
+0.1602	0.4564	0.1670	0.0103	1.00	a) Las sociedades
+0.4600	0.4564	0.3959	0.0116	1.00	uyeron como Zonas Económicas y Sociales
+0.1600	0.4688	0.2634	0.0125	1.00	Especiales -ZESE durante el per
+0.4210	0.4683	0.4326	0.0145	1.00	riodo que su tarifa del impuesto sobre la renta sea
+0.1602	0.4853	0.1762	0.0089	1.00	del cero por ciento
+0.3889	0.4828	0.4647	0.0139	1.00	as sociedades que aplican el incentivo tributario de
+0.1602	0.4985	0.1236	0.0102	1.00	las zonas más
+0.4714	0.4971	0.3822	0.0145	0.50	nflicto armado -ZOMAC, las sociedodes de
+0.1602	0.5113	0.1350	0.0107	1.00	que tratan los p
+0.3707	0.5113	0.4828	0.0134	1.00	s 5 y 7 del presente artículo, siempre y cundo no estén
+0.1601	0.5258	0.0895	0.0124	1.00	obligadas
+0.4783	0.5260	0.3753	0.0120	1.00	país por pais de conformidad con lo
+0.1602	0.5407	0.1487	0.0088	1.00	establecido en e
+0.3408	0.5363	0.2912	0.0162	1.00	culo 260-5 del Estatuto Tributario.
+0.1602	0.5667	0.5950	0.0133	1.00	b) Las sociedades de que trata el parágrafo 1 del presente artículo.
+0.1602	0.5945	0.1510	0.0131	1.00	De igual forma
+0.3501	0.5974	0.0686	0.0087	1.00	aplica
+0.4188	0.5945	0.4348	0.0131	1.00	lo indicado en este parágrafo para aquellos
+0.1602	0.6090	0.1533	0.0117	1.00	contribuyentes cu
+0.3499	0.6092	0.1149	0.0117	1.00	estados finan
+0.4622	0.6075	0.3915	0.0147	1.00	cieros no sean objeto de consolidación y su
+0.1598	0.6223	0.1699	0.0139	1.00	Utilidad Depurada
+0.3272	0.6233	0.5263	0.0120	1.00	(UD) sea igual o menor o cero (0), o para los contribuyentes
+0.1602	0.6380	0.3066	0.0103	1.00	cuyos estados financieros sean ob
+0.4691	0.6380	0.3844	0.0120	1.00	jeto de consolidación y lo sumotoria de la
+0.1578	0.6508	0.4716	0.0159	1.00	Utilidad Depurada (IUD) sea igual o menor a cero (0).
+0.1602	0.6800	0.5812	0.0120	1.00	c) Quienes se rijon por lo previsto en el ortículo 32 de este Estatuto.
+0.1578	0.7062	0.6935	0.0159	1.00	Para efectos de este parágrafo ténganse en cuenta las siguientes definiciones:
+0.1579	0.7340	0.1876	0.0147	1.00	Grupo Multinacionl:
+0.1579	0.7631	0.6957	0.0116	1.00	Se entiende por Grupo Multinacional el conjunto de entidades vinculadas por
+0.1602	0.7773	0.6934	0.0120	1.00	propiedad o control, incluidas en los estados financieros consolidados de su
+0.1578	0.7893	0.6958	0.0163	1.00	entidad controlante última, o excluidas de ellos únicamente por tamaño,
+0.1602	0.8052	0.6934	0.0116	1.00	materialidad o por estar mantenidas para la venta, siempre que al menos una
+0.1602	0.8198	0.6934	0.0116	1.00	de ellas, o un establecimiento permanente, se ubique en una jurisdicción distinta
+0.1578	0.8326	0.6958	0.0159	1.00	a la de dicha controlante. También constituye Grupo Multinacional la entidad
+0.8261	0.8677	0.0297	0.0160	1.00	83

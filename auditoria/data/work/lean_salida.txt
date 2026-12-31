@@ -1,0 +1,5 @@
+'Auditoria.auditoria' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Auditoria.total' does not depend on any axioms
+'Auditoria.existencia' does not depend on any axioms
+'Auditoria.afectadas' does not depend on any axioms
+remisiones: 11883

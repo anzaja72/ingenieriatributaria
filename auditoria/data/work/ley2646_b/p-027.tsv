@@ -1,0 +1,58 @@
+0.3578	0.0741	0.0757	0.0203	1.00	2646
+0.1926	0.1088	0.0896	0.0120	1.00	Actuación
+0.1950	0.1233	0.1491	0.0089	1.00	Proceso monitorio
+0.1950	0.1393	0.1927	0.0107	1.00	Proceso verbal sumario
+0.1950	0.1553	0.4748	0.0107	1.00	Proceso ejecutivo e insolvencia promovida por acreedor
+0.1950	0.1713	0.4817	0.0107	1.00	Proceso verbal y demás declarativos civiles y comerciales
+0.1927	0.1873	0.5367	0.0133	1.00	Medio de control contencioso administrotivo de trámite
+0.1950	0.2006	0.2615	0.0102	1.00	abreviado o de única instancia
+0.1950	0.2151	0.4518	0.0102	1.00	Demás medios de control contencioso administrativos
+0.1950	0.2311	0.3303	0.0102	1.00	Recurso de apeloción contra sentencia
+0.1950	0.2471	0.4794	0.0102	1.00	Recurso extraordinario de casación, revisión o unificación
+0.7638	0.1076	0.0505	0.0131	0.50	Tarifa
+0.7683	0.1220	0.0482	0.0103	0.30	2 UVT
+0.7661	0.1380	0.0505	0.0133	0.30	3 UVT
+0.7661	0.1540	0.0505	0.0133	0.30	4 UVT
+0.7661	0.1700	0.0505	0.0133	0.30	6 UVT
+0.7661	0.1860	0.0505	0.0133	0.30	4 UVT
+0.7637	0.2135	0.0529	0.0119	0.30	7 UVT
+0.7683	0.2293	0.0573	0.0107	0.50	16 UVT
+0.7661	0.2471	0.0596	0.0116	0.50	24 UVT
+0.1606	0.2760	0.6927	0.0133	1.00	Parágrafo 1. La falta de pago de la tasa no impedirá la admisión de la demanda
+0.1606	0.2907	0.6927	0.0117	1.00	ni el trámite del recurso. El despacho informará la omisión a la Dirección
+0.1605	0.3037	0.6928	0.0159	1.00	Ejecutiva de Administración Judicial, que cobrará la tasa por jurisdicción
+0.1606	0.3180	0.4679	0.0134	1.00	coactiva con un recargo del veinte por ciento (20%).
+0.1606	0.3459	0.6927	0.0134	1.00	Parágrafo 2. Se devolverá el sesenta por ciento (60%) de la tasa a la que se
+0.1583	0.3605	0.6950	0.0116	1.00	refiere este ortículo cuando el proceso termine por conciliación o transacción
+0.1604	0.3721	0.4338	0.0160	1.00	antes de dictarse sentencia de primera instancia.
+0.1605	0.4011	0.6928	0.0150	1.00	Parágrafo 3. Están exentas de la tasa las entidades públicas, las entidades sin
+0.1606	0.4157	0.6950	0.0131	1.00	ánimo de lucro, las personas jurídicas en proceso de reorgonización o
+0.1582	0.4282	0.6974	0.0152	1.00	liquidación judicial y las actuaciones en asuntos penales, laborales, de familia,
+0.1605	0.4432	0.4520	0.0147	1.00	de tutela y en las demás acciones constitucionales.
+0.1606	0.4724	0.6950	0.0131	1.00	Parágrafo 4. Para radicar, la persona jurídica declarará bajo juramento si está o
+0.1606	0.4867	0.6927	0.0120	1.00	no obligada al pago de la tasa. La declaración falsa dará lugar a una sanción
+0.1606	0.5013	0.3532	0.0120	1.00	equivalente al doble de la tasa omitida.
+0.1606	0.5273	0.6950	0.0134	1.00	Parágrafo 5. La tasa a la que se refiere este artículo también se aplicará a las
+0.1583	0.5433	0.6972	0.0107	1.00	solicitudes de conciliación o procesos arbitrales que se radiquen ante los centros
+0.1605	0.5563	0.6951	0.0149	1.00	de conciliación y arbitraje con pretensiones superiores o cien (100) salarios
+0.1605	0.5697	0.5346	0.0159	1.00	mínimos legales mensuales vigentes, con uno torifo de 4 UVT.
+0.1606	0.5973	0.2064	0.0133	1.00	Porágrafo 6. En caso de
+0.4748	0.5987	0.3784	0.0120	1.00	iliación resulte fallida y el interesado acuda
+0.1606	0.6133	0.1560	0.0102	1.00	con posterioridad
+0.4679	0.6133	0.3853	0.0117	1.00	nte por los mismos hechos y pretensiones, el
+0.1606	0.6265	0.1583	0.0116	1.00	valor efectivamen
+0.4564	0.6265	0.3968	0.0116	1.00	concepto de tasa de radicación conforme al
+0.1606	0.6407	0.1537	0.0120	1.00	parágrafo anterio
+0.4747	0.6396	0.3787	0.0148	1.00	l obligación que por ese mismo concepto
+0.1560	0.6540	0.3968	0.0147	1.00	se cause con ocasión del proceso judicial.
+0.1583	0.6817	0.6972	0.0145	1.00	En caso de conciliación porcial, el abono procederá respecto de las
+0.1583	0.6960	0.6972	0.0148	1.00	pretensiones que continúen siendo objeto de controversio judicial, conforme a
+0.1581	0.7093	0.3260	0.0160	1.00	las reglas dispuestas en este artículo.
+0.1583	0.7384	0.6972	0.0145	1.00	En todo caso, se respetarán las exenciones y los supuestos de gratuidad previstos
+0.1579	0.7523	0.0857	0.0134	1.00	en la ley.
+0.1582	0.7787	0.6951	0.0166	1.00	Artículo 32. Mérito ejecutivo. La providencia que liquide el arancel judicial
+0.1583	0.7933	0.6950	0.0148	1.00	prestará mérito ejecutivo. El Consejo Superior de la Judicatura, a través de la
+0.1583	0.8080	0.6950	0.0147	1.00	Dirección Ejecutiva de Administración Judicial, cobrará por jurisdicción coactiva
+0.1560	0.8227	0.6972	0.0147	1.00	los sumas no pagadas, con los intereses moratorios previstos en el Estatuto
+0.1579	0.8355	0.0926	0.0139	1.00	Tributario.
+0.8280	0.8706	0.0252	0.0131	1.00	27

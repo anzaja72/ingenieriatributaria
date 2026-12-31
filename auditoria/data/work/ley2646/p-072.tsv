@@ -1,0 +1,53 @@
+0.3410	0.0683	0.0732	0.0203	1.00	2646
+0.1602	0.1061	0.6979	0.0131	1.00	4. Cuatro coma dos pesos ($4.2) por cada cien mililitros (100 ml) de bebida
+0.1647	0.1204	0.1054	0.0120	1.00	preparada,
+0.2838	0.1221	0.0366	0.0087	1.00	en
+0.3272	0.1206	0.0458	0.0102	0.50	los
+0.3822	0.1206	0.1510	0.0116	1.00	concentrados,
+0.5446	0.1203	0.0759	0.0112	0.50	polvos,
+0.6384	0.1206	0.0824	0.0103	1.00	mezclas
+0.7757	0.1206	0.0847	0.0102	0.50	jarabes,
+0.1648	0.1337	0.6934	0.0116	1.00	independientemente de su contenido de azúcares añadidos. A estos productos
+0.1648	0.1482	0.4119	0.0117	1.00	no les aplican las tarifas de los numerales 1 a 3.
+0.1648	0.1757	0.6957	0.0134	1.00	Estas tarifas se aplican de la siguiente forma para determinar el monto del
+0.1625	0.1904	0.3181	0.0117	1.00	impuesto aplicable a cada bebida:
+0.1625	0.2180	0.2128	0.0131	1.00	IMP = (Vol / 100) × Tarifa
+0.1647	0.2470	0.0687	0.0103	1.00	Donde:
+0.1648	0.2733	0.5011	0.0117	1.00	IMP: Monto del impuesto aplicable o la bebida, en pesos.
+0.1648	0.2878	0.6934	0.0116	1.00	Vol: Volumen de la bebida, expresado en mililitros (ml). En el caso de los
+0.1647	0.3008	0.6935	0.0145	1.00	concentrados, polvos, mezclas y jarabes, corresponde al volumen de bebida
+0.1648	0.3154	0.6934	0.0131	1.00	que pueda obtenerse conforme al parágrafo 1 del artículo 513-3 de este
+0.1620	0.3307	0.0834	0.0130	1.00	Estatuto.
+0.1602	0.3429	0.6979	0.0149	1.00	Tarifa: Tarifa del impuesto por cada cien mililitros (100 ml), según lo determinado
+0.1648	0.3588	0.2014	0.0119	1.00	en el presente artículo.
+0.1648	0.3852	0.6934	0.0131	1.00	Parágrafo 1. A partir del año 2029, estas tarifas se ajustarán cada primero (1) de
+0.1648	0.3997	0.6957	0.0116	1.00	enero en el mismo porcentaje en que se incremente la Unidad de Valor
+0.1625	0.4142	0.1396	0.0146	0.50	Tribut1rio (UVT).
+0.1648	0.4417	0.6934	0.0134	1.00	Parágrafo 2. La Unidad Administrativa Especial Dirección de Impuestos y
+0.1648	0.4564	0.6911	0.0117	1.00	Aduanas Nacionales (DIAN) expedirá por medio de acto administrativo el
+0.1648	0.4709	0.6934	0.0116	1.00	porcentaje de incremento de la Unidad de Valor Tributario (UVT) y el valor de las
+0.1622	0.4841	0.1789	0.0131	1.00	tarifas actualizadas.
+0.1648	0.5115	0.6957	0.0134	1.00	Parágrafo transitorio. Durante el año gravable 2027, la tarifa de que trata el
+0.1648	0.5260	0.2975	0.0119	1.00	presente artículo será la siguiente:
+0.1648	0.5538	0.6934	0.0131	1.00	1. Cero pesos ($0), cuando la bebido contenga menos de cinco gramos (5g)
+0.1648	0.5683	0.4760	0.0116	1.00	de azúcares añadidos por cada cien mililitros (100 ml).
+0.1648	0.5814	0.6934	0.0131	1.00	2. Cuarenta y tres pesos ($43), cuando la bebida contenga cinco gramos (5g)
+0.1625	0.5958	0.6957	0.0132	1.00	o más y menos de nueve gramos (9g) de azúcares añadidos por cada cien
+0.1625	0.6103	0.1487	0.0134	0.50	mililitros (100 ml).
+0.1624	0.6235	0.6980	0.0151	1.00	3. Setento y dos pesos ($72), cuando la bebida contenga nueve gramos (9 g) o
+0.1648	0.6381	0.5172	0.0116	1.00	más de azúcares añadidos por cada cien mililitros (100 ml).
+0.1602	0.6512	0.6979	0.0145	1.00	4. Cuatro pesos ($4) por cada cien mililitros (100 ml) de bebida preparada, en
+0.1625	0.6657	0.6979	0.0146	1.00	los concentrados, polvos, mezclas y jarabes, independientemente de su
+0.1625	0.6802	0.6934	0.0132	1.00	contenido de azúcares añadidos. A estos productos no les aplican las tarifas de
+0.1625	0.6947	0.1739	0.0147	1.00	los numerales 1 a 3.
+0.1624	0.7197	0.6958	0.0176	1.00	Artículo 513-5. Causación del impuesto a las bebidas ultraprocesadas
+0.1624	0.7345	0.6935	0.0158	1.00	azucaradas. El impuesto a las bebidas ultraprocesadas azucaradas se causa así:
+0.1602	0.7500	0.6957	0.0145	1.00	1. En la producción, la venta, retiro de inventario o transferencia a título gratuito
+0.1625	0.7645	0.6957	0.0117	1.00	u oneroso que realice el productor, en la fecha de emisión de la factura o
+0.1648	0.7775	0.6934	0.0134	1.00	documento equivalente y a falta de estos, en el momento de la entrega o retiro,
+0.1648	0.7920	0.6911	0.0134	1.00	aunque se haya pactado reserva de dominio, pacto de retroventa o condición
+0.1577	0.8059	0.1057	0.0133	1.00	resolutoria.
+0.1602	0.8198	0.6979	0.0146	1.00	2. En las importaciones, al tiempo de la nacionalización del bien. En este caso,
+0.1625	0.8328	0.6957	0.0160	1.00	el impuesto se liquidará y pagará al momento de la liquidación y pago de los
+0.1622	0.8479	0.1744	0.0142	1.00	tributos aduaneros.
+0.8307	0.8706	0.0275	0.0131	1.00	72

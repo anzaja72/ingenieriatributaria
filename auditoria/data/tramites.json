@@ -1,0 +1,192 @@
+{
+ "problemas": [
+  {
+   "clave": "enlaces-normograma",
+   "titulo": "En la compilación en línea de la DIAN, 38 enlaces abren una norma distinta de la citada",
+   "fichas": [],
+   "que_pasa": "El texto cita bien, pero el enlace lleva a otra norma. En los artículos 125-5, 764-5, 886, 887 y 888 del Estatuto son 8 casos. En el Decreto 1625 son 21, en la Resolución 227 son 8 y en la Ley 1819 hay 1.",
+   "como_te_afecta": "Leés el artículo 887 del Estatuto y tocás el enlace del artículo 59. El enlace apunta a la Ley 1819 de 2016, no al Estatuto. Si no lo notás, terminás leyendo otra regla.",
+   "correccion": "Corregir el destino de esos enlaces según el texto de cada cita.",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "887",
+     "cita": "artículos 58 y 59 de este Estatuto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.1.4.4",
+     "cita": "artículo 527 del E.T."
+    }
+   ],
+   "impacto": "bajo"
+  },
+  {
+   "clave": "inversion-estatal-uvt",
+   "titulo": "La ficha de autorretenedores fija en pesos un tope que la norma mide en UVT, y manda a certificar una resolución compilada",
+   "fichas": [
+    "T178"
+   ],
+   "que_pasa": "Para empresas con inversión estatal, la ficha habla de un patrimonio superior a $10.000.000.000. La Resolución Única exige 290.000 UVT, que en 2026 son $15.188.460.000. Además pide certificar los requisitos del artículo 1 de la Resolución 5707 de 2019, hoy artículo 1.1.3.1.1 de la Resolución Única.",
+   "como_te_afecta": "Dirigís una empresa con inversión estatal y patrimonio de $12.000 millones. La ficha te hace creer que entrás por la vía especial, sin acreditar ingresos ni número de clientes. Con la norma vigente no llegás al tope y te pueden negar la solicitud.",
+   "correccion": "Escribir 290.000 UVT y citar el artículo 1.1.3.1.1 de la Resolución 227 de 2025.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.1.3.1.1",
+     "cita": "cuenta con un patrimonio superior a doscientas noventa mil (290.000) Unidades de Valor Tributario (UVT)"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.1.3.1.1",
+     "cita": "(Artículo 1o, Resolución 5707 de 2019"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.2.1",
+     "cita": "Fijar en cincuenta y dos mil trescientos setenta y cuatro pesos ($52.374)"
+    }
+   ],
+   "impacto": "medio"
+  },
+  {
+   "clave": "rut-uvt-1943",
+   "titulo": "La ficha para actualizar el RUT muestra una multa con un valor viejo y se apoya en una ley inexequible",
+   "fichas": [
+    "T5870"
+   ],
+   "que_pasa": "La ficha dice que la multa es de 1 a 2 UVT, a «$ 36.308 para 2020». La UVT de 2020 fue de $35.607 y la de 2026 es de $52.374. Entre sus fundamentos figura toda la Ley 1943 de 2018, inexequible desde el 1 de enero de 2020.",
+   "como_te_afecta": "Te mudaste, no actualizaste el RUT y calculás la multa con la ficha. Por diez días a 2 UVT te da $726.160; con la UVT de 2026 son $1.047.480.",
+   "correccion": "Mostrar la UVT del año o enlazar a la resolución que la fija, y retirar la Ley 1943 de 2018.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.2.1",
+     "cita": "Fijar en cincuenta y dos mil trescientos setenta y cuatro pesos ($52.374)"
+    },
+    {
+     "norma": "resolucion_dian_0084_2019",
+     "articulo": "_pre",
+     "cita": "treinta y cinco mil seiscientos siete pesos ($35.607)"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "658-3",
+     "cita": "la sanción será de dos (2) UVT por cada día de retraso"
+    },
+    {
+     "norma": "ley_1943_2018",
+     "articulo": "1",
+     "cita": "Ley INEXEQUIBLE a partir del 1o. de enero de 2020"
+    }
+   ],
+   "impacto": "medio"
+  },
+  {
+   "clave": "iva-saldos-307",
+   "titulo": "La ficha de devolución de saldos de IVA confunde dos agencias y cita un artículo mal escrito",
+   "fichas": [
+    "T307"
+   ],
+   "que_pasa": "Para proyectos costa afuera, la ficha pide la certificación de la Agencia Nacional de Hidrocarburos y a renglón seguido dice que la expide la «Agencia Nacional Minera». El decreto exige la de Hidrocarburos. También cita el «articulo 1.6.121.15», que no existe: es el 1.6.1.21.15.",
+   "como_te_afecta": "Explorás hidrocarburos en el mar y armás tu solicitud de devolución. Si pedís la certificación a la agencia minera, perdés tiempo y te arriesgás a que te inadmitan la solicitud.",
+   "correccion": "Nombrar solo a la Agencia Nacional de Hidrocarburos y escribir 1.6.1.21.15.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.21.15",
+     "cita": "Certificación expedida por la Agencia Nacional de Hidrocarburos o la entidad que haga sus veces"
+    }
+   ],
+   "impacto": "medio"
+  },
+  {
+   "clave": "devoluciones-resoluciones",
+   "titulo": "Las fichas de devoluciones siguen citando tres resoluciones ya absorbidas por la Resolución Única",
+   "fichas": [
+    "T280",
+    "T281",
+    "T300",
+    "T305",
+    "T306",
+    "T307"
+   ],
+   "que_pasa": "Las fichas citan como fundamento las Resoluciones 151 de 2012, 57 de 2014 y 82 de 2020. Desde septiembre de 2025 sus reglas están en la Resolución 227 de 2025, que derogó el texto de los artículos compilados. Las seis fichas se actualizaron después, en junio de 2026.",
+   "como_te_afecta": "Preparás una devolución y citás la Resolución 151 porque así lo dice la ficha. La regla puede ser la misma, pero el número vigente es otro (artículos 1.8.3.1.1 y siguientes).",
+   "correccion": "Reemplazar las tres resoluciones por los artículos de la Resolución 227 de 2025.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.3.1.1",
+     "cita": "(Artículo 1o, Resolución 151 de 2012)"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "8",
+     "cita": "queda derogado el texto de los artículos de las resoluciones aquí compilado"
+    }
+   ],
+   "impacto": "bajo"
+  },
+  {
+   "clave": "certificados-26-2019",
+   "titulo": "Los certificados de residencia fiscal y situación tributaria citan una resolución ya compilada",
+   "fichas": [
+    "T284",
+    "T20133"
+   ],
+   "que_pasa": "Las dos fichas remiten a la Resolución 26 de 2019 para saber qué documentos llevar. Hoy esa lista está en el artículo 1.6.6.3 de la Resolución 227 de 2025.",
+   "como_te_afecta": "Necesitás el certificado para aplicar un convenio de doble tributación. La ficha te manda a la resolución de 2019; la lista vigente está en el artículo 1.6.6.3 de la Resolución Única.",
+   "correccion": "Citar los artículos 1.6.6.1 y siguientes de la Resolución 227 de 2025.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.6.6.3",
+     "cita": "REQUISITOS PARA LA PRESENTACIÓN DE LA SOLICITUD DE CERTIFICADOS DE ACREDITACIÓN DE RESIDENCIA FISCAL"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.6.6.3",
+     "cita": "(Artículo 3o, Resolución 26 de 2019)"
+    }
+   ],
+   "impacto": "bajo"
+  },
+  {
+   "clave": "donaciones-importadas-175",
+   "titulo": "La ficha de bienes donados se apoya en el Código de Procedimiento Civil derogado",
+   "fichas": [
+    "T175"
+   ],
+   "que_pasa": "La ficha cita los artículos 44 y 45 del Decreto 1400 de 1970, el antiguo Código de Procedimiento Civil. El Código General del Proceso lo derogó.",
+   "como_te_afecta": "Representás a una fundación que importa equipos donados y revisás cómo acreditar tu poder. La ficha te lleva a un código que ya no rige.",
+   "correccion": "Citar la Ley 1564 de 2012.",
+   "evidencia": [
+    {
+     "norma": "decreto_1400_1970",
+     "articulo": "44",
+     "cita": "Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "626",
+     "cita": "queda derogado el Código de Procedimiento Civil expedido mediante los Decretos números 1400 y 2019 de 1970"
+    }
+   ],
+   "impacto": "bajo"
+  },
+  {
+   "clave": "enlaces-fichas",
+   "titulo": "Dos fichas enlazan normas a páginas privadas o a otra resolución",
+   "fichas": [
+    "T170",
+    "T281"
+   ],
+   "que_pasa": "La ficha T170 enlaza la Resolución 62 de 2014 al archivo de la Resolución 6 de 2016, y la Resolución 12379 de 2015 a una página comercial. La T281 enlaza el Estatuto a una página que no es del Estado.",
+   "como_te_afecta": "Abrís el enlace para leer la norma y llegás a otra resolución o a una página privada, sin garantía de que el texto esté al día.",
+   "correccion": "Enlazar cada norma a la compilación oficial de la DIAN.",
+   "evidencia": [],
+   "impacto": "bajo"
+  }
+ ]
+}

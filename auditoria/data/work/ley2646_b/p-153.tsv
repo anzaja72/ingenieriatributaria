@@ -1,0 +1,53 @@
+0.3299	0.0606	0.0795	0.0197	1.00	2646
+0.1459	0.1105	0.7249	0.0145	1.00	pago, entidades que ofrezcan depósitos electrónicos, y demás entidades
+0.1483	0.1235	0.7226	0.0142	1.00	financieras o intermediarios que efectúen el pago, abono en cuenta, cargo en
+0.1483	0.1380	0.7225	0.0120	1.00	instrumento de pago o transferencia de recursos a favor de personas no
+0.1459	0.1510	0.7226	0.0132	1.00	residentes o entidades no domiciliadas en Colombia, deberán practicar la
+0.1459	0.1657	0.7249	0.0103	1.00	retención del impuesto sobre las ventas (IVA) respecto de los pagos efectuados
+0.1483	0.1786	0.7202	0.0134	1.00	a los prestadores incluidos en el listado de que trata el parágrafo 3 de este
+0.1507	0.1947	0.5981	0.0120	1.00	artículo, por lo prestación de servicios digitales desde el exterior
+0.7510	0.1942	0.1201	0.0109	1.00	enumerados
+0.1482	0.2077	0.4284	0.0132	1.00	en el numeral 2 del articulo 20-3 de este Estatute
+0.5957	0.2093	0.2727	0.0102	1.00	con independencia de que e
+0.1483	0.2238	0.4282	0.0102	1.00	prestador cumpia las condiciones de presenci
+0.5742	0.2224	0.2967	0.0116	1.00	ia económica significativa, y de
+0.1483	0.2367	0.7225	0.0107	1.00	los demás servicios electrónicos o digitales prestados a usuarios ubicados en el
+0.1483	0.2500	0.1675	0.0102	1.00	territorio nacional.
+0.1459	0.2773	0.7249	0.0134	1.00	La retención será equivalente al ciento por ciento (100%) del impuesto y se
+0.1483	0.2920	0.7225	0.0120	1.00	practicará una sola vez por operación al momento del pago, abono en cuenta,
+0.1507	0.3067	0.7201	0.0116	1.00	cargo en instrumento de pago, transferencia de recursos o cualquier otro
+0.1483	0.3198	0.7225	0.0116	1.00	mecanismo utilizado para extinguir la obligación económica. Cuando en una
+0.1507	0.3325	0.7202	0.0141	1.00	misma transacción intervenga más de uno de los sujetos aquí señalados, la
+0.1507	0.3473	0.7201	0.0133	1.00	obligación recaerá exclusivamente en lo entidad que efectúe el débito o cargo
+0.1507	0.3619	0.5215	0.0116	1.00	de los recursos al usuario pagador en Colombia, incluido e
+0.6770	0.3619	0.1938	0.0102	1.00	vendedor de tarjetas
+0.1506	0.3748	0.4691	0.0145	1.00	prepago ol momento de su venta o, en su defecto,
+0.6220	0.3750	0.2488	0.0117	1.00	en la entidad que efectúe
+0.1459	0.3893	0.3708	0.0133	1.00	lo transferencia al prestador del exterior.
+0.1507	0.4172	0.7201	0.0116	1.00	Cuando el impuesto no se encuentre discriminado, se entenderá incluido en el
+0.1483	0.4317	0.1364	0.0116	1.00	valor pagado.
+0.1483	0.4578	0.7225	0.0131	1.00	Parágrofo 3. Los prestadores de servicios desde el exterior cumplirán con las
+0.1506	0.4710	0.7203	0.0153	1.00	obligaciones sustanciales y formales del impuesto sobre las ventas (IVA)
+0.1459	0.4867	0.7249	0.0133	1.00	mediante su inscripción en el procedimiento simplificado del impuesto sobre las
+0.1459	0.5000	0.7250	0.0152	1.00	ventas (IVA) para prestadores de servicios desde el exterior, lo cual podrán
+0.1507	0.5145	0.7202	0.0140	1.00	efectuar en cualquier momento, salvo que se acojan voluntariamente al sistema
+0.1507	0.5291	0.7201	0.0116	1.00	de retención previsto en el numeral 8 de este artículo, caso en el cual la
+0.1483	0.5420	0.7225	0.0147	1.00	Dirección de Impuestos y Aduanas Nacionales (DIAN) los incluirá en el listado de
+0.1483	0.5567	0.2584	0.0133	1.00	que trata el inciso siguiente.
+0.1483	0.5840	0.7225	0.0134	1.00	Cuando la Unidad Administrativa Especial Dirección de Impuestos y Aduanas
+0.1507	0.5974	0.7226	0.0140	1.00	Nacionales (DIAN) establezca que un prestador de servicios desde el exterior
+0.1483	0.6119	0.7225	0.0131	1.00	incurrió en cualquiera de los siguientes supuestos, lo incluirá, medionte acto
+0.1483	0.6265	0.7225	0.0131	1.00	administrativo, en el listado de prestadores a quienes los sujetos señalados en el
+0.1459	0.6395	0.7250	0.0152	1.00	inciso 1 del numeral 8 de este ortículo deberán practicor la retención del ciento
+0.1459	0.6526	0.7273	0.0161	1.00	por ciento (100%) del impuesto sobre las ventas generado en las respectivas
+0.1457	0.6664	0.1391	0.0159	1.00	transacciones:
+0.1459	0.6947	0.7249	0.0161	1.00	a) Estando obligado, no se inscribió en el Registro Único Tributorio (RUT) como
+0.1433	0.7066	0.2494	0.0187	1.00	responsable del impuesto:
+0.1435	0.7367	0.7297	0.0162	1.00	b) Estando inscrito, no presentó una o más declaraciones dentro de los plazos
+0.1459	0.7484	0.1484	0.0178	1.00	establecidos: o
+0.1459	0.7773	0.6316	0.0180	1.00	c) Estando inscrito, presentó una o más declaraciones sin pago total,
+0.1459	0.8067	0.7249	0.0160	1.00	Contro el cto de inclusión solo procede el recurso de reposición en el efecto
+0.1459	0.8198	0.7249	0.0162	1.00	devolutivo. Los agentes de retención deberán practicar lo retención dentro de
+0.1435	0.8341	0.7274	0.0176	1.00	los cuatro (4) meses siguientes a la publicación del primer listado y, para las
+0.1459	0.8473	0.7249	0.0175	1.00	inclusiones posteriores, a partir del quinto (5°) día calendario siguiente a su
+0.8325	0.8721	0.0383	0.0145	1.00	153

@@ -1,0 +1,54 @@
+0.3586	0.0683	0.0759	0.0203	1.00	2646
+0.1632	0.1073	0.6920	0.0120	1.00	de la que trata este parágrafo se destinará a la financiación de vías de la Red
+0.1632	0.1192	0.6944	0.0145	1.00	Vial Secundaria y Terciaria. El Gobierno nacional determinará las condiciones y
+0.1609	0.1352	0.6966	0.0116	1.00	la forma de asignación de los recursos recaudados, asi como el mecanismo
+0.1632	0.1497	0.2851	0.0116	1.00	para lo ejecución de los mismos.
+0.1609	0.1759	0.6966	0.0131	1.00	Parágrafo 6. El presente parágrafo establece una tasa mínima de tributación
+0.1632	0.1904	0.6943	0.0131	1.00	para los contribuyentes del impuesto sobre la renta de que trata este artículo y
+0.1608	0.2040	0.4279	0.0148	1.00	el ortículo 240-1 del Estatuto Tributorio, que sean:
+0.1609	0.2326	0.6966	0.0131	1.00	i) Entidades controlantes de Grupos Multinacionales residentes en el territorio
+0.1609	0.2485	0.1034	0.0102	1.00	nacional; o
+0.1609	0.2747	0.6966	0.0133	1.00	ii) Filiales, subsidiorias, sucursales o establecimientos permanentes que residan o
+0.1609	0.2892	0.6943	0.0116	1.00	se ubiquen en el territorio nacional y que pertenezcan o un Grupo Multinacional
+0.1585	0.3016	0.4554	0.0154	1.00	residente en el territorio nacional o en el extranjero.
+0.1586	0.3299	0.1678	0.0134	1.00	Lo dispuesto en
+0.1586	0.3430	0.1402	0.0131	0.50	Multincionales
+0.1609	0.3590	0.1494	0.0117	0.50	parágrafo hayar
+0.3885	0.3313	0.4667	0.0147	1.00	parágrafo será aplicable cuando los Grupos
+0.4321	0.3427	0.4209	0.0157	1.00	es de que tratan los literales i) y ii) del presente
+0.4759	0.3590	0.3793	0.0117	1.00	año o periodo gravable inmediatamente
+0.4713	0.3733	0.3839	0.0107	1.00	conformidad con los estados financieros de
+0.1609	0.3866	0.1057	0.0102	1.00	la Entidad
+0.4759	0.3880	0.1540	0.0103	1.00	• superiores al
+0.6345	0.3881	0.1172	0.0102	1.00	equivalente
+0.7563	0.3880	0.1011	0.0103	1.00	en pesos
+0.1632	0.3997	0.2575	0.0103	1.00	colombianos de setecientos c
+0.4482	0.3995	0.4071	0.0135	1.00	uenta millones de euros (EUR 750.000.000), para
+0.1632	0.4140	0.2069	0.0107	1.00	los Grupos residentes en
+0.4759	0.4140	0.3793	0.0120	1.00	o al equivalente en moneda local del país
+0.1609	0.4287	0.1471	0.0088	1.00	de residencia del
+0.3609	0.4287	0.4966	0.0120	1.00	dad Controlante para los Grupos residentes en el exterior.
+0.1605	0.4416	0.1663	0.0135	1.00	En ambos casos,
+0.3655	0.4419	0.4897	0.0131	1.00	tasa de cambio aplicable será la tasa promedio
+0.1609	0.4548	0.5450	0.0147	1.00	correspondiente al 31 de diciembre inmediotamente anterior.
+0.1608	0.4835	0.6944	0.0141	1.00	Para efectos de verificar el cumplimiento del umbral de ingresos previsto en el
+0.1608	0.4971	0.6921	0.0144	1.00	inciso anterior, cuando la entidad controlante última de un grupo multinacional
+0.1609	0.5131	0.3080	0.0103	1.00	no prepare estados financieros con
+0.4736	0.5131	0.3816	0.0116	1.00	solidados, se tendrán en cuenta los ingresos
+0.1609	0.5260	0.6943	0.0120	1.00	que habrían sido objeto de consolidación si dicha entidad hubiera estado
+0.1609	0.5407	0.6943	0.0133	1.00	obligada a prepararlos, de conformidad con las Normas Internacionales de
+0.1608	0.5532	0.6945	0.0158	1.00	Información Financiera (NIIF) o con el marco técnico contable aplicable en la
+0.1586	0.5680	0.2529	0.0120	1.00	jurisdicción de su residencia.
+0.1563	0.5944	0.6990	0.0168	1.00	La tasa mínima de tributación se calculará a partir de la utilidad financiera
+0.1609	0.6105	0.6943	0.0116	1.00	depurada. Esta tasa mínima se denominará Tasa de Tributación Depurada (TTD)
+0.1608	0.6228	0.6944	0.0150	1.00	la cual no podrá ser inferior al quince por ciento (15%) y será el resultado de
+0.1609	0.6380	0.6092	0.0133	1.00	dividir el Impuesto Depurado (ID) sobre lo Utilidad Depurada (UD), así:
+0.1582	0.6622	0.1020	0.0179	0.50	TTD= ID/UD
+0.1586	0.6919	0.6966	0.0175	1.00	Por su parte, el Impuesto Depurado (ID) y la Utilidad Depurada (UD) se calculará
+0.1586	0.7326	0.1678	0.0174	0.50	ID= INR + DTC - IRP
+0.1582	0.7601	0.2170	0.0198	1.00	ID: Impuesto Depurado.
+0.1586	0.7892	0.2575	0.0174	1.00	INR: Impuesto neto de renta.
+0.1585	0.8177	0.6968	0.0185	1.00	DTC: Descuentos tributarios o créditos tributarios por aplicación de tratados para
+0.1586	0.8327	0.6966	0.0176	1.00	evitor lo doble imposición y el establecido en el ortículo 254 del Estatuto
+0.1580	0.8444	0.0933	0.0175	1.00	Tributario.
+0.8276	0.8721	0.0253	0.0116	1.00	81

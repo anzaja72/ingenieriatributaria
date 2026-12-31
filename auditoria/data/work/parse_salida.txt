@@ -1,0 +1,479 @@
+ley_0049_1990 88 437 {None: 86, 'derogado': 1, 'inexequible': 1}
+resolucion_dian_0227_2025 776 8490 {None: 741, 'sustituido': 14, 'modificado': 9, 'parcial': 12}
+decreto_1625_2016 2147 10935 {None: 1520, 'sustituido': 336, 'parcial': 10, 'derogado': 20, 'modificado': 241, 'nulo': 1, 'reubicado': 11, 'decaido': 8}
+estatuto_tributario 1305 5537 {None: 707, 'modificado': 342, 'parcial': 37, 'derogado': 199, 'sustituido': 6, 'decaido': 8, 'inexequible': 6}
+ley_0006_1992 140 685 {None: 133, 'derogado': 4, 'inexequible': 1, 'modificado': 2}
+ley_0174_1994 17 63 {'inexequible': 1, None: 16}
+ley_0223_1995 286 1282 {None: 250, 'sustituido': 5, 'derogado': 8, 'parcial': 2, 'inexequible': 13, 'decaido': 3, 'modificado': 5}
+ley_0383_1997 74 240 {None: 59, 'sustituido': 2, 'inexequible': 3, 'derogado': 6, 'parcial': 2, 'modificado': 2}
+ley_0633_2000 134 515 {None: 118, 'inexequible': 8, 'modificado': 5, 'derogado': 3}
+ley_0488_1998 155 729 {None: 130, 'derogado': 11, 'inexequible': 4, 'parcial': 4, 'modificado': 6}
+ley_0788_2002 118 711 {None: 97, 'modificado': 4, 'derogado': 3, 'inexequible': 13, 'parcial': 1}
+ley_0716_2001 21 61 {None: 13, 'inexequible': 8}
+ley_0863_2003 69 672 {None: 68, 'inexequible': 1}
+ley_1066_2006 21 104 {None: 20, 'derogado': 1}
+ley_1370_2009 12 57 {None: 12}
+ley_1111_2006 78 396 {None: 75, 'derogado': 1, 'inexequible': 1, 'modificado': 1}
+ley_1739_2014 77 422 {None: 66, 'derogado': 6, 'decaido': 2, 'parcial': 1, 'inexequible': 2}
+ley_1430_2010 68 274 {None: 64, 'modificado': 2, 'decaido': 1, 'inexequible': 1}
+ley_1943_2018 122 1005 {'inexequible': 121, None: 1}
+ley_2010_2019 160 1202 {None: 151, 'decaido': 7, 'modificado': 1, 'inexequible': 1}
+ley_2155_2021 65 458 {None: 54, 'decaido': 6, 'parcial': 1, 'derogado': 4}
+ley_1819_2016 376 2517 {None: 351, 'modificado': 5, 'derogado': 17, 'inexequible': 2, 'parcial': 1}
+decreto_0173_2026 8 133 {None: 8}
+decreto_0240_2026 21 218 {None: 21}
+decreto_1419_2026 15 167 {None: 15}
+ley_2277_2022 96 690 {None: 92, 'parcial': 2, 'inexequible': 2}
+ley_1607_2012 217 1156 {None: 166, 'derogado': 35, 'modificado': 5, 'decaido': 3, 'inexequible': 8}
+ley_1715_2014 51 294 {'modificado': 10, None: 41}
+resolucion_dian_0165_2023 72 684 {None: 71, 'modificado': 1}
+ley_0100_1993 296 1359 {None: 249, 'modificado': 25, 'parcial': 3, 'inexequible': 4, 'derogado': 11, 'sustituido': 4}
+resolucion_dian_0162_2023 86 1471 {None: 83, 'modificado': 2, 'parcial': 1}
+constitucion_politica_1991 496 1919 {None: 426, 'modificado': 56, 'derogado': 3, 'parcial': 7, 'inexequible': 3, 'reubicado': 1}
+ley_1437_2011 321 1646 {None: 239, 'modificado': 68, 'parcial': 10, 'inexequible': 2, 'derogado': 2}
+resolucion_dian_0478_2000 54 483 {None: 37, 'modificado': 13, 'derogado': 4}
+ley_1429_2010 65 316 {None: 50, 'modificado': 3, 'derogado': 11, 'inexequible': 1}
+resolucion_dian_0013_2021 37 234 {None: 35, 'decaido': 2}
+ley_1955_2019 336 1701 {None: 291, 'modificado': 10, 'derogado': 19, 'inexequible': 15, 'parcial': 1}
+ley_2099_2021 59 251 {None: 56, 'modificado': 1, 'derogado': 1, 'parcial': 1}
+resolucion_dian_0085_2022 36 272 {None: 36}
+resolucion_dian_0085_2020 37 150 {None: 37}
+resolucion_dian_0051_2018 31 127 {None: 31}
+resolucion_dian_0489_2022 31 377 {None: 31}
+ley_0962_2005 89 362 {None: 77, 'modificado': 6, 'derogado': 5, 'inexequible': 1}
+resolucion_dian_0167_2021 26 183 {None: 25, 'modificado': 1}
+resolucion_dian_0164_2021 25 152 {None: 22, 'modificado': 3}
+ley_0599_2000 605 1905 {None: 434, 'parcial': 4, 'modificado': 130, 'derogado': 7, 'inexequible': 16, 'sustituido': 14}
+resolucion_dian_0004_2020 21 104 {None: 21}
+resolucion_dian_0188_2024 27 453 {None: 27}
+ley_0546_1999 58 272 {None: 47, 'parcial': 1, 'modificado': 6, 'inexequible': 3, 'derogado': 1}
+resolucion_dian_0042_2020 96 852 {'derogado': 94, 'decaido': 1, None: 1}
+decreto_2685_1999 709 3689 {'derogado': 654, None: 27, 'parcial': 2, 'modificado': 24, 'decaido': 2}
+decreto_2053_1974 144 507 {None: 101, 'inexequible': 6, 'parcial': 2, 'modificado': 8, 'derogado': 27}
+ley_1564_2012 634 3447 {None: 593, 'parcial': 2, 'modificado': 34, 'derogado': 5}
+decreto_1074_2015 2193 9875 {None: 1598, 'derogado': 79, 'modificado': 386, 'sustituido': 99, 'nulo': 6, 'decaido': 25}
+ley_1175_2007 5 32 {None: 5}
+resolucion_dian_0110_2021 15 80 {None: 15}
+resolucion_dian_0019_2018 15 213 {None: 15}
+decreto_0841_1998 24 123 {'parcial': 1, None: 20, 'modificado': 3}
+decreto_0019_2012 237 939 {None: 215, 'modificado': 11, 'derogado': 8, 'decaido': 1, 'inexequible': 2}
+ley_1450_2011 276 803 {None: 178, 'modificado': 11, 'derogado': 82, 'inexequible': 3, 'sustituido': 1, 'decaido': 1}
+ley_0527_1999 47 208 {None: 42, 'modificado': 3, 'derogado': 2}
+resolucion_dian_0199_2024 14 176 {None: 14}
+resolucion_dian_0056_2021 14 74 {None: 14}
+ley_1493_2011 39 171 {None: 35, 'modificado': 4}
+resolucion_dian_4081_1999 12 57 {None: 12}
+resolucion_dian_0060_2015 12 2088 {None: 12}
+ley_0009_1991 35 137 {None: 32, 'modificado': 1, 'derogado': 2}
+ley_0098_1993 36 107 {None: 34, 'derogado': 2}
+ley_1114_2006 5 36 {None: 5}
+resolucion_dian_0132_2015 11 1735 {None: 10, 'modificado': 1}
+ley_0191_1995 57 169 {None: 52, 'modificado': 4, 'parcial': 1}
+resolucion_dian_0112_2020 12 69 {None: 12}
+resolucion_dian_0017_2020 12 102 {None: 12}
+resolucion_dian_1210_2022 12 102 {None: 12}
+resolucion_dian_15734_2007 11 1309 {None: 11}
+ley_1753_2015 268 1123 {None: 209, 'derogado': 33, 'inexequible': 6, 'modificado': 17, 'parcial': 3}
+decreto_1068_2015 1907 8427 {None: 1444, 'derogado': 22, 'modificado': 366, 'sustituido': 68, 'parcial': 7}
+ley_0031_1992 66 312 {None: 63, 'parcial': 1, 'modificado': 2}
+resolucion_dian_0038_2020 13 90 {None: 11, 'decaido': 2}
+ley_0388_1997 140 726 {None: 122, 'parcial': 1, 'inexequible': 1, 'modificado': 11, 'derogado': 5}
+ley_0002_1976 77 311 {None: 52, 'derogado': 24, 'modificado': 1}
+resolucion_dian_0151_2012 10 4420 {None: 6, 'modificado': 4}
+decreto_2555_2010 2741 16819 {None: 1630, 'modificado': 828, 'derogado': 96, 'sustituido': 125, 'parcial': 26, 'reubicado': 36}
+resolucion_dian_0067_2020 10 112 {None: 10}
+ley_0020_1979 36 121 {'sustituido': 1, 'derogado': 10, None: 25}
+resolucion_dian_0080_2019 9 472 {None: 8, 'modificado': 1}
+ley_2056_2020 211 982 {None: 211}
+resolucion_dian_0026_2019 8 91 {None: 8}
+resolucion_banrepublica_jd-0001_2018 109 555 {None: 87, 'modificado': 16, 'derogado': 6}
+ley_1101_2006 21 124 {None: 14, 'modificado': 4, 'derogado': 3}
+resolucion_dian_0070_2016 10 60 {'modificado': 3, None: 5, 'derogado': 1, 'decaido': 1}
+ley_0681_2001 15 65 {None: 13, 'derogado': 2}
+decreto_2348_1974 26 87 {None: 18, 'derogado': 5, 'parcial': 1, 'modificado': 1, 'inexequible': 1}
+decreto_0286_2020 2 107 {None: 2}
+decreto_3541_1983 93 866 {'modificado': 2, None: 90, 'inexequible': 1}
+ley_2068_2020 56 311 {None: 55, 'modificado': 1}
+ley_0010_1990 52 286 {None: 46, 'derogado': 5, 'sustituido': 1}
+resolucion_dian_2184_2004 9 51 {None: 9}
+ley_0300_1996 113 382 {'modificado': 21, 'derogado': 25, None: 66, 'parcial': 1}
+resolucion_dian_0217_2025 8 81 {None: 7, 'decaido': 1}
+resolucion_dian_0018_2021 7 38 {None: 7}
+resolucion_dian_1253_2022 7 69 {'modificado': 1, None: 5, 'parcial': 1}
+resolucion_dian_0004_2019 12 932 {'sustituido': 2, None: 8, 'derogado': 1, 'decaido': 1}
+ley_0814_2003 22 138 {None: 21, 'modificado': 1}
+resolucion_dian_0071_2019 8 42 {None: 7, 'decaido': 1}
+resolucion_dian_8110_2010 7 110 {None: 7}
+resolucion_dian_3083_2007 6 43 {None: 5, 'modificado': 1}
+resolucion_dian_0502_2022 9 43 {None: 9}
+resolucion_dian_0117_2024 7 47 {None: 7}
+ley_1735_2014 15 60 {None: 15}
+ley_1341_2009 73 576 {None: 49, 'modificado': 19, 'parcial': 3, 'derogado': 2}
+ley_1328_2009 103 514 {None: 102, 'modificado': 1}
+ley_1474_2011 142 638 {None: 112, 'derogado': 23, 'modificado': 6, 'inexequible': 1}
+ley_1393_2010 41 174 {None: 35, 'modificado': 3, 'inexequible': 2, 'parcial': 1}
+ley_0489_1998 121 424 {None: 105, 'modificado': 2, 'derogado': 9, 'inexequible': 4, 'parcial': 1}
+decreto_2368_1974 20 64 {'derogado': 12, None: 8}
+decreto_0654_2013 6 40 {None: 6}
+resolucion_dian_5707_2019 5 55 {None: 4, 'modificado': 1}
+resolucion_dian_0055_2017 5 49 {None: 5}
+resolucion_dian_0119_2024 7 37 {None: 7}
+resolucion_dian_0202_2025 7 68 {None: 7}
+resolucion_dian_0114_2020 8 351 {None: 7, 'decaido': 1}
+resolucion_dian_0086_2016 5 3678 {None: 5}
+resolucion_dian_0080_2020 5 42 {None: 5}
+decreto_4050_2008 10 53 {None: 9, 'derogado': 1}
+decreto_0444_1967 269 698 {None: 240, 'derogado': 19, 'modificado': 10}
+ley_0964_2005 86 511 {None: 82, 'modificado': 1, 'parcial': 1, 'derogado': 2}
+decreto_2775_1983 13 30 {None: 12, 'derogado': 1}
+decreto_2277_2012 27 157 {'modificado': 5, None: 22}
+decreto_0688_2020 4 98 {None: 4}
+ley_1816_2016 42 178 {None: 39, 'modificado': 1, 'derogado': 1, 'parcial': 1}
+ley_2154_2021 10 72 {None: 10}
+resolucion_dian_5062_2007 4 24 {None: 4}
+resolucion_dian_0051_2019 4 41 {None: 4}
+resolucion_dian_0191_2024 6 51 {None: 6}
+resolucion_dian_11336_2023 6 30 {None: 5, 'decaido': 1}
+ley_1556_2012 18 98 {None: 16, 'modificado': 2}
+resolucion_dian_0108_2023 5 31 {None: 5}
+resolucion_dian_0189_2024 5 59 {None: 5}
+resolucion_dian_0131_2021 4 31 {None: 4}
+resolucion_dian_0079_2020 7 63 {None: 7}
+resolucion_dian_0139_2023 7 36 {None: 5, 'decaido': 2}
+decreto_0807_2020 9 132 {'inexequible': 2, None: 7}
+resolucion_dian_0017_2021 4 37 {None: 4}
+resolucion_dian_12761_2011 6 88 {None: 4, 'decaido': 2}
+resolucion_dian_0057_2014 5 48 {None: 5}
+decreto_1261_2026 6 187 {'modificado': 1, None: 5}
+decreto_1643_1991 110 810 {None: 110}
+ley_0677_2001 30 134 {None: 29, 'parcial': 1}
+ley_2052_2020 31 120 {None: 30, 'modificado': 1}
+ley_1004_2005 13 76 {None: 13}
+decreto_2503_1987 154 529 {None: 144, 'modificado': 1, 'parcial': 4, 'inexequible': 5}
+decreto_2783_2001 5 22 {None: 4, 'modificado': 1}
+decreto_0390_2016 682 4704 {'derogado': 679, None: 2, 'modificado': 1}
+decreto_1742_2020 84 1132 {None: 84}
+decreto_3032_2013 10 80 {None: 10}
+decreto_0535_2020 4 87 {None: 4}
+decreto_1165_1996 15 85 {None: 11, 'derogado': 3, 'parcial': 1}
+decreto_0081_1984 24 103 {None: 24}
+ley_0047_1993 58 183 {None: 55, 'modificado': 2, 'derogado': 1}
+ley_0080_1993 84 428 {None: 65, 'modificado': 7, 'derogado': 10, 'parcial': 2}
+decreto_1372_1992 37 113 {None: 32, 'nulo': 1, 'derogado': 2, 'parcial': 1, 'modificado': 1}
+decreto_2106_2019 158 838 {None: 153, 'inexequible': 5}
+decreto_1033_1999 10 53 {None: 6, 'modificado': 2, 'derogado': 2}
+ley_1116_2006 126 659 {None: 117, 'modificado': 7, 'derogado': 2}
+ley_1755_2015 2 101 {None: 2}
+ley_1762_2015 56 281 {None: 55, 'derogado': 1}
+resolucion_dian_1767_2006 3 28 {None: 3}
+decreto_4349_2004 19 278 {'derogado': 19}
+resolucion_dian_8346_2004 3 19 {None: 3}
+resolucion_dian_0026_2024 4 45 {None: 4}
+resolucion_dian_0004_2025 4 25 {None: 4}
+resolucion_dian_0086_2023 5 32 {None: 5}
+resolucion_dian_0019_2020 5 32 {None: 5}
+resolucion_dian_0120_2024 4 29 {None: 4}
+resolucion_dian_0006_2017 14 63 {'sustituido': 4, 'decaido': 6, 'modificado': 1, None: 3}
+resolucion_dian_0187_2024 4 27 {None: 4}
+resolucion_dian_0202_2024 4 30 {None: 4}
+resolucion_dian_0003_2025 4 24 {None: 4}
+resolucion_dian_0081_2024 4 32 {None: 4}
+ley_1257_2008 39 223 {None: 38, 'modificado': 1}
+resolucion_dian_1240_2022 5 86 {None: 5}
+resolucion_dian_0096_2024 4 74 {None: 4}
+resolucion_dian_0008_2024 4 36 {None: 4}
+decreto_2364_2012 9 52 {None: 9}
+resolucion_dian_0015_2019 4 29 {None: 4}
+resolucion_dian_0049_2017 3 28 {None: 3}
+resolucion_dian_0082_2020 4 35 {None: 4}
+decreto_1092_1996 43 163 {'derogado': 42, None: 1}
+ley_0915_2004 73 160 {None: 69, 'modificado': 1, 'parcial': 2, 'inexequible': 1}
+decreto_0518_2020 8 91 {None: 8}
+ley_0812_2003 137 779 {None: 107, 'derogado': 17, 'inexequible': 13}
+decreto_2913_1991 3 21 {None: 3}
+decreto_4048_2008 55 653 {'derogado': 54, 'parcial': 1}
+decreto_4910_2011 20 178 {None: 19, 'nulo': 1}
+decreto_3027_2013 7 39 {None: 7}
+decreto_0667_2007 6 26 {None: 6}
+decreto_0187_1975 118 301 {None: 106, 'parcial': 2, 'nulo': 7, 'decaido': 1, 'modificado': 2}
+resolucion_dian_0057_2016 2 21 {'derogado': 2}
+decreto_0575_2020 14 183 {None: 12, 'inexequible': 2}
+decreto_0260_1987 29 121 {None: 15, 'modificado': 13, 'derogado': 1}
+decreto_2715_1983 2 17 {None: 2}
+decreto_0700_1997 45 175 {None: 38, 'modificado': 3, 'derogado': 3, 'parcial': 1}
+decreto_0886_2006 5 24 {'modificado': 1, None: 4}
+decreto_0380_1996 30 116 {None: 28, 'nulo': 1, 'derogado': 1}
+decreto_1951_2017 2 303 {None: 2}
+decreto_0248_2015 8 72 {None: 8}
+decreto_0925_2013 27 121 {None: 27}
+resolucion_banrepublica_0008_2000 86 388 {'derogado': 85, None: 1}
+ley_1480_2011 84 522 {None: 82, 'inexequible': 1, 'derogado': 1}
+decreto_1651_1961 148 456 {'parcial': 1, None: 140, 'inexequible': 1, 'modificado': 6}
+decreto_1791_2007 11 77 {None: 11}
+decreto_2788_2004 23 163 {'derogado': 21, None: 2}
+decreto_0522_2003 27 111 {None: 23, 'derogado': 3, 'decaido': 1}
+decreto_2627_1993 10 48 {'modificado': 2, None: 7, 'decaido': 1}
+decreto_0836_1991 42 129 {'parcial': 3, None: 36, 'derogado': 3}
+decreto_1035_2022 7 85 {None: 7}
+decreto_1001_1997 19 74 {'derogado': 4, None: 14, 'modificado': 1}
+decreto_1640_1996 16 79 {None: 14, 'modificado': 2}
+decreto_0162_2024 6 211 {None: 6}
+resolucion_dian_1232_2022 5 33 {None: 5}
+resolucion_dian_0211_2025 4 31 {None: 4}
+resolucion_dian_0193_2024 4 26 {None: 4}
+resolucion_dian_0022_2023 3 29 {None: 3}
+resolucion_dian_0013_2017 7 42 {None: 5, 'sustituido': 2}
+resolucion_dian_0023_2022 4 29 {None: 4}
+resolucion_dian_1096_2022 3 22 {None: 3}
+resolucion_dian_0044_2024 3 30 {None: 3}
+resolucion_dian_0022_2024 3 26 {None: 3}
+resolucion_dian_0031_2024 3 30 {None: 3}
+resolucion_dian_0002_2018 14 62 {'decaido': 11, None: 2, 'sustituido': 1}
+resolucion_dian_0071_2023 3 28 {None: 3}
+resolucion_dian_0035_2023 3 25 {None: 3}
+ley_1565_2012 12 79 {None: 8, 'modificado': 4}
+ley_0115_1994 222 871 {None: 199, 'modificado': 8, 'derogado': 13, 'inexequible': 2}
+ley_0986_2005 28 134 {None: 27, 'parcial': 1}
+ley_0361_1997 73 180 {None: 71, 'derogado': 1, 'modificado': 1}
+ley_2040_2020 12 77 {None: 12}
+decreto_0437_2013 10 68 {None: 10}
+decreto_2076_1992 44 104 {None: 38, 'derogado': 6}
+resolucion_dian_0016_2019 8 755 {None: 8}
+resolucion_dian_0213_2025 4 42 {None: 4}
+resolucion_dian_0037_2022 5 46 {None: 5}
+resolucion_dian_0030_2016 3 25 {None: 3}
+resolucion_dian_0208_2025 3 51 {None: 3}
+resolucion_dian_0210_2025 35 663 {None: 35}
+resolucion_dian_0027_2021 4 1289 {None: 3, 'decaido': 1}
+resolucion_dian_5744_2024 3 26 {None: 3}
+resolucion_dian_0488_2022 3 26 {None: 3}
+resolucion_dian_0021_2017 2 27 {'decaido': 1, None: 1}
+decreto_2245_2011 43 204 {None: 41, 'parcial': 2}
+decreto_1165_2019 785 4688 {None: 586, 'modificado': 69, 'parcial': 18, 'derogado': 112}
+decreto_1644_1991 82 726 {None: 81, 'modificado': 1}
+decreto_2117_1992 122 996 {None: 122}
+ley_0818_2003 9 36 {None: 3, 'inexequible': 6}
+ley_0141_1994 70 494 {None: 46, 'parcial': 2, 'derogado': 7, 'modificado': 15}
+ley_1379_2010 47 207 {None: 47}
+ley_1527_2012 23 98 {'modificado': 2, None: 20, 'derogado': 1}
+ley_1537_2012 66 255 {None: 53, 'modificado': 6, 'derogado': 6, 'parcial': 1}
+ley_0939_2004 10 44 {None: 10}
+decreto_2336_1995 2 17 {None: 2}
+ley_2294_2023 372 1817 {None: 356, 'inexequible': 15, 'derogado': 1}
+decreto_0808_2020 8 122 {None: 8}
+decreto_0772_2020 17 198 {'decaido': 14, 'inexequible': 1, 'derogado': 1, None: 1}
+ley_2133_2021 33 150 {None: 32, 'derogado': 1}
+decreto_0920_2023 155 1613 {'inexequible': 155}
+ley_2586_2026 114 1352 {None: 114}
+senado:ley_0222_1995 242 941 {None: 101, 'parcial': 1, 'modificado': 2, 'derogado': 137, 'inexequible': 1}
+senado:codigo_comercio 2044 4534 {None: 1756, 'derogado': 201, 'modificado': 18, 'sustituido': 67, 'parcial': 2}
+senado:decreto_0639_2020 14 146 {'modificado': 7, None: 7}
+senado:decreto_1222_1986 340 763 {'derogado': 252, None: 82, 'inexequible': 5, 'decaido': 1}
+senado:ley_1743_2014 25 111 {None: 20, 'modificado': 5}
+senado:ley_1708_2014 226 814 {None: 184, 'modificado': 34, 'derogado': 5, 'inexequible': 1, 'parcial': 2}
+senado:ley_0142_1994 191 1013 {None: 170, 'modificado': 15, 'derogado': 3, 'inexequible': 1, 'decaido': 2}
+senado:codigo_civil 2574 4917 {None: 1889, 'derogado': 521, 'inexequible': 10, 'modificado': 114, 'sustituido': 31, 'parcial': 9}
+senado:decreto_1333_1986 386 904 {None: 313, 'derogado': 57, 'modificado': 6, 'sustituido': 7, 'parcial': 1, 'inexequible': 2}
+senado:ley_0550_1999 79 486 {None: 76, 'derogado': 2, 'inexequible': 1}
+senado:decreto_1264_1994 8 83 {'modificado': 5, None: 3}
+senado:ley_1473_2011 17 97 {None: 12, 'derogado': 3, 'modificado': 2}
+senado:ley_1314_2009 17 86 {None: 16, 'modificado': 1}
+senado:ley_0344_1996 44 140 {None: 35, 'inexequible': 4, 'parcial': 3, 'modificado': 2}
+senado:ley_0617_2000 97 412 {None: 78, 'modificado': 2, 'derogado': 15, 'parcial': 1, 'inexequible': 1}
+senado:ley_0218_1995 15 75 {None: 12, 'modificado': 2, 'inexequible': 1}
+senado:decreto_1228_1995 46 170 {None: 44, 'modificado': 1, 'derogado': 1}
+senado:decreto_0663_1993 346 3724 {None: 259, 'modificado': 39, 'derogado': 25, 'inexequible': 11, 'parcial': 4, 'sustituido': 8}
+senado:decreto_1400_1970 702 3045 {'derogado': 694, 'sustituido': 2, None: 3, 'modificado': 3}
+senado:ley_2344_2023 9 70 {None: 9}
+senado:ley_1575_2012 53 224 {None: 51, 'modificado': 2}
+senado:ley_0143_1994 97 390 {None: 92, 'modificado': 4, 'sustituido': 1}
+senado:ley_0590_2000 47 157 {None: 23, 'modificado': 15, 'derogado': 9}
+senado:ley_0643_2001 61 305 {None: 45, 'modificado': 11, 'parcial': 3, 'derogado': 2}
+senado:ley_0789_2002 52 441 {None: 43, 'derogado': 5, 'modificado': 2, 'inexequible': 2}
+senado:ley_0769_2002 181 1221 {'modificado': 46, None: 133, 'parcial': 1, 'derogado': 1}
+senado:decreto_0001_1984 285 1075 {'derogado': 276, 'inexequible': 6, None: 1, 'modificado': 2}
+senado:ley_0679_2001 39 174 {None: 35, 'derogado': 2, 'modificado': 2}
+senado:ley_1340_2009 34 148 {None: 29, 'derogado': 1, 'modificado': 3, 'parcial': 1}
+senado:decreto_1421_1993 188 719 {None: 169, 'modificado': 10, 'derogado': 3, 'nulo': 5, 'parcial': 1}
+senado:ley_0101_1993 134 462 {None: 115, 'modificado': 2, 'derogado': 16, 'parcial': 1}
+senado:ley_0715_2001 114 755 {None: 100, 'modificado': 9, 'parcial': 1, 'derogado': 2, 'inexequible': 2}
+senado:ley_2251_2022 24 125 {None: 24}
+senado:decreto_0678_2020 10 109 {None: 6, 'parcial': 1, 'inexequible': 3}
+senado:ley_0608_2000 31 106 {None: 21, 'derogado': 10}
+senado:ley_0087_1993 16 92 {None: 14, 'modificado': 2}
+senado:ley_1438_2011 149 674 {None: 137, 'modificado': 10, 'derogado': 2}
+senado:ley_2060_2020 15 73 {None: 15}
+senado:ley_1151_2007 160 1103 {'derogado': 109, 'inexequible': 6, None: 42, 'parcial': 2, 'modificado': 1}
+senado:ley_0697_2001 11 51 {None: 11}
+senado:decreto_1295_1994 98 432 {None: 69, 'inexequible': 19, 'modificado': 7, 'sustituido': 1, 'parcial': 2}
+senado:decreto_0812_2020 10 133 {None: 10}
+senado:ley_1286_2009 35 126 {None: 21, 'derogado': 13, 'modificado': 1}
+senado:decreto_2226_2019 25 369 {None: 25}
+senado:decreto_1422_2026 31 314 {None: 31}
+senado:ley_2166_2021 109 622 {None: 108, 'derogado': 1}
+senado:ley_0358_1997 18 62 {None: 15, 'derogado': 2, 'modificado': 1}
+senado:ley_1106_2006 7 57 {None: 7}
+senado:ley_0418_1997 154 598 {None: 75, 'modificado': 43, 'sustituido': 2, 'inexequible': 1, 'derogado': 14, 'decaido': 19}
+senado:ley_0066_1993 11 36 {'derogado': 7, None: 3, 'modificado': 1}
+senado:ley_0675_2001 87 379 {None: 84, 'modificado': 1, 'parcial': 1, 'derogado': 1}
+senado:decreto_0691_2017 15 98 {None: 14, 'modificado': 1}
+senado:ley_0099_1993 120 728 {None: 99, 'derogado': 10, 'modificado': 6, 'parcial': 1, 'sustituido': 4}
+senado:ley_0768_2002 49 228 {None: 47, 'inexequible': 1, 'derogado': 1}
+senado:ley_0139_1994 17 61 {None: 16, 'modificado': 1}
+senado:ley_1225_2008 11 158 {None: 9, 'modificado': 2}
+senado:ley_1005_2006 19 81 {None: 17, 'modificado': 2}
+senado:ley_0043_1993 39 169 {'derogado': 37, 'modificado': 1, None: 1}
+senado:ley_0510_1999 123 571 {None: 111, 'derogado': 6, 'inexequible': 4, 'parcial': 1, 'modificado': 1}
+senado:ley_0855_2003 2 25 {None: 2}
+senado:ley_1682_2013 73 416 {None: 66, 'modificado': 7}
+senado:ley_0610_2000 69 173 {None: 68, 'derogado': 1}
+senado:ley_0105_1993 71 381 {None: 67, 'parcial': 1, 'modificado': 1, 'derogado': 2}
+senado:ley_0185_1995 26 83 {None: 23, 'derogado': 2, 'sustituido': 1}
+senado:ley_0200_1995 178 600 {None: 178}
+senado:ley_0048_1993 64 247 {'derogado': 61, None: 3}
+senado:ley_0122_1994 11 42 {None: 7, 'modificado': 3, 'derogado': 1}
+senado:ley_0079_1993 8 37 {'derogado': 6, None: 2}
+senado:decreto_0350_1999 64 248 {None: 63, 'inexequible': 1}
+senado:ley_0756_2002 42 254 {None: 35, 'modificado': 1, 'derogado': 6}
+senado:ley_0549_1999 25 147 {'modificado': 7, None: 13, 'derogado': 1, 'inexequible': 2, 'decaido': 2}
+senado:ley_0791_2002 13 58 {None: 13}
+senado:ley_0782_2002 46 235 {None: 46}
+senado:ley_1380_2010 41 216 {'inexequible': 41}
+senado:ley_0119_1994 51 227 {None: 50, 'parcial': 1}
+senado:ley_1558_2012 39 233 {None: 32, 'modificado': 4, 'inexequible': 1, 'derogado': 2}
+senado:ley_1117_2006 4 35 {'modificado': 2, None: 2}
+senado:decreto_0356_1994 119 403 {None: 105, 'modificado': 13, 'derogado': 1}
+senado:ley_1551_2012 50 419 {None: 47, 'modificado': 1, 'inexequible': 2}
+senado:ley_1428_2010 2 29 {None: 2}
+senado:ley_1233_2008 14 57 {None: 14}
+senado:ley_0730_2001 33 114 {'derogado': 33}
+senado:ley_0820_2003 43 234 {None: 37, 'derogado': 5, 'parcial': 1}
+senado:ley_1579_2012 104 328 {None: 104}
+senado:ley_2232_2022 35 253 {None: 35}
+senado:ley_0345_1996 8 38 {None: 7, 'derogado': 1}
+senado:decreto_0677_2020 7 148 {None: 7}
+senado:ley_2183_2022 28 158 {None: 27, 'modificado': 1}
+senado:ley_0487_1998 9 55 {None: 8, 'derogado': 1}
+senado:ley_0299_1996 17 61 {None: 17}
+alt:ley_0030_1992 147 540 {None: 128, 'modificado': 8, 'parcial': 1, 'derogado': 10}
+alt:ley_1185_2008 26 197 {None: 26}
+alt:ley_0397_1997 89 477 {None: 69, 'modificado': 16, 'derogado': 4}
+alt:ley_0021_1992 116 229 {None: 111, 'inexequible': 5}
+alt:ley_0055_1985 65 162 {None: 57, 'modificado': 3, 'derogado': 4, 'inexequible': 1}
+alt:ley_0014_1983 90 179 {None: 75, 'derogado': 12, 'modificado': 3}
+alt:ley_0044_1990 30 94 {None: 25, 'modificado': 3, 'inexequible': 1, 'derogado': 1}
+alt:ley_0033_1968 12 62 {None: 12}
+alt:ley_0027_1974 12 44 {None: 10, 'modificado': 1, 'derogado': 1}
+alt:ley_0012_1986 21 115 {None: 17, 'modificado': 3, 'inexequible': 1}
+alt:ley_0021_1982 94 368 {None: 88, 'parcial': 1, 'derogado': 1, 'modificado': 3, 'inexequible': 1}
+alt:ley_0079_1988 161 478 {None: 159, 'modificado': 1, 'derogado': 1}
+alt:ley_0075_1986 108 718 {None: 104, 'modificado': 2, 'inexequible': 1, 'derogado': 1}
+alt:decreto_2649_1993 140 599 {None: 134, 'modificado': 5, 'derogado': 1}
+alt:ley_0027_1990 48 157 {None: 45, 'derogado': 2, 'parcial': 1}
+alt:ley_0026_1989 11 49 {None: 11}
+alt:decreto_1079_2015 1263 6531 {None: 1000, 'modificado': 129, 'derogado': 47, 'parcial': 1, 'nulo': 1, 'decaido': 1, 'sustituido': 84}
+alt:ley_0030_1988 43 413 {'derogado': 43}
+alt:ley_0050_1990 117 561 {None: 117}
+alt:decreto_0350_1989 62 267 {None: 62}
+alt:ley_0051_1990 38 129 {'parcial': 1, None: 34, 'derogado': 2, 'modificado': 1}
+alt:decreto_1073_2015 1493 7125 {None: 1234, 'derogado': 102, 'modificado': 69, 'sustituido': 40, 'nulo': 48}
+alt:ley_0056_1981 36 139 {None: 34, 'derogado': 1, 'parcial': 1}
+alt:decreto_0437_1992 27 109 {'derogado': 27}
+alt:ley_0048_1968 6 76 {None: 6}
+alt:ley_0153_1887 327 619 {None: 289, 'derogado': 36, 'modificado': 2}
+alt:decreto_1085_2015 311 1348 {None: 228, 'nulo': 2, 'sustituido': 75, 'modificado': 6}
+alt:ley_0075_1968 67 221 {None: 52, 'derogado': 14, 'modificado': 1}
+alt:decreto_1076_2015 2152 11706 {None: 2005, 'sustituido': 67, 'modificado': 76, 'derogado': 1, 'parcial': 3}
+alt:decreto_0721_1994 7 27 {'derogado': 7}
+alt:ley_0009_1989 128 338 {'derogado': 39, 'sustituido': 17, None: 61, 'modificado': 3, 'parcial': 7, 'inexequible': 1}
+alt:decreto_1833_2016 990 4565 {None: 876, 'modificado': 44, 'reubicado': 2, 'sustituido': 33, 'decaido': 21, 'derogado': 14}
+alt:decreto_1080_2015 919 4843 {'modificado': 161, None: 748, 'sustituido': 9, 'derogado': 1}
+alt:decreto_1071_2015 2069 9261 {None: 1731, 'modificado': 190, 'derogado': 43, 'sustituido': 104, 'parcial': 1}
+alt:decreto_1066_2015 1695 8349 {None: 1517, 'derogado': 24, 'modificado': 31, 'sustituido': 122, 'parcial': 1}
+alt:decreto_1067_2015 535 2363 {None: 365, 'modificado': 112, 'derogado': 14, 'sustituido': 37, 'parcial': 3, 'reubicado': 4}
+alt:decreto_1154_2020 2 109 {None: 2}
+alt:decreto_1072_2015 1660 7779 {None: 1433, 'derogado': 9, 'modificado': 99, 'sustituido': 114, 'parcial': 2, 'nulo': 3}
+alt:decreto_1069_2015 1609 6964 {None: 1420, 'parcial': 3, 'modificado': 132, 'derogado': 12, 'nulo': 9, 'sustituido': 33}
+alt:decreto_1077_2015 1993 11536 {None: 1483, 'modificado': 421, 'derogado': 54, 'parcial': 5, 'nulo': 4, 'sustituido': 26}
+fp:ley_0010_1991 29 168 Ley 10 de 1991
+fp:ley_0089_1988 8 142 Ley 89 de 1988
+fp:decreto_1604_1966 24 436 Decreto 1604 de 1966
+fp:decreto_1743_2015 141 485 Decreto 1743 de 2015
+fp:ley_0060_1968 25 161 Ley 60 de 1968
+fp:ley_0019_1970 3 183 Ley 19 de 1970
+fp:decreto_1902_1994 9 126 Decreto 1902 de 1994
+fp:decreto_0341_1988 101 362 Decreto 341 de 1988
+fp:ley_0026_1959 48 251 Ley 26 de 1959
+fp:decreto_1642_1991 103 1287 Decreto 1642 de 1991
+fp:decreto_0509_1988 20 171 Decreto 509 de 1988
+fp:decreto_0500_1997 5 121 Decreto 500 de 1997
+fp:decreto_0272_1957 21 158 Decreto 272 de 1957
+fp:decreto_1257_2001 11 134 Decreto 1257 de 2001
+fp:ley_0109_1985 41 208 Ley 109 de 1985
+senado:ley_0601_2000 8 32 {None: 8}
+alt:ley_0069_1946 17 116 {None: 16, 'parcial': 1}
+alt:ley_0012_1932 12 39 {None: 12}
+alt:ley_0050_1984 22 85 {None: 20, 'derogado': 1, 'parcial': 1}
+alt:decreto_1394_1970 93 264 {'derogado': 90, None: 2, 'nulo': 1}
+alt:decreto_0259_1992 6 33 {None: 6}
+bog:decreto_2272_1974 0 18 Decreto 2272 de 1974 Alcaldía Mayor de Bogotá, D.C.
+bog:decreto_2904_1966 3 89 Decreto 2904 de 1966 Nivel Nacional
+bog:ley_0024_1963 16 296 Ley 24 de 1963 Congreso de la República de Colombia
+sidn:ley_0077_1981 1 9 REPUBLICA DE COLOMBIA DIARIO FUNDADO EL 30 DE ABRIL DE 1864 OFICIAL Tarifa Posta
+sidn:ley_0021_1932 0 4 REPUBLICA DE COLOMBIA"
+sidn:ley_0030_1982 0 5 REPUBLICA DE COLOM31A DIARIO FUNDADO EL 30 DE ABRIL DE 1864 OFICIAL Tarifa de la
+sidn:ley_0014_1982 0 4 260 Miércoles 3 de febrero d e DIARIO OFICIAL:
+sidn:ley_0052_1977 0 6 D I A R I O O F I C I A L Jueves 26 Je . eneró de 1978 65
+sidn:ley_0128_1941 8 13 D I A R I O a f f C X A L §07
+ev:mincit_1967_1990 0 1 {}
+ev:oficio_dian_32145_2019 0 85 {}
+mincit:decreto_0584_1975 0 0 
+ev:decreto_1625_2021_datos 0 0 {}
+ev:decreto_1625_2021_datos2 0 0 {}
+alt:resolucion_contaduria_0354_2007 6 37 {'modificado': 2, 'derogado': 3, None: 1}
+alt:resolucion_contaduria_0156_2018 3 41 {None: 3}
+alt:decreto_1084_2015 1196 5737 {'sustituido': 1, None: 1186, 'modificado': 9}
+alt:ley_0003_1991 43 206 {None: 38, 'modificado': 3, 'derogado': 2}
+alt:decreto_0111_1996 128 338 {None: 118, 'modificado': 6, 'inexequible': 4}
+alt:decreto_1730_1991 833 3225 {None: 793, 'derogado': 23, 'modificado': 11, 'inexequible': 5, 'parcial': 1}
+alt:codigo_sustantivo_trabajo 504 1610 {None: 295, 'modificado': 122, 'sustituido': 18, 'derogado': 63, 'inexequible': 6}
+fp:constitucion_politica_1886 210 624 ﻿
+tr:decreto_0946_2018 2 42 {None: 2}
+tr:decreto_0963_2020 4 59 {None: 4}
+tr:decreto_0176_2022 3 45 {None: 3}
+ev:oficio_16044_2018 0 39 {}
+ev:oficio_23306_2019 0 41 {}
+senado:ley_2220_2022 146 806 {None: 146}
+ev:resolucion_dian_0084_2019 4 25 {None: 4}
+ev:oficio_7653_2025 0 105 {}
+ev:decreto_4400_2004 22 92 {None: 17, 'parcial': 1, 'modificado': 4}
+senado:ley_2332_2023 55 241 {None: 55}
+ley_1609_2013 7 68 {None: 7}
+decreto_0719_2018 2 43 {None: 2}
+ley_0181_1995 92 319 {None: 81, 'inexequible': 2, 'modificado': 3, 'derogado': 2, 'sustituido': 4}
+ley_2195_2022 69 386 {None: 64, 'inexequible': 5}
+decreto_0927_2023 152 570 {None: 152}
+ley_2070_2020 18 115 {None: 18}
+senado:ley_0226_1995 26 83 {None: 26}
+senado:ley_1985_2019 21 104 {None: 21}
+senado:ley_0819_2003 28 119 {None: 26, 'parcial': 1, 'inexequible': 1}
+senado:ley_2468_2025 16 134 {None: 16}
+senado:ley_1636_2013 50 205 {None: 43, 'modificado': 7}
+senado:ley_2381_2024 95 679 {None: 95}
+senado:decreto_1599_2026 90 279 {None: 90}
+senado:ley_0909_2004 59 501 {None: 54, 'modificado': 4, 'inexequible': 1}
+senado:ley_2553_2025 22 145 {None: 22}
+senado:ley_1420_2010 94 229 {None: 91, 'parcial': 1, 'inexequible': 2}
+senado:ley_1483_2011 2 32 {None: 2}
+senado:ley_1676_2013 91 416 {None: 91}
+senado:ley_0270_1996 238 1115 {'modificado': 68, None: 161, 'parcial': 1, 'derogado': 5, 'sustituido': 1, 'decaido': 2}
+senado:ley_0004_1992 22 94 {None: 22}
+senado:decreto_0444_2020 20 153 {None: 20}
+senado:ley_2486_2025 18 114 {None: 18}
+senado:ley_1675_2013 23 99 {None: 23}
+camara_ley_rescate 0 8 {}
+minhacienda_texto_definitivo_rescate 0 0 {}
+camara_texto_conciliado_rescate 0 0 {}
+camara_fe_erratas_rescate 0 0 {}
+decreto_0789_2020 5 104 {None: 5}
+senado:ley_1369_2009 43 256 {None: 37, 'derogado': 1, 'parcial': 1, 'modificado': 4}

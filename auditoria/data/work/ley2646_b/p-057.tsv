@@ -1,0 +1,67 @@
+0.3011	0.0669	0.0759	0.0203	1.00	2646
+0.1356	0.1054	0.7174	0.0144	1.00	Los combustibles que excedan los volúmenes autorizados o que sean
+0.1356	0.1206	0.7172	0.0116	1.00	comercializados por fuera del distrito estarán sujetos al régimen tributario ordinario
+0.1354	0.1353	0.1865	0.0130	1.00	que les corresponda.
+0.1333	0.1613	0.7218	0.0147	1.00	La Comisión de Reguloción de Energía y Gas (CREG), en el marco de sus
+0.1379	0.1744	0.7174	0.0157	1.00	competencias, adoptará las medidas necesarias para que los beneficios tributarios
+0.1356	0.1904	0.7195	0.0131	1.00	previstos en el presente artículo se reflejen integramente en el precio de venta al
+0.1356	0.2047	0.1494	0.0134	1.00	consumidor final.
+0.1333	0.2309	0.7197	0.0170	1.00	Parágrafo. El Gobierno nacional reglamentará lo dispuesto en el presente artículo
+0.1379	0.2453	0.7149	0.0134	1.00	a más tardar dentro de los tres (3) meses siguientes a la entrada en vigencia de
+0.1332	0.2582	0.7197	0.0168	1.00	esta Ley. Los beneficios tributarios serán aplicables a portir del 1 de enero de 2027
+0.1333	0.2747	0.4161	0.0160	1.00	y exclusivomente durante los años 2027 y 2028.
+0.4388	0.3006	0.1084	0.0144	1.00	CAPÍTULO II.
+0.1747	0.3153	0.6414	0.0133	1.00	DISPOSICIONES EN EL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIOS DE
+0.3954	0.3313	0.1954	0.0120	1.00	PERSONAS NATURALES
+0.1356	0.3573	0.7195	0.0148	1.00	ARTÍCULO 47. Modifíquese el numerol 10 del artículo 206 del Estatuto Tributorio, el
+0.1352	0.3714	0.1572	0.0161	1.00	cual quedará así:
+0.1586	0.3996	0.6944	0.0161	1.00	10. El veinticinco por ciento (25%) del valor total de los pagos laborales, limitado
+0.1609	0.4140	0.6920	0.0120	1.00	anualmente a seiscientas treinta (630) UVT. El cálculo de esta renta exenta se
+0.1609	0.4287	0.6943	0.0133	1.00	efectuará una vez se detraiga del valor total de los pagos laborales recibidos
+0.1586	0.4419	0.6966	0.0148	1.00	por el trobajador, los ingresos no constitutivos de renta, los deducciones y las
+0.1609	0.4564	0.6391	0.0116	1.00	demás rentas exentas diferentes a la establecida en el presente numeral.
+0.1356	0.4825	0.7197	0.0159	1.00	ARTICULO 48. Modifíquese el artículo 241 del Estatuto Tributario, el cual quedará así:
+0.1586	0.5116	0.6944	0.0160	1.00	Artículo 241. Tarifa para las personas naturales residentes y asignaciones y
+0.1609	0.5273	0.6943	0.0107	1.00	donaciones modales. El impuesto sobre la renta de las personas naturales
+0.1586	0.5407	0.6943	0.0117	1.00	residentes en el país, de las sucesiones de causantes residentes en el pais, y de
+0.1609	0.5538	0.6944	0.0133	1.00	los bienes destinados a fines especiales, en virtud de donaciones o asignaciones
+0.1609	0.5698	0.5287	0.0116	1.00	modales, se determinará de acuerdo con la siguiente tabla:
+0.1861	0.6015	0.0554	0.0106	1.00	Desde
+0.1862	0.6163	0.0529	0.0131	0.30	(UVT)
+0.1770	0.6599	0.0460	0.0131	1.00	>720
+0.2874	0.6017	0.0529	0.0116	1.00	Hasta
+0.2874	0.6163	0.0506	0.0131	0.30	(UVT)
+0.2966	0.6381	0.0345	0.0131	1.00	720
+0.2874	0.6599	0.0506	0.0131	1.00	1.090
+0.3954	0.6017	0.0529	0.0116	0.50	Tarifa
+0.3837	0.6158	0.0808	0.0126	1.00	marginal
+0.4092	0.6381	0.0276	0.0131	1.00	0%
+0.4069	0.6599	0.0299	0.0131	1.00	9%
+0.5701	0.6090	0.1517	0.0131	1.00	Impuesto en UVT
+0.1770	0.6890	0.0598	0.0131	1.00	>1.090
+0.2872	0.6888	0.0508	0.0149	1.00	1.700
+0.4023	0.6890	0.0391	0.0131	1.00	19%
+0.1770	0.7267	0.0598	0.0116	1.00	>1.700
+0.2897	0.7267	0.0483	0.0131	1.00	4.100
+0.4023	0.7267	0.0391	0.0131	1.00	28%
+0.1770	0.7630	0.0598	0.0117	1.00	>4.100
+0.2873	0.7630	0.0507	0.0119	1.00	8.670
+0.4023	0.7631	0.0391	0.0131	1.00	33%
+0.1768	0.8004	0.0602	0.0125	1.00	>8.670
+0.2828	0.7994	0.0598	0.0131	1.00	18.970
+0.4023	0.7994	0.0391	0.0131	1.00	35%
+0.1769	0.8368	0.0716	0.0124	1.00	>18.970
+0.2827	0.8370	0.0600	0.0120	1.00	31.000
+0.4023	0.8372	0.0391	0.0131	1.00	37%
+0.4736	0.6567	0.3379	0.0134	0.50	| (Base gravable en UVT - 720 UVT) x 9%
+0.4805	0.6787	0.3310	0.0147	0.50	(Base gravable en UVT - 1.090 UVT) ×
+0.4828	0.6933	0.1149	0.0116	0.50	19% + 33 UVT
+0.4805	0.7151	0.3333	0.0145	0.50	(Base gravable en UVT - 1.700 UVT) ×
+0.4805	0.7293	0.1264	0.0134	0.50	28% + 149 UVT
+0.4805	0.7527	0.3310	0.0133	0.50	(Base gravable en UVT - 4.100 UVT) ×
+0.4805	0.7660	0.1287	0.0133	0.50	33% + 821 UVT
+0.4805	0.7892	0.3333	0.0148	0.50	(Base gravoble en UVT - 8.670 UVT) ×
+0.4805	0.8038	0.1425	0.0116	0.50	35% + 2.329 UVT
+0.4805	0.8270	0.3333	0.0145	0.50	(Base gravoble en UVT - 18.970 UVT) x
+0.4805	0.8400	0.1425	0.0133	0.50	37% + 5.934 UVT
+0.8276	0.8706	0.0253	0.0131	1.00	57

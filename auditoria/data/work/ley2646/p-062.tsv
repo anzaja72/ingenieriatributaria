@@ -1,0 +1,77 @@
+0.3432	0.0683	0.0755	0.0174	1.00	2646
+0.1579	0.1031	0.6957	0.0146	1.00	invernadero (GEI) para cada combustible determinado, expresado en unidad de
+0.1602	0.1176	0.6934	0.0148	1.00	peso (kilogramo de CO2ea) por unidad energética (terajulios), de acuerdo con
+0.1601	0.1295	0.6959	0.0187	1.00	el volumen o peso del combustible. La torifo corresponderá a 0.75 UVT por
+0.1578	0.1438	0.6981	0.0186	1.00	tonelada de carbono equivalente (CO2eq) para el año 2027, 0,85 UVT para 2028,
+0.1601	0.1583	0.6936	0.0168	1.00	1,10 UVT para 2029 en adelante. Los valores de la tarifa por unidad de combustible
+0.1579	0.1743	0.1716	0.0146	1.00	serán los siguientes:
+0.1968	0.2296	0.1373	0.0104	1.00	Combustible fósil
+0.2311	0.2775	0.0642	0.0119	1.00	Carbón
+0.2334	0.3067	0.0595	0.0116	0.50	Fuel oil
+0.2357	0.3358	0.0549	0.0116	0.30	ACPM
+0.2311	0.3647	0.0642	0.0119	0.50	Jet fuel
+0.2264	0.3936	0.0757	0.0108	0.50	Kerosene
+0.2265	0.4214	0.0733	0.0133	1.00	Gasolina
+0.2014	0.4520	0.1259	0.0116	1.00	Gas licuado de
+0.2265	0.4648	0.0712	0.0113	1.00	petróleo
+0.2174	0.5015	0.0938	0.0102	1.00	Gas natural
+0.3707	0.2296	0.0573	0.0103	1.00	Unidad
+0.4645	0.2221	0.1054	0.0136	0.50	Trifa en UVT
+0.4943	0.2355	0.0458	0.0116	1.00	2027
+0.5788	0.2214	0.1102	0.0144	0.50	Trifa en UVT
+0.6155	0.2354	0.0412	0.0117	1.00	2028
+0.7140	0.2077	0.0732	0.0134	1.00	Trifa en
+0.7136	0.2202	0.0739	0.0146	0.50	UVT 2029
+0.7368	0.2355	0.0275	0.0116	1.00	en
+0.7140	0.2471	0.0755	0.0131	1.00	adelante
+0.3570	0.2776	0.0801	0.0116	1.00	Tonelada
+0.4897	0.2762	0.0549	0.0131	1.00	2,1829
+0.6085	0.2758	0.0554	0.0138	1.00	2,4739
+0.7231	0.2747	0.0572	0.0131	1.00	3,2016
+0.3705	0.3062	0.0554	0.0125	0.50	Galón
+0.4897	0.3052	0.0618	0.0131	1.00	0,0111
+0.6087	0.3052	0.0572	0.0131	1.00	0,0125
+0.7231	0.3051	0.0550	0.0133	1.00	0,0162
+0.3729	0.3341	0.0528	0.0134	0.50	Galón
+0.4897	0.3328	0.0619	0.0133	1.00	0,0098
+0.6086	0.3327	0.0551	0.0134	1.00	0,0111
+0.7231	0.3328	0.0572	0.0131	1.00	0,0144
+0.3730	0.3634	0.0526	0.0131	0.50	Galón
+0.4897	0.3619	0.0618	0.0131	1.00	0,009%
+0.6083	0.3619	0.0556	0.0126	1.00	0,0109
+0.7227	0.3618	0.0557	0.0126	1.00	0,0141
+0.3753	0.3924	0.0503	0.0102	0.50	Galón
+0.4874	0.3910	0.0641	0.0131	1.00	0,0093ł
+0.6083	0.3908	0.0557	0.0127	1.00	0,0106
+0.7227	0.3909	0.0535	0.0126	1.00	0,0137
+0.3730	0.4215	0.0526	0.0116	0.50	Galón
+0.4897	0.4201	0.0618	0.0131	1.00	0,0085
+0.6082	0.4198	0.0558	0.0128	1.00	0,0097
+0.7230	0.4199	0.0551	0.0120	1.00	0,0125
+0.3730	0.4578	0.0526	0.0116	0.50	Galón
+0.4897	0.4563	0.0596	0.0132	1.00	0,0063
+0.6087	0.4564	0.0549	0.0116	1.00	0,0071
+0.7231	0.4564	0.0549	0.0116	1.00	0,0092
+0.3730	0.4956	0.0503	0.0116	1.00	Metro
+0.3684	0.5086	0.0596	0.0118	1.00	cúbico
+0.4897	0.5000	0.0618	0.0131	1.00	0,0015
+0.6087	0.5000	0.0549	0.0116	1.00	0.0017
+0.7231	0.5000	0.0549	0.0116	1.00	0,0022
+0.1601	0.5428	0.6935	0.0155	1.00	Parágrafo 3. El alcohol carburante con destino a la mezcla con gasolina para
+0.1624	0.5568	0.6912	0.0156	1.00	los vehiculos automotores y el biocombustible de origen vegetal, animal o
+0.1624	0.5716	0.6912	0.0130	1.00	producido a portir de residuos sólidos urbanos de producción nacional con
+0.1647	0.5850	0.6913	0.0149	1.00	destino a la mezcla con ACPM para uso en motores diésel, así como el
+0.1625	0.6001	0.6911	0.0134	1.00	Combustible Sostenible de Aviación (SAF) no están sujetos al impuesto nacional
+0.1645	0.6160	0.1058	0.0112	1.00	al carbono.
+0.1373	0.6424	0.7162	0.0145	1.00	ARTÍCULO 57. Adiciónese el artículo 221-1 o lo Ley 1819 de 2016, el cual quedará
+0.1396	0.6570	0.0320	0.0131	1.00	así:
+0.1648	0.6846	0.6911	0.0131	1.00	Artículo 221-1. Impuesto nacionol ol carbono sobre bienes con emisiones
+0.1625	0.6991	0.6934	0.0131	1.00	incorporadas. El impuesto nacional al carbono gravará también las emisiones
+0.1647	0.7113	0.6913	0.0156	1.00	de gases de efecto invernadero (GEI) incorporadas en los bienes intensivos en
+0.1648	0.7266	0.6911	0.0134	1.00	carbono señalados en el parágrafo 1 del presente artículo, sean de fabricación
+0.1625	0.7426	0.1945	0.0119	1.00	nacional o extranjera.
+0.1625	0.7689	0.3547	0.0145	1.00	Hecho generador. El impuesto se causa:
+0.1648	0.7964	0.6911	0.0134	1.00	a) En la importación para consumo de los bienes gravados, incluida su
+0.1648	0.8110	0.6911	0.0117	1.00	introducción al territorio aduanero nacional desde zona franca, en el momento
+0.1648	0.8241	0.4622	0.0131	1.00	de la aceptación de la declaración de importación.
+0.8307	0.8692	0.0252	0.0145	1.00	62

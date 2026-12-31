@@ -1,0 +1,62 @@
+0.3202	0.0680	0.0759	0.0196	1.00	2646
+0.1624	0.1053	0.6958	0.0147	1.00	importadores de bienes gravados solo deberán reportar las emisiones
+0.1624	0.1183	0.6936	0.0161	1.00	incorporadas, en los términos del ortículo 222-1, sin obligación de pago. El
+0.1602	0.1337	0.5492	0.0145	1.00	impuesto se causará a portir del primero (1) de enero de 2028.
+0.1396	0.1612	0.7162	0.0147	1.00	ARTÍCULO 58. Adiciónese el artículo 222-1 a lo Ley 1819 de 2016, el cual quedará
+0.1373	0.1773	0.0343	0.0116	0.50	así:
+0.1648	0.2035	0.6911	0.0131	1.00	Artículo 222-1. Base gravable, tarifa y liquidación del impuesto sobre bienes con
+0.1602	0.2180	0.2174	0.0131	1.00	emisiones incorporadas.
+0.1624	0.2450	0.6912	0.0145	1.00	Base gravable. La base gravable es la cantidad total de emisiones de GEI
+0.1625	0.2600	0.6934	0.0134	1.00	incorporadas en los bienes gravados, expresada en toneladas de dióxido de
+0.1625	0.2747	0.6934	0.0132	1.00	carbono equivalente (†CO¿eq). Resulta de multiplicar la cantidad de bienes, en
+0.1624	0.2871	0.6958	0.0147	1.00	toneladas de masa neta, por sus emisiones específicas incorporadas. Las
+0.1625	0.3023	0.6934	0.0116	1.00	emisiones específicas incorporadas comprenden las emisiones directas del
+0.1648	0.3169	0.6911	0.0116	1.00	proceso de producción y de sus precursores, y las indirectas por consumo de
+0.1625	0.3299	0.6934	0.0132	1.00	electricidad. Para los bienes fabricados en Colombia, las emisiones indirectas se
+0.3615	0.3431	0.4944	0.0131	1.00	or de emisión del Sistema Interconectado Nacional que
+0.1622	0.3580	0.1058	0.0125	1.00	publique la
+0.3844	0.3588	0.4714	0.0119	1.00	Planeación Minero Energética (UPME) para el año
+0.3707	0.3721	0.4874	0.0116	1.00	n, solvo que el fobricante acredite un factor menor por
+0.1621	0.3862	0.1425	0.0135	1.00	autogeneracion
+0.3982	0.3866	0.4600	0.0116	1.00	ratos de suministro de energía de fuentes renovables.
+0.1602	0.3997	0.4027	0.0116	1.00	Las emisiones específicas se determinarán así:
+0.1739	0.4272	0.6819	0.0134	1.00	a) Con los valores reales de la instalación de producción, calculados con una
+0.1965	0.4413	0.1493	0.0132	1.00	metodologia de
+0.4553	0.4403	0.4007	0.0152	1.00	reporte y verificación equivalente a la del
+0.1968	0.4564	0.1465	0.0117	1.00	Reglamento (UE)
+0.3432	0.4564	0.5149	0.0117	1.00	2023/956 o a las normas ISO 14064 e ISO 14067, y verificados
+0.1967	0.4681	0.6593	0.0168	1.00	por un organismo acreditado ante el Organismo Nacional de Acreditación
+0.1968	0.4840	0.6590	0.0116	1.00	de Colombia (ONAC) o por un organismo extronjero reconocido mediante
+0.1967	0.4972	0.3183	0.0130	1.00	acuerdo de reconocimiento mutuo.
+0.1739	0.5260	0.6842	0.0134	1.00	b) A falta de valores reales verificados, con los valores por defecto por
+0.1967	0.5388	0.6592	0.0145	1.00	producto y país de origen que cdopte el Ministerio de Ambiente y Desarrollo
+0.1942	0.5535	0.1150	0.0123	1.00	Sostenible, e
+0.3730	0.5552	0.4828	0.0102	1.00	odrá acoger los valores por detecto publicados por la
+0.1968	0.5683	0.1579	0.0102	1.00	Comisión Europeo
+0.3775	0.5679	0.3984	0.0134	1.00	ara el Mecanismo de Ajuste en Frontera por
+0.1964	0.5811	0.1609	0.0151	0.50	(CBAM). Para los b
+0.4737	0.5828	0.2677	0.0102	1.00	cuenten con valores por defec
+0.1968	0.5973	0.1167	0.0089	1.00	estos se calcu
+0.4119	0.5973	0.2723	0.0104	1.00	os factores de emisión de las D
+0.7366	0.5947	0.1196	0.0132	1.00	ces del Grupo
+0.1962	0.6099	0.1200	0.0141	1.00	Intergubernar
+0.3776	0.6118	0.2883	0.0104	1.00	de Expertos sobre el Cambio Clin
+0.1940	0.6216	0.1541	0.0153	1.00	y su refinamiento
+0.3913	0.6250	0.2952	0.0102	1.00	2019, y con declaraciones ambier
+0.7368	0.6250	0.1190	0.0102	1.00	de producto
+0.1968	0.6381	0.1625	0.0102	1.00	conformes a las no
+0.3774	0.6369	0.3048	0.0164	1.00	nas ISO 14025 y EN 15804, tomando
+0.6888	0.6395	0.1670	0.0087	1.00	como referencia la
+0.1921	0.6487	0.6661	0.0189	1.00	tecnología de producción predominonte en el país de origen. Los volores
+0.1945	0.6642	0.6636	0.0160	1.00	por defecto se incrementrán en un diez por ciento (10%) en 2028, en un
+0.1945	0.6787	0.6613	0.0161	1.00	veinte por ciento (20%) en 2029 y en un treinto por ciento (30%) a partir de
+0.1945	0.6932	0.3867	0.0161	1.00	2030, cualquiera que sea el origen del bien.
+0.1579	0.7209	0.6979	0.0161	1.00	Tarifa. La tarifa por tonelada de CO¿ea incorporada será el resultado de
+0.1602	0.7355	0.6957	0.0145	1.00	multiplicar la tarifa general por tonelada de carbono equivalente del artículo
+0.1601	0.7481	0.6981	0.0180	1.00	222 de esta ley, vigente en el año de causación, por el FPE del país de origen
+0.1602	0.7630	0.3204	0.0146	1.00	del bien. El impuesto se liquidará así:
+0.1602	0.7892	0.7002	0.0191	0.50	Impuesto = Base gravable (ICO,eq) x Tarifo general (UVT/ICOzea) × FPE del país
+0.1602	0.8052	0.2105	0.0146	1.00	de origen - Descuentos
+0.1579	0.8328	0.6979	0.0160	1.00	Factor de Participación en Emisiones (FPE). El FPE es la participación porcentual
+0.1602	0.8458	0.6979	0.0175	1.00	del país de origen en el total mundil de emisiones de GEI, sin incluir uso del
+0.8307	0.8706	0.0275	0.0145	1.00	65

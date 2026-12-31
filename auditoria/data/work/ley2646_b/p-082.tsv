@@ -1,0 +1,39 @@
+0.2600	0.0721	0.0787	0.0218	1.00	2646
+0.1650	0.1193	0.6906	0.0162	1.00	RP: Impuesto sobre lo renta por rentas pasivas provenientes de entidades
+0.1628	0.1337	0.6950	0.0145	1.00	controladas del exterior. Se calculará multiplicando la renta líquida pasiva por
+0.1605	0.1472	0.6951	0.0173	1.00	la tarifa general del artículo 240 del Estatuto Tributario (renta líquida pasiva x
+0.1601	0.1622	0.1386	0.0165	1.00	tarifa general).
+0.1606	0.1904	0.6261	0.0131	0.50	UD = UC + DPARL + DTAGC - DTAIC - INCRNGO - VIMPP - VNGO - RE - C
+0.1606	0.2193	0.2064	0.0133	1.00	UD: Utilidad Depurada.
+0.1606	0.2471	0.4794	0.0145	1.00	UC: Utilidad contable o financiero antes de impuestos.
+0.1628	0.2747	0.6927	0.0147	1.00	DPARL: Diferencias permanentes consagradas en la ley y que aumentan la renta
+0.1606	0.2892	0.0688	0.0131	1.00	líquida.
+0.1628	0.3167	0.6055	0.0147	1.00	DTAGC = Diferencias Temporarias que Aumentan el Gasto Contable.
+0.1628	0.3445	0.6032	0.0149	1.00	DTAIC = Diferencias Temporarias que Aumenton el Ingreso Contable.
+0.1628	0.3720	0.6950	0.0147	1.00	INCRNGO: Ingresos no constitutivos de renta ni ganancia ocasional que afectan
+0.1627	0.3856	0.2893	0.0142	1.00	la utilidad contable o financiera.
+0.1604	0.4124	0.6952	0.0191	1.00	VIMPP: Valor ingreso método de participación patrimonial del respectivo año
+0.1628	0.4288	0.0894	0.0145	1.00	gravable.
+0.1605	0.4548	0.6951	0.0173	1.00	VNGO: Valor neto de ingresos por ganancia ocasional que afectan la utilidad
+0.1626	0.4696	0.2000	0.0159	1.00	contable o financiera.
+0.1627	0.4970	0.6952	0.0182	1.00	RE: Rentas exentas por aplicación de tratados para evitar la doble imposición -
+0.1628	0.5113	0.6950	0.0163	1.00	CAN, las percibidas por el régimen de compañías holding colombionas -CHC y
+0.1606	0.5260	0.6972	0.0147	1.00	las rentas exentas de que tratan los literales a) y b) del numeral 4 y el numeral 7
+0.1627	0.5378	0.3489	0.0175	1.00	del artículo 235-2 del Estotuto Tributario.
+0.1628	0.5680	0.6950	0.0148	1.00	C: Compensación de pérdidas fiscales o excesos de renta presuntiva tomados
+0.1628	0.5827	0.6307	0.0147	1.00	en el año gravable y que no afectaron la utilidad contable del periodo.
+0.1628	0.6105	0.6927	0.0145	1.00	Cuando la Tasa de Tributación Depurada (TTD) sea inferior al quince por ciento
+0.1628	0.6233	0.6950	0.0162	1.00	(15%), se deberá determinar el valor del Impuesto a Adicionar (IA) para alcanzar
+0.1627	0.6380	0.3443	0.0174	1.00	la tosa del quince por ciento (15%), así:
+0.1606	0.6657	0.6950	0.0163	1.00	1.Para los contribuyentes sujetos a este artículo y al artículo 240-1 del Estatuto
+0.1628	0.6800	0.6927	0.0162	1.00	Tributario, cuyos estados financieros no sean objeto de consolidación, la
+0.1628	0.6947	0.6927	0.0147	1.00	diferencia positiva entre la Utilidad Depurada (UD) multiplicada por el quince
+0.1628	0.7078	0.6927	0.0162	1.00	por ciento (15%) y el Impuesto Depurodo (ID), será un mayor valor del impuesto
+0.1605	0.7218	0.6194	0.0167	1.00	sobre la renta, que deberá adicionarse al impuesto sobre la renta (IA).
+0.1628	0.7485	0.1628	0.0161	0.50	IA = (UD * 15%) - ID
+0.1606	0.7773	0.6950	0.0163	1.00	2. Los contribuyentes residentes fiscales en Colombia cuyos estados financieros
+0.1605	0.7912	0.6951	0.0171	1.00	sean objeto de consolidación en Colombia, deberán reolizar el siguiente
+0.1628	0.8067	0.1399	0.0145	1.00	procedimiento:
+0.1606	0.8327	0.6950	0.0162	1.00	2.1. Calcular la Tasa de Tributación Depurada del Grupo (TTDG) dividiendo la
+0.1606	0.8487	0.6950	0.0147	1.00	sumatoria de los Impuestos Depurados (2ID) de cada contribuyente residente
+0.8280	0.8692	0.0298	0.0145	1.00	82

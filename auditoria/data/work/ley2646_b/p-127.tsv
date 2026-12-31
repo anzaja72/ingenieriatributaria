@@ -1,0 +1,51 @@
+0.3065	0.0683	0.0760	0.0174	1.00	2646
+0.1566	0.1191	0.6984	0.0152	1.00	I) Margen prudencial: corresponde al monto en el que se estima que podría
+0.1589	0.1332	0.6961	0.0155	1.00	incrementarse la deuda neta en respuesta a choques macroeconómicos que
+0.1590	0.1497	0.6959	0.0116	1.00	deterioren el estado de las finanzas públicas. Otorga un margen de maniobra
+0.1588	0.1620	0.6431	0.0158	1.00	para que, en respuesta a estos choques, no se supere el limite de deuda.
+0.1589	0.1895	0.6960	0.0148	1.00	m) Ancla de deuda: nivel prudencial de la deuda neta. Este resulta de la
+0.1590	0.2047	0.5184	0.0134	1.00	diferencia entre el límite de deuda y el margen prudencial.
+0.1589	0.2324	0.6960	0.0133	1.00	n) Evento sobreviniente: hecho o circunstancia que ocurre o se manifiesta de
+0.1590	0.2471	0.6959	0.0116	1.00	manera repentina, que no era razonablemente previsible al momento de su
+0.1590	0.2613	0.6959	0.0120	1.00	configuración y que produce una alteración sustancial de las condiciones
+0.1590	0.2747	0.1751	0.0116	1.00	macroeconómicas.
+0.1590	0.3020	0.6959	0.0134	1.00	Parágrafo 2. Senda del Balance Primario Neto Estructural que propende por la
+0.1589	0.3165	0.6959	0.0122	1.00	convergencia de la deuda neta al ancla de deuda. Antes del 15 de diciembre
+0.1589	0.3297	0.6960	0.0162	1.00	del año de inicio de cada periodo constitucionol de gobierno, el Gobierno
+0.1567	0.3445	0.6982	0.0131	1.00	Nacional calculará la senda de valores del balance primario neto estructural
+0.1589	0.3579	0.6960	0.0142	1.00	que propende por la convergencia de la deuda neta al ancla de deuda. Esta
+0.1567	0.3733	0.7005	0.0133	1.00	senda deberá ser usada como referencia para el establecimiento de las metas
+0.1589	0.3860	0.6960	0.0139	1.00	fiscales y se incluirá en el mismo decreto que expedirá el Gobierno nacional con
+0.1567	0.3997	0.5737	0.0145	1.00	los valores mínimos del BPNE de los que trata el presente artículo.
+0.1613	0.4157	0.5622	0.0116	1.00	Esta senda estará definida de acuerdo con la siguiente fórmula:
+0.3594	0.4419	0.2926	0.0148	0.50	BPNE, = BPN* + 0,1 * (DNg-1 - 55)
+0.1567	0.4707	0.0968	0.0133	1.00	En donde:
+0.1567	0.4985	0.3525	0.0131	1.00	BPNE: Bolance primorio neto estructural
+0.1590	0.5113	0.6959	0.0134	1.00	BPN*: Balance primario neto que se estima es requerido para estabilizar la
+0.1589	0.5272	0.1131	0.0124	1.00	deuda neta.
+0.1590	0.5538	0.6959	0.0116	1.00	Esta estimación se realizará tomando como referencia el nivel de deuda
+0.1566	0.5664	0.6983	0.0151	1.00	registrado en la vigencia inmediatamente anterior a la expedición del decreto
+0.1889	0.5813	0.3525	0.0133	1.00	que trata el presente artículo,
+0.1590	0.5959	0.6959	0.0134	1.00	macroeconómicas previstas y los riesgos previsibles duronte el periodo
+0.1589	0.6088	0.6960	0.0144	1.00	constitucional del gobierno. Este valor será fijo para efectos de la aplicación de
+0.1590	0.6233	0.6959	0.0133	1.00	la fórmula contenida en el presente parágrafo durante cada periodo
+0.1567	0.6380	0.2488	0.0133	1.00	constitucional de Gobierno.
+0.1567	0.6657	0.7005	0.0163	1.00	DN-1: Deuda neta de la vigencia anterior expresada como porcentaje del PIB.
+0.1544	0.6933	0.7005	0.0160	1.00	El Ministerio de Hacienda y Crédito Público y el Comité Autónomo de la Regla
+0.1542	0.7056	0.7007	0.0192	1.00	Fiscal estimarán el balance primario neto que se estimo es requerido para
+0.1567	0.7207	0.6982	0.0148	1.00	estabilizar la deuda neta. Esta estimación se realizará teniendo en cuenta, al
+0.1567	0.7353	0.5461	0.0133	1.00	menos, las condiciones esperadas de crecimiento económico,
+0.7097	0.7367	0.1452	0.0107	1.00	la tasa de interés
+0.1567	0.7485	0.3986	0.0161	1.00	implícita de lo deuda, la tasa de interés a
+0.5806	0.7515	0.0392	0.0087	1.00	cual
+0.6521	0.7500	0.2028	0.0102	1.00	efectuarán los nuevos
+0.1567	0.7631	0.3986	0.0145	1.00	desembolsos de deuda, la tasa de cambio,
+0.5968	0.7645	0.2581	0.0102	1.00	el de deuda registrado en la
+0.1567	0.7773	0.4032	0.0148	1.00	vigencia inmediatamente anterior o la exped
+0.5737	0.7773	0.2834	0.0120	1.00	ción del decreto del que trata el
+0.1566	0.7893	0.3989	0.0175	1.00	presente ortículo, y lo inflación durante el per
+0.7258	0.7920	0.1175	0.0133	1.00	de gobierno.
+0.1566	0.8180	0.6983	0.0177	1.00	El Comité Autónomo de la Regla Fiscal enviará su estimación del valor de este
+0.1544	0.8327	0.7005	0.0147	1.00	parámetro al Gobierno Nacional a más tardar el 15 de noviembre del año de
+0.1567	0.8473	0.6982	0.0147	1.00	inicio de cada periodo constitucionol de gobierno, y publicará un documento
+0.8180	0.8706	0.0369	0.0131	1.00	127

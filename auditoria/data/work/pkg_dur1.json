@@ -1,0 +1,3496 @@
+[
+ {
+  "caso": 51,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.4.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.4.1. TRATAMIENTO DE LAS DONACIONES REALIZADAS A ENTIDADES PERTENECIENTES AL RÉGIMEN ESPECIAL DEL IMPUESTO",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 1 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "158-1",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "158-1"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   975,
+   976
+  ],
+  "ctx": [
+   "PARÁGRAFO. <*Ver Notas del Editor> Las donaciones e inversiones que se realicen en investigación, desarrollo tecnológico e innovación, se rigen por lo dispuesto en los »artículos 158-1«* y 256 del Estatuto Tributario. A las donaciones efectuadas a programas creados por las instituciones de educación superior, aprobados por el Ministerio de Educación Nacional, que sean entidades sin ",
+   "ucación Nacional, que sean entidades sin ánimo de lucro y que beneficien a estudiantes de estratos 1, 2 y 3 a través de becas de estudio total o parcial que podrán incluir manutención, hospedaje, transporte, matrícula, útiles y libros les resulta aplicable el »inciso segundo del artículo 158-1«* y el parágrafo 3 del artículo 256 del Estatuto Tributario."
+  ],
+  "destino_info": "ARTÍCULO 158-1. DEDUCCIÓN POR DONACIONES E INVERSIONES EN INVESTIGACIÓN, DESARROLLO TECNOLÓGICO E INNOVACIÓN.  | <Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 52,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.3",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.3. REGISTRO WEB. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "364-5",
+  "cls": "vigente",
+  "link": [
+   "decreto_1625_2016",
+   "364-5"
+  ],
+  "sub": [
+   "num:5",
+   "par:2"
+  ],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1058,
+   1059
+  ],
+  "ctx": [
+   "3. Los nombres e identificación de las personas que ocupan cargos gerenciales, directivos o de control de que trata el »numeral 5 del parágrafo 2 del artículo 364-5 del Estatuto Tributario«, en el proceso de actualización solo se adjuntará cuando existan modificaciones frente a la información reportada en el proceso de calificación o permanencia o de actualización del año anterior. ",
+   "4. Los nombres e identificación de los fundadores de que trata el »numeral 7 del parágrafo 2 del artículo 364-5 del Estatuto Tributario«, solo se adjuntarán en el proceso de actualización cuando existan modificaciones frente a la información reportada en el proceso de calificación o permanencia o de actualización en el año anterior. "
+  ],
+  "destino_info": "ARTÍCULO 364-5. REGISTRO WEB Y REMISIÓN DE COMENTARIOS DE LA SOCIEDAD CIVIL.  | <Artículo adicionado por el artículo 162 de la Ley 1819 de 2016. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 53,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.24",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.24. DETERMINACIÓN DEL BENEFICIO NETO O EXCEDENTE DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.2",
+  "cls": "sustituido",
+  "link": [
+   "estatuto_tributario",
+   "1.2.1.5.1.2"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1155
+  ],
+  "ctx": [
+   "LAS ENTIDADES DEL RÉGIMEN ESPECIAL. <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:> El beneficio neto o excedente fiscal de que trata el artículo 357 del Estatuto Tributario, de los sujetos a que se refiere el »artículo 1.2.1.5.1.2. de este decreto« que se encuentren calificados o clasificados en el Registro Único (RUT), en el Régimen Especial, se calculará de acuerdo con el siguiente procedimiento: "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.2. ENTIDADES CONTRIBUYENTES DEL RÉGIMEN ESPECIAL.  | <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 54,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.24",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.24. DETERMINACIÓN DEL BENEFICIO NETO O EXCEDENTE DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.20",
+  "cls": "sustituido",
+  "link": [
+   "estatuto_tributario",
+   "1.2.1.5.1.20"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1156
+  ],
+  "ctx": [
+   "1. Del total de los ingresos fiscales de que trata el »artículo 1.2.1.5.1.20. de este decreto« se restarán los egresos fiscales de que trata el artículo 1.2.1.5.1.21. de este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.20. INGRESOS.  | <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 55,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.24",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.24. DETERMINACIÓN DEL BENEFICIO NETO O EXCEDENTE DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.21",
+  "cls": "sustituido",
+  "link": [
+   "estatuto_tributario",
+   "1.2.1.5.1.21"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1157
+  ],
+  "ctx": [
+   "1. Del total de los ingresos fiscales de que trata el artículo 1.2.1.5.1.20. de este decreto se restarán los egresos fiscales de que trata el »artículo 1.2.1.5.1.21. de este decreto«. "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.21. EGRESOS.  | <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 56,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.36",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.36. TARIFAS DEL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIO DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.24",
+  "cls": "sustituido",
+  "link": [
+   "estatuto_tributario",
+   "1.2.1.5.1.24"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1201,
+   1202
+  ],
+  "ctx": [
+   "2.3. La parte del beneficio neto o excedente a que se refiere el »artículo 1.2.1.5.1.24. de este decreto«, que no se invierta en los programas que desarrollen su objeto social, tendrán el carácter de gravable en el año en que se debió realizar la inversión. ",
+   "2.4. La parte del beneficio neto o excedente a que se refiere el »artículo 1.2.1.5.1.24. de este decreto«, que no cumpla con los requisitos establecidos en la ley para su inversión, que la decisión no se tome por el máximo órgano de la entidad o que se tome de manera extemporánea. "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.24. DETERMINACIÓN DEL BENEFICIO NETO O EXCEDENTE DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL.  | <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 57,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.36",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.36. TARIFAS DEL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIO DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.25",
+  "cls": "sustituido",
+  "link": [
+   "estatuto_tributario",
+   "1.2.1.5.1.25"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1204
+  ],
+  "ctx": [
+   "2.7. En el caso de renta por comparación patrimonial, estará gravada la diferencia patrimonial no justificada de conformidad con el »artículo 1.2.1.5.1.25. de este decreto«. "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.25. RENTA POR COMPARACIÓN PATRIMONIAL.  | <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 58,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.1.36",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.1.36. TARIFAS DEL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIO DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.22",
+  "cls": "parcial",
+  "link": [
+   "estatuto_tributario",
+   "1.2.1.5.1.22"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1205
+  ],
+  "ctx": [
+   "2.8. Cuando las inversiones a que se refiere el »artículo 1.2.1.5.1.22. de este decreto«, se destinen a fines diferentes a lo establecido en dicho artículo y no se reinviertan en las actividades meritorias conforme con la calificación de esta entidad. "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.22. INVERSIONES.  | <Artículo declarado parcialmente NULO. Queda vigente el siguiente texto:> <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 59,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.2.14",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.2.14. PROCEDIMIENTO PARA LA EXCLUSIÓN DE LAS ENTIDADES DEL RÉGIMEN ESPECIAL PARA LAS ENTIDADES DE QUE T",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "87",
+  "cls": "derogado",
+  "link": [
+   "ley_1437_2011",
+   "87"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1308
+  ],
+  "ctx": [
+   "administrativo proceden los recursos de reposición y apelación, en los términos señalados en el Código de Procedimiento Administrativo y de lo Contencioso Administrativo y surtirá los efectos una vez una vez en firme el acto administrativo en los términos del »artículo 87 de este Código«. "
+  ],
+  "destino_info": "ARTICULO 87. LIMITACIÓN DE LOS COSTOS A PROFESIONALES INDEPENDIENTES Y COMISIONISTAS.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 60,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.4.10",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.4.10. REGISTRO ÚNICO (RUT). ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.5.1.2",
+  "cls": "sustituido",
+  "link": [
+   "decreto_1625_2016",
+   "1.2.1.5.1.2"
+  ],
+  "sub": [
+   "inc:2",
+   "par:2"
+  ],
+  "subfalta": [
+   "inc:2"
+  ],
+  "submuerta": [],
+  "ids": [
+   1371
+  ],
+  "ctx": [
+   "4 Los contribuyentes del parágrafo transitorio 2 del artículo 19 del Estatuto y el »inciso segundo del parágrafo 2 del artículo 1.2.1.5.1.2. de este decreto«, que venían registrados a treinta y uno (31) de diciembre de 2016 en el Registro Único (RUT) con responsabilidad 06 - Ingresos y Patrimonio o no tenían responsabilidad en renta, se entienden automáti"
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.5.1.2. ENTIDADES CONTRIBUYENTES DEL RÉGIMEN ESPECIAL.  | <Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 61,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.5.4.10",
+  "titulo_origen": "ARTÍCULO 1.2.1.5.4.10. REGISTRO ÚNICO (RUT). ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 2 del Decreto 2150 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.6.1.2.11",
+  "cls": "vigente",
+  "link": [
+   "decreto_1625_2016",
+   "1.6.1.2.11"
+  ],
+  "sub": [
+   "lit:a",
+   "num:3"
+  ],
+  "subfalta": [
+   "lit:a"
+  ],
+  "submuerta": [],
+  "ids": [
+   1376
+  ],
+  "ctx": [
+   "3.1. de este decreto se clasificarán como contribuyentes del impuesto sobre la renta y complementario en el régimen ordinario, para lo cual se registrarán y/o actualizarán el Registro Único (RUT) con dicha responsabilidad, de conformidad con lo señalado en el »numeral 3 del literal a) del artículo 1.6.1.2.11. de este decreto«. En caso que corresponda a una propiedad horizontal de uso residencial adjuntará los documentos que soporten tal condición para que continúen como no contribuyentes de conformidad con el artículo 33 "
+  ],
+  "destino_info": "ARTÍCULO 1.6.1.2.11. DOCUMENTOS PARA LA FORMALIZACIÓN DE LA INSCRIPCIÓN EN EL REGISTRO ÚNICO (RUT).  | <Artículo modificado por el artículo 8 del Decreto 678 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 62,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.7.7",
+  "titulo_origen": "ARTÍCULO 1.2.1.7.7. RENTA O PÉRDIDA DE LOS PARTÍCIPES EN EL NEGOCIO DE LA GANADERÍA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "276",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "276"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1430
+  ],
+  "ctx": [
+   "4. Si el negocio no se liquida en el mismo año de su constitución, la diferencia entre el valor asignado a los semovientes al celebrarse el contrato y el establecido según el artículo 18 de la Ley 20 de 1979 (hoy »artículo 276 del Estatuto Tributario«), se distribuirá entre los partícipes a título de valorización, de acuerdo a la proposición indicada en el contrato, o por partes iguales, según se indica en la regla primera."
+  ],
+  "destino_info": "ARTICULO 276. VALOR DE LOS SEMOVIENTES.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 63,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.10.4",
+  "titulo_origen": "ARTÍCULO 1.2.1.10.4. TRATAMIENTO DE LOS DIVIDENDOS Y PARTICIPACIONES QUE SE DISTRIBUYAN A PARTIR DEL PRIMERO (1) DE ENER",
+  "estado_origen": "modificado",
+  "nota_origen": "<Artículo (inciso 1, los numerales 1 y 2 y el parágrafo 1) modificados por el artículo 1 del Decreto 1103 de 2023. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1474
+  ],
+  "ctx": [
+   "o los dividendos o participaciones correspondan a utilidades gravadas, conforme con lo dispuesto en el parágrafo 2 del artículo 49 del Estatuto Tributario, provenientes de proyectos calificados como megainversión, que cumplieron los requisitos previstos en el »artículo 235-3« del Estatuto y suscribieron contrato de estabilidad tributaria hasta el treinta y uno (31) de diciembre de 2022, estarán sometidos a la tarifa del impuesto sobre la renta del veintisiete por ciento ("
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 64,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.10.5",
+  "titulo_origen": "ARTÍCULO 1.2.1.10.5. TRATAMIENTO DE LOS DIVIDENDOS Y PARTICIPACIONES QUE SE DISTRIBUYAN A PARTIR DEL PRIMERO (1) DE ENER",
+  "estado_origen": "modificado",
+  "nota_origen": "<Artículo (inciso 1, los numerales 1 y 2 y el parágrafo 1 ) modificado por el artículo 2 del Decreto 1103 de 2023. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1482,
+   1486
+  ],
+  "ctx": [
+   "Lo dispuesto en este numeral no aplica a los dividendos y participaciones provenientes de proyectos calificados como megainversión que cumplieron los requisitos previstos en el »artículo 235-3« del Estatuto y suscribieron contrato de estabilidad tributaria hasta el treinta y uno (31) de diciembre de 2022 durante el término de vigencia del respectivo contrato y siempre que se cumplan las con",
+   "do los dividendos o participaciones correspondan a utilidades gravadas, conforme con lo dispuesto en el parágrafo 2 del artículo 49 del Estatuto Tributario, provenientes de proyectos calificados como megainversión que cumplieron los requisitos previstos en el »artículo 235-3« del Estatuto y suscribieron contrato de estabilidad tributaria hasta el treinta y uno (31) de diciembre de 2022, estarán sometidos a la tarifa del impuesto sobre la renta del veintisiete por ciento ("
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 65,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.12.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.12.1. CAPITALIZACIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "36-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "36-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1503
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.12.1. CAPITALIZACIONES. <Ver Notas del Editor> De conformidad con el artículo 6o de la Ley 49 de 1990, que modificó el »artículo 36-3 del Estatuto Tributario«, para todos los efectos legales, las sociedades pueden capitalizar, la totalidad de la cuenta de revalorización del patrimonio, de la reserva de que trata el artículo 130 del Estatuto y de las utilid"
+  ],
+  "destino_info": "ARTICULO 36-3. CAPITALIZACIONES NO GRAVADAS PARA LOS SOCIOS O ACCIONISTAS.  | <Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 66,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.12.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.12.1. CAPITALIZACIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "130",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "130"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1504,
+   1506
+  ],
+  "ctx": [
+   "rmidad con el artículo 6o de la Ley 49 de 1990, que modificó el artículo 36-3 del Estatuto Tributario, para todos los efectos legales, las sociedades pueden capitalizar, la totalidad de la cuenta de revalorización del patrimonio, de la reserva de que trata el »artículo 130« del Estatuto y de las utilidades a que se refiere el artículo 50 del Estatuto Tributario, mediante su distribución en acciones o cuotas de interés social, o su traslado a la cuenta de capital. Dicha ",
+   "Se entiende realizada la capitalización de la reserva de que trata el »artículo 130 del Estatuto Tributario«, con la capitalización de utilidades del ejercicio por un valor igual al que resultaría de haberse constituido la reserva."
+  ],
+  "destino_info": "ARTICULO 130. CONSTITUCIÓN DE RESERVA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 67,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.13.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.13.1. ENAJENACIÓN DE ACCIONES DE SOCIEDADES LISTADAS EN UNA BOLSA DE VALORES COLOMBIANA RESULTADO DE UNA ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "319-4",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "319-4"
+  ],
+  "sub": [
+   "lit:d",
+   "num:5"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "lit:d"
+  ],
+  "ids": [
+   1529,
+   1532,
+   1534
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.13.1. ENAJENACIÓN DE ACCIONES DE SOCIEDADES LISTADAS EN UNA BOLSA DE VALORES COLOMBIANA RESULTADO DE UNA FUSIÓN O ESCISIÓN ADQUISITIVA O REORGANIZATIVA. <Ver Notas del Editor> Para efectos de lo establecido en el »literal d) del numeral 5 de los artículos 319-4 y 319-6 del Estatuto Tributario«, respecto de las fusiones y escisiones adquisitivas y reorganizativas, cuando en el proceso de fusión o escisión intervengan sociedades listadas en una bolsa de valores colombiana y sociedades no lis",
+   "edad resultante antes de que finalice el segundo año gravable siguiente al año gravable en el cual se perfeccione la operación de fusión o escisión. En consecuencia, no habrá lugar a la liquidación del impuesto sobre la renta y complementario de que tratan el »literal d) del numeral 5 de los artículos 319-4 y 319-6 del Estatuto Tributario«. Respecto de los demás socios o accionistas y de las entidades participantes en la operación de fusión o escisión, esta seguirá considerándose neutra para efectos fiscales, siempre que se cumplan los"
+  ],
+  "destino_info": "ARTÍCULO 319-4. EFECTOS EN LAS FUSIONES Y ESCISIONES ADQUISITIVAS.  | <Artículo adicionado por el artículo 98 de la Ley 1607 de 2012. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 68,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.14.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.14.8. REALIZACIÓN DE INGRESOS POR CONCEPTO DE DIVIDENDOS O PARTICIPACIONES EN UTILIDADES. Sin perjuicio d",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "27",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "27"
+  ],
+  "sub": [
+   "lit:b"
+  ],
+  "subfalta": [
+   "lit:b"
+  ],
+  "submuerta": [],
+  "ids": [
+   1553
+  ],
+  "ctx": [
+   "ONCEPTO DE DIVIDENDOS O PARTICIPACIONES EN UTILIDADES. Sin perjuicio de lo dispuesto en el artículo 1.2.1.14.9 del presente decreto, relativo a las sucursales de sociedades extranjeras sometidas al régimen cambiario especial, para efectos de lo previsto en el »literal b) del artículo 27 del Estatuto Tributario«, el ingreso a título de dividendos o participaciones en utilidades al que se refiere el artículo 1.2.1.14.7 del presente decreto se entiende realizado en el momento en que se efectúe la transferencia"
+  ],
+  "destino_info": "ARTÍCULO 27. REALIZACIÓN DEL INGRESO PARA LOS NO OBLIGADOS A LLEVAR CONTABILIDAD.  | <Artículo modificado por el artículo 27 de la Ley 1819 de 2016. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 69,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.14.9",
+  "titulo_origen": "ARTÍCULO 1.2.1.14.9. REALIZACIÓN DE INGRESOS POR CONCEPTO DE DIVIDENDOS O PARTICIPACIONES EN UTILIDADES ATRIBUIDAS A SUC",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "27",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "27"
+  ],
+  "sub": [
+   "lit:b"
+  ],
+  "subfalta": [
+   "lit:b"
+  ],
+  "submuerta": [],
+  "ids": [
+   1555
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.14.9. REALIZACIÓN DE INGRESOS POR CONCEPTO DE DIVIDENDOS O PARTICIPACIONES EN UTILIDADES ATRIBUIDAS A SUCURSALES DE SOCIEDADES EXTRANJERAS SOMETIDAS AL RÉGIMEN CAMBIARIO ESPECIAL. Para efectos de lo previsto en el »literal b) del artículo 27 del Estatuto Tributario«, las utilidades a que se refiere el artículo 1.2.1.14.7 del presente decreto, obtenidas por sociedades extranjeras a través de sucursales en Colombia sometidas al régimen cambiario especial, se entie"
+  ],
+  "destino_info": "ARTÍCULO 27. REALIZACIÓN DEL INGRESO PARA LOS NO OBLIGADOS A LLEVAR CONTABILIDAD.  | <Artículo modificado por el artículo 27 de la Ley 1819 de 2016. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 70,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.15.2",
+  "titulo_origen": "ARTÍCULO 1.2.1.15.2. INCENTIVOS A LA FINANCIACIÓN DE VIVIENDA DE INTERÉS SOCIAL SUBSIDIABLE. Las nuevas operaciones de c",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_0812_2003",
+  "art_destino": "104",
+  "cls": "inexequible",
+  "link": [
+   "ley_0812_2003",
+   "104"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1570
+  ],
+  "ctx": [
+   "PARÁGRAFO 1o. Para efectos del presente artículo, se entiende como vivienda de interés social subsidiable, la establecida en el »artículo 104 de la Ley 812 de 2003«, o la norma que lo modifique, adicione o sustituya, en concordancia con lo prescrito en el artículo 91 de la Ley 388 de 1997."
+  ],
+  "destino_info": "ARTÍCULO 104. DEFINICIÓN DE VIVIENDA DE INTERÉS SOCIAL.  | <La vigencia de este artículo no fue prorrogada por el artículo 160 de la Ley 1151 de 2007>"
+ },
+ {
+  "caso": 71,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.17.2",
+  "titulo_origen": "ARTÍCULO 1.2.1.17.2. COSTO DE BIENES MUEBLES. Se tendrán como erogaciones computables para el establecimiento del costo ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "80",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "80"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1584
+  ],
+  "ctx": [
+   "1. El precio de adquisición de las mercancías y materias primas, incluidas las diferencias de cambio cuando se trate de artículos importados, según lo dispuesto en el artículo 30 del Decreto citado anteriormente (hoy »artículo 80 del Estatuto Tributario«)."
+  ],
+  "destino_info": "ARTICULO 80. DETERMINACIÓN DEL VALOR DE COSTOS EN DIVISAS EXTRANJERAS.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 72,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.17.6",
+  "titulo_origen": "ARTÍCULO 1.2.1.17.6. AVALÚO COMO COSTO FISCAL. Los autoavalúos incluidos en las declaraciones del Impuesto Predial Unifi",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_0014_1983",
+  "art_destino": "6",
+  "cls": "pendiente",
+  "link": [
+   "estatuto_tributario",
+   "6"
+  ],
+  "sub": [],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   1589
+  ],
+  "ctx": [
+   " la enajenación de inmuebles que constituyan activos fijos para el contribuyente. También podrán ser tomados como costo, para los mismos efectos, los avalúos catastrales formados o actualizados por las respectivas autoridades de acuerdo con lo previsto en los »artículos 5o y 6o de la Ley 14 de 1983«, en la forma como fueron modificados por los artículos 74 y 75, respectivamente, de la Ley 75 de 1986."
+  ],
+  "destino_info": null
+ },
+ {
+  "caso": 73,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.17.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.17.8. COSTO DE LOS INVENTARIOS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "62",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "62"
+  ],
+  "sub": [
+   "num:2",
+   "num:3"
+  ],
+  "subfalta": [
+   "num:3"
+  ],
+  "submuerta": [],
+  "ids": [
+   1597
+  ],
+  "ctx": [
+   "del año gravable de 1995 los contribuyentes obligados a presentar a su declaración de renta firmada por revisor fiscal o contador público, únicamente pueden determinar el costo de enajenación de los activos movibles por alguno de los sistemas previstos en los »numerales 2 y 3 del artículo 62 del Estatuto Tributario«."
+  ],
+  "destino_info": "ARTÍCULO 62. SISTEMA PARA ESTABLECER EL COSTO DE LOS INVENTARIOS ENAJENADOS.  | <Artículo modificado por el artículo 42 de la Ley 1819 de 2016. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 74,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.2",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.2. AUTORIZACIÓN PARA ADOPTAR UN SISTEMA DE DEPRECIACIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <sic, 138>",
+  "destino": "decreto_2053_1974",
+  "art_destino": "5",
+  "cls": "vigente",
+  "link": [
+   "decreto_2053_1974",
+   "59"
+  ],
+  "sub": [
+   "num:1",
+   "num:6"
+  ],
+  "subfalta": [
+   "num:1",
+   "num:6"
+  ],
+  "submuerta": [],
+  "ids": [
+   1624
+  ],
+  "ctx": [
+   "e pida la autorización para adoptar un sistema de depreciación de reconocido valor técnico diferente de los de línea recta, reducción de saldos, o para fijar una vida útil de bienes depreciables distinta de la señalada en el reglamento, de conformidad con los »numerales 1 y 6 del artículo 5 del Decreto 2053 de 1974« (hoy artículo 128 <sic, 138> del Estatuto Tributario), deberá presentar la correspondiente solicitud por lo menos con tres (3) meses de anterioridad a la iniciación del ejercicio en el cual vayan a t"
+  ],
+  "destino_info": "ARTÍCULO 5o.  | <Compilado en el Art. 13 del E.T.>"
+ },
+ {
+  "caso": 75,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.9",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.9. AJUSTES POR PÉRDIDA EN CAMBIO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "80",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "80"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1631
+  ],
+  "ctx": [
+   "que deban ser pagadas en moneda extranjera, contraídas con personas diferentes del proveedor o del beneficiario de los pagos deducibles, los ajustes por pérdida en cambio se harán en la forma establecida por los artículos 30 y 54 del Decreto 2053 de 1974 (hoy »artículos 80 y 120 del Estatuto Tributario«)."
+  ],
+  "destino_info": "ARTICULO 80. DETERMINACIÓN DEL VALOR DE COSTOS EN DIVISAS EXTRANJERAS.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 76,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.15",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.15. DEDUCCIÓN DE APORTES PARAFISCALES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1607_2012",
+  "art_destino": "25",
+  "cls": "derogado",
+  "link": [
+   "ley_1607_2012",
+   "25"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1634
+  ],
+  "ctx": [
+   "er Notas del Editor> Las sociedades y personas jurídicas y asimiladas contribuyentes declarantes del impuesto sobre la renta y complementario, y las personas naturales empleadoras que hayan accedido a la exoneración de aportes parafiscales en los términos del »artículo 25 de la Ley 1607 de 2012« no estarán sujetas al cumplimiento de los requisitos de que trata el artículo 108 del Estatuto para la deducción de tales montos."
+  ],
+  "destino_info": "ARTÍCULO 25. EXONERACIÓN DE APORTES.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 77,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.33",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.33. CUOTA ANUAL DEDUCIBLE. Para la aplicación del artículo 7o del Decreto 2348 de 1974, (hoy artículo ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "7",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "7"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [
+   "num:1"
+  ],
+  "submuerta": [],
+  "ids": [
+   1647
+  ],
+  "ctx": [
+   "a) El valor de las provisiones contabilizadas a 31 de diciembre del año inmediatamente anterior, se tomará como la deducción acumulada a que se refiere el »ordinal 1o del artículo 7o« del Decreto citado anteriormente (hoy ordinal 1o artículo 113 del Estatuto Tributario)."
+  ],
+  "destino_info": "ARTICULO 7o. LAS PERSONAS NATURALES ESTAN SOMETIDAS AL IMPUESTO.  | <Fuente original compilada: D. 2053/74 Art. 3o.>"
+ },
+ {
+  "caso": 78,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.33",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.33. CUOTA ANUAL DEDUCIBLE. Para la aplicación del artículo 7o del Decreto 2348 de 1974, (hoy artículo ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "113",
+  "cls": "vigente",
+  "link": [
+   "decreto_2348_1974",
+   "113"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1650
+  ],
+  "ctx": [
+   "Las previsiones anteriores se entienden sin perjuicio de los límites establecidos en el parágrafo 1o del artículo 7o del Decreto 2348 de 1974 (hoy »artículo 113 del Estatuto Tributario«)."
+  ],
+  "destino_info": "ARTICULO 113. COMO SE DETERMINA LA CUOTA ANUAL DEDUCIBLE DE LA PROVISIÓN.  | <Fuente original compilada: D. 2348/74 Art. 7o.>"
+ },
+ {
+  "caso": 79,
+  "tipo": "inexistente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.43",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.43. PÉRDIDA DEL DERECHO A LOS GASTOS Y COSTOS. Los gastos y costos que superen el quince (15%) o veint",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1625_2016",
+  "art_destino": "12.1.18.40",
+  "cls": "inexistente",
+  "link": [
+   "decreto_1625_2016",
+   "12.1.18.40"
+  ],
+  "sub": [],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   1664
+  ],
+  "ctx": [
+   "A DEL DERECHO A LOS GASTOS Y COSTOS. Los gastos y costos que superen el quince (15%) o veinte (20%) según el caso, dará lugar al desconocimiento de la totalidad de las expensas realizadas en publicidad, promoción y propaganda, de los productos indicados en el »artículo 12.1.18.40 de este decreto«, sin perjuicio de las demás sanciones a que hubiere lugar."
+  ],
+  "destino_info": null
+ },
+ {
+  "caso": 80,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.18.57",
+  "titulo_origen": "ARTÍCULO 1.2.1.18.57. DEDUCCIONES POR ACTIVIDADES EN EL SECTOR AGROPECUARIO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "158",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "158"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1705
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.18.57. DEDUCCIONES POR ACTIVIDADES EN EL SECTOR AGROPECUARIO. <Ver Notas del Editor> En cumplimiento de lo dispuesto en el artículo 43 de la Ley 26 de 1959 (hoy »artículo 158 del Estatuto Tributario«), serán también deducibles de la renta bruta, en cinco (5) años por partes iguales, los siguientes gastos: inversiones en construcción y reparación de viviendas en el campo para trabajadores; titulac"
+  ],
+  "destino_info": "ARTICULO 158. DEDUCCIÓN POR AMORTIZACIÓN EN EL SECTOR AGROPECUARIO.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 81,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.19.5",
+  "titulo_origen": "ARTÍCULO 1.2.1.19.5. EXCLUSIONES DE LA RENTA PRESUNTIVA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "207-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "207-2"
+  ],
+  "sub": [
+   "num:6"
+  ],
+  "subfalta": [
+   "num:6"
+  ],
+  "submuerta": [],
+  "ids": [
+   1861,
+   1866
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.19.5. EXCLUSIONES DE LA RENTA PRESUNTIVA. <Ver Notas del Editor> A partir del 1o de enero de 2003, los activos vinculados a las actividades contempladas en el »numeral 6 del artículo 207-2« del Estatuto a que se refieren los artículos 1.2.1.22.19 y 1.2.1.22.20 del presente decreto, están excluidos de la renta presuntiva de que trata el artículo 188 del Estatuto Tributario.",
+   "PARÁGRAFO. De conformidad con lo previsto en el literal a) del artículo 8o de la Ley 139 de 1994, los beneficiarios de Certificados de Incentivo Forestal \"CIF\" no tendrán derecho a la renta exenta a que se refiere el »numeral 6 del artículo 207-2 del Estatuto Tributario«."
+  ],
+  "destino_info": "ARTÍCULO 207-2. OTRAS RENTAS EXENTAS.  | <Artículo adicionado por el artículo 18 de la Ley 788 de 2002. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 82,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.20.4",
+  "titulo_origen": "ARTÍCULO 1.2.1.20.4. LÍMITES A LAS RENTAS EXENTAS Y DEDUCCIONES. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 8 del Decreto 1435 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "207-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "207-2"
+  ],
+  "sub": [
+   "num:3",
+   "num:4"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:3",
+   "num:4"
+  ],
+  "ids": [
+   1917
+  ],
+  "ctx": [
+   "numerales 6, 7, 8 y 9 del artículo 206 del Estatuto Tributario, ni a la prima especial, ni a la prima de costo de vida de que trata el artículo 206-1 del Estatuto Tributario, ni tampoco a las derivadas de la prestación de servicios hoteleros de que tratan los »numerales 3 y 4 del artículo 207-2 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 207-2. OTRAS RENTAS EXENTAS.  | <Artículo adicionado por el artículo 18 de la Ley 788 de 2002. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 83,
+  "tipo": "inexistente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.20.4",
+  "titulo_origen": "ARTÍCULO 1.2.1.20.4. LÍMITES A LAS RENTAS EXENTAS Y DEDUCCIONES. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Artículo sustituido por el artículo 8 del Decreto 1435 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "3.32",
+  "cls": "inexistente",
+  "link": [
+   "estatuto_tributario",
+   "3"
+  ],
+  "sub": [],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   1920
+  ],
+  "ctx": [
+   "xentas y deducciones de que trata el presente artículo sólo podrán detraerse de cada una de las rentas declaradas en la respectiva cédula y no se podrá imputar en más de una (1) cédula la misma renta exenta o deducción, de conformidad con lo establecido en el »artículo 3.32 del Estatuto Tributario«. "
+  ],
+  "destino_info": null
+ },
+ {
+  "caso": 84,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.4",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.4. RENTAS EXENTAS PROVENIENTES DE CONTRATOS DE LEASING HABITACIONAL. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "207-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "207-2"
+  ],
+  "sub": [
+   "num:7"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:7"
+  ],
+  "ids": [
+   1947
+  ],
+  "ctx": [
+   " RENTAS EXENTAS PROVENIENTES DE CONTRATOS DE LEASING HABITACIONAL. <Ver Notas del Editor> Constituyen rentas exentas para las entidades autorizadas por la Ley para suscribir contratos de arrendamiento financiero (leasing) de conformidad con lo dispuesto en el »numeral 7 del artículo 207-2 del Estatuto Tributario«, los ingresos provenientes de contratos de leasing sobre bienes inmuebles construidos para vivienda, que se suscriban dentro de los diez (10) años siguientes al 27 de diciembre de 2002, siempre y cua"
+  ],
+  "destino_info": "ARTÍCULO 207-2. OTRAS RENTAS EXENTAS.  | <Artículo adicionado por el artículo 18 de la Ley 788 de 2002. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 85,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.7",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.7. RENTA EXENTA EN LA VENTA DE ENERGÍA ELÉCTRICA GENERADA CON BASE EN LOS RECURSOS EÓLICOS, BIOMASA O ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "estatuto_tributario",
+  "art_destino": "207-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "207-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   1955
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.7. RENTA EXENTA EN LA VENTA DE ENERGÍA ELÉCTRICA GENERADA CON BASE EN LOS RECURSOS EÓLICOS, BIOMASA O RESIDUOS AGRÍCOLAS. <Ver Notas del Editor> De conformidad con lo dispuesto en el »numeral 1 del artículo 207-2 del Estatuto Tributario«, las rentas provenientes de la venta de energía eléctrica obtenida exclusivamente con base en recursos eólicos, biomasa o residuos agrícolas por parte de empresas generadoras, tienen el carácter de e"
+  ],
+  "destino_info": "ARTÍCULO 207-2. OTRAS RENTAS EXENTAS.  | <Artículo adicionado por el artículo 18 de la Ley 788 de 2002. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 86,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.19",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.19. DEFINICIONES PARA LA APLICACIÓN DE LAS RENTAS EXENTAS DE QUE TRATA EL NUMERAL 5o. DEL ARTÍCULO 235",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 1638 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:5"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:5"
+  ],
+  "ids": [
+   1972,
+   1973
+  ],
+  "ctx": [
+   "o. DEL ARTÍCULO 235-2 DEL ESTATUTO TRIBUTARIO. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 1638 de 2020. El nuevo texto es el siguiente:> Para efectos de la aplicación de las exenciones del impuesto sobre la renta previstas en el »numeral 5o. del artículo 235-2 del Estatuto Tributario«, se tendrán en cuenta las siguientes definiciones:",
+   "6. Plantaciones forestales: Las plantaciones forestales a que hace referencia el »numeral 5o. del artículo 235-2« del Estatuto Tributarlo, son las siguientes:"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 87,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.20",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.20. ACREDITACIÓN DE LOS REQUISITOS PARA LA PROCEDENCIA DE LA EXENCIÓN DEL IMPUESTO SOBRE LA RENTA PREV",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 1638 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:5"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:5"
+  ],
+  "ids": [
+   1974,
+   1976
+  ],
+  "ctx": [
+   " EN EL NUMERAL 5o. DEL ARTÍCULO 235-2 DEL ESTATUTO TRIBUTARIO. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 1638 de 2020. El nuevo texto es el siguiente:> Para la procedencia de la exención del Impuesto sobre renta, prevista en el »numeral 5 del articulo 235-2 del Estatuto Tributario«, el contribuyente deberá acreditar el cumplimiento de los requisitos previstos en la normas citada, a traves de los siguientes documentos, los cuales deberá conservar y tener a disposición de la Unid",
+   "reditación del cumplimiento de los requisitos para la procedencia de la renta exenta por la realización de inversiones en nuevos aserríos y plantas de procesamiento, vinculados directamente al aprovechamiento de las plantaciones forestales a que se refiere el »numeral 5o. del artículo 235-2 del Estatuto Tributario«, realizadas desde el veintiocho (28) de diciembre de 2018:"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 88,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.22",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.22. DEFINICIÓN DE SOFTWARE. Para efectos de lo dispuesto en el numeral 8o del artículo 207-2 del Estat",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "207-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "207-2"
+  ],
+  "sub": [
+   "num:8"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:8"
+  ],
+  "ids": [
+   1979
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.22. DEFINICIÓN DE SOFTWARE. Para efectos de lo dispuesto en el »numeral 8o del artículo 207-2 del Estatuto Tributario«, se entiende por software la definición contenida en los artículos 2.6.1.3.1 al 2.6.1.3.7 del Decreto 1066 de 2015 y demás normas que lo modifiquen o adicionen."
+  ],
+  "destino_info": "ARTÍCULO 207-2. OTRAS RENTAS EXENTAS.  | <Artículo adicionado por el artículo 18 de la Ley 788 de 2002. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 89,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.27",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.27. RENTAS EXENTAS PARA SOCIEDADES. Las rentas provenientes de las actividades económicas a que se ref",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "estatuto_tributario",
+  "art_destino": "36-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "36-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   1989
+  ],
+  "ctx": [
+   "lidades que se distribuyan a socios o accionistas por parte de la sociedad beneficiaria de la exención, tendrán el carácter de ingreso no constitutivo de renta ni ganancia ocasional, cuando dicha distribución se realice de conformidad con lo establecido en el »artículo 36-3 del Estatuto Tributario«. Así mismo, cuando la distribución se realice a socios o accionistas en los términos del artículo 245 del Estatuto Tributario, la sociedad deberá expedir al beneficiario la respectiva certificación s"
+  ],
+  "destino_info": "ARTICULO 36-3. CAPITALIZACIONES NO GRAVADAS PARA LOS SOCIOS O ACCIONISTAS.  | <Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 90,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.46",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.46. REQUISITOS PARA LA PROCEDENCIA DE LA EXENCIÓN DEL IMPUESTO SOBRE LA RENTA EN LA ENAJENACIÓN DE PRE",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 1066 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "lit:c",
+   "num:4"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "lit:c"
+  ],
+  "ids": [
+   2050
+  ],
+  "ctx": [
+   "tículo sustituido por el artículo 1 del Decreto 1066 de 2020. El nuevo texto es el siguiente:> Para la procedencia de la exención del impuesto sobre la renta en la enajenación de predios para el desarrollo de proyectos de renovación urbana a que se refiere el »literal c) del numeral 4 del artículo 235-2 del Estatuto Tributario«, son los siguientes: "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 91,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.47",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.47. EMPRESAS DE ECONOMÍA NARANJA. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2052
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.47. EMPRESAS DE ECONOMÍA NARANJA. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> Para efectos de la aplicación del »numeral 1 del artículo 235-2 del Estatuto Tributario«, son empresas de economía naranja, las personas jurídicas contribuyentes del impuesto sobre la renta y complementarios del régimen ordinario que se encuentren domiciliadas dentro del territorio colom"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 92,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.48",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.48. INDUSTRIAS DE VALOR AGREGADO TECNOLÓGICO Y ACTIVIDADES CREATIVAS. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2057,
+   2058,
+   2059
+  ],
+  "ctx": [
+   "el Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> Son industrias de valor agregado tecnológico y actividades creativas las actividades que califican para la renta exenta en los términos previstos en el »numeral 1 del artículo 235-2 del Estatuto Tributario«, así: ",
+   "PARÁGRAFO 1o. Para efectos de la aplicación del »numeral 1 del artículo 235-2« del Estatuto y de este Decreto, son actividades referentes al turismo cultural, todas aquellas que hacen viable el consumo de bienes y servicios, el intercambio y reconocimiento entre visitantes y co"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 93,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.49",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.49. MONTOS MÍNIMOS DE EMPLEO DE LAS EMPRESAS DE ECONOMÍA NARANJA. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2060,
+   2062
+  ],
+  "ctx": [
+   "9. MONTOS MÍNIMOS DE EMPLEO DE LAS EMPRESAS DE ECONOMÍA NARANJA. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> Las empresas de economía naranja que opten por la exención de que trata el »numeral 1 del artículo 235-2 del Estatuto Tributario«, deberán acreditar la contratación directa a través de contrato laboral de un mínimo de empleados con vocación de permanencia que desempeñen funciones relacionadas directamente con las actividades co",
+   "PARÁGRAFO 4o. La renta exenta de que trata el »numeral 1 del artículo 235-2 del Estatuto Tributario«, no será procedente cuando los trabajadores que se incorporen a los nuevos empleos directos generados hayan laborado durante el año de su contratación y/o el año inmediatamente anterior a este, en em"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 94,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.50",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.50. COMITÉ DE ECONOMÍA NARANJA DEL MINISTERIO DE CULTURA. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2063,
+   2064
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.50. COMITÉ DE ECONOMÍA NARANJA DEL MINISTERIO DE CULTURA. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> Con el propósito de dar cumplimiento a lo previsto en el »numeral 1 del artículo 235-2 del Estatuto Tributario«, el Ministerio de Cultura constituirá el \"Comité de Economía Naranja del Ministerio de Cultura\". Una vez instalado este Comité, los miembros designarán presidente y secretario técnico y adoptarán su ",
+   "epto determinará si el objeto social y las actividades económicas de la respectiva empresa corresponden al turismo cultural o al deporte, recreación y aprovechamiento del tiempo libre y, en tal sentido, puede ser beneficiaria de la renta exenta prevista en el »numeral 1 del artículo 235-2 del Estatuto Tributario«. . El nuevo texto es el siguiente:> "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 95,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.51",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.51. PRESENTACIÓN DE LA SOLICITUD PARA LA CALIFICACIÓN DEL PROYECTO DE INVERSIÓN AL COMITÉ DE ECONOMÍA ",
+  "estado_origen": "modificado",
+  "nota_origen": "<Ver Notas del Editor> <Artículo modificado por el artículo 2 del Decreto 1843 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2066,
+   2068,
+   2070,
+   2073
+  ],
+  "ctx": [
+   "xto es el siguiente:> Los contribuyentes señalados en el artículo 1.2.1.22.47 del presente Decreto que a partir del primero (1) de enero de 2022 aspiren a solicitar en las declaraciones del impuesto sobre la renta y complementarios la exención de que trata el »numeral 1 del artículo 235-2 del Estatuto Tributario«, deberán presentar una solicitud de calificación del proyecto de inversión al Comité de Economía Naranja del Ministerio de Cultura, que contenga: ",
+   "4. La actividad económica que lo califique como un proyecto de economía naranja de conformidad con lo previsto en el »numeral 1 del artículo 235-2« del Estatuto y el artículo 1.2.1.22.48. de este Decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 96,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.52",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.52. TÉRMINO DE PRESENTACIÓN DE LA SOLICITUD PARA LA EMISIÓN DEL ACTO DE CONFORMIDAD DEL PROYECTO DE IN",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "lit:e",
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2076
+  ],
+  "ctx": [
+   "DE CONFORMIDAD DEL PROYECTO DE INVERSIÓN. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> Para efectos del trámite de la solicitud de conformidad del proyecto de inversión de que trata el »literal e) del numeral 1 del artículo 235-2 del Estatuto Tributario«, la presentación de los proyectos al Comité de Economía Naranja del Ministerio de Cultura se efectuará en los términos previstos en el artículo 1.2.1.22.51., de este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 97,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.53",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.53. APLICACIÓN DEL BENEFICIO DE LA RENTA EXENTA DEL NUMERAL 1 DEL ARTÍCULO 235-2 DEL ESTATUTO TRIBUTAR",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2081,
+   2085,
+   2086,
+   2089
+  ],
+  "ctx": [
+   " DEL BENEFICIO DE LA RENTA EXENTA DEL NUMERAL 1 DEL ARTÍCULO 235-2 DEL ESTATUTO TRIBUTARIO. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> El beneficio de la renta exenta de que trata el »numeral 1 del artículo 235-2« del Estatuto y este Decreto aplicará a cada uno de los contribuyentes, sobre las rentas que se generen a partir del día siguiente a la fecha en que quede en firme el acto administrativo por un términ",
+   "ntes del impuesto sobre la renta y complementarios del régimen ordinario tendrán que haber iniciado la actividad económica de que trata el artículo 1.2.1.22.48 de este Decreto, antes del treinta y uno (31) de diciembre del 2021 y cumplir con lo previsto en el »numeral 1 del artículo 235-2« del Estatuto y este Decreto."
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 98,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.54",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.54. MONTO MÍNIMO DE INVERSIÓN. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2090
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.54. MONTO MÍNIMO DE INVERSIÓN. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> Para efectos de la exención contemplada en el »numeral 1 del artículo 235-2 del Estatuto Tributario«, una vez aprobado el proyecto y en firme el acto de conformidad, el contribuyente deberá cumplir con un monto mínimo de inversión de 4.400 unidades de valor (UVT) en un plazo máximo de tres (3) años "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 99,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.55",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.55. USUARIOS DE ZONA FRANCA. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2095,
+   2096
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.55. USUARIOS DE ZONA FRANCA. <Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:> La exención consagrada en el »numeral 1 del artículo 235-2« del Estatuto y desarrollada en el presente Decreto, se aplicará a los Usuarios de Zona Franca que cumplan en su totalidad los requisitos establecidos en el numeral 1 del artículo 235-2 del Estatuto o",
+   "286 de 2020. El nuevo texto es el siguiente:> La exención consagrada en el numeral 1 del artículo 235-2 del Estatuto y desarrollada en el presente Decreto, se aplicará a los Usuarios de Zona Franca que cumplan en su totalidad los requisitos establecidos en el »numeral 1 del artículo 235-2« del Estatuto o la norma que lo modifique, adicione o sustituya y en este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 100,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.56",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.56. CONDICIONES PARA LA PROCEDENCIA DE LA RENTA EXENTA. ",
+  "estado_origen": "sustituido",
+  "nota_origen": "<Ver Notas del Editor> <Artículo sustituido por el artículo 1 del Decreto 286 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:1"
+  ],
+  "ids": [
+   2106
+  ],
+  "ctx": [
+   "PARÁGRAFO. Los beneficiarios de la renta exenta de que trata el »numeral 1 del artículo 235-2« del Estatuto y el presente Decreto deberán realizar los pagos de aportes al sistema de la seguridad social y el pago de parafiscales de que tratan los artículos 202 y 204 de la Ley 100 de 1993, el ar"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 101,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.59",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.59. INVERSIONES QUE INCREMENTEN LA PRODUCTIVIDAD EN EL SECTOR AGROPECUARIO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2114
+  ],
+  "ctx": [
+   "Para la procedencia de la renta exenta deberá cumplirse lo dispuesto en el »numeral 2 del artículo 235-2« del Estatuto y el presente decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 102,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.60",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.60. INVERSIONISTAS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2115,
+   2116
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.60. INVERSIONISTAS. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Son inversionistas para efectos de la aplicación del »numeral 2 del artículo 235-2 del Estatuto Tributario«, las personas jurídicas, contribuyentes del régimen general del impuesto sobre la renta, que se encuentren inscritas en el Registro Único (RUT), constituidas a partir de la entrada en vigencia de la ",
+   "trada en vigencia de la Ley 1943 de 2018, es decir, desde el veintiocho (28) de diciembre de 2018, que inicien sus actividades económicas antes del treinta y uno (31) de diciembre de 2022 y que tengan dentro de su objeto social las actividades descritas en el »literal a) del numeral 2 del artículo 235-2« del Estatuto y en el artículo 1.2.1.22.61. de este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 103,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.62",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.62. TÉRMINO DE APLICACIÓN DE LA RENTA EXENTA DEL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIOS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2118,
+   2119
+  ],
+  "ctx": [
+   "OBRE LA RENTA Y COMPLEMENTARIOS. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> El término de aplicación de la renta exenta del Impuesto sobre la Renta y complementarios que establece el »numeral 2 del artículo 235-2« del Estatuto y el presente decreto, son diez (10) años contados, inclusive, a partir del año gravable en que el Ministerio de Agricultura y Desarrollo Rural o la dependencia que el Ministerio delegue",
+   "ante el periodo de realización de las inversiones, en un tiempo máximo de seis (6) años, contado desde el momento de la expedición del acto de conformidad, el contribuyente del Impuesto sobre la Renta y complementarios aplicará la renta exenta de que trata el »numeral 2 del artículo 235-2« del Estatuto y el presente decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 104,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.63",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.63. MONTOS MÍNIMOS DE EMPLEO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "lit:c",
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "lit:c",
+   "num:2"
+  ],
+  "ids": [
+   2120,
+   2121,
+   2124,
+   2125
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.63. MONTOS MÍNIMOS DE EMPLEO. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> De acuerdo con el »literal c) del numeral 2 del artículo 235-2 del Estatuto Tributario«, los contribuyentes del Impuesto sobre la Renta y complementarios que apliquen la renta exenta de que trata este decreto, deberán acreditar la contratación directa, a través de contrato laboral, de u",
+   "en la renta exenta de que trata este decreto, deberán acreditar la contratación directa, a través de contrato laboral, de un mínimo de empleados con vocación de permanencia que desempeñen funciones relacionadas directamente con las actividades descritas en el »literal a) del numeral 2 del artículo 235-2« del Estatuto y el artículo 1.2.1.22.61. de este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 105,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.64",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.64. PRESENTACIÓN DEL PROYECTO DE INVERSIÓN ANTE EL MINISTERIO DE AGRICULTURA Y DESARROLLO RURAL O ANTE",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2126,
+   2127
+  ],
+  "ctx": [
+   "or el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Los contribuyentes del Impuesto sobre la Renta y complementarios interesados en solicitar en las declaraciones del Impuesto sobre la Renta y complementarios la exención de que trata el »numeral 2 del artículo 235-2« del Estatuto y el presente decreto, deberán presentar de manera física, o a través de la plataforma en línea, cuando esta se habilite, el proyecto de inversión para incrementar la productividad en el",
+   "Los contribuyentes deberán presentar la respectiva solicitud a más tardar el catorce (14) de octubre del año 2022 para la aprobación del proyecto de inversión, en los términos establecidos en el »literal d) del numeral 2 del artículo 235-2« del Estatuto y el artículo 1.2.1.22.65. de este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 106,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.65",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.65. PROCEDIMIENTO PARA LA APROBACIÓN Y EXPEDICIÓN DEL ACTO DE CONFORMIDAD DEL PROYECTO DE INVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "lit:d",
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "lit:d",
+   "num:2"
+  ],
+  "ids": [
+   2129,
+   2132,
+   2133
+  ],
+  "ctx": [
+   "Una vez recibida la solicitud del proyecto de inversión de que trata el »literal d) del numeral 2 del artículo 235-2« del Estatuto y el artículo 1.2.1.22.64 del presente decreto, el Ministerio de Agricultura y Desarrollo Rural dispone de un término de diez (10) días para solicitar la información faltante si hay luga",
+   "ubsanada y allegada la información, el Ministerio de Agricultura y Desarrollo Rural, o la dependencia que el Ministerio delegue, dispondrá del término de un (1) mes para aceptar y expedir el acto de conformidad, si se cumplen los requisitos establecidos en el »numeral 2 del artículo 235-2« del Estatuto y el presente decreto o para expedir el acto de no conformidad por incumplimiento de requisitos. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 107,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.65",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.65. PROCEDIMIENTO PARA LA APROBACIÓN Y EXPEDICIÓN DEL ACTO DE CONFORMIDAD DEL PROYECTO DE INVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "decreto_4048_2008",
+  "art_destino": "1",
+  "cls": "derogado",
+  "link": [
+   "decreto_4048_2008",
+   "1"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2135
+  ],
+  "ctx": [
+   "ión Tributaria o el área que haga sus veces en la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN), dentro del mes siguiente, para los fines relacionados con la competencia atribuida a la mencionada entidad en los términos del »artículo 1o del Decreto 4048 de 2008«, o la norma que lo modifique, adicione o sustituya. "
+  ],
+  "destino_info": "ARTÍCULO 1o. COMPETENCIA.  | <Decreto derogado por el artículo 84 del Decreto 1742 de 2020> <Artículo modificado por el artículo 1 del Decreto 1292 de 2015. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 108,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.66",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.66. ACREDITACIÓN DE CUMPLIMIENTO DE LOS REQUISITOS DE INVERSIÓN Y EMPLEO, ANTE EL MINISTERIO DE AGRICU",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "lit:c",
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "lit:c",
+   "num:2"
+  ],
+  "ids": [
+   2137
+  ],
+  "ctx": [
+   "tura y Desarrollo Rural una certificación firmada por el representante legal de la sociedad y por el contador público o el revisor fiscal según sea el caso, en donde se certifique el cumplimiento del monto total de la inversión realizada de conformidad con el »literal c) del numeral 2 del artículo 235-2« del Estatuto y lo previsto en el artículo 1.2.1.22.67, de este decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 109,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.67",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.67. DETERMINACIÓN DEL MONTO MÍNIMO DE INVERSIÓN QUE SE DEBE ACREDITAR AL SEXTO (6) AÑO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "lit:c",
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "lit:c",
+   "num:2"
+  ],
+  "ids": [
+   2139,
+   2141,
+   2142
+  ],
+  "ctx": [
+   "AR AL SEXTO (6) AÑO. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Para determinar el monto mínimo de inversión que se debe acreditar al terminar el sexto (6) año, de conformidad con el »literal c) del numeral 2 del artículo 235-2 del Estatuto Tributario«, el contribuyente del Impuesto sobre la Renta y complementarios deberá aplicar el siguiente procedimiento: ",
+   "3. El promedio de ingreso obtenido definirá el rango mínimo de inversión que se debe acreditar al finalizar el sexto (6) año, de conformidad con la tabla establecida en el »literal c) del numeral 2 del artículo 235-2 del Estatuto Tributario«:"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 110,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.68",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.68. CONDICIONES PARA LA PROCEDENCIA DE LA RENTA EXENTA. <Ver Notas del Editor> <Artículo adicionado po",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2143,
+   2147
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.22.68. CONDICIONES PARA LA PROCEDENCIA DE LA RENTA EXENTA. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Para la procedencia de la renta exenta de que trata el »numeral 2 del artículo 235-2« del Estatuto asociada a las actividades que incrementen la productividad en el sector agropecuario de que trata el artículo 1.2.1.22.61. de este decreto, los contribuyentes personas jurídicas del Imp",
+   "4.2. Que la información contable y financiera del contribuyente permite identificar separadamente los ingresos, costos y gastos asociados a la actividad que da lugar a la renta exenta de que trata el »numeral 2 del artículo 235-2 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 111,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.69",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.69. IMPROCEDENCIA DE LA RENTA EXENTA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2148,
+   2149
+  ],
+  "ctx": [
+   "CIA DE LA RENTA EXENTA. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Los contribuyentes del Impuesto sobre la Renta y complementarios deberán cumplir con los requisitos señalados en el »numeral 2 del artículo 235-2« del Estatuto y en este decreto durante cada uno de los años gravables desde la aprobación del proyecto de inversión por parte del Ministerio de Agricultura y Desarrollo Rural. ",
+   "El incumplimiento de los requisitos señalados en el »numeral 2 del artículo 235-2« del Estatuto y en este decreto conlleva a la improcedencia de la renta exenta a partir del año gravable del respectivo incumplimiento. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 112,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.70",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.70. CLÁUSULA ANTIELUSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2150
+  ],
+  "ctx": [
+   "remento del patrimonio de la sociedad beneficiaria de la renta exenta, resultante de procesos de fusión, absorción, escisión, o cualquier tipo de reorganización, no es viable para acreditar el cumplimiento de los requisitos de inversión mínima de que trata el »numeral 2 del artículo 235-2« del Estatuto y el presente decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 113,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.71",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.71. FACULTADES DE VERIFICACIÓN Y SEGUIMIENTO POR PARTE DEL MINISTERIO DE AGRICULTURA Y DESARROLLO RURA",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2151,
+   2152
+  ],
+  "ctx": [
+   "ISTERIO DE AGRICULTURA Y DESARROLLO RURAL. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Para efectos de la verificación y seguimiento del cumplimiento de los requisitos señalados en el »numeral 2 del artículo 235-2« del Estatuto y en este decreto, el Ministerio de Agricultura y Desarrollo Rural podrá adelantar las visitas de verificación a los contribuyentes beneficiarios del incentivo tributario, cuando lo esti",
+   "Cuando se evidencie el incumplimiento de los requisitos de que trata el »numeral 2 del artículo 235-2« del Estatuto y este decreto para la procedencia de la renta exenta, el Ministerio de Agricultura y Desarrollo Rural informará a la Subdirección de Gestión de Fiscalización Tributaria de la Unidad Adm"
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 114,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.22.72",
+  "titulo_origen": "ARTÍCULO 1.2.1.22.72. FACULTADES DE VERIFICACIÓN E INSPECCIÓN DE LA UNIDAD ADMINISTRATIVA ESPECIAL DIRECCIÓN DE IMPUESTO",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-2",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "235-2"
+  ],
+  "sub": [
+   "num:2"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "num:2"
+  ],
+  "ids": [
+   2154,
+   2155
+  ],
+  "ctx": [
+   "MINISTRATIVA ESPECIAL DIRECCIÓN DE IMPUESTOS Y ADUANAS NACIONALES (DIAN). <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 849 de 2020. El nuevo texto es el siguiente:> Para efectos de la verificación de los requisitos señalados en el »numeral 2 del artículo 235-2« del Estatuto y en este decreto, la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN), podrá adelantar visitas de verificación a los contribuyentes del Impuesto sobre l",
+   "del artículo 235-2 del Estatuto y en este decreto, la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN), podrá adelantar visitas de verificación a los contribuyentes del Impuesto sobre la Renta y complementarios que apliquen el »numeral 2 del artículo 235-2 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-2. RENTAS EXENTAS A PARTIR DEL AÑO GRAVABLE 2019.  | <Artículo modificado por el artículo 91 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 115,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.1. CONTRIBUYENTES BENEFICIARIOS DE LA PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA Y COMPLEMEN",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2156
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.23.1. CONTRIBUYENTES BENEFICIARIOS DE LA PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIO. <Ver Notas del Editor> Son beneficiarios de la progresividad en el pago del impuesto sobre la renta y complementario conforme con el »artículo 4o« y parágrafo 4o del artículo 50 de la Ley 1429 de 2010:"
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 116,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.2",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.2. RENTAS RESPECTO DE LAS CUALES PROCEDE EL BENEFICIO DE PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE L",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2161,
+   2163
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.23.2. RENTAS RESPECTO DE LAS CUALES PROCEDE EL BENEFICIO DE PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIO. <Ver Notas del Editor> Las rentas objeto del beneficio a que se refiere el »artículo 4o de la Ley 1429 de 2010«, son las rentas relativas a los ingresos que perciban los contribuyentes a que se refieren los literales a) y b) del artículo 1.2.1.23.1 del presente decreto, que se perciban a partir del año gravabl",
+   "En el caso de Pequeñas Empresas Preexistentes el beneficio de la progresividad en el pago del impuesto sobre la renta y complementario a que se refiere el »artículo 4o de la Ley 1429 de 2010« operará respecto de las rentas relativas a los ingresos que perciban a partir del año gravable en el que se cumplan los requisitos a que se refiere el literal b) del artículo 1.2.1.23.1 del presente "
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 117,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.4",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.4. RÉGIMEN DE RETENCIONES EN LA FUENTE, RENTA PRESUNTIVA Y EFECTO DE LAS PÉRDIDAS FISCALES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [
+   "par:2",
+   "par:3",
+   "par:5"
+  ],
+  "subfalta": [
+   "par:2",
+   "par:3",
+   "par:5"
+  ],
+  "submuerta": [],
+  "ids": [
+   2181,
+   2187
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.23.4. RÉGIMEN DE RETENCIONES EN LA FUENTE, RENTA PRESUNTIVA Y EFECTO DE LAS PÉRDIDAS FISCALES. <Ver Notas del Editor> Conforme con los »parágrafos 2o, 3o y 5o del artículo 4o de la Ley 1429 de 2010«, las Nuevas Pequeñas Empresas o Pequeñas Empresas Preexistentes que cumplan la totalidad de los requisitos y condiciones exigidos para acceder al beneficio de progresividad en el pago del impuesto so",
+   "2. De acuerdo con lo previsto en el »parágrafo 5o del artículo 4o de la Ley 1429 de 2010«, cuando las Nuevas Pequeñas Empresas o Pequeñas Empresas Preexistentes generen pérdidas fiscales, podrán diferir la aplicación de la tarifa reducida del impuesto de renta que correspondería aplicar s"
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 118,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.5",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.5. PROHIBICIÓN PARA ACCEDER AL BENEFICIO DE PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA Y COM",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2193
+  ],
+  "ctx": [
+   " empresa que haya sido disuelta, liquidada, escindida o inactiva con posterioridad a la entrada en vigencia de esa misma Ley, en ningún caso podrán acceder al beneficio de progresividad en el pago del impuesto sobre la renta y complementario contemplado en el »artículo 4o de la citada Ley«."
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 119,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.6",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.6. REQUISITOS GENERALES QUE DEBEN CUMPLIRSE PARA ACCEDER A LA PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SO",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2197,
+   2198,
+   2199
+  ],
+  "ctx": [
+   " Sin perjuicio del cumplimiento de las obligaciones de inscripción y sus actualizaciones en el Registro Único (RUT), para efectos de control las Nuevas Pequeñas Empresas o Pequeñas Empresas Preexistentes que pretendan acogerse al beneficio a que se refiere el »artículo 4o de la Ley 1429 de 2010«, deberán cumplir los siguientes requisitos:",
+   "1. La intención de acogerse al beneficio otorgado por el »artículo 4o de la Ley 1429 de 2010«, detallando la actividad económica principal a la que se dedica y la dirección en la cual se encuentre ubicada la planta física o el lugar del desarrollo de la actividad económica y el domicilio prin"
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 120,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.8. PÉRDIDA O IMPROCEDENCIA DEL BENEFICIO DE LA PROGRESIVIDAD EN EL IMPUESTO SOBRE LA RENTA Y COMPLEMEN",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2202
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.23.8. PÉRDIDA O IMPROCEDENCIA DEL BENEFICIO DE LA PROGRESIVIDAD EN EL IMPUESTO SOBRE LA RENTA Y COMPLEMENTARIO. <Ver Notas del Editor> Para efectos de la procedencia del beneficio de que trata el »artículo 4o de la Ley 1429 de 2010«, las pequeñas empresas beneficiarias deberán mantener en el respectivo año gravable y hasta el 31 de diciembre inclusive, las condiciones relativas al número de trabajadores y al monto de los activos"
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 121,
+  "tipo": "inexistente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.8. PÉRDIDA O IMPROCEDENCIA DEL BENEFICIO DE LA PROGRESIVIDAD EN EL IMPUESTO SOBRE LA RENTA Y COMPLEMEN",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor>",
+  "destino": "decreto_4910_2011",
+  "art_destino": "2C",
+  "cls": "inexistente",
+  "link": [
+   "decreto_4910_2011",
+   "2C"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   2203
+  ],
+  "ctx": [
+   "ículo 4o de la Ley 1429 de 2010, las pequeñas empresas beneficiarias deberán mantener en el respectivo año gravable y hasta el 31 de diciembre inclusive, las condiciones relativas al número de trabajadores y al monto de los activos totales a que se refiere el »numeral 1 del artículo 2C de la citada Ley«. En caso de incumplir alguna de las condiciones señaladas, el beneficio se torna improcedente a partir del año gravable en que esto ocurra."
+  ],
+  "destino_info": null
+ },
+ {
+  "caso": 122,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.16",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.16. SANCIONES POR EL SUMINISTRO DE INFORMACIÓN FALSA. Conforme con el artículo 49 de la Ley 1429 de 20",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_1429_2010",
+  "art_destino": "4",
+  "cls": "derogado",
+  "link": [
+   "ley_1429_2010",
+   "4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2230
+  ],
+  "ctx": [
+   "ACIÓN FALSA. Conforme con el artículo 49 de la Ley 1429 de 2010 y sin perjuicio de las acciones y sanciones a que haya lugar por improcedencia de los beneficios, quienes suministren información falsa con el propósito de obtener los beneficios previstos en los »artículos 4o, 9o, 10, 11 y 13 de la Ley 1429 de 2010«, deberán restituir los impuestos dejados de pagar por los beneficios solicitados de manera improcedente, para lo cual, la Administración Tributaria, de acuerdo con las disposiciones procedimentales c"
+  ],
+  "destino_info": "ARTÍCULO 4o. PROGRESIVIDAD EN EL PAGO DEL IMPUESTO SOBRE LA RENTA.  | <Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+ },
+ {
+  "caso": 123,
+  "tipo": "conflicto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.23.1.7",
+  "titulo_origen": "ARTÍCULO 1.2.1.23.1.7. PÉRDIDA DEL RÉGIMEN DE TRIBUTACIÓN DE LAS NUEVAS SOCIEDADES QUE INICIEN ACTIVIDADES EN LAS ZONAS ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 2 del Decreto 1650 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "ley_1819_2016",
+  "art_destino": "237",
+  "cls": "vigente",
+  "link": [
+   "decreto_1625_2016",
+   "237"
+  ],
+  "sub": [
+   "lit:a",
+   "lit:b"
+  ],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2255
+  ],
+  "ctx": [
+   "sas que tengan su domicilio principal y desarrollen toda su actividad en las Zonas más Afectadas por el Conflicto Armado (Zomac) y que cumplan con los montos mínimos de inversión y de generación de empleo de que trata el presente decreto a que se refieren los »literales a) y b) del artículo 237 de la Ley 1819 de 2016«, perderán el régimen de tributación del artículo en mención cuando: "
+  ],
+  "destino_info": "ARTÍCULO 237. RÉGIMEN DE TRIBUTACIÓN DE LAS NUEVAS SOCIEDADES QUE INICIEN ACTIVIDADES EN LAS ZOMAC. Las nuevas | "
+ },
+ {
+  "caso": 124,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.25.7",
+  "titulo_origen": "ARTÍCULO 1.2.1.25.7. TRATAMIENTO DE LOS INGRESOS ACUMULADOS, ASOCIADOS A LA ETAPA DE CONSTRUCCIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 2235 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.25.6",
+  "cls": "nulo",
+  "link": [
+   "decreto_1625_2016",
+   "1.2.1.25.6"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2362
+  ],
+  "ctx": [
+   " Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 2235 de 2017. El nuevo texto es el siguiente:> Los ingresos devengados por el contribuyente del impuesto sobre la renta y complementario asociados a la etapa de construcción de que trata el »artículo 1.2.1.25.6«. de este Capítulo, se acumularán para efectos fiscales como un pasivo por ingreso diferido hasta la finalización de la etapa de construcción y aprobación por la entidad competente, de acuerdo con los"
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.25.6. INGRESOS ASOCIADOS A LA ETAPA DE CONSTRUCCIÓN.  | <Artículo NULO>"
+ },
+ {
+  "caso": 125,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.25.14",
+  "titulo_origen": "ARTÍCULO 1.2.1.25.14. TRATAMIENTO DE LAS ENTREGAS POR UNIDADES FUNCIONALES, HITOS O SIMILARES. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 1 del Decreto 2235 de 2017. El nuevo texto es el siguiente:>",
+  "destino": "decreto_1625_2016",
+  "art_destino": "1.2.1.25.6",
+  "cls": "nulo",
+  "link": [
+   "decreto_1625_2016",
+   "1.2.1.25.6"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2369
+  ],
+  "ctx": [
+   "El tratamiento del ingreso acumulado y su reconocimiento fiscal de que tratan los »artículos 1.2.1.25.6., 1.2.1.25.7. y 1.2.1.25.8«. se realizará a partir del momento de la entrega a satisfacción de las unidades funcionales, hitos o similares a la entidad competente. "
+  ],
+  "destino_info": "ARTÍCULO 1.2.1.25.6. INGRESOS ASOCIADOS A LA ETAPA DE CONSTRUCCIÓN.  | <Artículo NULO>"
+ },
+ {
+  "caso": 126,
+  "tipo": "sub_muerta",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.26.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.26.1. DEFINICIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 1 del Decreto 1103 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "23-1",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "23-1"
+  ],
+  "sub": [
+   "par:4"
+  ],
+  "subfalta": [],
+  "submuerta": [
+   "par:4"
+  ],
+  "ids": [
+   2379
+  ],
+  "ctx": [
+   "6. Beneficiario real: Se entiende por beneficiario real, la persona natural que cumpla con lo establecido en el »parágrafo 4 del artículo 23-1 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 23-1. NO SON CONTRIBUYENTES LOS FONDOS DE CAPITAL PRIVADO, LOS FONDOS DE INVERSIÓN COLECTIVA Y OTROS. | <Artículo modificado por el artículo 68 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 127,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.26.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.26.1. DEFINICIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Artículo adicionado por el artículo 1 del Decreto 1103 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "resolucion_dian_0057_2016",
+  "art_destino": "1",
+  "cls": "derogado",
+  "link": [
+   "resolucion_dian_0057_2016",
+   "1"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2380
+  ],
+  "ctx": [
+   "7. Bolsa de valores reconocida por una autoridad gubernamental: Las bolsas de valores reconocidas por una autoridad gubernamental son las bolsas de valores listadas en el »artículo 1o de la Resolución número 00057 de 2016« emitida por la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN), o la que la modifique, adicione o sustituya. "
+  ],
+  "destino_info": "ARTÍCULO 1o.  | <Resolución derogada por el artículo 3 de la Resolución 4 de 2022>"
+ },
+ {
+  "caso": 128,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.1. DEFINICIONES Y CRITERIOS EN LA APLICACIÓN DEL RÉGIMEN DE MEGAINVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2424,
+   2426,
+   2427,
+   2429
+  ],
+  "ctx": [
+   "EGAINVERSIÓN. <Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> Para efectos de la aplicación del régimen de megainversión en el impuesto sobre la renta y complementarios de que tratan los »artículos 235-3 y 235-4 del Estatuto Tributario«, se deberán tener en cuenta, las siguientes definiciones y criterios: ",
+   "2. Término para la realización de la megainversión. El término para realizar la megainversión de que trata el »inciso 2 del artículo 235-3 del Estatuto Tributario«, será máximo de cinco (5) años gravables que comenzarán a contarse a partir del año en que se notifique el concepto técnico que reconoce el carácter de megainversión por el Ministerio de Comercio, In"
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 129,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.1. DEFINICIONES Y CRITERIOS EN LA APLICACIÓN DEL RÉGIMEN DE MEGAINVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2425
+  ],
+  "ctx": [
+   "EGAINVERSIÓN. <Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> Para efectos de la aplicación del régimen de megainversión en el impuesto sobre la renta y complementarios de que tratan los »artículos 235-3 y 235-4 del Estatuto Tributario«, se deberán tener en cuenta, las siguientes definiciones y criterios: "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 130,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.2",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.2. OBJETO DE LA CALIFICACIÓN COMO MEGAINVERSIÓN DE NUEVAS INVERSIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2430
+  ],
+  "ctx": [
+   "das del incremento del patrimonio como resultado de procesos de fusión, absorción, escisión o cualquier tipo de reestructuración operacional y administrativa de activos, no serán tenidas en cuenta para el cumplimiento del requisito de inversión previsto en el »artículo 235-3« del Estatuto y la presente Sección. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 131,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.3",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.3. COMPETENCIA PARA LA CALIFICACIÓN DEL PROYECTO DE MEGAINVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [
+   "par:1"
+  ],
+  "subfalta": [
+   "par:1"
+  ],
+  "submuerta": [],
+  "ids": [
+   2431
+  ],
+  "ctx": [
+   " del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> La competencia para la calificación del proyecto de megainversión es del Ministerio de Comercio, Industria y Turismo, conforme con lo previsto en el »parágrafo 1 del artículo 235-3« del Estatuto y la presente Sección. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 132,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.6",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.6. SOLICITUD DE CALIFICACIÓN COMO MEGAINVERSIÓN ANTE EL MINISTERIO DE COMERCIO, INDUSTRIA Y TURISMO.",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2435,
+   2436,
+   2437
+  ],
+  "ctx": [
+   "3. Descripción detallada del proyecto de inversión, que incluya las modalidades de inversión y estudios de viabilidad técnica, financiera y económica, planos u otra documentación que sustente la adecuación del proyecto de conformidad con lo establecido en el »artículo 235-3 del Estatuto Tributario«. ",
+   "antía de la inversión y cronograma de ejecución del proyecto, que, en todo caso, deberá iniciar a partir del año en que sea aprobado por el Ministerio de Comercio, Industria y Turismo y se deberá realizar dentro de los cinco (5) años gravables previstos en el »artículo 235-3 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 133,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.7",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.7. PROCEDIMIENTO PARA CALIFICAR LA MEGAINVERSIÓN POR EL MINISTERIO DE COMERCIO, INDUSTRIA Y TURISMO.",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [
+   "par:4"
+  ],
+  "subfalta": [
+   "par:4"
+  ],
+  "submuerta": [],
+  "ids": [
+   2439
+  ],
+  "ctx": [
+   "El concepto técnico de conformidad de las inversiones en el sector aeronáutico nacional de que trata el »parágrafo 4 del artículo 235-3 del Estatuto Tributario«, deberá ser notificado antes del treinta y uno (31) de diciembre de 2021. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 134,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.8. CRITERIOS PARA RECHAZAR UNA SOLICITUD DE CALIFICACIÓN DE MEGAINVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2442
+  ],
+  "ctx": [
+   "3. La solicitud de calificación se presente por contribuyentes que no cumplan los requisitos para la aplicación del régimen de megainversión de conformidad con lo previsto en el »artículo 235-3« del Estatuto o la norma que lo modifique, adicione o sustituya y la presente Sección. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 135,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.9",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.9. FACULTADES DE VERIFICACIÓN DEL MINISTERIO DE COMERCIO INDUSTRIA Y TURISMO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2443
+  ],
+  "ctx": [
+   "En caso de encontrar incumplimiento en los requisitos establecidos en el »artículo 235-3 del Estatuto Tributario«, el artículo 11 del Decreto Legislativo 535 de 2020 y la presente Sección, el Ministerio de Comercio, Industria y Turismo adelantará el procedimiento de cancelación de la calificación como megainvers"
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 136,
+  "tipo": "inexistente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.9",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.9. FACULTADES DE VERIFICACIÓN DEL MINISTERIO DE COMERCIO INDUSTRIA Y TURISMO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "decreto_0535_2020",
+  "art_destino": "11",
+  "cls": "inexistente",
+  "link": [
+   "decreto_0535_2020",
+   "11"
+  ],
+  "sub": [],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   2444
+  ],
+  "ctx": [
+   "En caso de encontrar incumplimiento en los requisitos establecidos en el artículo 235-3 del Estatuto Tributario, el »artículo 11 del Decreto Legislativo 535 de 2020« y la presente Sección, el Ministerio de Comercio, Industria y Turismo adelantará el procedimiento de cancelación de la calificación como megainversión e informará a la Unidad Administrativa Especial "
+  ],
+  "destino_info": null
+ },
+ {
+  "caso": 137,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.11",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.11. MONTO MÍNIMO DE GENERACIÓN DE EMPLEO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2446,
+   2447
+  ],
+  "ctx": [
+   "Los contribuyentes megainversionistas deberán mantener el monto mínimo de empleo para cada uno de los años gravables en que aplique el régimen de megainversiones en materia del impuesto sobre la renta y complementarios de que trata el »artículo 235-3 del Estatuto Tributario«.",
+   " calificación del proyecto de inversión, de conformidad con lo previsto en este artículo, el cual se deberá cumplir para cada año gravable en que se aplique el régimen de megainversiones en materia del impuesto sobre la renta y complementarios de que trata el »artículo 235-3 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 138,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.16",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.16. IMPUESTO SOBRE LOS DIVIDENDOS Y RETENCIÓN EN LA FUENTE. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2461
+  ],
+  "ctx": [
+   "PARÁGRAFO. La sociedad o establecimiento permanente beneficiaria del régimen previsto para los contribuyentes megainversionistas del »artículo 235-3 del Estatuto Tributario«, deberá certificar la proporción de los dividendos y/o utilidades repartidas que correspondan a utilidades no gravadas y/o gravadas conforme con las reglas de los artículos 48 y 49 del Estatuto Tribu"
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 139,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.17",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.17. IMPUESTO AL PATRIMONIO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "292-2",
+  "cls": "decaido",
+  "link": [
+   "estatuto_tributario",
+   "292-2"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2464
+  ],
+  "ctx": [
+   "IMPUESTO AL PATRIMONIO. <Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> El patrimonio asociado al proyecto de la megainversión no estará sujeto al impuesto al patrimonio consagrado en el »artículo 292-2 del Estatuto Tributario«, o, a aquellos que se creen con posterioridad a la entrada en vigencia de la Ley 2010 de 2019. "
+  ],
+  "destino_info": "ARTÍCULO 292-2. IMPUESTO AL PATRIMONIO - SUJETOS PASIVOS.  | <Pérdida de fuerza ejecutoria por cumplimiento del objeto. Creado para los años 2020 y 2021> <Artículo modificado por el artículo 43 de la Ley 2010 de 2019. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 140,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.18",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.18. RÉGIMEN DE MEGAINVERSIONES PARA LAS RENTAS PROVENIENTES DE SERVICIOS HOTELEROS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:a",
+   "lit:d",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:d"
+  ],
+  "submuerta": [],
+  "ids": [
+   2465
+  ],
+  "ctx": [
+   "Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> Los contribuyentes del impuesto sobre la renta y complementarios que sean personas jurídicas y tengan rentas provenientes de servicios hoteleros de que tratan los »literales a) al d) del parágrafo 5 del artículo 240 del Estatuto Tributario«, podrán aplicar el régimen de megainversiones para las rentas provenientes de las megainversiones que cumplan los requisitos previstos en los artículos 235-3 y 235-4 del Estatuto y la presente Secció"
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 141,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.18",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.18. RÉGIMEN DE MEGAINVERSIONES PARA LAS RENTAS PROVENIENTES DE SERVICIOS HOTELEROS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2466
+  ],
+  "ctx": [
+   " de servicios hoteleros de que tratan los literales a) al d) del parágrafo 5 del artículo 240 del Estatuto Tributario, podrán aplicar el régimen de megainversiones para las rentas provenientes de las megainversiones que cumplan los requisitos previstos en los »artículos 235-3 y 235-4« del Estatuto y la presente Sección, caso en el cual la tarifa del impuesto sobre la renta aplicable será del nueve (9%). "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 142,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.18",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.18. RÉGIMEN DE MEGAINVERSIONES PARA LAS RENTAS PROVENIENTES DE SERVICIOS HOTELEROS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2467
+  ],
+  "ctx": [
+   " de servicios hoteleros de que tratan los literales a) al d) del parágrafo 5 del artículo 240 del Estatuto Tributario, podrán aplicar el régimen de megainversiones para las rentas provenientes de las megainversiones que cumplan los requisitos previstos en los »artículos 235-3 y 235-4« del Estatuto y la presente Sección, caso en el cual la tarifa del impuesto sobre la renta aplicable será del nueve (9%). "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 143,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.19",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.19. RÉGIMEN DE MEGAINVERSIONES PARA LAS RENTAS DE LOS USUARIOS INDUSTRIALES DE BIENES Y SERVICIOS O ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2468
+  ],
+  "ctx": [
+   "vicios o los usuarios industriales de servicios de las zonas francas, podrán aplicar el régimen del impuesto sobre la renta y complementarios para las rentas provenientes de las megainversiones, con el cumplimiento de los requisitos y términos exigidos en los »artículos 235-3 y 235-4« del Estatuto y la presente Sección, sin perjuicio de la aplicación del régimen vigente para las zonas francas en materia de impuesto sobre las ventas (IVA) y demás tratamientos de carácter aduanero. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 144,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.19",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.19. RÉGIMEN DE MEGAINVERSIONES PARA LAS RENTAS DE LOS USUARIOS INDUSTRIALES DE BIENES Y SERVICIOS O ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2469
+  ],
+  "ctx": [
+   "vicios o los usuarios industriales de servicios de las zonas francas, podrán aplicar el régimen del impuesto sobre la renta y complementarios para las rentas provenientes de las megainversiones, con el cumplimiento de los requisitos y términos exigidos en los »artículos 235-3 y 235-4« del Estatuto y la presente Sección, sin perjuicio de la aplicación del régimen vigente para las zonas francas en materia de impuesto sobre las ventas (IVA) y demás tratamientos de carácter aduanero. "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 145,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.20",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.20. DOCUMENTOS E INFORMACIÓN REQUERIDA PARA LA PRESENTACIÓN DE LA SOLICITUD DE SUSCRIPCIÓN DEL CONTR",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [
+   "par:3"
+  ],
+  "subfalta": [
+   "par:3"
+  ],
+  "submuerta": [],
+  "ids": [
+   2470,
+   2472
+  ],
+  "ctx": [
+   "1. Compromiso de pago de la prima de que trata el »parágrafo 3 del artículo 235-4 del Estatuto Tributario«. ",
+   "2. Especificación de la normativa objeto del contrato de estabilidad tributaria, que para el caso del contribuyente megainversionista de que trata la presente Sección, corresponden únicamente a los numerales, literales y »parágrafos de los artículos 235-3, y 235-4 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 146,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.20",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.20. DOCUMENTOS E INFORMACIÓN REQUERIDA PARA LA PRESENTACIÓN DE LA SOLICITUD DE SUSCRIPCIÓN DEL CONTR",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2471
+  ],
+  "ctx": [
+   "2. Especificación de la normativa objeto del contrato de estabilidad tributaria, que para el caso del contribuyente megainversionista de que trata la presente Sección, corresponden únicamente a los numerales, literales y »parágrafos de los artículos 235-3, y 235-4 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 147,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.21",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.21. SOLICITUD PARA LA SUSCRIPCIÓN DEL CONTRATO DE ESTABILIDAD TRIBUTARIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2473
+  ],
+  "ctx": [
+   "utaria de acuerdo al modelo de contrato estándar aprobado por la Dirección de Gestión Jurídica y Dirección de Gestión de Ingresos de la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN), que deberá contener lo establecido en el »artículo 235-4« del Estatuto y el artículo 1.2.1.28.1.22. de este Decreto, o, "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 148,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.22",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.22. CONTENIDO DEL CONTRATO DE ESTABILIDAD TRIBUTARIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2475
+  ],
+  "ctx": [
+   "5. Transcripción en las cláusulas contractuales de las normas objeto de estabilización, que, para el caso concreto, son únicamente los numerales, literales y »parágrafos de los artículos 235-3, y 235-4 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 149,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.22",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.22. CONTENIDO DEL CONTRATO DE ESTABILIDAD TRIBUTARIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2476,
+   2477
+  ],
+  "ctx": [
+   "5. Transcripción en las cláusulas contractuales de las normas objeto de estabilización, que, para el caso concreto, son únicamente los numerales, literales y »parágrafos de los artículos 235-3, y 235-4 del Estatuto Tributario«. ",
+   "6. Monto de la prima a que se refiere el »parágrafo 3 del artículo 235-4 del Estatuto Tributario«, así como la forma de pago y demás características de esta. "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 150,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.23",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.23. SUSCRIPCIÓN DEL CONTRATO DE ESTABILIDAD TRIBUTARIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2478
+  ],
+  "ctx": [
+   " de Recaudo y Cobranzas, o dependencia que haga sus veces, de la Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN), elaborará el proyecto de contrato de conformidad con los términos de aprobación del contrato establecidos en el »artículo 235-4« y en la presente Sección y lo enviará al peticionario del contrato de estabilidad tributaria. "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 151,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.25",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.25. PRIMA DE LOS CONTRATOS DE ESTABILIDAD TRIBUTARIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [
+   "par:3"
+  ],
+  "subfalta": [
+   "par:3"
+  ],
+  "submuerta": [],
+  "ids": [
+   2479
+  ],
+  "ctx": [
+   "TOS DE ESTABILIDAD TRIBUTARIA. <Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> Los contribuyentes megainversionistas que suscriban los contratos de estabilidad tributaria de que trata el »parágrafo 3 del artículo 235-4 del Estatuto Tributario«, deberán pagar una prima a favor de la Nación-Ministerio de Hacienda y Crédito Público, con base en el cronograma de inversión de cada año, que no podrá superar el término de cinco (5) años para real"
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 152,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.25",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.25. PRIMA DE LOS CONTRATOS DE ESTABILIDAD TRIBUTARIA. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2480
+  ],
+  "ctx": [
+   "ario, deberán pagar una prima a favor de la Nación-Ministerio de Hacienda y Crédito Público, con base en el cronograma de inversión de cada año, que no podrá superar el término de cinco (5) años para realizar la inversión total, conforme con lo previsto en el »artículo 235-3 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 153,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.27",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.27. TERMINACIÓN ANTICIPADA DEL CONTRATO. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-4",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-4"
+  ],
+  "sub": [
+   "par:5"
+  ],
+  "subfalta": [
+   "par:5"
+  ],
+  "submuerta": [],
+  "ids": [
+   2482
+  ],
+  "ctx": [
+   "culo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> La Unidad Administrativa Especial Dirección de Impuestos y Aduanas Nacionales (DIAN) podrá terminar anticipadamente el contrato de estabilidad tributaria de conformidad con lo establecido en el »parágrafo 5 del artículo 235-4 del Estatuto Tributario«, así: "
+  ],
+  "destino_info": "ARTÍCULO 235-4. ESTABILIDAD TRIBUTARIA PARA MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 154,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.29",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.29. NO REALIZACIÓN OPORTUNA Y RENUNCIA AL RÉGIMEN DE MEGAINVERSIÓN. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2486,
+   2487,
+   2489
+  ],
+  "ctx": [
+   "1. Cuando la inversión se efectúa por fuera del término establecido en el »artículo 235-3 del Estatuto Tributario«. ",
+   "5. Cuando la inversión no se realice en los sectores industrial, comercial y/o servicios, en los términos previstos en el »artículo 235-3« del Estatuto y la presente Sección. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 155,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.30",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.30. INAPLICACIÓN DEL RÉGIMEN DE MEGAINVERSIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2490,
+   2491,
+   2494
+  ],
+  "ctx": [
+   "APLICACIÓN DEL RÉGIMEN DE MEGAINVERSIONES. <Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> Los contribuyentes megainversionistas inaplicarán el régimen de megainversiones, previsto en el »artículo 235-3 del Estatuto Tributario«, en los siguientes casos: ",
+   "1. Cuando se incumplan las previsiones del »artículo 235-3 del Estatuto Tributario«, el artículo 11 del Decreto Legislativo 535 de 2020 y el artículo 1.2.1.28.1.29. de este Decreto. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 156,
+  "tipo": "inexistente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.30",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.30. INAPLICACIÓN DEL RÉGIMEN DE MEGAINVERSIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "decreto_0535_2020",
+  "art_destino": "11",
+  "cls": "inexistente",
+  "link": [
+   "decreto_0535_2020",
+   "11"
+  ],
+  "sub": [],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   2492
+  ],
+  "ctx": [
+   "1. Cuando se incumplan las previsiones del artículo 235-3 del Estatuto Tributario, el »artículo 11 del Decreto Legislativo 535 de 2020« y el artículo 1.2.1.28.1.29. de este Decreto. "
+  ],
+  "destino_info": null
+ },
+ {
+  "caso": 157,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.1.31",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.1.31. APLICACIÓN DEL RÉGIMEN DE MEGAINVERSIONES ESTABLECIDO EN EL ARTÍCULO 235-3 DEL ESTATUTO TRIBUTAR",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2495
+  ],
+  "ctx": [
+   "el Editor> <Artículo adicionado por el artículo 2 del Decreto 1157 de 2020. El nuevo texto es el siguiente:> Los contribuyentes megainversionistas que no suscriban el contrato de estabilidad tributaria y apliquen el régimen de megainversiones que establece el »artículo 235-3« del Estatuto y esta Sección, deberán cumplir con todos los requisitos señalados para el respectivo régimen en cada uno de los años gravables. "
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 158,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.2.6",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.2.6. PROCEDENCIA DE LA TARIFA DIFERENCIAL DEL NUEVE POR CIENTO 9% EN LA PRESTACIÓN DE SERVICIOS EN HOT",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:b",
+   "lit:d",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:d"
+  ],
+  "submuerta": [],
+  "ids": [
+   2508,
+   2511
+  ],
+  "ctx": [
+   "1. Estar activos en el Registro Nacional de Turismo (RNT) del Ministerio de Comercio, Industria y Turismo, o el que haga sus veces, para cada uno de los años gravables en que se aplique la tarifa de que tratan los »literales b) y d) del parágrafo 5 del artículo 240« del Estatuto y la presente Sección. ",
+   "ía en el pago de la contribución parafiscal para la promoción del turismo de que trata el artículo 40 de la Ley 300 de 1996, modificado por el artículo 34 de la Ley 2068 de 2020 para cada uno de los años gravables en que se aplique la tarifa de que tratan los »literales b) y d) del parágrafo 5 del artículo 240« del Estatuto y la presente Sección. "
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 159,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.2.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.2.8. CONTRIBUYENTES QUE NO PUEDEN OPTAR POR LA TARIFA DIFERENCIAL DEL NUEVE POR CIENTO (9%) DEL IMPUES",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:a",
+   "lit:b",
+   "lit:c",
+   "lit:d",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:d"
+  ],
+  "submuerta": [],
+  "ids": [
+   2516,
+   2519,
+   2520
+  ],
+  "ctx": [
+   "nte:> Los contribuyentes del Impuesto sobre la renta y complementarios que opten por acogerse o apliquen un régimen especial en materia tributaria no podrán aplicar la tarifa diferencial del nueve por ciento (9%) en el impuesto sobre la renta dispuesto en los »literales a), b), c) y d) del parágrafo 5 del artículo 240 del Estatuto Tributario«. ",
+   " nueve por ciento (9%) en los términos del numeral 1 del artículo 235-3 del Estatuto y el parágrafo del artículo 1.2.1.28.1.12. del Decreto 1625 de 2016, Único Reglamentario en Materia Tributaria. Lo anterior, siempre y cuando se cumpla con lo previsto en los »literales a), b), e) o d) del parágrafo 5 del artículo 240« del Estatuto y esta Sección. "
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 160,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.2.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.2.8. CONTRIBUYENTES QUE NO PUEDEN OPTAR POR LA TARIFA DIFERENCIAL DEL NUEVE POR CIENTO (9%) DEL IMPUES",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "235-3",
+  "cls": "derogado",
+  "link": [
+   "estatuto_tributario",
+   "235-3"
+  ],
+  "sub": [
+   "num:1"
+  ],
+  "subfalta": [
+   "num:1"
+  ],
+  "submuerta": [],
+  "ids": [
+   2517
+  ],
+  "ctx": [
+   "Lo dispuesto en el inciso anterior, no es aplicable a las rentas provenientes de servicios hoteleros cuando correspondan a proyectos de mega-inversión, los cuales podrán aplicar la tarifa del nueve por ciento (9%) en los términos del »numeral 1 del artículo 235-3« del Estatuto y el parágrafo del artículo 1.2.1.28.1.12. del Decreto 1625 de 2016, Único Reglamentario en Materia Tributaria. Lo anterior, siempre y cuando se cumpla con lo previsto en los literales a"
+  ],
+  "destino_info": "ARTÍCULO 235-3. MEGA-INVERSIONES.  | <Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+ },
+ {
+  "caso": 161,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.2.9",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.2.9. SERVICIOS HOTELEROS. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:a",
+   "lit:b",
+   "lit:c",
+   "lit:d",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:d"
+  ],
+  "submuerta": [],
+  "ids": [
+   2521
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.28.2.9. SERVICIOS HOTELEROS. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:> Para efectos de la aplicación de los »literales a), b), c) y d) del parágrafo 5 del artículo 240« del Estatuto y de lo establecido en la presente Sección, los servicios hoteleros corresponden al servicio de alojamiento y hospedaje, incluida la alimentación y bebidas contempladas en el precio paga"
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 162,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.2.10",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.2.10. CERTIFICACIÓN DE LA PRESTACIÓN DE SERVICIOS HOTELEROS POR PARTE DEL MINISTERIO DE COMERCIO INDUS",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:a",
+   "lit:b",
+   "lit:c",
+   "lit:d",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:d"
+  ],
+  "submuerta": [],
+  "ids": [
+   2522
+  ],
+  "ctx": [
+   "IO INDUSTRIA Y TURISMO. <Ver Notas del Editor> <Artículo adicionado por el artículo 1 del Decreto 1652 de 2021. El nuevo texto es el siguiente:> Para efectos de la verificación de la prestación de los servicios hoteleros en las condiciones establecidas en los »literales a), b), c) y d) del parágrafo 5 del artículo 240« del Estatuto y en esta Sección, el Ministerio de Comercio, Industria y Turismo certificará la efectiva prestación de los servicios hoteleros y el cumplimiento de los requisitos establecidos en la pre"
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 163,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.3.1",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.3.1. DEFINICIONES. ",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:f",
+   "lit:g",
+   "lit:i",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:f",
+   "lit:g",
+   "lit:i"
+  ],
+  "submuerta": [],
+  "ids": [
+   2529
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.1.28.3.1. DEFINICIONES. <Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1652 de 2021. El nuevo texto es el siguiente:> Para efectos de la aplicación de la tarifa del nueve por ciento (9%) de que tratan los »literales f), g) e i) del parágrafo 5 del artículo 240« del Estatuto y la presente Sección se adoptan las siguientes definiciones: "
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 164,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.3.4",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.3.4. PROCEDENCIA DE LA TARIFA DIFERENCIAL DEL NUEVE POR CIENTO 9% POR LA PRESTACIÓN DE SERVICIOS EN LO",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:f",
+   "lit:g",
+   "lit:i",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:f",
+   "lit:g",
+   "lit:i"
+  ],
+  "submuerta": [],
+  "ids": [
+   2534,
+   2535
+  ],
+  "ctx": [
+   "1. Estar activos en el Registro Nacional de Turismo (RNT) del Ministerio de Comercio, Industria y Turismo, o el que haga sus veces para cada uno de los años gravables en que se aplique la tarifa de que tratan los »literales f), g) e i) del parágrafo 5 del artículo 240« del Estatuto y la presente Sección, para los parques temáticos, de ecoturismo y agroturismo. ",
+   "2. Estar al día en el pago de la contribución parafiscal para la promoción del turismo, cuando a ello haya lugar, para cada uno de los años gravables en que se aplique la tarifa de que tratan los »literales f), g) e i) del parágrafo 5 del artículo 240« del Estatuto y la presente Sección. "
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 165,
+  "tipo": "sub_ausente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.1.28.3.8",
+  "titulo_origen": "ARTÍCULO 1.2.1.28.3.8. CONTRIBUYENTES QUE NO PUEDEN OPTAR POR LA TARIFA DIFERENCIAL DEL NUEVE POR CIENTO (9%) DEL IMPUES",
+  "estado_origen": null,
+  "nota_origen": "<Ver Notas del Editor> <Artículo adicionado por el artículo 2 del Decreto 1652 de 2021. El nuevo texto es el siguiente:>",
+  "destino": "estatuto_tributario",
+  "art_destino": "240",
+  "cls": "vigente",
+  "link": [
+   "estatuto_tributario",
+   "240"
+  ],
+  "sub": [
+   "lit:f",
+   "lit:g",
+   "lit:i",
+   "par:5"
+  ],
+  "subfalta": [
+   "lit:f",
+   "lit:g",
+   "lit:i"
+  ],
+  "submuerta": [],
+  "ids": [
+   2545
+  ],
+  "ctx": [
+   "texto es el siguiente:> Los contribuyentes del impuesto sobre la renta que opten por acogerse o apliquen un régimen especial en materia tributaria no podrán aplicar la tarifa diferencial del nueve por ciento (9%) en el impuesto sobre la renta dispuesto en los »literales f), g) e i) del parágrafo 5 del artículo 240 del Estatuto Tributario«. "
+  ],
+  "destino_info": "ARTÍCULO 240. TARIFA GENERAL PARA PERSONAS JURÍDICAS.  | <Artículo modificado por el artículo 10 de la Ley 2277 de 2022. El nuevo texto es el siguiente:>"
+ },
+ {
+  "caso": 166,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.3.2",
+  "titulo_origen": "ARTÍCULO 1.2.3.2. DETERMINACIÓN DE LA GANANCIA OCASIONAL EN PARTICIÓN ADICIONAL. Cuando se efectúe partición adicional d",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_1400_1970",
+  "art_destino": "620",
+  "cls": "derogado",
+  "link": [
+   null,
+   null
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2665
+  ],
+  "ctx": [
+   "ARTÍCULO 1.2.3.2. DETERMINACIÓN DE LA GANANCIA OCASIONAL EN PARTICIÓN ADICIONAL. Cuando se efectúe partición adicional de conformidad con el »artículo 620 del Código de Procedimiento Civil« (hoy artículo 518 del Código General del Proceso) y esta se realice en año diferente a la partición inicial, para determinar el impuesto complementario de ganancias ocasionales se procederá así:"
+  ],
+  "destino_info": "ARTÍCULO 620. PARTICION ADICIONAL.  | <Artículo derogado por el literal c) del artículo 626 de la Ley 1564 de 2012. Rige a partir del 1o. de enero de 2014, en forma gradual, en los términos del numeral 6) del artículo 627> <Artículo modif"
+ },
+ {
+  "caso": 167,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.3.2",
+  "titulo_origen": "ARTÍCULO 1.2.3.2. DETERMINACIÓN DE LA GANANCIA OCASIONAL EN PARTICIÓN ADICIONAL. Cuando se efectúe partición adicional d",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_2053_1974",
+  "art_destino": "103",
+  "cls": "derogado",
+  "link": [
+   "decreto_2053_1974",
+   "103"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2667
+  ],
+  "ctx": [
+   "Sobre esta suma se determinará el impuesto de ganancia ocasional, de conformidad con los »artículos 103 y 104 del Decreto 2053 de 1974« (hoy artículos 6o y 7o de la Ley 20 de 1979), tomando como renta gravable la correspondiente al ejercicio impositivo dentro del cual se llevó a cabo la partición inicial. Al impuesto así determinado "
+  ],
+  "destino_info": "ARTÍCULO 103.  | <Artículo derogado por el artículo 36 de la Ley 20 de 1979>"
+ },
+ {
+  "caso": 168,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.3.2",
+  "titulo_origen": "ARTÍCULO 1.2.3.2. DETERMINACIÓN DE LA GANANCIA OCASIONAL EN PARTICIÓN ADICIONAL. Cuando se efectúe partición adicional d",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_2053_1974",
+  "art_destino": "104",
+  "cls": "derogado",
+  "link": [
+   "decreto_2053_1974",
+   "104"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2668
+  ],
+  "ctx": [
+   "Sobre esta suma se determinará el impuesto de ganancia ocasional, de conformidad con los »artículos 103 y 104 del Decreto 2053 de 1974« (hoy artículos 6o y 7o de la Ley 20 de 1979), tomando como renta gravable la correspondiente al ejercicio impositivo dentro del cual se llevó a cabo la partición inicial. Al impuesto así determinado "
+  ],
+  "destino_info": "ARTÍCULO 104.  | <Artículo derogado por el artículo 36 de la Ley 20 de 1979>"
+ },
+ {
+  "caso": 169,
+  "tipo": "muerto",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.3.2",
+  "titulo_origen": "ARTÍCULO 1.2.3.2. DETERMINACIÓN DE LA GANANCIA OCASIONAL EN PARTICIÓN ADICIONAL. Cuando se efectúe partición adicional d",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "ley_0020_1979",
+  "art_destino": "7",
+  "cls": "derogado",
+  "link": [
+   "ley_0020_1979",
+   "7"
+  ],
+  "sub": [],
+  "subfalta": [],
+  "submuerta": [],
+  "ids": [
+   2670
+  ],
+  "ctx": [
+   "Sobre esta suma se determinará el impuesto de ganancia ocasional, de conformidad con los artículos 103 y 104 del Decreto 2053 de 1974 (hoy »artículos 6o y 7o de la Ley 20 de 1979«), tomando como renta gravable la correspondiente al ejercicio impositivo dentro del cual se llevó a cabo la partición inicial. Al impuesto así determinado se sustraerá el inicialmente liquidado y la "
+  ],
+  "destino_info": "ARTICULO 7o.  | <Artículo derogado por el artículo 108 de la Ley 75 de 1986>"
+ },
+ {
+  "caso": 170,
+  "tipo": "inexistente",
+  "origen": "decreto_1625_2016",
+  "art_origen": "1.2.4.2.29",
+  "titulo_origen": "ARTÍCULO 1.2.4.2.29. TÍTULOS GLOBALES QUE RECONOZCAN RENDIMIENTOS ANTICIPADOS. Cuando uno o varios de los beneficiarios ",
+  "estado_origen": null,
+  "nota_origen": "",
+  "destino": "decreto_2555_2010",
+  "art_destino": "2.14.2.2.2",
+  "cls": "inexistente",
+  "link": [
+   "decreto_2555_2010",
+   "2.14.2.2.2"
+  ],
+  "sub": [],
+  "subfalta": null,
+  "submuerta": null,
+  "ids": [
+   2913
+  ],
+  "ctx": [
+   "OS ANTICIPADOS. Cuando uno o varios de los beneficiarios de un título global entregado por una sociedad emisora a un depósito centralizado de valores de conformidad con lo previsto en el artículo 10 del Decreto 437 de 1992 (hoy Libro 14, Título 2, Capítulo 2, »artículo 2.14.2.2.2 del Decreto 2555 de 2010«), no sean contribuyentes del impuesto sobre la renta y complementario o sea exento de dicho impuesto o no se encuentren sometidos a retención en la fuente por expresa disposición legal, o tengan la c"
+  ],
+  "destino_info": null
+ }
+]

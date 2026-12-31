@@ -1,0 +1,3 @@
+{'respuestas': 1128, 'sha_mal': 0, 'fragmentos': 11257, 'parrafos': 7039, 'parrafos_sin_hallar': 0, 'destinos': 2784, 'destinos_sin_encabezado': 4}
+{"ley_0052_1977": ["5"], "decreto_0584_1975": ["1"], "ley_0077_1981": ["4", "7", "8"], "ley_0014_1982": ["1"]}
+[] []

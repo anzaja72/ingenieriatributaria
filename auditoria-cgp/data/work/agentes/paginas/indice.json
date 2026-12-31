@@ -1,0 +1,282 @@
+[
+ {
+  "archivo": "la_insolv.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-una-persona-natural-no-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "a0046884414e6c5e317e6d8b89e991b77a46b9553ea3cf8671e869320ca6ba62",
+  "bytes": 9670,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_peqcom.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-hacer-si-soy-un-peque%C3%B1o-comerciante-y-no-puedo-pagar-mis-deudas.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "90043aedd94bb98ca1d18c8a395f8188bfc9bcec2eabaefc808f49792d122704",
+  "bytes": 10657,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_concil.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Como-puedo-presentar-una-solicitud-de-conciliacion.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "8eb89447a553b8a6f7cbc61e75efc0665fb39079fd73b8cf918aee936ca6f3ce",
+  "bytes": 10158,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_concil2.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/solicitud-de-conciliaci%C3%B3n.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "631b17a67049429bc58610204b24532f70efd9ccff4eb0309ef856b5a0582287",
+  "bytes": 10017,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_conadm.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1ndo-debo-adelantar-una-conciliaci%C3%B3n-en-un-proceso-administrativo.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "54e15e35a7e5205803d381ee376c908cf343368c0a275ee4cd341180840287d1",
+  "bytes": 7570,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "sic_consumidor.txt",
+  "url": "https://www.sic.gov.co/tema/asuntos-jurisdiccionales/proteccion-al-consumidor",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "c1b5f4061588887f8ed21776c97572db7828d1ea31d1b7691829c792b1aa3fcc",
+  "bytes": 18096,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "sic_sede.txt",
+  "url": "https://sedeelectronica.sic.gov.co/temas/asuntos-jurisdiccionales/demandas-y-gestion-de-expedientes",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "c96e902bfdd27f4a5622e7b48880e65491fec45a82db4ae7993b670023230503",
+  "bytes": 6970,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "ss_faq.txt",
+  "url": "https://www.supersociedades.gov.co/documents/guest/Servicio_Ciudadano/Documentos/preguntas%20frecuente%20mercantiles.pdf",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "c8cea9116a3efd56febfd244a2d0f835c98925bd23de74225eaeceef313bfa3a",
+  "bytes": 15665,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "sf_faq.txt",
+  "url": "https://www.superfinanciera.gov.co/preguntas-frecuentes/23/23-accion-jurisdiccional-de-proteccion-al-consumidor-financiero/",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "2b5c8d04c3566015e5b272c87e084ac145cdf49a9d04aa3a5bb0d0dbbb92d81a",
+  "bytes": 12835,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "dian_remate.txt",
+  "url": "https://www.dian.gov.co/Transaccional/Remate-virtual-de-bienes/Paginas/Requisitos-para-participar.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "b0a1290fe7d5851a57558c89ecb22492aa87de3c88ba53e291a85928a88f3e72",
+  "bytes": 2510,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_discap.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFQu%C3%A9-debo-hacer-para-proteger-la-integridad-y-los-bienes-de-una-persona-con-discapacidad-mental.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "faf341083863a5694af88c1273e8c905f235ad1c30e9242b812efe3a444b777b",
+  "bytes": 7845,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_alim.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-debo-hacer-si-quiero-acordar-o-fijar-la-cuota-de-alimentos-de-mi-hijo.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "8f9b2a64a692187e9fae01bd32b696947c1bdb5c96b3ddd03388c7dd2fbc0142",
+  "bytes": 5893,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_bienes.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Que-hacer-para-repartir-los-bienes-adquiridos-en-el-matrimonio-si-mi-esposo--no-est%C3%A1-de-acuerdo.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "4e7a7ed7966e3b4856ec7bc49ad75f5c6160a92caed19a0b48b37b277a146841",
+  "bytes": 6041,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "masc_derecho.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/MASC/Paginas/que-es-la-conciliacion-en-derecho.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "91f5fba159ab358a50bb32af5b4c550d7b510ce87d7b0049ba336dc8e6398461",
+  "bytes": 3324,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "masc_equidad.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/MASC/Paginas/conciliacion-en-equidad.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "bd846e397339fdbc608281a4d0a4d8828293f64ae7767728c489908849a11fe9",
+  "bytes": 23779,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_suc_int.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/%C2%BFCu%C3%A1l-es-el-tr%C3%A1mite-de-una-sucesi%C3%B3n-intestada.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "a7b3ecfc0cb8eb9c5c3af14a8790e51709c4fcb8ca0f910d0fbadbf9ade8276b",
+  "bytes": 5778,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_pert.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/Declaraci%C3%B3n-de-pertenencia.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "87dd850dc894e756dd35cefbdb9802ddb9e30969c2e857976b31a1602427cde8",
+  "bytes": 10149,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_divis.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Paginas/proceso-divisorio.aspx",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "807a7b090c8ae05a007ec30d743e022710e18b5115c6a62a5b4c6321b6b71894",
+  "bytes": 10307,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "la_minuta.txt",
+  "url": "https://www.minjusticia.gov.co/programas-co/LegalApp/Minutas/Demanda%20sucesi%C3%B3n%20intestada.doc",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "86a88454a8b3ee7ede80a0b87e96ba27ca5bb67158c865592073ab1ada09ef70",
+  "bytes": 12032,
+  "obtenido_por": "descarga directa; texto extraído del HTML/PDF/DOC (el SHA-256 es del texto guardado)"
+ },
+ {
+  "archivo": "suit_T86518.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T86518",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "27ad67709c5abb83abd4de15498a5b91f758986bd1252d9bd6f8a7218145897a",
+  "bytes": 5882,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T700.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T700",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "f13ff5e3c789f182423d6bb5260f59de994092721d9af6d79f6f9f09dbe920dc",
+  "bytes": 6246,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T7694.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T7694",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "703d98f634ed1d69955d8610014c63ffcab1a23c3fe40fc0f59b5ccd43f3d40c",
+  "bytes": 5129,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T417.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T417",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "70f6fe65c2a247f1e2603d1cedc778d83503a14693c24c703db4598a957786b2",
+  "bytes": 8439,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T706.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T706",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "a5489748fbbae261ea9a78f521dd09a0fe4e213d9071c2dcde2685878e47da58",
+  "bytes": 6597,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T3421.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T3421",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "32f0df3efe870e3ced2a3903615e70b61b5618e3ad7980185e54b19600cf7828",
+  "bytes": 6076,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T231.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T231",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "293cb6ee5eb1d70937ec3a098d5850303c0529c0632ad73b46c2f67474100388",
+  "bytes": 11769,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T452.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T452",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "764a6933eed1f8c3eea5ad543472958a86e5b8700684166269c048b0652ef5b5",
+  "bytes": 23227,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T117.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T117",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "f5cfe202871118501d89266651b893ab1e8d9e45524054a77a5d78128a3c94df",
+  "bytes": 5583,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T2437.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T2437",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "682fb129d6f67345f121b3e40074a76e371e27fa47499046347d5b9ce07abcb1",
+  "bytes": 11839,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T721.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T721",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "3eed8d247ae8b974d50a479f1b2f23af2dccc07637ba4e7ad804cfeeaf427c23",
+  "bytes": 6493,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T1401.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T1401",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "f4c65bf42f5d86e7e5fc25310d6556a4ff327253dd5687ed8e2de42b76faec5e",
+  "bytes": 19694,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T30336.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T30336",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "c691b8ae08101c8f869e78e156d83d7698609160d033332169781d2bb9ee8a63",
+  "bytes": 13452,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T85907.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T85907",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "bc7dca2ecc54dc7e3838e3e00c2757b5bb4f493cda1b41599da7e5b4c0cea5ae",
+  "bytes": 7716,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T678.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T678",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "04b33a13b925c1dc0de67f51ac9864e90adc4f0b7dd10002a6ce5d7f8e5abad1",
+  "bytes": 11727,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ },
+ {
+  "archivo": "suit_T29800.json",
+  "url": "https://www.gov.co/ficha-tramites-y-servicios/T29800",
+  "fecha_consulta": "2026-12-27",
+  "sha256": "4e1e168ec6795024f3746b5cd1b21aadbb2e2122526bfed053e2140bb33449ae",
+  "bytes": 11189,
+  "obtenido_por": "respuesta de la base SUIT (herramienta suit_procedure, corte 2026-12-27T08:50:03Z); no se abrió la ficha en gov.co"
+ }
+]

@@ -1,0 +1,832 @@
+	
+﻿<!doctype html>
+<html lang="es">
+<head>
+
+
+
+<!-- Required meta tags -->
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Ley 23 de 1991 - Gestor Normativo" />
+<meta property="og:description" content="Reglamenta la conciliación contencioso administrativa, procedencia, inasistencia a la audiencia, efectos del acta y de la audiencia, intervención del Ministerio Público, integración de comités de conciliación en entidades públicas, materias conciliables, suspensión de términos,  Art. 1 a 120. Vigencia Art. 121." />
+<meta property="og:image" content="https://www.funcionpublica.gov.co/documents/28587425/35428802/Logo_gestor_normativo_iconos.jpg/704e6daf-bdde-be35-374c-dee67809d4d1?t=1654122375247" />
+<meta name="description" content="">
+<meta name="author" content="">
+<meta name="keywords" content="conciliación,incurrirá,arresto,árbitros,arbitraje,conciliador,designación,mínimos,cuantía,declarará,contencioso,administrativo,mecanismos,alternativos,solución,conflictos,normas,aplicables">    <meta itemprop="dateModified" content="2022-07-07">
+<title>Ley 23 de 1991 - Gestor Normativo - Función Pública</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="Expires" content="0">
+<!-- <meta> -->
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<link rel="stylesheet" href="css_nuevo/style_gn.css"/>
+<!--Fontawesome-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+
+
+
+<script>
+	//Cambiar tamaño fuente
+	function cambia_tamano_fuente(accion){
+		<!-- console.log('Entró a cambia_tamano_fuente'); -->
+		var vcontenido;
+		
+		//div que contiene el texto de la norma
+		var divspag = document.getElementsByTagName('div'); //descripcion-contenido
+		for ( var j = 0; j < divspag.length; j++) {
+			<!-- console.log('className: ' + divspag[j].className); -->
+			if(divspag[j].className == 'descripcion-contenido'){
+				vcontenido = divspag[j];
+			}
+		}
+		
+		<!-- console.log('ENCONTRADO!!!!: ' + vcontenido.className); -->
+		
+		
+		var elementos_parrafo = vcontenido.getElementsByTagName('p');
+		var tam_actual;
+		for ( var i = 0; i < elementos_parrafo.length; i++) {
+			<!-- console.log(elementos_parrafo[i].style.fontSize); -->
+			tam_actual = parseInt(elementos_parrafo[i].style.fontSize.replace('px',''));
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(Number.isNaN(tam_actual))
+				tam_actual = 16;
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(accion=='aumenta'){
+					elementos_parrafo[i].style.fontSize = (tam_actual + 1) + 'px';
+			}
+			if(accion=='reduce'){
+					elementos_parrafo[i].style.fontSize = (tam_actual - 1) + 'px';
+			}
+		}
+	}
+	
+	
+
+	
+</script>
+<style>
+p {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+</style>
+
+</head>
+<body>
+
+  
+
+
+<!--header-->
+<header class="header" style="margin-top:-28px;">
+  <div class="header-top d-none d-lg-block">
+    <div class="container logo-nav-container"> <a href="https://www.gov.co/home/" class="img-fluid"><img src="img_nuevo/logo-gov1.png" alt="Logo gov.co"/></a>
+      <nav class="navigation accesibilidad">
+        <ul>
+          <li class="mr-5" style="font-size: 15px;"><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">INGRESAR A LA INTRANET</a></li>
+          <li class="mr-1"> <button href="https://www.funcionpublica.gov.co/rss" type="button" role="button" class="btn btn-white" alt="Página principal de Función Pública"><i class="fa fa-rss pr-1 pl-1" aria-hidden="true"></i></button> </li>
+          <li class="mr-1">
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('aumenta')">A+</button>
+          </li>
+          <li>
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('reduce')">A-</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <!-- 
+  <div class="navbar-right">
+		<div id="iconos_barra">
+			<a class="navbar-link link-intranet" href="/web/intranet/inicio" title="Ingresar a la intranet">INGRESAR A LA INTRANET</a>
+			<a class="opcion" href="/rss" aria-label="Rss" target="_blank"><i class="icon-rss" aria-hidden="true"></i><span class="sr-only">RSS</span></a>
+			<a class="opcion" onclick="aumentarTexto()">A+</a>
+			<a class="opcion" onclick="reducirTexto()">A-</a>
+			<a title="Reestablecer el tama?o de la fuente" class="opcion" onclick="reducirTexto()"><i class="fa fa-refresh" aria-hidden="true"></i></a>
+		</div>					
+	</div> -->
+  
+  
+  <!--Reemplazar img Banner acÃ¡-->
+  <!-- <div class="banner  d-none d-lg-block"><a href="#"><img src="img_nuevo/banner1.png" alt="" width="1440" class="img-fluid" height="120" border="0"/></a></div> -->
+  <!--fin banner--> 
+  <!--logo y buscador-->
+  <div class="container ">
+    <div class="row align-items-center logo2-search">
+      <div class="col-lg-4 col-md-6"> 
+		<a href="https://www.funcionpublica.gov.co" class="logo">
+			<!--<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-CP-2023.png/63ca9626-0978-03ad-1312-b0050ab726b0?t=1684959039170" width="285px" class="img-fluid" alt="Logo Función Pública"/>-->
+			<img src="https://www.funcionpublica.gov.co/image/layout_set_logo?img_id=224510&t=1718837174316" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a> 
+	  </div>
+      <div class="col-lg-4 col-md-6"> 
+		<!--<a href="https://www.funcionpublica.gov.co/" class="logo">
+			<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/layout_set_logo_FP.png/0587270b-880a-4f78-9b74-aaf988700c87?t=1659904736491" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a>--> 
+	  </div>      
+	  <form action="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath=%2Fsearch.jsp&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_redirect=http%3A%2F%2Fwww.funcionpublica.gov.co%2Fweb%2Feva%2Fcurso-para-veedurias-ciudadanas%3Fp_p_id%3Dcom_liferay_portal_search_web_portlet_SearchPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview" class="form " data-fm-namespace="_com_liferay_portal_search_web_portlet_SearchPortlet_" id="_com_liferay_portal_search_web_portlet_SearchPortlet_fm" method="get" name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"> 
+	  <div class="col d-none d-lg-block  mt-md-4 align-self-end "> <span name="btnsearch" style="cursor: pointer;" class="g-pos-abs g-right-20 d-block g-width-50 h-100"> <i class="admin-search g-absolute-centered"></i> </span>
+	    <input class="field form-control" id="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" name="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" value="1535491536559" type="hidden"> 
+		<input name="p_p_id" value="com_liferay_portal_search_web_portlet_SearchPortlet" type="hidden">
+		<input name="p_p_lifecycle" value="0" type="hidden">
+		<input name="p_p_state" value="maximized" type="hidden">
+		<input name="p_p_mode" value="view" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath" value="/search.jsp" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_redirect" value="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=normal&amp;p_p_mode=view" type="hidden"> 
+        <input name="_com_liferay_portal_search_web_portlet_SearchPortlet_keywords" class="form-control mr-sm-2 buscador_fp" type="search" placeholder="Buscar..." aria-label="Search">
+		</div>
+	  </form>
+      
+    </div>
+  </div>
+  
+  <!--menu principal-->
+  <div class="container">
+  
+
+  
+  
+  
+  
+    <nav class="navbar navbar-expand-lg navbar-light"> <a class="navbar-brand" href="https://www.funcionpublica.gov.co/web/eva">EVA</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item "> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/publicaciones">Publicaciones </a> </li>
+          <li class="nav-item active"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/red">Red de servidores</a> </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Cursos virtuales </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown"> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-integridad">Curso de integridad</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/programa-de-induccion-y-reinduccion">Programa de inducción y reinducción</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-para-veedurias-ciudadanas">Curso para Veedurías Ciudadanas</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-gerentes-publicos">Curso para Gerentes PÃºblicos</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-mipg">Curso MIPG</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-de-empleo-publico">Curso de Empleo PÃºblico</a> </div>
+          </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/es/formatos-administracion-publica">Formatos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/contactenos">Contáctenos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/preguntas-frecuentes">Preguntas frecuentes</a> </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  
+  <!---breadcrumb-->
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb"  id="spanmiga" >
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>
+		<li class="breadcrumb-item active" aria-current="page">Normas de la Función Pública</li>
+      </ol>
+    </nav>
+  </div>
+  </div>
+  <!-- End Breadcrumbs --> 
+
+</header>
+
+<!---End header-->
+	
+	<script>
+	
+
+
+	
+	
+	
+	function Scrolldown() {
+			window.scroll(0,-30); 
+	}
+	function eliminateDuplicates(arr) {
+				//console.log(arr);
+			  var i,
+				  len=arr.length,
+				  out=[],
+				  obj={};
+
+			  for (i=len-1;i>=0;i--) {
+					obj[arr[i]]=0;
+			  }
+			  //console.log(obj);
+			  for (i in obj) {
+					out.push(i);
+					//console.log(i);
+			  }
+			  out.reverse();
+			  return out;
+	}
+		
+	function mostrar_ocultar_jurisprudencia(iddiv){
+		if(document.getElementById("juris"+iddiv).style.display=='none'){
+			document.getElementById("juris"+iddiv).style.display='block';
+		}else{
+			document.getElementById("juris"+iddiv).style.display='none';
+		}
+	}
+	
+	if (sessionStorage.migapan) {
+				sessionStorage.migapan = sessionStorage.migapan + '+Ley 23/91|6546';
+				var normas = sessionStorage.migapan.split('+');
+				normas = eliminateDuplicates(normas);
+				sessionStorage.migapan = normas.join('+');
+	} else {
+				sessionStorage.migapan = 'Ley 23/91|6546';
+	}
+	var migadepan = sessionStorage.migapan.split("+");
+	var txt_miga='<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>'+
+        '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>'+
+	    '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/consulta_avanzada.php">Consulta</a></li>';
+	for (j=0;j<migadepan.length;j++) {
+		var xnorma=migadepan[j].split("|");
+		txt_miga+='<li class="breadcrumb-item"><a href="/eva/gestornormativo/norma.php?i='+xnorma[1]+'">'+xnorma[0]+'</a></li>'; 
+	}
+	document.getElementById("spanmiga").innerHTML=txt_miga;
+	//document.getElementById("result").innerHTML = "You have clicked the button " +
+	//sessionStorage.migapan + " time(s) in this session.";
+
+	function mostrarMensajeNoDisponible() {
+		alert("Esta funcionalidad no está disponible por el momento.");
+	}
+	
+	</script>
+	<style>
+		h2,h3,h4 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.titulo-norma{
+			  font-size: 2.441em;
+			  text-align: left;
+			}
+		h1 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.jurisprudencia a {
+			color: #007bff!important;
+		}
+		ol {
+			padding-inline-start: 20px;
+		}
+	</style>
+  	
+  <main class="main"> 
+  <!-- Breadcrumbs -->
+  
+  <!-- getRealIP 0.0.0.0, 0.0.0.0-->  <!-- cache: cache/6546-20220707111636.fp -->  
+  
+  <div class="container">
+    <h2 class="titulo-norma"><strong>Ley 23 de 1991</strong></h2>  
+  <div class="row" style="margin-top: 4rem">
+  <!--col left-->
+        <div class="col-lg-3 col-md-12">
+							
+		<a href="norma_pdf.php?i=6546" target="_blank">
+		<!--<a href="#" onclick="mostrarMensajeNoDisponible(); return false;" target="_blank">-->
+			<button type="button" class="btn btn-yellow">Descargar PDF</button>
+		</a>
+					 <!--accordion-->
+      <div class="accordion" id="accordion">
+	  <div class="card-accordion">
+	  <div class="card-header" id="headingOne">
+	  <h5 class="mb-0">
+	  <button class="btn btn-link collapsed  btn-accordion" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+          Fechas
+        </button>
+	  </h5>
+	  </div>
+	  <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
+      <div class="card-body">
+			<p>Fecha de Expedición: 21 de marzo de 1991</p>
+			<p class="subrayado2"></p>
+			<p>Fecha de Entrada en Vigencia: 21 de marzo de 1991</p>
+			<p class="subrayado2"></p>
+			<p>Medio de Publicación: Diario Oficial 39752 de Marzo 21 de 1991</p>
+			<p class="subrayado2"></p>
+      </div>
+    </div>
+	  </div>
+	  
+	  <div class="card-accordion">
+			<div class="card-header" id="headingTwo">
+			  <h5 class="mb-0">
+				<button class="btn btn-link collapsed ; btn-accordion" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+				 Temas (2)
+				</button>
+			  </h5>
+			</div>
+			
+			<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+			  <div class="card-body">
+			  				  <h5 class="txt-18">CONCILIACIÓN</h5> 
+				  <h6>- Subtema: Contencioso Administrativo</h6>
+				  
+				  				  <p>Reglamenta la conciliación contencioso administrativa, procedencia, inasistencia a la audiencia, efectos del acta y de la audiencia, intervención del Ministerio Público, integración de comités de conciliación en entidades públicas, materias conciliables, suspensión de términos,  Art. 1 a 120. Vigencia Art. 121.</p>
+										
+								  				  <h5 class="txt-18">MECANISMOS ALTERNATIVOS DE SOLUCIÓN DE CONFLICTOS</h5> 
+				  <h6>- Subtema: Normas Aplicables</h6>
+				  
+				  				  <p>Dicta normas sobre descongestión de despachos judiciales, traslada competencias a funcionarios de tránsito y de policía, reglamenta la conciliación laboral, de familia, contencioso administrativa, procedencia, inasistencia a la audiencia, efectos del acta y de la audiencia, intervención del Ministerio Público e integración de comités de conciliación en entidades públicas. Reglamenta los centros de conciliación, calidades de conciliadores, desarrollo de la audiencia.  Determina la conciliación en equidad, el arbitramento institucional e independiente, efectos, alcances, procedimiento. Art. 1 a 120. Vigencia Art. 121.</p>
+										
+								  			  </div>
+			</div>
+	</div>
+	  
+		
+	
+	 <div class="card-accordion">
+    <div class="card-header" id="headingThree">
+      <h5 class="mb-0">
+		<button class="btn btn-link collapsed; btn-accordion" data-toggle="collapse" data-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+          Vigencias(1)
+        </button>
+      </h5>
+    </div>
+    <div id="collapseThree" class="collapse  show" aria-labelledby="headingThree" data-parent="#accordion">
+      <div class="card-body">
+	  <p><a href="norma.php?i=188766#">Derogado parcialmente Ley 2220 de 2022</a><p>	  <p class="subrayado2"></p>
+      </div>
+    </div>
+  </div> 
+
+  </div>
+	   <!--end accordion-->
+	  </div>
+	  
+	  <!--end col left-->
+
+<!--col right-->
+<div class="col-lg-9 col-md-12">
+
+			
+											
+						
+						
+											<div class="alert alert-dismissible alert-info">
+												  <!-- <button type="button" class="close" data-dismiss="alert">X</button> -->
+												  <p ><small>Los datos publicados tienen propósitos exclusivamente informativos. El Departamento Administrativo de la Función Pública no se hace responsable de la vigencia de la presente norma. Nos encontramos en un proceso permanente de actualización de los contenidos.</small></p>
+											</div>
+
+
+	<div class="descripcion-contenido">
+		<p> </p>
+<p align="center">LEY 23 DE 1991</p>
+<p align="center">(Marzo 21)</p>
+<p align="center"><a href="norma.php?i=6940#1">Reglamentada por el Decreto Nacional 800 de 1991</a></p>
+<p align="center">Por medio de la cual se crean mecanismos para descongestionar los Despachos Judiciales, y se dictan otras disposiciones.</p>
+<p align="center">EL CONGRESO DE COLOMBIA,</p>
+<p align="center"><a href="norma.php?i=6668#1">Ver el Decreto Nacional 1818 de 1998</a></p>
+<p align="center">DECRETA :</p>
+<p align="center">CAPITULO PRIMERO</p>
+<p align="center">Transferencia de competencias a los Funcionarios de Polic&iacute;a.</p><p>ARTICULO 1o.</p>
+<p align="center">As&iacute;gnase a los Inspectores Penales de Polic&iacute;a, o a los Inspectores de Polic&iacute;a, donde aquellos no existan, y en su defecto a los Alcaldes, el conocimiento en primera instancia, de las siguientes contravenciones especiales:</p><p>1. Ejercicio arbitrario de las propias razones<strong>.</strong> El que en lugar de recurrir a la autoridad y con el fin de ejercer un derecho, se haga justicia arbitrariamente por s&iacute; mismo, incurrir&aacute; en multa hasta de un salario m&iacute;nimo mensual legal.</p><p>2. Violaci&oacute;n de habitaci&oacute;n ajena. El que se introduzca arbitraria, enga&ntilde;osa o clandestinamente en habitaci&oacute;n ajena o en sus dependencias inmediatas, o el que por cualquier medio indebido, escuche, observe, grabe, fotograf&iacute;e o filme, aspectos de la vida domiciliar de sus ocupantes, incurrir&aacute; en arresto de seis (6) a doce (12) meses.</p><p>3. Permanencia il&iacute;cita en habitaci&oacute;n ajena. El que permanezca en habitaci&oacute;n ajena o en sus dependencias inmediatas en forma enga&ntilde;osa o clandestina, o contra la voluntad de quien tiene derecho de imped&iacute;rselo, o por cualquier medio ilegal coloque o mantenga dispositivos que de cualquier manera puedan captar sonidos o im&aacute;genes o enterarse de hechos que en ella sucedan, incurrir&aacute; en arresto de seis (6) a doce (12) meses.</p><p>4. Violaci&oacute;n de habitaci&oacute;n ajena por empleado oficial. El empleado oficial que abusando de sus funciones se introduzca en habitaci&oacute;n ajena, incurrir&aacute; en arresto de doce (12) a dieciocho (18) meses y p&eacute;rdida de empleo.</p><p>5. Violaci&oacute;n y permanencia il&iacute;cita en el lugar de trabajo. Cuando, las conductas tipificadas en los numerales 2 y 3 del presente art&iacute;culo se realizaren en el lugar de trabajo, las penas previstas se disminuir&aacute;n hasta en la mitad</p><p>6. Violaci&oacute;n de la libertad de cultos. El que por medio de violencia obligue a otro a cumplir acto religioso, o le impida participar en ceremonia de la misma &iacute;ndole, incurrir&aacute; en arresto de seis (6) a doce (12) meses.</p><p>7. Impedimento y perturbaci&oacute;n de ceremonia religiosa. El que perturbe o impida la celebraci&oacute;n de ceremonia o funci&oacute;n religiosa de cualquier culto permitido en la Naci&oacute;n, incurrir&aacute; en arresto de seis (6) a doce (12) meses.</p><p>8. Da&ntilde;os o agravios a personas o cosas destinadas al culto. El que cause da&ntilde;o a los objetos destinados a un culto, o a los s&iacute;mbolos de cualquier religi&oacute;n legalmente permitida, o p&uacute;blicamente agravie tales cultos o a sus miembros en raz&oacute;n de su investidura, incurrir&aacute; en arresto de seis (6) a doce (12) meses</p><p>9. Lesiones personales dolosas. El que intencionalmente cause a otro da&ntilde;o en el cuerpo o en la salud que implique incapacidad para trabajar o enfermedad que no pase de treinta (30) d&iacute;as, incurrir&aacute; en arresto de seis (6) a dieciocho (18) meses.</p><p>10. Lesiones preterintencionales y culposas. Si las lesiones a que se refiere el numeral anterior fueren preterintencionales o culposas, la pena se reducir&aacute; a la mitad.</p><p>11. Hurto simple. El que se apodere de una cosa mueble ajena, con el prop&oacute;sito de obtener provecho para s&iacute; o para otro, cuya cuant&iacute;a no exceda de diez (10) salarios m&iacute;nimos mensuales legales, incurrir&aacute; en arresto de seis (6) a doce (12) meses.</p><p>12. Hurto de uso. Cuando el apoderamiento se cometiere con el fin de hacer uso de la cosa, y &eacute;sta se restituyere en t&eacute;rmino no mayor de veinticuatro (24) horas, la pena ser&aacute; de arresto de tres (3) a seis (6) meses.</p><p>Cuando la cosa se restituyere con da&ntilde;o o deterioro grave, la pena se aumentar&aacute; hasta en la mitad.</p><p>13. Hurto entre codue&ntilde;os. Si las conductas tipificadas en los numerales 15 y 16 se cometieren por socio, copropietario, comunero o heredero, sobre cosa com&uacute;n indivisible o divisible excediendo su cuota parte, la pena ser&aacute; la se&ntilde;alada para el hurto simple, disminuida de una tercera parte a la mitad.</p><p>14. Estafa. El que induciendo o manteniendo a otro en error por medio de artificios o enga&ntilde;os, obtenga provecho il&iacute;cito para s&iacute; o para un tercero con perjuicio ajeno, cuya cuant&iacute;a no exceda de diez (10) salarios m&iacute;nimos mensuales, incurrir&aacute; en arresto de seis (6) a dieciocho (18) meses.</p><p>En la misma pena incurrir&aacute; el que en loter&iacute;a, rifa o juego obtenga provecho para s&iacute; o para otros, vali&eacute;ndose de cualquier medio fraudulento para asegurar un determinado resultado, cuando el provecho obtenido no exceda de diez (10) salarios m&iacute;nimos mensuales legales.</p><p>15. Emisi&oacute;n y transferencia ilegal de cheque. El que emita o transfiera cheque sin tener suficiente provisi&oacute;n de fondos, o quien luego de emitirlo diere orden injustificada de no pago, cuando la cuant&iacute;a no exceda de diez (10) salarios m&iacute;nimos mensuales legales, incurrir&aacute; en arresto de seis a doce (12) meses, siempre que el hecho no configure delito sancionado con pena mayor. La acci&oacute;n policiva cesar&aacute; por pago del cheque antes de la sentencia de primera instancia.</p><p>La emisi&oacute;n o transferencia de cheque posdatado o entregado en garant&iacute;a no da lugar a acci&oacute;n contravencional.</p><p>16. Abuso de confianza. El que se apropie en provecho suyo o de un tercero, de cosa mueble ajena, que se le haya confiado o entregado por un t&iacute;tulo no traslativo de dominio, cuando su cuant&iacute;a no exceda de diez (10) salarios m&iacute;nimos mensuales, incurrir&aacute; en arresto de seis (6) a doce (12) meses.</p><p>Si no hubiere apropiaci&oacute;n sino uso indebido de la cosa con perjuicio de tercero, la pena se reducir&aacute; hasta en la mitad.</p><p>17. Aprovechamiento de error ajeno o caso fortuito. El que se apropie de bien que pertenezca a otro y en cuya posesi&oacute;n hubiere entrado por error ajeno o caso fortuito, cuando la cuant&iacute;a no exceda de diez (10) salarios m&iacute;nimos mensuales legales, incurrir&aacute; en arresto de seis (6) a doce (12) meses</p><p>18. Sustracci&oacute;n de bien propio. El due&ntilde;o de bien mueble que lo sustraiga de quien lo tenga leg&iacute;timamente en su poder, con perjuicio de &eacute;ste o de tercero, incurrir&aacute; en arresto de tres (3) a seis (6) meses.</p><p>19. Da&ntilde;o en bien ajeno. El que destruya, inutilice, haga desaparecer o de cualquier otro modo da&ntilde;e bien ajeno, mueble o inmueble, cuando el monto del da&ntilde;o no exceda de diez (10) salarios m&iacute;nimos mensuales legales, incurrir&aacute; en arresto de seis (6) a doce (12) meses, siempre que el hecho no constituya delito sancionado con pena mayor.</p><p>PARAGRAFO.</p>
+<p>Para ser Inspector de Polic&iacute;a se exigir&aacute; calidades, que el Gobierno reglamentar&aacute;.</p><p>ARTICULO 2o.</p>
+<p>La iniciaci&oacute;n del sumario en los procesos promovidos por contravenciones especiales requiere querella, salvo cuando el actor sea sorprendido en flagrancia, caso en el cual se iniciar&aacute; y adelantar&aacute; oficiosamente.</p><p>La querella debe presentarse dentro de los seis (6) meses siguientes a la comisi&oacute;n del hecho.</p><p>ARTICULO 3o.</p>
+<p>En los eventos de captura en flagrancia, el funcionario solicitar&aacute; de inmediato los antecedentes penales y de Polic&iacute;a, y recibir&aacute; declaraci&oacute;n de indagatoria al capturado dentro del t&eacute;rmino de tres (3) d&iacute;as, contados a partir del momento de haber sido puesto a su disposici&oacute;n, quien para el efecto deber&aacute; estar asistido por un defensor.</p><p>Cuando la investigaci&oacute;n se inicie por querella, el funcionario librar&aacute; boleta de citaci&oacute;n al sindicado, la cual enviar&aacute; por el medio que considere m&aacute;s eficaz al domicilio que repose en autos, y solicitar&aacute; los antecedentes penales y de Polic&iacute;a.</p><p>Si el procesado no compareciere, o no se pudiere citar, se le emplazar&aacute; por Edicto que permanecer&aacute; fijado durante cinco (5) d&iacute;as en lugar visible de la dependencia.</p><p>Si vencido este plazo no se hubiere presentado para ser o&iacute;do en indagatoria, se le declarar&aacute; persona ausente y se le designar&aacute; defensor de oficio. En el mismo auto se decretar&aacute;n las pruebas que se estimen necesarias, las cuales se practicar&aacute;n dentro de los ocho (8) d&iacute;as h&aacute;biles siguientes.</p><p>Si compareciere, se le recibir&aacute; indagatoria, debidamente asistido por un defensor.</p><p>ARTICULO 4o.</p>
+<p>Dentro de la diligencia de indagatoria el procesado o su defensor podr&aacute;n solicitar la pr&aacute;ctica de las pruebas que consideren necesarias. El funcionario decretar&aacute; &uacute;nicamente, y en el mismo acto, las que considere procedentes, y ordenar&aacute; de oficio las que estime necesarias para el esclarecimiento de los hechos investigados, las cuales se practicar&aacute;n dentro de los ocho (8) d&iacute;as h&aacute;biles siguientes.</p><p>Cumplida la exposici&oacute;n, el procesado ser&aacute; dejado en libertad firmando un acta de compromiso de presentaci&oacute;n ante el funcionario cuando se le solicite, so pena de que se ordene su captura, salvo cuando aparezca demostrado que en su contra se ha proferido en otro proceso adelantado por la comisi&oacute;n de delito o contravenci&oacute;n, medida de aseguramiento de detenci&oacute;n o cauci&oacute;n que se encuentre vigente, o que ha sido condenado por las mismas causas dentro de los dos (2) a&ntilde;os anteriores, caso en el cual se le dictar&aacute; auto de detenci&oacute;n sin derecho a excarcelaci&oacute;n, siempre que haya declaraci&oacute;n de testigo que ofrezca serios motivos de credibilidad, o un indicio grave de que es responsable contravencionalmente.</p><p>Contra este auto s&oacute;lo procede el recurso de apelaci&oacute;n en el efecto devolutivo, el cual ser&aacute; resuelto de plano.</p><p>ARTICULO 5o.</p>
+<p>Si la contravenci&oacute;n hubiese causado perjuicios, el funcionario los liquidar&aacute;, siguiendo el procedimiento se&ntilde;alado en el art&iacute;culo 50 del C&oacute;digo de Procedimiento Penal.</p><p>ARTICULO 6o.</p>
+<p>Vencido el t&eacute;rmino probatorio se correr&aacute; traslado a las partes para alegar por el t&eacute;rmino de tres (3) d&iacute;as y se dictar&aacute; la correspondiente sentencia dentro de los cinco (5) d&iacute;as siguientes. En la condena se incluir&aacute; la correspondiente indemnizaci&oacute;n de perjuicios en concreto, la cual prestar&aacute; m&eacute;rito ejecutivo.</p><p>ARTICULO 7o.</p>
+<p>Contra las sentencias dictadas en los procesos de que trata la presente Ley procede el recurso de apelaci&oacute;n en el efecto suspensivo, ante el Alcalde, el Gobernador del Departamento, Intendente o Comisario, y en los Distritos Especiales ante el Alcalde Mayor, o en sus respectivos delegados.</p><p>ARTICULO 8o.</p>
+<p>Recibido el expediente en la Oficina correspondiente, permanecer&aacute; en secretar&iacute;a por cinco (5) d&iacute;as sin necesidad de auto que lo ordene, para que las partes presenten sus alegatos.</p><p>Cumplido lo anterior, el funcionario competente dictar&aacute; la providencia respectiva dentro de los ocho (8) d&iacute;as siguientes.</p><p>ARTICULO 9o.</p>
+<p>La acci&oacute;n contravencional es desistible en los t&eacute;rminos y con las caracter&iacute;sticas se&ntilde;aladas en el C&oacute;digo de Procedimiento Penal.</p><p>Es obligaci&oacute;n del funcionario que conoce el asunto informar a las partes sobre este aspecto.</p><p>ARTICULO 10</p>
+<p>. La acci&oacute;n originada en proceso contravencional prescribe en dos (2) a&ntilde;os contados a partir de la realizaci&oacute;n del hecho. La pena en los mismos casos prescribir&aacute; en tres (3) a&ntilde;os contados a partir de la ejecutoria de la sentencia.</p><p>ARTICULO 11.</p>
+<p>Las irregularidades procedimentales y la falta de competencia ser&aacute;n subsanadas por el funcionario que est&eacute; conociendo del asunto oficiosamente o a petici&oacute;n de parte, salvo que hayan sido allanadas expresa o t&aacute;citamente por &eacute;stos, y siempre que no afecten los derechos de las partes.</p><p>La falta de competencia para dictar sentencia s&oacute;lo genera la nulidad de esta providencia.</p><p>ARTICULO 12.</p>
+<p>Son partes en los procesos de que trata la presente Ley el procesado, su defensor y el Personero Municipal como agente del Ministerio P&uacute;blico.</p><p>En los procesos por las contravenciones especiales a que se refiere el art&iacute;culo primero de esta Ley podr&aacute; constituirse parte civil.</p><p>PARAGRAFO.</p>
+<p>Las penas de arresto por contravenciones policivas, podr&aacute;n conmutarse por trabajo en obras p&uacute;blicas y tareas de alfabetizaci&oacute;n que desarrollen los sancionados, seg&uacute;n la conducta que observen en el cumplimiento de la pena.</p><p>ARTICULO 13.</p>
+<p>Ser&aacute; aplicable en los procesos por los hechos contravencionales referidos en la presente Ley, lo preceptuado para la condena de ejecuci&oacute;n condicional en el C&oacute;digo Penal.</p><p>ARTICULO 14.</p>
+<p>En los procesos contravencionales a que se refiere esta Ley, el funcionario podr&aacute; conceder la libertad condicional al condenado, cuando haya cumplido las dos terceras partes de la condena, siempre que su personalidad, su buena conducta en el establecimiento carcelario y sus antecedentes de todo orden, permitan suponer fundadamente su readaptaci&oacute;n social.</p><p>ARTICULO 15.</p>
+<p>El r&eacute;gimen de libertad provisional estar&aacute; sujeto a las normas vigentes contenidas en el C&oacute;digo de Procedimiento Penal.</p><p>ARTICULO 16.</p>
+<p>En los aspectos del derecho material no regulado por la presente Ley son aplicables las disposiciones generales del C&oacute;digo Penal.</p><p>ARTICULO 17</p>
+<p>. La presente Ley deroga todas las normas que le sean contrarias, en especial los art&iacute;culos 183, 284, 285, 287, 294, 295, 296, del Decreto 100 de 1980, y modifica los art&iacute;culos 331, 332, 340, 349, 352, 353, 356, 357, 358, 361, 363, 370 del mismo Decreto; igualmente deroga la Ley 2 de 1984 en lo que a contravenciones exclusivamente se refiere; y el Cap&iacute;tulo XII del Decreto 522 de 1971 que trata del procedimiento sobre contravenciones especiales, y las dem&aacute;s normas que le sean contrarias.</p>
+<p align="center">CAPITULO SEGUNDO</p>
+<p align="center">Transferencia de competencias a las autoridades de Tr&aacute;nsito.</p><p>ARTICULO <a id="sp18" name="18"></a> 18.</p>
+<p>El art&iacute;culo 236 del C&oacute;digo Nacional de Tr&aacute;nsito Terrestre, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 236. Los secretarios, inspectores municipales y distritales de tr&aacute;nsito, y en su defecto los alcaldes municipales y los inspectores de polic&iacute;a, conocer&aacute;n de las faltas ocurridas dentro del territorio de su competencia, as&iacute;: En &uacute;nica instancia de las infracciones sancionadas con multa hasta de quince (15) salarios m&iacute;nimos, y en primera instancia de las infracciones sancionadas con multas superiores a quince (15) salarios m&iacute;nimos, o con suspensi&oacute;n, o cancelaci&oacute;n de la licencia para conducir, lo mismo que de las resoluciones en que se condene al pago de perjuicios.</p><p>ARTICULO <a id="sp19" name="19"></a> 19.</p>
+<p>El art&iacute;culo 251 del C&oacute;digo Nacional de Tr&aacute;nsito Terrestre, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 251. En los eventos a que se refiere el art&iacute;culo anterior las partes podr&aacute;n conciliar sus intereses en el momento de ocurrencia de los hechos, o durante la actuaci&oacute;n contravencional.</p><p>En tales casos se extender&aacute; un acta que suscribir&aacute;n las partes y el funcionario que participen en la conciliaci&oacute;n, la cual tiene calidad de cosa juzgada, y presta m&eacute;rito ejecutivo. El Intra elaborar&aacute; el correspondiente formato de acta.</p><p>La conciliaci&oacute;n pone fin a la actuaci&oacute;n contravencional.</p><p>ARTICULO 20.</p>
+<p>El art&iacute;culo 252 del C&oacute;digo Nacional de Tr&aacute;nsito Terrestres, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 252. Cuando se trate de da&ntilde;os ocasionados a los veh&iacute;culos, inmuebles, muebles o animales, en la resoluci&oacute;n que imponga la sanci&oacute;n se condenar&aacute; al responsable al pago de los perjuicios en concreto.</p><p>Para tal efecto el Inspector proceder&aacute; a liquidarlos, de acuerdo con el procedimiento se&ntilde;alado en los incisos 1 y 2 del art&iacute;culo 50 del C&oacute;digo de Procedimiento Penal.</p><p>La resoluci&oacute;n que imponga el pago de perjuicios podr&aacute; ser acusada ante los Tribunales de lo Contencioso Administrativo, en &uacute;nica instancia, una vez agotada la v&iacute;a gubernativa.</p><p>ARTICULO 21.</p>
+<p>Der&oacute;ganse los art&iacute;culos 105 y 106 de la Ley 33 de 1986.</p>
+<p align="center">CAPITULO TERCERO</p>
+<p align="center">La conciliaci&oacute;n laboral.</p><p>ARTICULO <a id="sp22" name="22"></a> 22.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Ser&aacute; obligatorio acudir ante las Autoridades Administrativas del Trabajo con el fin de intentar un arreglo conciliatorio, como requisito de procedibilidad para ejercer acciones ordinarias ante la Jurisdicci&oacute;n Laboral.</p><p>ARTICULO <a id="sp23" name="23"></a> 23.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Para los efectos de esta Ley se entiende por conciliaci&oacute;n al acto por medio del cual las partes ante un funcionario competente, y cumpliendo los requisitos de fondo y de forma exigidos por las normas que regulan la materia, llegan a un acuerdo que evita el que &eacute;stas acudan a la jurisdicci&oacute;n laboral.</p><p>ARTICULO <a id="24"></a>24.</p>
+<p>La audiencia de conciliaci&oacute;n podr&aacute; ser solicitada por el empleador o el trabajador, quienes pueden participar por s&iacute; o por medio de apoderado. Las personas jur&iacute;dicas deber&aacute;n determinar su representaci&oacute;n legal de acuerdo con las normas que rigen la materia.</p><p>ARTICULO <a id="25"></a>25.</p>
+<p>Deber&aacute; intentarse la conciliaci&oacute;n ante las autoridades administrativas del trabajo antes de la presentaci&oacute;n de la demanda. Con todo, una vez iniciado el proceso y en cualquier estado de &eacute;ste, las partes, cuando hayan logrado las bases de un posible acuerdo, podr&aacute;n de mutuo acuerdo solicitar al juez de conocimiento que se practique audiencia especial de conciliaci&oacute;n de acuerdo con el C&oacute;digo de Procedimiento Laboral.</p><p>ARTICULO <a id="sp26" name="26"></a> 26.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 82, Ley 446 de 1998 </a>Ser&aacute;n competentes para tramitar las audiencias de conciliaci&oacute;n los Inspectores de Trabajo del Ministerio de Trabajo y Seguridad Social, y en su defecto, la primera autoridad pol&iacute;tica del lugar en donde se haya prestado el servicio, o del domicilio de la persona a la que va dirigida la citaci&oacute;n, a elecci&oacute;n del reclamante.</p><p>Una vez iniciado el proceso ser&aacute; competente el juez de conocimiento.</p><p>ARTICULO <a id="sp27" name="27"></a> 27.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>La conciliaci&oacute;n administrativa obligatoria tendr&aacute; como objetivo el lograr una soluci&oacute;n inmediata y definitiva de las controversias que surjan de la relaci&oacute;n laboral entre personas vinculadas mediante contrato de trabajo.</p><p>ARTICULO <a id="sp28" name="28"></a> 28.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 83, Ley 446 de 1998 </a>El funcionario ante quien se tramite la conciliaci&oacute;n administrativa obligatoria, tendr&aacute; las siguientes obligaciones:</p><p>1. Ordenar la notificaci&oacute;n de la citaci&oacute;n para audiencia de conciliaci&oacute;n administrativa obligatoria a las personas que considere necesarias.</p><p>2. Hacer comparecer ante su despacho a cualquier persona, cuya presencia sea necesaria.</p><p>3. Ilustrar a los comparecientes sobre el objeto, alcance y fines de la conciliaci&oacute;n administrativa obligatoria.</p><p>4. Presentar a las partes f&oacute;rmulas serias de arreglo con base en los hechos probados en la audiencia.</p><p>5. Velar porque en la conciliaci&oacute;n no se menoscaben los derechos del trabajador.</p><p>6. Aprobar el acuerdo de las partes, cuando &eacute;ste cumpla con los requisitos de fondo y de forma exigidos por las normas que regulan la materia.</p><p>7. Levantar las actas de las audiencias de conciliaci&oacute;n.</p><p>ARTICULO <a id="sp29" name="29"></a> 29.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 84, Ley 446 de 1998 </a>Establecido el m&eacute;rito y la seriedad de la consulta se expedir&aacute; la boleta de citaci&oacute;n que por lo menos deber&aacute; contener lo siguiente:</p><p>a) Lugar, fecha y hora de la realizaci&oacute;n de la audiencia;</p><p>b) Fundamentos de hecho y de derecho en que se basa la petici&oacute;n;</p><p>c) Pruebas aportadas y solicitadas por el citante, as&iacute; como las determinadas por el funcionario;</p><p>d) Las advertencias legales sobre las consecuencias jur&iacute;dicas de la no comparecencia;</p><p>e) La firma y sello del funcionario.</p><p>ARTICULO <a id="sp30" name="30"></a> 30.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>La notificaci&oacute;n se efectuar&aacute; as&iacute;:</p><p>Al citado se le enviar&aacute; telegrama oficial con el fin de que comparezca a notificarse personalmente de la citaci&oacute;n.</p><p>En el telegrama oficial deber&aacute; establecerse el lugar, la fecha, la hora y el despacho en que va a realizarse la diligencia de notificaci&oacute;n. No habiendo comparecido el citado a la diligencia de notificaci&oacute;n se fijar&aacute; un edicto al d&iacute;a siguiente de la fecha prevista para la diligencia de notificaci&oacute;n durante cinco (5) d&iacute;as. Una vez desfijado el edicto se tendr&aacute; por hecha la notificaci&oacute;n.</p><p>ARTICULO <a id="sp31" name="31"></a> 31.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Una vez llegado el d&iacute;a y la hora prevista para la audiencia el funcionario esperar&aacute; diez (10) minutos para que las partes acudan a la diligencia.</p><p>Pasados los diez (10) minutos, el funcionario instalar&aacute; la audiencia, escuchar&aacute; a las partes y los interrogar&aacute; acerca de los hechos que originan la diferencia, se determinar&aacute;n con la mayor precisi&oacute;n posible los derechos y obligaciones de ellos, y los invitar&aacute; a un acuerdo amigable.</p><p>Adem&aacute;s del funcionario, las partes tambi&eacute;n tienen el deber de proponer f&oacute;rmulas serias de arreglo, las cuales tambi&eacute;n se sentar&aacute;n en el acta de la audiencia.</p><p>ARTICULO <a id="sp32" name="32"></a> 32.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 85, Ley 446 de 1998 </a>La parte que no asista a la audiencia a la que fue citada tendr&aacute; tres (3) d&iacute;as h&aacute;biles, contados a partir de la fecha de la diligencia, para justificar su inasistencia.</p><p>Si el funcionario encontrare que hubo causa grave debidamente probada para no comparecer, se&ntilde;alar&aacute; fecha para nueva audiencia dentro de los veinte (20) d&iacute;as siguientes.</p><p>ARTICULO <a id="sp33" name="33"></a> 33.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>La conciliaci&oacute;n puede ser total o parcial.</p><p>Es total cuando se ha llegado a un acuerdo que evita el proceso laboral.</p><p>Es parcial cuando subsiste una o varias diferencias que obliguen a las partes a acudir ante la Jurisdicci&oacute;n Laboral para que se defina la controversia.</p><p>ARTICULO <a id="sp34" name="34"></a> 34.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 86, Ley 446 de 1998 </a>Del acuerdo se dejar&aacute; constancia de todos sus t&eacute;rminos en un acta, as&iacute; como de los extremos de la relaci&oacute;n laboral, sumas l&iacute;quidas y el concepto de &eacute;stas, y en especial el t&eacute;rmino fijado para su cumplimiento.</p><p>Este acuerdo deber&aacute; ser aprobado por el funcionario por medio de auto que no es susceptible de recursos.</p><p>El acuerdo har&aacute; tr&aacute;nsito a cosa juzgada.</p><p>ARTICULO <a id="35"></a>35.</p>
+<p>Si subsiste una o varias de las diferencias se dejar&aacute; constancia de lo acordado y de lo no arreglado, en los t&eacute;rminos del art&iacute;culo anterior.</p><p>En lo no acordado las partes podr&aacute;n, si es su voluntad, acudir a la Justicia Ordinaria Laboral para que se defina la controversia.</p><p>ARTICULO <a id="sp36" name="36"></a> 36.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Si las partes no comparecen a la diligencia y no justifican su inasistencia, o no proponen ninguna soluci&oacute;n al conflicto, el funcionario declarar&aacute; que las partes no tienen voluntad para conciliar.</p><p>Si los hechos anteriores fueren imputables, a una sola de las partes, el funcionario as&iacute; lo declarar&aacute;, dejando en el acta clara constancia de ello, para los efectos se&ntilde;alados en los art&iacute;culos 39 y 40 de esta Ley.</p><p>ARTICULO <a id="sp37" name="37"></a> 37.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Durante la audiencia se elaborar&aacute; un acta en donde se consignar&aacute;n los nombres de los intervinientes, las peticiones de quien pide la conciliaci&oacute;n, los hechos en que se fundan y la prueba de los mismos, los acuerdos logrados y los puntos no conciliados, especificando en este caso la causa del fracaso y las partes responsables del mismo.</p><p>El acta se firmar&aacute; por las personas que intervinieron en la diligencia, por el funcionario y el secretario. Si alguno de los que intervinieron no puede o se niega a firmar se har&aacute; constar esta circunstancia y firmar&aacute; un testigo en su lugar.</p><p>ARTICULO <a id="sp38" name="38"></a> 38.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El acta conciliada parcial o totalmente ser&aacute; exigible ejecutivamente. El acta conciliada totalmente pondr&aacute; fin inmediatamente al proceso cuando por petici&oacute;n de parte o de oficio se pruebe su existencia en el proceso.</p><p>El acta conciliada parcialmente pondr&aacute; fin inmediatamente al proceso cuando por petici&oacute;n de parte o de oficio se pruebe su existencia en el proceso, si las pretensiones del actor se basan exclusivamente en los hechos conciliados parcialmente.</p><p>La excepci&oacute;n de cosa juzgada proveniente de un acuerdo conciliatorio al que se lleg&oacute; en la conciliaci&oacute;n administrativa obligatoria se probar&aacute; mediante el acta que contenga dicho acuerdo, y se decidir&aacute; en la primera audiencia del tr&aacute;mite.</p><p>ARTICULO <a id="sp39" name="39"></a> 39.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Se presumir&aacute;n que son ciertos los hechos en los cuales el actor basa sus pretensiones, cuando el demandado ante la Jurisdicci&oacute;n Laboral hab&iacute;a sido citado con arreglo a lo dispuesto por el art&iacute;culo 30 de esta Ley, y no compareci&oacute; a la audiencia que se le cit&oacute;.</p><p>La misma presunci&oacute;n operar&aacute; contra la parte que se niegue a exhibir los documentos o entorpezca la pr&aacute;ctica de las pruebas exigidas por el funcionario, o se abstiene de presentar soluciones al conflicto.</p><p>ARTICULO <a id="sp40" name="40"></a> 40</p>
+<p>. <a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Se presume que el empleador ha obrado de mala fe, cuando por sentencia judicial es condenado por los hechos propuestos por el demandante ante las autoridades administrativas del trabajo con el fin de adelantar la conciliaci&oacute;n administrativa obligatoria.</p><p>En la sentencia respectiva, el juez condenar&aacute; a pagar a favor de demandante y a t&iacute;tulo de indemnizaci&oacute;n una suma igual a un d&iacute;a del &uacute;ltimo salario ordinario devengado por el demandante, por cada d&iacute;a que pase a partir de la fecha de la celebraci&oacute;n de la audiencia de conciliaci&oacute;n administrativa obligatoria, hasta la fecha en que se haga efectivo el pago de la condena.</p><p>Si los hechos alegados por el trabajador durante la conciliaci&oacute;n fueren desvirtuados durante el juicio, el empleador no podr&aacute; ser condenado a pagar en ning&uacute;n caso la indemnizaci&oacute;n a que se refiere el inciso anterior.</p><p>ARTICULO <a id="sp41" name="41"></a> 41.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Adem&aacute;s de los requisitos de que trata el art&iacute;culo 25 del C&oacute;digo de Procedimiento Laboral, a la demanda se le deber&aacute; anexar necesariamente copia aut&eacute;ntica del acta que da fe del agotamiento de la conciliaci&oacute;n administrativa obligatoria.</p><p>A la demanda de que tratan los art&iacute;culos 114 y 118 del C&oacute;digo de Procedimiento Laboral se debe acompa&ntilde;ar copia aut&eacute;ntica del acta que da fe del agotamiento de la conciliaci&oacute;n administrativa obligatoria, salvo en el evento previsto en el art&iacute;culo siguiente.</p><p>ARTICULO <a id="sp42" name="42"></a> 42.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 87, Ley 446 de 1998 </a>Cuando el funcionario que absuelve las consultas determine que la solicitud hecha por el interesado no tiene el m&eacute;rito para iniciar la conciliaci&oacute;n administrativa obligatoria, le expedir&aacute; una certificaci&oacute;n en la que se har&aacute; constar este hecho, con la expresa menci&oacute;n de que este documento suple la obligaci&oacute;n de acompa&ntilde;ar copia aut&eacute;ntica del acta que da fe del agotamiento de la conciliaci&oacute;n administrativa obligatoria de que trata el art&iacute;culo precedente. En este caso el demandante deber&aacute; acompa&ntilde;ar esta certificaci&oacute;n para que cumpla con el requisito del art&iacute;culo 41 de esta Ley.</p><p>ARTICULO <a id="sp43" name="43"></a> 43.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El art&iacute;culo 44 del C&oacute;digo de Procedimiento Laboral, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 44. Diversas clases de audiencias. Las audiencias ser&aacute;n de tr&aacute;mite, de juzgamiento y eventualmente de conciliaci&oacute;n.</p><p>ARTICULO 44</p>
+<p>. El inciso 1o. del art&iacute;culo 72 del C&oacute;digo de Procedimiento Laboral, quedar&aacute; as&iacute;:</p><p>Audiencia y fallo. En el d&iacute;a y hora se&ntilde;alados el juez oir&aacute; a las partes, examinar&aacute; a los testigos que presenten las partes y se entender&aacute; de las dem&aacute;s pruebas y de las razones que se aduzcan. Clausurado el debate, el juez fallar&aacute; en el acto, motivando oralmente su decisi&oacute;n, contra la cual no proceder&aacute; ning&uacute;n recurso.</p><p>ARTICULO 45</p>
+<p>. El art&iacute;culo 77 del C&oacute;digo de Procedimiento Laboral, quedara as&iacute;:</p><p>Art&iacute;culo 77. Citaci&oacute;n para audiencia p&uacute;blica. Dentro de las 24 horas siguientes a la contestaci&oacute;n de la demanda, o cuando &eacute;sta no haya sido contestada en el t&eacute;rmino legal, el juez se&ntilde;alar&aacute; d&iacute;a y hora para que las partes comparezcan a la primera audiencia de tr&aacute;mite, en la que se decretar&aacute;n las pruebas que fueren conducentes y necesarias, se&ntilde;alar&aacute; d&iacute;a y hora para nueva audiencia de tr&aacute;mite, que habr&aacute; de celebrarse dentro de los cinco (5) d&iacute;as siguientes; extender&aacute; las &oacute;rdenes de comparendo que sean del caso, bajo los apremios legales, y tomar&aacute; todas las medidas necesarias para la pr&aacute;ctica de dichas pruebas.</p><p>ARTICULO <a id="sp46" name="46"></a> 46.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Las disposiciones de este cap&iacute;tulo entrar&aacute;n a regir cuando el Gobierno expida el decreto que modifique la estructura del Ministerio de Trabajo y Seguridad Social para garantizar el adecuado funcionamiento del sistema de conciliaci&oacute;n obligatoria, y deroga las normas que le sean contrarias.</p><p>Mientras entre a regir continuar&aacute; funcionando la conciliaci&oacute;n voluntaria existente en la actualidad.</p>
+<p align="center">CAPITULO CUARTO</p>
+<p align="center">La conciliaci&oacute;n en la legislaci&oacute;n de familia.</p><p>ARTICULO <a id="sp47" name="47"></a> 47</p>
+<p>. Podr&aacute; intentarse previamente a la iniciaci&oacute;n del proceso judicial, o durante el tr&aacute;mite de &eacute;ste, la conciliaci&oacute;n ante el Defensor de Familia competente, en los siguientes asuntos:</p><p>a) La suspensi&oacute;n de la vida en com&uacute;n de los c&oacute;nyuges;</p><p>b) La custodia y cuidado personal, visita y protecci&oacute;n legal de los menores;</p><p>c) La fijaci&oacute;n de la cuota alimentaria;</p><p>d) La separaci&oacute;n de cuerpos del matrimonio civil o can&oacute;nico;</p><p>e) La separaci&oacute;n de bienes y la liquidaci&oacute;n de sociedades conyugales por causa distinta de la muerte de los c&oacute;nyuges, y</p><p>f) Los procesos contenciosos sobre el r&eacute;gimen econ&oacute;mico del matrimonio y derechos sucesorales.</p><p>Par&aacute;grafo 1.</p>
+<p>La conciliaci&oacute;n se adelantar&aacute; ante el Defensor de Familia que corresponda, teniendo en cuenta la asignaci&oacute;n de funciones dispuesta por el Instituto Colombiano de Bienestar Familiar.</p><p>Par&aacute;grafo 2.</p>
+<p>Estas facultades se entienden sin perjuicio de las atribuciones concedidas por la ley a los notarios.</p>
+<p align="left"><a href="/eva/gestornormativo/norma.php?i=28019#8">Ver el art. 8, Decreto Nacional 4840 de 2007</a> </p><p>ARTICULO <a id="sp48" name="48"></a> 48.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Solicitada la conciliaci&oacute;n el Defensor dispondr&aacute; la celebraci&oacute;n de la audiencia mediante la citaci&oacute;n de las partes, enter&aacute;ndoseles del objeto de la misma.</p><p>Si fuere urgente, con la solicitud de la conciliaci&oacute;n, el Defensor podr&aacute; adoptar las medidas previstas en los numerales 1 y 2 del art&iacute;culo 444 del C&oacute;digo de Procedimiento Civil, y disponer su cumplimiento.</p><p>Si la medida implica el embargo y secuestro de bienes, el Defensor de Familia antes de citar para la audiencia de conciliaci&oacute;n, solicitar&aacute; al Juez de Familia competente, tanto su decreto y pr&aacute;ctica, como la decisi&oacute;n de las oposiciones a ellas y la cancelaci&oacute;n de las mismas a instancias de terceros.</p><p>ARTICULO <a id="49"></a>49.</p>
+<p>De lograrse la conciliaci&oacute;n se levantar&aacute; constancia de ella en acta. En cuanto corresponda a las obligaciones alimentarias entre los c&oacute;nyuges, los descendientes y los ascendientes, prestar&aacute; m&eacute;rito ejecutivo, y ser&aacute;n exigibles por el proceso ejecutivo de m&iacute;nima cuant&iacute;a en caso de incumplimiento.</p><p>ARTICULO <a id="50"></a>50.</p>
+<p>Si la conciliaci&oacute;n comprende el cumplimiento de la obligaci&oacute;n alimentaria respecto de menores, el Defensor podr&aacute; adoptar las medidas cautelares se&ntilde;aladas en los ordinales 1 y 2 del art&iacute;culo 153 del C&oacute;digo del Menor, dar&aacute; aviso a las autoridades de Emigraci&oacute;n competentes para que el obligado no se ausente del pa&iacute;s sin prestar garant&iacute;a suficiente de cumplir dicha obligaci&oacute;n, y de ser necesario en el caso del ordinal dos del art&iacute;culo citado, acudir al Juez de Familia competente para la pr&aacute;ctica de las medidas cautelares sobre los bienes del alimentante.</p><p>ARTICULO <a id="51"></a>51.</p>
+<p>Sin perjuicio de lo previsto en el art&iacute;culo 277 del C&oacute;digo del Menor, si la conciliaci&oacute;n fracasa, las medidas cautelares as&iacute; adoptadas se mantendr&aacute;n hasta la iniciaci&oacute;n del proceso, y durante el curso del mismo si no son modificadas por el juez, siempre que el proceso correspondiente se promueva dentro de los 3 meses siguientes a la fecha de la audiencia. De lo contrario cesar&aacute;n sus efectos.</p><p>ARTICULO <a id="52"></a>52.</p>
+<p>En caso de que la conciliaci&oacute;n fracase y se inicie el respectivo proceso, de la audiencia establecida en el art&iacute;culo 101 del C&oacute;digo de Procedimiento Civil y en las dem&aacute;s normas concordantes de este mismo estatuto, se excluir&aacute; la actuaci&oacute;n concerniente a aqu&eacute;lla y el juez se ocupar&aacute; &uacute;nicamente de los dem&aacute;s aspectos a que se refiere, a menos que las partes de consuno manifiesten su voluntad de conciliar.</p><p>ARTICULO <a id="53"></a>53.</p>
+<p>La solicitud de conciliaci&oacute;n suspende la caducidad e interrumpe la prescripci&oacute;n, seg&uacute;n el caso, si el solicitante concurre a la audiencia dispuesta por el Defensor de Familia; y tendr&aacute; el mismo efecto si el proceso judicial se promueve dentro de los tres meses siguientes a la fecha del fracaso de la conciliaci&oacute;n por cualquier causa.</p><p>ARTICULO <a id="sp54" name="54"></a> 54.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Adici&oacute;nase el art&iacute;culo 30 del Decreto 196 de 1971, con el literal e) que tendr&aacute; la siguiente redacci&oacute;n:</p><p>e) Mediante convenios ajustados entre el Instituto Colombiano de Bienestar familiar y las respectivas facultades de derecho, los estudiantes actuar&aacute;n como asistentes del Defensor de Familia en la preparaci&oacute;n y sustentaci&oacute;n de los asuntos a que se refiere el art&iacute;culo 277 del C&oacute;digo Menor.</p><p>ARTICULO 55.</p>
+<p>Cr&eacute;ase en los Despachos del Defensor de Familia el cargo de Auxiliar, que podr&aacute; ser desempe&ntilde;ado por los egresados de las Facultades de Derecho, Trabajo Social, Psicolog&iacute;a, Medicina, Psicopedagog&iacute;a y Terapia Familiar. reconocidas oficialmente.</p><p>El anterior cargo ser&aacute; ad honorem, y por consiguiente, quien lo desempe&ntilde;e no recibir&aacute; remuneraci&oacute;n alguna.</p><p>ARTICULO 56</p>
+<p>. Los auxiliares a que se refiere el art&iacute;culo anterior cumplir&aacute;n las actividades propias de la profesi&oacute;n respectiva, bajo la coordinaci&oacute;n y supervisi&oacute;n de los Defensores de Familia.</p><p>Si se tratare de abogados, desempe&ntilde;ar&aacute;n adem&aacute;s las siguientes funciones:</p><p>1. Ejercer la representaci&oacute;n procesal del menor en los procesos de jurisdicci&oacute;n de familia que conocen los jueces de familia o promiscuos de familia en &uacute;nica instancia, y los jueces municipales en primera o &uacute;nica instancia.</p><p>2. Actuar en la preparaci&oacute;n y sustentaci&oacute;n de aquellos asuntos que conforme al art&iacute;culo 277 del C&oacute;digo del Menor, deba decidir o aprobar el Defensor de Familia.</p><p>ARTICULO 57.</p>
+<p>Las personas a que se refiere el art&iacute;culo 55 de la presente Ley, ser&aacute;n de libre nombramiento y remoci&oacute;n del respectivo Director Regional del Instituto Colombiano de Bienestar Familiar.</p><p>Para cada Despacho podr&aacute; nombrarse hasta tres egresados.</p><p>Para todos los efectos legales las personas que presten este servicio, tienen las mismas responsabilidades y obligaciones de los empleados p&uacute;blicos al servicio del Instituto Colombiano de Bienestar Familiar.</p><p>ARTICULO <a id="sp58" name="58"></a> 58.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Las personas que presten el servicio a que se refiere el art&iacute;culo 55 de la presente Ley por un t&eacute;rmino no inferior a un a&ntilde;o, y obtuvieren una calificaci&oacute;n de servicios satisfactoria de acuerdo con el reglamento del Instituto, tendr&aacute;n derecho a que se les nombre en las vacantes que se presenten en la instituci&oacute;n dentro del a&ntilde;o inmediatamente siguiente, en cargos de la misma naturaleza de los desempe&ntilde;ados, y su nombramiento se har&aacute; dentro de la Carrera Administrativa con el car&aacute;cter de propiedad, si re&uacute;nen los requisitos para ello.</p><p>Si el auxiliar es egresado de una Facultad de Derecho, el servicio jur&iacute;dico voluntario prestado no inferior a nueve (9) meses le servir&aacute; adem&aacute;s de judicatura podr&aacute; obtener el t&iacute;tulo de abogado, en reemplazo de la tesis de grado. Este requisito no podr&aacute; sustituir el de los preparatorios.</p>
+<p align="center">CAPITULO QUINTO</p>
+<p align="center">La Conciliaci&oacute;n Contencioso Administrativa.</p><p>ARTICULO <a id="sp59" name="59"></a> 59.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 70, Ley 446 de 1998</a> Podr&aacute;n conciliar, total o parcialmente, en las etapas prejudicial o judicial, las personas jur&iacute;dicas de derecho p&uacute;blico, a trav&eacute;s de sus representantes legales, sobre conflictos de car&aacute;cter particular y contenido patrimonial que ante la jurisdicci&oacute;n de lo Contencioso Administrativo se ventilar&iacute;an mediante las acciones previstas en los art&iacute;culos 85, 86 y 87 del C&oacute;digo Contencioso Administrativo.</p><p>Para los efectos del inciso anterior los entes territoriales estar&aacute;n representados as&iacute;: La Naci&oacute;n por los Ministros, los Jefes de Departamento Administrativo, los Superintendentes, el Registrador Nacional del Estado Civil, el Procurador General de la Naci&oacute;n y el Contralor General de la Rep&uacute;blica. Los Departamentos por los respectivos Gobernadores; las Intendencias y Comisar&iacute;as por los Intendentes y Comisarios; el Distrito Especial de Bogot&aacute;, por el Alcalde Mayor y los Municipios por sus Alcaldes.</p><p>Las Ramas Legislativa y Jurisdiccional estar&aacute;n representadas por los ordenadores del gasto.</p><p>Las entidades descentralizadas por servicios podr&aacute;n conciliar a trav&eacute;s de sus representantes legales, directamente o previa autorizaci&oacute;n de la respectiva Junta o Consejo Directivo, conforme a los estatutos que las rigen y a la asignaci&oacute;n de competencias relacionadas con su capacidad contractual.</p><p>PARAGRAFO.</p>
+<p>No puede haber conciliaci&oacute;n en los asuntos que versen sobre conflictos de car&aacute;cter tributario.</p><p>ARTICULO <a id="sp60" name="60"></a> 60.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 80, Ley 446 de 1998</a> Antes de la presentaci&oacute;n ante la Jurisdicci&oacute;n Contencioso Administrativa de cualquiera de las acciones a que se refiere el inciso 1o. del art&iacute;culo anterior, las partes podr&aacute;n formular ante el Fiscal de la Corporaci&oacute;n la correspondiente petici&oacute;n, enviando copia de ella a la entidad que corresponda, o al particular, seg&uacute;n el caso.</p><p>Dentro de los diez (10) d&iacute;as siguientes a la fecha de la petici&oacute;n, el Agente del Ministerio P&uacute;blico la calificar&aacute; y si encuentra serias y razonables las solicitudes, citar&aacute; a los interesados para que concurran a la audiencia de conciliaci&oacute;n el d&iacute;a y a la hora que se&ntilde;ale dentro del mes siguiente a la fecha de la citaci&oacute;n.</p><p>Los interesados deber&aacute;n presentar durante la audiencia los medios de prueba de que dispongan para sustentar sus pretensiones y enumerar&aacute;n, precisa y detalladamente, aquellos que por no estar en su poder s&oacute;lo har&iacute;an valer en el proceso judicial.</p><p>Si se lograre acuerdo, las partes suscribir&aacute;n un acta que refrendar&aacute; el Fiscal, la cual enviar&aacute; inmediatamente a la Secci&oacute;n respectiva, para que el Consejero o Magistrado a quien le corresponda por reparto defina si ella resulta lesiva para los intereses patrimoniales del Estado, o si puede hallarse viciada de nulidad absoluta, caso en el cual dictar&aacute; providencia motivada en que as&iacute; lo declare, contra la cual no procede recurso alguno.</p><p>El Acta de Conciliaci&oacute;n debidamente suscrita y aprobada por el Consejero o Magistrado a que se refiere el inciso anterior tendr&aacute; efectos de cosa juzgada y prestar&aacute; m&eacute;rito ejecutivo.</p><p>ARTICULO <a id="sp61" name="61"></a> 61.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 81, Ley 446 de 1998</a> Durante el t&eacute;rmino de la v&iacute;a gubernativa, el tr&aacute;mite de la conciliaci&oacute;n suspender&aacute; el de aqu&eacute;lla durante un plazo que no exceder&aacute; de sesenta (60) d&iacute;as.</p><p>Cuando no fuere procedente la v&iacute;a gubernativa o estuviere agotada, el procedimiento conciliatorio suspender&aacute; el t&eacute;rmino de caducidad de la respectiva acci&oacute;n por un plazo no mayor de sesenta (60) d&iacute;as.</p><p>PARAGRAFO</p>
+<p>. No habr&aacute; lugar a conciliaci&oacute;n cuando la correspondiente acci&oacute;n haya caducado.</p><p>ARTICULO <a id="sp62" name="62"></a> 62.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 71, Ley 446 de 1998</a> Cuando como consecuencia del acuerdo logrado entre los interesados resultare necesario revocar un acto administrativo que haya creado o modificado una situaci&oacute;n jur&iacute;dica de car&aacute;cter particular y concreto o reconocido un derecho de igual categor&iacute;a, el Acta de Conciliaci&oacute;n equivaldr&aacute; al consentimiento expreso y escrito del respectivo titular.</p><p>ARTICULO 63.</p>
+<p>Si no fuere posible acuerdo alguno, el Fiscal declarar&aacute; cerrada la etapa prejudicial, devolver&aacute; a los interesados la documentaci&oacute;n aportada y registrar&aacute; en su Despacho la informaci&oacute;n sobre lo ocurrido, dejando copias de los medios de prueba y de su enumeraci&oacute;n, seg&uacute;n sea el caso.</p><p>ARTICULO <a id="sp64" name="64"></a> 64.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 74, Ley 446 de 1998</a> Cuando los representantes de las entidades p&uacute;blicas no concurran a la Audiencia de Conciliaci&oacute;n, se abstengan durante ella de presentar propuestas de soluci&oacute;n, se nieguen a discutir las formuladas o asuman actitud de rechazo a las posibilidades de acuerdo leg&iacute;timo, conductas todas que calificar&aacute; el Fiscal, su actitud constituir&aacute; falta disciplinaria de mala conducta y ser&aacute; apreciada en el proceso judicial, si hay lugar al mismo, como indicio grave en contra de la entidad que representan.</p><p>Si quien no compareciere, o compareciendo asumiere conductas como las se&ntilde;aladas en el inciso anterior, es el particular, se presumir&aacute;n ciertos los hechos susceptibles de confesi&oacute;n enumerados por la entidad p&uacute;blica, y la actitud mencionada se tendr&aacute; adem&aacute;s como indicio grave en contra del particular.</p><p>ARTICULO <a id="sp65" name="65"></a> 65.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 72, Ley 446 de 1998</a> Cuando no se haya intentado conciliaci&oacute;n prejudicial, el Consejero o Magistrado ponente de la Corporaci&oacute;n que conozca de la demanda Contencioso Administrativa, en el mismo auto en que la admita y una vez notificado, ordenar&aacute; el traslado de la misma al Fiscal correspondiente para que adelante la conciliaci&oacute;n sujet&aacute;ndose a lo dispuesto en los art&iacute;culos anteriores. Durante el tr&aacute;mite de la conciliaci&oacute;n el proceso se suspender&aacute;.</p><p>Concluido el procedimiento de conciliaci&oacute;n, el Fiscal remitir&aacute; al Consejero o Magistrado del conocimiento, un d&iacute;a despu&eacute;s de terminado aqu&eacute;l el Acta de Conciliaci&oacute;n total o parcial, o el informe de que no fue posible acuerdo alguno entre los interesados, acompa&ntilde;ado de los medios de prueba en su poder y de la enumeraci&oacute;n de los mismos, seg&uacute;n el caso.</p><p>Si la conciliaci&oacute;n fue total el Consejo de Estado o el Tribunal Contencioso Administrativo competente declarar&aacute; terminado el proceso. Si no hubo conciliaci&oacute;n o la Corporaci&oacute;n competente encuentra que la lograda resulta lesiva para los intereses patrimoniales del Estado, o puede hallarse viciada de nulidad absoluta, as&iacute; lo declarar&aacute; la Sala en providencia motivada y ordenar&aacute; la continuaci&oacute;n del proceso en cuanto fuere necesario.</p><p>Contra las providencias a que se refiere este art&iacute;culo no habr&aacute; recurso alguno.</p><p>ARTICULO <a id="sp65A" name="65A"></a> 65A.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Adicionado por el art. 73, Ley 446 de 1998</a></p><p>ARTICULO <a id="sp65B" name="65B"></a> 65B.</p>
+<p><a href="norma.php?i=3992#1">Adicionado por el art. 75, Ley 446 de 1998</a></p>
+<p align="center">CAPITULO SEXTO</p>
+<p align="center">Los Centros de Conciliaci&oacute;n.</p><p>ARTICULO <a id="sp66" name="66"></a> 66.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 91, Ley 446 de 1998 </a>, <a href="norma.php?i=6059#1">Modificado por el art. 10, Ley 640 de 2001</a> Las asociaciones, fundaciones, agremiaciones, corporaciones y las c&aacute;maras de comercio, que tengan un m&iacute;nimo de cien miembros, y dos a&ntilde;os de existencia, previa autorizaci&oacute;n del Ministerio de Justicia, y de conformidad con los requisitos que &eacute;ste reglamente, podr&aacute;n organizar sus propios Centros de Conciliaci&oacute;n, los cuales quedar&aacute;n sometidos a la vigilancia del Ministerio de Justicia.</p><p>PARAGRAFO.</p>
+<p>Los Centros de Conciliaci&oacute;n de las c&aacute;maras de comercio establecidos antes de la vigencia de la presente Ley, podr&aacute;n continuar ejerciendo la funci&oacute;n conciliadora en los t&eacute;rminos aqu&iacute; establecidos, y deber&aacute;n ajustar sus reglamentos a los requerimientos de la misma.</p><p>ARTICULO <a id="sp67" name="67"></a> 67.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 94, Ley 446 de 1998 </a>Cuando a juicio del Ministerio de Justicia, el Centro de Conciliaci&oacute;n no cumpla con los requisitos previstos o con los objetivos propuestos, podr&aacute; suspenderle temporal o definitivamente la facultad conciliadora, quedando el centro inhabilitado para tal efecto. Igual sanci&oacute;n se establecer&aacute; cuando se comprueben faltas a la &eacute;tica.</p><p>ARTICULO <a id="sp68" name="68"></a> 68.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Los consultorios jur&iacute;dicos de las Facultades de Derecho tendr&aacute;n la obligaci&oacute;n de organizar su propio Centro de Conciliaci&oacute;n, de conformidad con lo previsto en la presente Ley.</p><p>El Director del Consultorio Jur&iacute;dico tendr&aacute; el car&aacute;cter de Director del Centro de Conciliaci&oacute;n.</p><p>ARTICULO <a id="sp69" name="69"></a> 69.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Los Centros de Conciliaci&oacute;n deber&aacute;n contar con una sede dotada de los elementos administrativos y t&eacute;cnicos necesarios para servir de apoyo al tr&aacute;mite conciliatorio, y para dar capacitaci&oacute;n a los conciliadores que se designen en desarrollo de esta Ley.</p><p>ARTICULO <a id="sp70" name="70"></a> 70.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Los reglamentos de los Centros de Conciliaci&oacute;n deber&aacute;n establecer por lo menos:</p><p>a) La manera de hacer las listas de conciliadores y los requisitos que deben reunir, las causas de exclusi&oacute;n de ellas, los tr&aacute;mites de inscripci&oacute;n y forma de hacer su designaci&oacute;n;</p><p>b) Tarifas de honorarios de conciliaci&oacute;n y de gastos administrativos;</p><p>c) Normas administrativas aplicables al centro;</p><p>d) Forma de designar al director y al secretario, sus funciones y facultades.</p><p>ARTICULO <a id="sp71" name="71"></a> 71</p>
+<p>. <a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Los Centros de Conciliaci&oacute;n deber&aacute;n organizar y custodiar un archivo con las actas que contengan los acuerdos celebrados, y las que contenga la constancia de no haber podido obtenerse acuerdo entre las partes, y podr&aacute;n expedir copias aut&eacute;nticas de las mismas.</p><p>ARTICULO <a id="sp72" name="72"></a> 72.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 96, Ley 446 de 1998 </a>Los Centros de Conciliaci&oacute;n podr&aacute;n establecer tarifas de honorarios de conciliadores y de gastos administrativos, los cuales deber&aacute;n someterse a la aprobaci&oacute;n previa del Ministerio de Justicia.</p><p>Los consultorios jur&iacute;dicos de las universidades y las fundaciones prestar&aacute;n gratuitamente el servicio de la conciliaci&oacute;n.</p><p>ARTICULO <a id="sp73" name="73"></a> 73.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> , <a href="norma.php?i=3992#1">Modificado por el art. 99, Ley 446 de 1998 </a>El conciliador deber&aacute; ser abogado titulado, salvo cuando se trate de Consultorios Jur&iacute;dicos, y en todo caso de reconocida honorabilidad, calificado e imparcial, y su labor ser&aacute; la de dirigir libremente el tr&aacute;mite de la conciliaci&oacute;n guiado por los principios de imparcialidad, equidad y justicia.</p><p>PARAGRAFO.</p>
+<p>Como requisito previo al ejercicio de sus funciones, el conciliador deber&aacute; obtener capacitaci&oacute;n especial, mediante la aprobaci&oacute;n de los cursos dise&ntilde;ados para el efecto, los cuales ser&aacute;n dictados por la Escuela Judicial "Rodrigo Lara Bonilla'', y por los Centros de Conciliaci&oacute;n autorizados.</p><p>ARTICULO 74.</p>
+<p>Salvo pacto de las partes en contrario, el conciliador queda inhabilitado para actuar en cualquier proceso judicial o arbitral relacionado con la desavenencia objeto de la conciliaci&oacute;n, ya sea como &aacute;rbitro, asesor o apoderado de una de las partes.</p><p>ARTICULO <a id="sp75" name="75"></a> 75.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> En los Centros se podr&aacute;n conciliar todas las materias que sean susceptibles de transacci&oacute;n desistimiento o conciliaci&oacute;n.</p><p>La conciliaci&oacute;n prevista en materia laboral, de familia, civil, comercial y agraria, podr&aacute; surtirse v&aacute;lidamente ante un Centro de Conciliaci&oacute;n a los que se refiere la presente Ley sustituyendo a aqu&eacute;llas para todos los efectos legales. En estos casos la audiencia de conciliaci&oacute;n podr&aacute; realizarse antes de la presentaci&oacute;n de la demanda, o en cualquier estado del proceso antes de la sentencia de primera instancia.</p><p>La diligencia de conciliaci&oacute;n surtida ante un centro debidamente autorizado, suple la establecida en el art&iacute;culo 101 del C&oacute;digo de Procedimiento Civil, pero no las dem&aacute;s diligencias previas previstas en la misma, para cuya evacuaci&oacute;n deber&aacute; citar el juez.</p><p>ARTICULO <a id="76"></a>76.</p>
+<p>La conciliaci&oacute;n tendr&aacute; car&aacute;cter confidencial. Los que en ella participen deber&aacute;n mantener la debida reserva y las f&oacute;rmulas de acuerdo que se propongan o ventilen, no incidir&aacute;n en el proceso subsiguiente cuando &eacute;ste tenga lugar.</p><p>A la conciliaci&oacute;n las partes podr&aacute;n concurrir con o sin apoderado.</p><p>ARTICULO <a id="sp77" name="77"></a> 77.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Las partes podr&aacute;n solicitar la conciliaci&oacute;n conjunta o separadamente, presentando la petici&oacute;n ante el Centro de Conciliaci&oacute;n pactado en un contrato, o en su defecto, ante la entidad conciliatoria que libremente escojan.</p><p>ARTICULO <a id="sp78" name="78"></a> 78.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Dentro de los dos (2) d&iacute;as h&aacute;biles siguientes, el Director del Centro de Conciliaci&oacute;n nombrar&aacute; un conciliador y citar&aacute; a las partes en fecha y hora determinada para realizar la audiencia de conciliaci&oacute;n. El conciliador deber&aacute; aceptar la designaci&oacute;n, so pena de ser excluido de la lista de conciliadores del centro.</p><p>ARTICULO 79.</p>
+<p>En la audiencia, el conciliador interrogar&aacute; a las partes para determinar con claridad los hechos alegados y las pretensiones que en ellos se fundamentan, para proceder a proponer f&oacute;rmulas de avenimiento que las partes pueden acoger o no.</p><p>ARTICULO <a id="sp80" name="80"></a> 80.</p>
+<p><a href="norma.php?i=6059#1">Derogado por el art. 49, Ley 640 de 2001</a> El procedimiento de conciliaci&oacute;n concluye:</p><p>a) Con la firma del acta de conciliaci&oacute;n que contenga el acuerdo al que llegaron las partes, especificando con claridad las obligaciones a cargo de cada una de ellas, la cual hace tr&aacute;nsito a cosa juzgada y presta m&eacute;rito Ejecutivo.</p><p>b) Con la suscripci&oacute;n de un acta en la que las partes y el conciliador dejen constancia de la imposibilidad de llegar a un acuerdo conciliatorio.</p><p>ARTICULO <a id="81"></a>81</p>
+<p>. Si la conciliaci&oacute;n recae sobre la totalidad del litigio no habr&aacute; lugar al proceso respectivo, si el acuerdo fuere parcial, quedar&aacute; constancia de ello en el acta y las partes quedar&aacute;n en libertad de discutir en juicio solamente las diferencias no conciliadas.</p>
+<p align="center">CAPITULO SEPTIMO</p>
+<p align="center">La conciliaci&oacute;n en equidad.</p><p>ARTICULO <a id="82"></a>82.</p>
+<p>Los Tribunales Superiores de Distrito Judicial de Jurisdicci&oacute;n Ordinaria de las ciudades sede de &eacute;stos y los jueces primeros del mayor nivel jer&aacute;rquico en los dem&aacute;s municipios del pa&iacute;s, elegir&aacute;n conciliadores en equidad de listas que presenten para su consideraci&oacute;n las organizaciones c&iacute;vicas de los correspondientes barrios, corregimientos y veredas que la conforman.</p><p>La selecci&oacute;n de los candidatos se har&aacute; con la colaboraci&oacute;n de la Escuela Judicial "Rodrigo Lara Bonilla". <a href="norma.php?i=3992#1">Modificado por el art. 106, Ley 446 de 1998 </a></p><p>ARTICULO <a id="83"></a>83.</p>
+<p>El ejercicio de las funciones de conciliador en equidad se realizar&aacute; en forma gratuita, teniendo en cuenta que el nombramiento constituye especial reconocimiento al ciudadano de connotadas calidades.</p><p>ARTICULO <a id="sp84" name="84"></a> 84.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 107, Ley 446 de 1998 </a>La Escuela Judicial "Rodrigo Lara Bonilla" deber&aacute; prestar asistencia t&eacute;cnica y operativa a los conciliadores en equidad, y podr&aacute; pedir la suspensi&oacute;n de la facultad para actuar como tal a quien se le comprueben faltas a la &eacute;tica o ineficiencia en el cumplimiento de sus funciones.</p><p>ARTICULO <a id="85"></a>85.</p>
+<p>Los conciliadores en equidad podr&aacute;n actuar en todas las materias que sean susceptibles de transacci&oacute;n, desistimiento o conciliaci&oacute;n.</p><p>ARTICULO <a id="sp86" name="86"></a> 86.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 108, Ley 446 de 1998 </a>Cualquiera de las partes podr&aacute; pedir que el conciliador en equidad haga comparecer a la otra, para que se intente un arreglo amigable del litigio.</p><p>El conciliador citar&aacute; a la otra parte para que concurra al sitio que &eacute;l se&ntilde;ale, a fin de realizar la audiencia de conciliaci&oacute;n, el cual podr&aacute; ser un despacho oficial que se le facilite para el efecto, un centro comunal, una instituci&oacute;n educativa o su propia residencia.</p><p>ARTICULO <a id="sp87" name="87"></a> 87.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 109, Ley 446 de 1998 </a>Presentes las partes solicitar&aacute; a &eacute;stas que planteen los hechos materia del conflicto, y que presenten las pruebas que soporten los mismos.</p><p>Del resultado de la audiencia se levantar&aacute; un acta, la cual tendr&aacute; car&aacute;cter de cosa juzgada y prestar&aacute; m&eacute;rito ejecutivo en lo que haya sido objeto de conciliaci&oacute;n.</p><p>Si la conciliaci&oacute;n es parcial, se especificar&aacute; muy claramente en el acta la parte que queda conciliada, y la que queda pendiente de soluci&oacute;n.</p><p>ARTICULO <a id="sp88" name="88"></a> 88.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a> Si alguna de las partes no concurre, o si no hay conciliaci&oacute;n, se extender&aacute; un acta en que as&iacute; se haga constar advirtiendo a las partes que en este caso no quedan exentas del deber de asistir a las distintas audiencias de conciliaci&oacute;n que se&ntilde;ala la Ley.</p><p>ARTICULO <a id="89"></a>89.</p>
+<p>Los conciliadores en equidad deber&aacute;n llevar un archivo de las actas de las audiencias realizadas.</p><p>Las partes podr&aacute;n pedir copias de dichas actas, las cuales se presumen aut&eacute;nticas.</p>
+<p align="center">CAPITULO OCTAVO</p>
+<p align="center">Del arbitramento.</p><p>ARTICULO <a id="sp90" name="90"></a> 90.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 112, Ley 446 de 1998 </a>, <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El arbitramento ser&aacute; institucional o independiente. Es institucional el que se realiza a trav&eacute;s de los centros de arbitramento que se organicen con sujeci&oacute;n a las normas de esta ley, e independiente el que se realiza conforme a las normas del Decreto 2279 de 1989, con las modificaciones que aqu&iacute; se introducen.</p>
+<p align="center">SECCION PRIMERA</p>
+<p align="center">El arbitramento institucional.</p><p>ARTICULO <a id="sp91" name="91"></a> 91.</p>
+<p><a href="norma.php?i=3992#1">Modificado por el art. 113, Ley 446 de 1998 </a>, <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. las asociaciones, fundaciones, agremiaciones, corporaciones y c&aacute;maras de comercio que tengan un m&iacute;nimo de cien miembros y dos a&ntilde;os de experiencia, previa autorizaci&oacute;n del Ministerio de Justicia de conformidad con los requisitos de esta Ley, podr&aacute;n organizar sus propios Centros de Arbitraje, los cuales quedar&aacute;n sometidos a la vigilancia del Ministerio de Justicia.</p><p>PARAGRAFO.</p>
+<p>Los Centros de Arbitraje de las c&aacute;maras de comercio establecidos antes de la vigencia de la presente Ley, podr&aacute;n continuar funcionando en los t&eacute;rminos aqu&iacute; establecidos y deber&aacute;n ajustar sus reglamentos a los requerimientos de la misma.</p><p>ARTICULO <a id="sp92" name="92"></a> 92.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Cuando el arbitraje sea institucional se someter&aacute; a las reglas procesales establecidas para el arbitraje independiente, en cuanto no sean incompatibles.</p><p>ARTICULO <a id="sp93" name="93"></a> 93.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. Todo Centro de Arbitraje tendr&aacute; su propio reglamento, que deber&aacute; contener:</p><p>a) Manera de hacer las listas de &aacute;rbitros con vigencia no superior a dos a&ntilde;os, requisitos que deben reunir, causas de exclusi&oacute;n de ellas, tr&aacute;mites de inscripci&oacute;n y forma de hacer su designaci&oacute;n.</p><p>b) Listas de secretarios con vigencia no superior a dos (2) a&ntilde;os, y forma de hacer su designaci&oacute;n.</p><p>c) Tarifas de honorarios para &aacute;rbitros y secretarios, aprobadas por el Ministerio de Justicia, de obligatoria aplicaci&oacute;n para el arbitraje institucional.</p><p>d) Tarifas para gastos administrativos.</p><p>e) Normas administrativas aplicables al Centro.</p><p>f) Funciones del secretario.</p><p>g) Forma de designar al Director del Centro, sus funciones y facultades.</p><p>ARTICULO <a id="sp94" name="94"></a> 94.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>Los Centros de Arbitraje y Conciliaci&oacute;n deber&aacute;n reunir los siguientes requisitos fundamentales:</p><p>a) Contar con una sede permanente, dotada de los elementos administrativos y t&eacute;cnicos necesarios para servir de apoyo a los tribunales de arbitramento.</p><p>b) Disponer de una lista de &aacute;rbitros, cuyo n&uacute;mero no podr&aacute; ser inferior a veinte (20).</p><p>ARTICULO <a id="sp95" name="95"></a> 95.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El nombramiento de los &aacute;rbitros y el del Secretario se har&aacute; de las listas del Centro de Arbitraje. Los &aacute;rbitros y el Secretario deber&aacute;n aceptar la designaci&oacute;n, so pena de ser excluidos de la lista del Centro.</p>
+<p align="center">SECCION SEGUNDA</p>
+<p align="center">El arbitramento independiente.</p><p>ARTICULO <a id="sp96" name="96"></a> 96.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El art&iacute;culo 1o. del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 1o. Podr&aacute;n someterse a arbitramento las controversias susceptibles de transacci&oacute;n que surjan entre personas capaces de transigir. El arbitramento puede ser en derecho, en conciencia o t&eacute;cnico.</p><p>Los conflictos surgidos entre las partes por raz&oacute;n de la existencia, interpretaci&oacute;n, desarrollo o terminaci&oacute;n de contratos de arrendamiento, podr&aacute;n solucionarse a trav&eacute;s de la justicia arbitral, pero los aspectos de ejecuci&oacute;n que demanden las condenas en los laudos deber&aacute;n tramitarse ante la jurisdicci&oacute;n ordinaria.</p><p>ARTICULO 97</p>
+<p>. Der&oacute;gase el inciso 2 del art&iacute;culo 3o. del Decreto 2279 de 1989.</p><p>ARTICULO <a id="sp98" name="98"></a> 98.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El art&iacute;culo 5o. del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 5o<strong>.</strong> El compromiso no producir&aacute; efecto alguno si no re&uacute;ne los siguientes requisitos:</p><p>a) Nombre y domicilio de las partes.</p><p>b) Diferencias o conflictos, objeto de arbitraje.</p><p>c) El nombre del &aacute;rbitro o &aacute;rbitros designados o la indicaci&oacute;n precisa de la f&oacute;rmula convenida para su nombramiento, la que deber&aacute;, en todo caso, observar las reglas al efecto establecidas por la ley.</p><p>d) Indicaci&oacute;n del proceso en curso, cuando a ello hubiere lugar. En este caso las partes podr&aacute;n ampliar o restringir las pretensiones aducidas de aqu&eacute;l.</p><p>ARTICULO <a id="sp99" name="99"></a> 99.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El inciso 1 del art&iacute;culo 7o. del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Las partes determinar&aacute;n el n&uacute;mero de &aacute;rbitros, el cual ser&aacute; siempre impar. Si no lo hacen los &aacute;rbitros ser&aacute;n tres, salvo en las cuestiones de menor o m&iacute;nima cuant&iacute;a en cuyo caso el &aacute;rbitro ser&aacute; uno solo.</p><p>ARTICULO <a id="sp100" name="100"></a> 100.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El art&iacute;culo 8o. del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 8o.</p>
+<p>Los &aacute;rbitros ser&aacute;n ciudadanos colombianos, sin perjuicio de lo dispuesto en los tratados vigentes respecto del arbitraje internacional.</p><p>ARTICULO <a id="sp101" name="101"></a> 101.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 9o. del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 9o. Las partes podr&aacute;n nombrar los &aacute;rbitros directamente y de com&uacute;n acuerdo, o delegar en un tercero total o parcialmente la designaci&oacute;n. A falta de acuerdo o cuando el tercero delegado no efect&uacute;e la designaci&oacute;n, cualquiera de las partes podr&aacute; acudir al juez civil del circuito para que se requiera a la parte renuente a lograr el acuerdo, o al tercero para que lleve a cabo la designaci&oacute;n.</p><p>El requerimiento lo har&aacute; el juez en audiencia que para el efecto deber&aacute; citar, con la comparecencia de las partes y el tercero que debe hacer el nombramiento. Si alguno de ellos no asiste o no se logra el acuerdo o la designaci&oacute;n, el juez proceder&aacute;, en la misma audiencia, a nombrar el &aacute;rbitro o &aacute;rbitros correspondientes, de la lista de la c&aacute;mara de comercio del lugar, y a falta de ella, la de jurisdicci&oacute;n m&aacute;s pr&oacute;xima.</p><p>ARTICULO <a id="sp102" name="102"></a> 102</p>
+<p>. <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 18 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 18. El &aacute;rbitro que deje de asistir por dos veces sin causa justificada, quedar&aacute; relevado de su cargo, y estar&aacute; obligado a devolver al presidente del tribunal, dentro de los cinco (5) d&iacute;as siguientes, la totalidad de la suma recibida incrementada en un veinticinco por ciento (25 %) que quedar&aacute; a su disposici&oacute;n para cancelar los honorarios del &aacute;rbitro sustituto y para devolver a las partes de conformidad con las cuentas finales. Los &aacute;rbitros restantes dar&aacute;n aviso a quien design&oacute; al &aacute;rbitro que incurra en la conducta mencionada para que de inmediato lo reemplace.</p><p>En todo caso, si faltare tres (3) veces en forma justificada, quedar&aacute; autom&aacute;ticamente relevado de su cargo.</p><p>En caso de renuncia, o remoci&oacute;n por ausencia justificada, se proceder&aacute; a su reemplazo en la forma indicada, y el &aacute;rbitro deber&aacute; devolver al presidente del tribunal la totalidad de la suma recibida por concepto de honorarios.</p><p>ARTICULO <a id="sp103" name="103"></a> 103.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 19 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 19. Si en el compromiso o en la cl&aacute;usula compromisoria no se se&ntilde;alare el t&eacute;rmino para la duraci&oacute;n del proceso, &eacute;ste ser&aacute; de seis (6) meses, contados desde la primera audiencia de tr&aacute;mite.</p><p>El t&eacute;rmino podr&aacute; prorrogarse una o varias veces, sin que el total de las pr&oacute;rrogas exceda de seis (6) meses, a solicitud de las partes o de sus apoderados con facultad expresa para ello.</p><p>En todo caso se adicionar&aacute;n al t&eacute;rmino los d&iacute;as en que por causas legales se interrumpa o suspenda el proceso.</p><p>ARTICULO <a id="sp104" name="104"></a> 104.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El inciso 1o. del art&iacute;culo 21 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>En el acto de instalaci&oacute;n, el tribunal fijar&aacute; los honorarios de sus miembros y los del secretario, as&iacute; como la suma que estime necesaria para gastos de funcionamiento. Dicho auto deber&aacute; notificarse personalmente. Las partes podr&aacute;n objetarlos dentro de los cinco (5) d&iacute;as siguientes a la notificaci&oacute;n de la providencia que los fij&oacute;, mediante escrito en que expresar&aacute;n las sumas que consideren justas. Si los &aacute;rbitros rechazan la objeci&oacute;n, enviar&aacute;n lo actuado al juez civil del circuito para que de plano haga la regulaci&oacute;n, que no podr&aacute; ser inferior a la suma estimada por las partes. Contra esta providencia no procede recurso alguno.</p><p>ARTICULO <a id="sp105" name="105"></a> 105.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. Los incisos 3o. y 4o. del art&iacute;culo 22 del Decreto 2279 de 1989, quedar&aacute;n as&iacute;:</p><p>De no mediar ejecuci&oacute;n, las expensas por gastos y honorarios pendientes de reembolso se tendr&aacute;n en cuenta en el laudo para liquidar costas. A cargo de la parte incumplida se causar&aacute;n intereses de mora a la tasa m&aacute;s alta autorizada desde el vencimiento del plazo para consignar y hasta el momento en que efectivamente cancela la totalidad de las sumas liquidadas a su cargo. El tribunal podr&aacute; en el laudo ordenar compensaciones.</p><p>Vencidos los t&eacute;rminos previstos para efectuar la consignaci&oacute;n total, si &eacute;sta no se realizare, el tribunal declarar&aacute; mediante auto concluidas sus funciones y se extinguir&aacute;n los efectos del compromiso, o los de la cl&aacute;usula compromisoria para este caso, quedando las partes en libertad de acudir a la justicia ordinaria.</p><p>ARTICULO <a id="sp106" name="106"></a> 106.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 25 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 25. Cumplidas las actuaciones anteriores, el tribunal citar&aacute; a las partes para la primera audiencia de tr&aacute;mite, con diez (10) d&iacute;as de anticipaci&oacute;n, expresando fecha, hora y lugar en que debe celebrarse. La providencia ser&aacute; notificada personalmente a las partes o a sus apoderados. No pudiendo hacerse por este medio, se har&aacute; por correo certificado.</p><p>ARTICULO <a id="sp107" name="107"></a> 107.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El art&iacute;culo 27 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 27. En la primera audiencia se leer&aacute;n el documento que contenga el compromiso o la cl&aacute;usula compromisoria y las cuestiones sometidas a decisi&oacute;n arbitral, y se expresar&aacute;n las pretensiones de las partes, estimando razonablemente su cuant&iacute;a.</p><p>ARTICULO <a id="sp108" name="108"></a> 108.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El inciso 2 del art&iacute;culo 29 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Si el tribunal aceptare que es competente, en el mismo auto decretar&aacute; las pruebas que en la misma audiencia deber&aacute;n presentar y pedir las partes, y se&ntilde;alar&aacute; fecha y hora para nueva audiencia.</p><p>En caso contrario se extinguir&aacute;n definitivamente los efectos del pacto arbitral para dicho caso y se devolver&aacute; a las partes, tanto la porci&oacute;n de gastos no utilizados por el tribunal, como los honorarios recibidos, con deducci&oacute;n del veinticinco por ciento (25%).</p><p>ARTICULO <a id="sp109" name="109"></a> 109</p>
+<p>. <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El inciso 2 del art&iacute;culo 30 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Los citados deber&aacute;n manifestar expresamente su adhesi&oacute;n al pacto arbitral dentro de los diez (10) d&iacute;as siguientes. En caso contrario se declarar&aacute;n extinguidos los efectos del compromiso o los de la cl&aacute;usula compromisoria para dicho caso, y los &aacute;rbitros reintegrar&aacute;n los honorarios y gastos en la forma prevista para el caso de declararse la incompetencia del tribunal.</p><p>ARTICULO <a id="sp110" name="110"></a> 110.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El inciso 4 del literal 32 de del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Si el tribunal omitiere las comunicaciones anteriores, la medida caducar&aacute; autom&aacute;ticamente transcurridos tres (3) meses desde la ejecutoria del laudo o de la providencia del tribunal superior que decida definitivamente el recurso de anulaci&oacute;n. El registrador a solicitud de parte proceder&aacute; a cancelarla.</p><p>ARTICULO <a id="sp111" name="111"></a> 111</p>
+<p>. <a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El inciso 3 del art&iacute;culo 35 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>El recurso de anulaci&oacute;n no suspende la ejecuci&oacute;n del laudo arbitral, salvo que el recurrente ofrezca cauci&oacute;n para responder por los perjuicios que la suspensi&oacute;n cause a la parte contraria.</p><p>El monto y la naturaleza de la cauci&oacute;n ser&aacute;n fijados por el tribunal superior en el auto que aboque el conocimiento, y &eacute;sta deber&aacute; constituirse dentro de los diez (10) d&iacute;as siguientes a la notificaci&oacute;n de aqu&eacute;l, so pena de que se declare desierto el recurso.</p>
+<p><a href="norma.php?i=6928#1">Ver Fallo del Consejo de Estado 20467 de 2002</a></p><p>ARTICULO <a id="sp112" name="112"></a> 112.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 39 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 39. El tribunal superior rechazar&aacute; de plano el recurso de anulaci&oacute;n cuando aparezca manifiesto que su interposici&oacute;n, es extempor&aacute;nea o cuando las causales no correspondan a ninguna de las se&ntilde;aladas en el art&iacute;culo anterior.</p><p>En el auto por medio del cual el tribunal superior aboque el conocimiento ordenar&aacute; el traslado sucesivo por cinco (5) d&iacute;as al recurrente para que lo sustente y, a la parte contraria para que presente su alegato. Los traslados se surtir&aacute;n en la secretar&iacute;a.</p><p>PARAGRAFO.</p>
+<p>Si no sustenta el recurso el tribunal lo declarar&aacute; desierto.</p><p>ARTICULO <a id="sp113" name="113"></a> 113.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 42 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 42. En el proceso arbitral no se admitir&aacute;n incidentes. Los &aacute;rbitros deber&aacute;n resolver de plano, antes del traslado para alegar de conclusi&oacute;n, sobre tachas a los peritos, y cualquier otra cuesti&oacute;n de naturaleza semejante que pueda llegar a presentarse. Las objeciones a los dict&aacute;menes periciales y las tachas a los testigos se resolver&aacute;n en el laudo.</p><p>ARTICULO <a id="sp114" name="114"></a> 114.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El inciso 1 del art&iacute;culo 45 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Los &aacute;rbitros tendr&aacute;n los mismos deberes, poderes y facultades que para los jueces se consagran en el C&oacute;digo de Procedimiento Civil, y responder&aacute;n civil, penal y disciplinariamente en los t&eacute;rminos que la ley establece para los jueces civiles del circuito, a quienes se asimilan.</p><p>ARTICULO <a id="sp115" name="115"></a> 115.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. El art&iacute;culo 47 del Decreto 2279 de 1989, quedar&aacute; as&iacute;:</p><p>Art&iacute;culo 47. El arbitraje t&eacute;cnico continuar&aacute; funcionando de acuerdo a los usos y costumbres que en la materia se han venido imponiendo.</p><p>ARTICULO <a id="sp116" name="116"></a> 116.</p>
+<p><a href="norma.php?i=3992#1">Derogado por el art. 167, Ley 446 de 1998 </a>El art&iacute;culo 51 del Decreto 2279 de 1989, tendr&aacute; un inciso 2 que quedar&aacute; as&iacute;:</p><p>Si las partes estuvieren de acuerdo, designar&aacute;n los amigables componedores, o deferir&aacute;n su nombramiento a un tercero.</p><p>ARTICULO <a id="sp117" name="117"></a> 117.</p>
+<p> <a href="norma.php?i=48366#118">Derogado por el art. 118, Ley 1563 de 2012</a>. Los art&iacute;culos 48, 49, 50, 53 y 54 del Decreto 2279 de 1989, quedan derogados.</p>
+<p align="center">CAPITULO IX</p>
+<p align="center">Disposiciones transitorias.</p><p>ARTICULO 118.</p>
+<p>Las indagaciones o diligencias preliminares en las que despu&eacute;s de dos (2) a&ntilde;os de iniciadas no se haya logrado determinar o identificar persona o personas imputadas, ser&aacute;n objeto de auto inhibitorio con fuerza de cosa juzgada.</p><p>ARTICULO 119.</p>
+<p>Los procesos penales iniciados hace tres o m&aacute;s a&ntilde;os que no hayan sido calificados al tiempo en que entre a regir esta Ley, lo ser&aacute;n de inmediato si la investigaci&oacute;n ha sido cerrada, y si no proceder&aacute; la clausura investigativa y la subsiguiente calificaci&oacute;n, en el estado en que se encuentren las diligencias.</p><p>ARTICULO 120</p>
+<p>. Para los efectos se&ntilde;alados en los art&iacute;culos anteriores, cr&eacute;anse doscientos (200) cargos de jueces ad honorem, quienes deben ser por lo menos egresados de las Facultades de Derecho, los que con el apoyo de los estudiantes adscritos a los Consultorios Jur&iacute;dicos, deber&aacute;n cumplir con lo dispuesto en los dos art&iacute;culos anteriores dentro de un lapso m&aacute;ximo de un a&ntilde;o, contado a partir de los tres (3) meses siguientes a la vigencia de esta Ley.</p><p>El servicio se&ntilde;alado en este art&iacute;culo ser&aacute; prestado en los juzgados que indique la respectiva Sala de Gobierno del Tribunal del Distrito donde sean asignados.</p><p>PARAGRAFO</p>
+<p>. Si el juez ad honorem fuere egresado de una Facultad de Derecho, el ejercicio del cargo por el t&eacute;rmino que se&ntilde;ala este art&iacute;culo, le servir&aacute; de judicatura para obtener el t&iacute;tulo de abogado, en reemplazo de la tesis de grado. Este requisito no podr&aacute; sustituir el de los preparatorios.</p><p>Si el auxiliar se tratare de un miembro del Consultorio Jur&iacute;dico, tendr&aacute; derecho a que el servicio prestado en las condiciones que se&ntilde;ala este art&iacute;culo se le homologue para todos los efectos legales y acad&eacute;micos.</p><p>ARTICULO 121</p>
+<p>. La presente Ley rige a partir de la fecha de su promulgaci&oacute;n.</p>
+<p align="center">Dada en Bogot&aacute;, D. E., a los .21 d&iacute;as del mes de marzo de mil novecientos noventa y uno</p>
+<p align="center">El Presidente del honorable Senado de la Rep&uacute;blica,</p>
+<p align="center">AURELIO IRAGORRI HORMAZA.</p>
+<p align="center">El Presidente de la honorable C&aacute;mara de Representantes,</p>
+<p align="center">HERNAN BERDUGO BERDUGO.</p>
+<p align="center">El Secretario General del honorable Senado de la Rep&uacute;blica,</p>
+<p align="center">Crisp&iacute;n Villaz&oacute;n de Armas.</p>
+<p align="center">El Secretario General de la honorable C&aacute;mara de Representantes,</p>
+<p align="center">Silverio Salcedo Mosquera.</p>
+<p align="center">Rep&uacute;blica de Colombia- Gobierno Nacional.</p>
+<p align="center">Publ&iacute;quese y ejec&uacute;tese.</p>
+<p align="center">CESAR GAVIRIA TRUJILLO.</p>
+<p align="center">El Ministro de Justicia,</p>
+<p align="center">Jaime Giraldo Angel.</p>
+<p align="center">El Ministro de Hacienda y Cr&eacute;dito P&uacute;blico,</p>
+<p align="center">Rudolf Hommes Rodr&iacute;guez.</p>
+<p align="center">El Ministro de Trabajo y Seguridad Social,</p>
+<p align="center">Francisco Posada de la Pe&ntilde;a.</p><p>Nota: Publicada en el Diario Oficial 39752 de Marzo 21 de 1991.</p>	</div>
+	
+		
+</div>
+<!--end col right-->
+	  
+  </div>
+    </div>
+  
+  </main>
+	
+	
+    <div class="container">
+
+		<style type="text/css">
+		.stl-1-white-blue-second {
+			background-color: transparent;
+			border: 2px solid #1E3559 !important;
+			color: #1E3559;
+			transition-duration: .4s;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-size: 1.0em;
+			font-weight: 700;
+			display: inline-block;
+		}
+
+		.stl-1-white-blue-second:hover {
+			background-color: #1E3559;
+			color: #fff;
+			border: 2px solid #1E3559;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-weight: 700;
+			text-decoration: none;
+		}
+
+		.stl-1-white-blue-second:active {
+			background-color: #bfbfbf;
+			color: white;
+		}
+
+		</style>
+		<a href="javascript:history.back(1)">
+			<div class="col-md-4"><button type="submit" class="stl-1-white-blue-second mtop20">Volver Atrás</button>
+			</div>
+		</a>
+</div>
+
+
+<footer class="footer">
+  <div class="menu-gobierno">
+    <div class="container">
+      <div class="row" style="align-items: center">
+        <div class="col-lg-4 col-md-12 text-center mb-5"> <a href="https://www.presidencia.gov.co/" class="logo img-fluid"><img width="40%" src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-gobierno.png/af775a00-cdd7-3268-7e00-d2d89fabf76b?t=1659904736649" alt="Gobierno de Colombia"/></a> </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <!-- <li><a href="https://www.presidencia.gov.co/">Presidencia</a></li> -->
+            <li><a href="https://www.vicepresidencia.gov.co/">Vicepresidencia</a></li>
+            <li><a href="https://www.minjusticia.gov.co/">MinJusticia</a></li>
+            <li><a href="https://www.mindefensa.gov.co/irj/portal/Mindefensa">MinDefensa</a></li>
+            <li><a href="https://www.mintrabajo.gov.co/web/guest/inicio">MinTrabajo</a></li>
+            <li><a href="https://www.mininterior.gov.co/">MinInterior</a></li>
+            <li><a href="https://minciencias.gov.co/">MinCiencias</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.cancilleria.gov.co/">MinRelaciones</a></li>
+            <li><a href="https://www.minhacienda.gov.co/">MinHacienda</a></li>
+            <li><a href="https://www.minsalud.gov.co/portada-covid-19.html">MinSalud</a></li>
+            <li><a href="https://www.minenergia.gov.co/">MinEnergía</a></li>
+            <li><a href="https://www.mincit.gov.co/">MinComercio</a></li>
+            <li><a href="https://www.mindeporte.gov.co/">MinDeporte</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintic.gov.co/portal/inicio/">MinTIC</a></li>
+            <li><a href="https://www.mineducacion.gov.co/portal/">MinEducacion</a></li>
+            <li><a href="https://www.mincultura.gov.co/Paginas/Inicio.aspx">MinCultura</a></li>
+            <li><a href="https://www.minagricultura.gov.co/paginas/default.aspx">MinAgricultura</a></li>
+            <li><a href="https://www.minambiente.gov.co">MinAmbiente</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintransporte.gov.co/">MinTransporte</a></li>
+            <li><a href="http://www.minvivienda.gov.co/">MinVivienda</a></li>
+            <li><a href="https://www.urnadecristal.gov.co/">Urna de Cristal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-menu">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-2">
+          <div class="row text-center align-items-center">
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="https://www.funcionpublica.gov.co/o/Fpublica-2021-theme/images/logos/logofinal_gov.png" class="img-fluid p-2" alt="Logo gov.co"/></a></p>
+            </div>
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="img_nuevo/colombia-co.png" class="img-fluid" alt="Logo Marca Pais Colombia"/></a></p>
+            </div>
+          </div>
+          <div class="d-none d-lg-block">
+            <p style="text-align: left; text-transform: uppercase; font-size: 17px;">entidad del sector</p>
+            <p class="subrayado1"></p>
+            <br>
+            <br>
+            <p><a haref="#"><img src="img_nuevo/logo-esap.png" class="img-fluid" alt="Logo ESAP"/></a></p>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-7">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">función publica</p>
+          <p class="subrayado1"></p>
+          <!--direccion-->
+          <div style="background-image: url(img_nuevo/map2.png); background-repeat: no-repeat;background-position: center top;">
+            <div class="d-flex">
+              <div class="mr-2"> <i class="fa fa-map-marker bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1">Carrera 6 # 12-62,<br>
+                Bogotá D.C.</p>
+            </div>
+            <!--phone-->
+            <div class="d-flex mt-1">
+              <div class="mr-2"> <i class="fa fa-phone bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1"><strong>Código Postal: </strong>111711<br>
+                <strong>Teléfono Conmutador::</strong> (+57) 601 5956600 <br>
+                <strong>Línea gratuita nacional:</strong> 018000931186 <br>
+              </p>
+            </div>
+          </div>
+          <!--url-->
+          <div class="d-flex">
+            <div class="mr-2"> <i class="fa fa-globe bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+            <p class="ml-1" style="word-wrap: break-word"><a href="#">www.funcionpublica.gov.co</a> <br>
+              Correo de Contacto: <a href="mailto:eva@funcionpublica.gov.co">eva@funcionpublica.gov.co</a><br>
+              <span class="d-none d-lg-block d-lg-block d-md-block"> Notificaciones judiciales:<br>
+              <a style="word-wrap: break-word" href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">notificacionesjudiciales@funcionpublica.gov.co</a></span> <br>
+            </p>
+          </div>
+          <p class="mt-2" style="text-align: left; text-transform: uppercase; font-size: 17px;">contacto</p>
+          <p class="subrayado1"></p>
+          <p>Horario de atención presencial grupo de Servicio al ciudadano:<br>
+            Lunes a Viernes, 7:30 a.m a 6:00 p.m</p>
+          <p class="border-footer"></p>
+          <p>Recepción de correspondencia:<br>
+            Lunes a viernes, 8:00 am a 4:00 pm Jornada Continua</p>
+          <p class="subrayado2"></p>
+          <!--<p>Línea gratuita nacional: 018000917770</p>-->
+          <p class="subrayado2"></p>
+        </div>
+        <div class="col-lg-4 col-md-5">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">servicios al ciudadano</p>
+          <p class="subrayado1"></p>
+          <p><a href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">Notificaciones judiciales</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="mailto:actosadministrativos@funcionpublica.gov.co?Subject=Notificaciones o comunicaciones de acto administrativo" target="_top">Notificación de actos administrativos</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/notificaciones-a-terceros" target="_top">Notificaciones a terceros</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/denuncias-por-actos-de-corrupci%C3%B3n">Denuncias por actos de corrupción</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/web/intranet/registrosyencuestas">Participación ciudadana</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/preguntas-frecuentes">Preguntas frecuentes</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/formule-su-peticion">Formule su petición PQRS</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/mapa-del-sitio">Mapa del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://mail.office365.com/">Ingreso correo institucional</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/estadisticas-sitio">Estadísticas del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">Acceder</a></p>
+          <p class="subrayado2"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--redes sociales-->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 col-lg-6"> <a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso">Política de Privacidad &nbsp; | &nbsp; </a><a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso"> Términos y condiciones de uso</a> </div>
+        <div class="col-sm-4 col-lg-6 text-left  text-md-right text-xl-right">
+          <nav class="navigation">
+            <ul>
+              <li class="mr-2"><a href="https://www.facebook.com/FuncionPublica" target="_blank" title="Icono facebook"> <i class="fa fa-facebook fa-2x g-color-white-opacity-0_6 link-footer-img"></i></a></li>
+              <li class="mr-2"><a href="https://www.linkedin.com/company/departamento-administrativo-de-la-funci%C3%B3n-p%C3%BAblica" target="_blank" title="Icono Linkedin"> <i class="fa fa-linkedin fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li class="mr-2"><a href="https://twitter.com/dafp_colombia"  target="_blank" title="Icono Twitter"> <i class="fa fa-twitter fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li><a href="https://www.instagram.com/funcionpublicacolombia/" target="_blank" title="Icono Instagram"> <i class="fa fa fa-instagram fa-2x g-color-white-opacity-0_6 link-footer-img"></i> </a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Optional JavaScript --> 
+<!-- jQuery first, then Popper.js, then Bootstrap JS --> 
+<!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script> -->
+<!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>  -->
+<!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script> 
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>  -->
+
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+  <!-- Script para mostrar el modal al cargar la página -->
+  <script>
+    $(document).ready(function(){
+      // Verificar si el sessionStorage tiene la fecha guardada
+      var modalShownTime = sessionStorage.getItem('modalShownTime');
+      if (!modalShownTime) {
+        // Si no hay fecha guardada, guardar la fecha actual
+        sessionStorage.setItem('modalShownTime', new Date().getTime());
+      } else {
+        // Si hay fecha guardada, verificar si han pasado 2 minutos desde entonces
+        var currentTime = new Date().getTime();
+		sessionStorage.setItem('modalShownTimeresta', (currentTime - modalShownTime));
+        if ((currentTime - modalShownTime) < (15 * 1000)) {
+          // Si han pasado menos de 2 minutos, no mostrar el modal
+          return;
+        }
+      }
+      // Verificar si el modal existe antes de mostrarlo
+      if ($('#exampleModal').length) {
+        $('#exampleModal').modal('show');
+		sessionStorage.setItem('modalShownTime', new Date().getTime());
+		
+      }
+    });
+  </script>
+  <!-- Lupa del buscador del Header -->
+<script>
+	 $('[name="btnsearch"]').click(function(){
+	  $('[name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"]').submit();
+	});
+</script>
+
+<!-- 
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'anteriorUA-///71957172-1', 'anteriorUA-///71957172-1');
+  ga('send', 'pageview');
+
+</script>
+-->
+
+			
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DVZ2E88S6R"></script>
+<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-DVZ2E88S6R');
+</script>
+
+
+
+
+</body>
+</html>

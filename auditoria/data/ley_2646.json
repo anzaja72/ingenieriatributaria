@@ -1,0 +1,419 @@
+{
+ "problemas": [
+  {
+   "clave": "l2646-nube-476",
+   "titulo": "La ley da dos fechas para quitar la exclusión de IVA al software y la nube: 2027 y 2028",
+   "impacto": "alto",
+   "origen": "Ley 2646 de 2026, art. 42, parágrafo transitorio, y art. 166, numeral 4, literal a)",
+   "destino": "Estatuto Tributario, art. 476, numerales 20 y 21",
+   "que_pasa": "El artículo 166 deroga los numerales 20 y 21 del artículo 476 desde el 1 de enero de 2027. El parágrafo transitorio del artículo 42 dice que esa misma derogatoria surte efectos desde el 1 de enero de 2028. La tarifa nueva del 5 % también empieza en 2028.",
+   "como_te_afecta": "Vendés alojamiento web o servicios en la nube y facturás en marzo de 2027. Con el artículo 42 seguís sin cobrar IVA. Con el artículo 166 tendrías que cobrarlo, y a la tarifa general, porque la del 5 % arranca en 2028.",
+   "vigencia_y_transicion": "El parágrafo del artículo 42 es la regla específica y nombra la derogatoria del artículo 166. Eso favorece leer 2028, y así no queda un año intermedio a tarifa general. Es nuestra lectura: no hallamos una posición oficial.",
+   "correccion": "Sacar los numerales 20 y 21 del literal a) del artículo 166 y ponerlos en el literal b), que empieza en 2028.",
+   "confianza": "alta",
+   "ids": [
+    11403,
+    11859
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "42",
+     "cita": "surtirá efectos a partir del 1 de enero de 2028",
+     "pagina": 53
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "166",
+     "cita": "los numerales 20 y 21 del artículo 476",
+     "pagina": 206
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "42",
+     "cita": "servidores (hosting), computación en",
+     "pagina": 53
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "476",
+     "cita": "Suministro de páginas web, servidores (hosting), computación en la nube (cloud computing)"
+    }
+   ]
+  },
+  {
+   "clave": "l2646-ambiental-424",
+   "titulo": "La exclusión de IVA para equipos ambientales queda escrita dos veces, con un número ya ocupado y fechas que no cuadran",
+   "impacto": "medio",
+   "origen": "Ley 2646 de 2026, arts. 37, 162 y 166, numeral 4, literal a)",
+   "destino": "Estatuto Tributario, art. 424, numerales 7, 12 y 20",
+   "que_pasa": "El artículo 166 deroga el numeral 7 desde el 1 de enero de 2027. El artículo 37 repite la exclusión como numeral 20 y el artículo 162 la repite como numeral 12. Ese numeral 12 ya existe y excluye la venta de inmuebles. Los dos parágrafos transitorios mandan leer las citas al numeral 7 como hechas al 12, pero hablan del numeral 7 «vigente al 31 de diciembre de 2027», cuando ya llevaría un año derogado.",
+   "como_te_afecta": "Comprás en 2027 un equipo de control de vertidos con tu certificación ambiental. El reglamento, la certificación y la ley citan tres numerales distintos. El proveedor busca el 12 y puede encontrar «la venta de bienes inmuebles». Podés perder tiempo probando que la exclusión sigue.",
+   "vigencia_y_transicion": "La exclusión no desaparece: los artículos 37 y 162 no fijan una fecha posterior para el texto nuevo. Las certificaciones y solicitudes anteriores al 1 de enero de 2028 valen para bienes comprados o importados hasta el 31 de diciembre de 2028. La ley dice «adiciónese» el numeral 12, no que reemplace el de inmuebles.",
+   "correccion": "Dejar un solo numeral, el 20, cambiar la cita de los parágrafos transitorios y alinear la fecha con la derogatoria. Después, actualizar los cinco artículos del Decreto 1625 que citan el numeral 7.",
+   "confianza": "alta",
+   "ids": [
+    3490,
+    3492,
+    3500,
+    3502,
+    3538,
+    11384,
+    11832,
+    11855
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "37",
+     "cita": "del Estatuto Tributario vigente al 31 de diciembre de 2027",
+     "pagina": 49
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "162",
+     "cita": "Adiciónese un numeral 12 y un parágrafo transitorio al artículo 424",
+     "pagina": 203
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "166",
+     "cita": "A partir del 1 de enero de 2027 los numerales 5, 6, 7 y 16 del artículo 424",
+     "pagina": 206
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "La venta de bienes inmuebles"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.14.4",
+     "cita": "424 numeral 7 y 428 literal f)"
+    }
+   ]
+  },
+  {
+   "clave": "l2646-simple-905-908",
+   "titulo": "Régimen Simple: el Estatuto y el reglamento citan requisitos y parágrafos que la ley eliminó o cambió de número",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 910, parágrafo 2; Decreto 1625 de 2016, arts. 1.5.8.1.4, 1.5.8.3.7 a 1.5.8.3.13, 1.5.8.4.1, 1.5.8.4.2, 2.1.1.11, 2.1.1.20 y 2.1.1.21; Resolución DIAN 227 de 2025, arts. 1.4.4.7 y 1.5.1.1.3.3",
+   "destino": "Estatuto Tributario, arts. 905 y 908, con el texto de la Ley 2646",
+   "que_pasa": "La ley reescribe los artículos 905 y 908. El 905 baja de seis numerales a tres. En el 908 desaparece el parágrafo 6 y los demás suben un puesto: las tarifas municipales pasan del 3 al 2, el anticipo del 4 al 3 y las ganancias ocasionales del 6 al 5. Veintiuna remisiones conservan los números anteriores. El reglamento también mantiene el tope de 100.000 UVT, que la ley sube a 130.000.",
+   "como_te_afecta": "Tu empresa factura 110.000 UVT y querés entrar al Régimen Simple en 2027. La ley te lo permite. El artículo 1.5.8.4.1 del reglamento todavía exige menos de 100.000 UVT. Si buscás cómo pagar el anticipo en el parágrafo 4, encontrás la regla para quien tiene varias actividades.",
+   "vigencia_y_transicion": "Los cambios del Régimen Simple rigen desde el 1 de enero de 2027. Para el año gravable 2026 las citas siguen llevando al texto anterior. Entre el tope de la ley y el del decreto, prima el de la ley.",
+   "correccion": "Actualizar los números en el artículo 910 y en el reglamento, y cambiar 100.000 por 130.000 UVT.",
+   "confianza": "alta",
+   "ids": [
+    941,
+    3888,
+    3918,
+    3920,
+    3925,
+    3926,
+    3927,
+    3934,
+    3946,
+    3952,
+    3959,
+    3969,
+    3970,
+    3975,
+    3986,
+    4889,
+    4895,
+    4897,
+    4899,
+    6009,
+    6060
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "72",
+     "cita": "inferiores a 130.000 UVT",
+     "pagina": 86
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "75",
+     "cita": "Parágrafo 5. En el año gravable en el que el contribuyente",
+     "pagina": 92
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "75",
+     "cita": "Parágrafo 3. Los contribuyentes del impuesto unificado",
+     "pagina": 90
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "166",
+     "cita": "regirán a partir del 1 de enero de 2027",
+     "pagina": 206
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "910",
+     "cita": "en los términos del parágrafo 4 del Artículo 908"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.8.4.1",
+     "cita": "inferiores a 100.000 UVT"
+    }
+   ]
+  },
+  {
+   "clave": "l2646-clausura-640",
+   "titulo": "Cierre de locales: la lista de sanciones sin rebaja pasa a incluir a quien está en mora",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 640, parágrafo 3",
+   "destino": "Estatuto Tributario, art. 657, numerales 1, 2 y 3, con el texto de la Ley 2646",
+   "que_pasa": "El artículo 640 impide graduar el cierre por los numerales 1, 2 y 3 del artículo 657. La ley quita el antiguo numeral 1, sobre no facturar, y los demás suben un puesto. El numeral 3 ahora trata de quien no declaró o está en mora de más de tres meses, que antes era el 4 y no estaba en esa lista.",
+   "como_te_afecta": "Tenés un restaurante y debés el impuesto al consumo hace cuatro meses. Hasta ahora podías pedir que la sanción de cierre se graduara. Con los números nuevos, el artículo 640 te lo niega, aunque ese artículo no se tocó.",
+   "vigencia_y_transicion": "El artículo 131 no fija fecha propia, así que rige desde la promulgación. El cierre por mora no se aplica si declarás y pagás. Se puede discutir si el cambio fue deliberado; la ley no lo dice.",
+   "correccion": "Cambiar en el artículo 640 «numerales 1, 2 y 3 del 657» por «numerales 1 y 2 del 657», si no se quiso endurecer la sanción por mora.",
+   "confianza": "media",
+   "ids": [
+    11248
+   ],
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "640",
+     "cita": "numerales 1, 2 y 3 del 657"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "657",
+     "cita": "se encuentre en omisión de la presentación de la declaración o en mora"
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "131",
+     "cita": "2. Por un término de treinta (30) días, cuando las materias primas",
+     "pagina": 163
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "131",
+     "cita": "4. Por un término de tres (3) días, cuando se establezca la no adopción",
+     "pagina": 163
+    }
+   ]
+  },
+  {
+   "clave": "navieras-240-par8",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "23",
+     "cita": "tarifas de que tratan los parágrafos 1, 2, 3 y 4 del artículo 240",
+     "pagina": 32
+    }
+   ],
+   "cambio": "Se corrige",
+   "nota": "Desde el 1 de enero de 2027 el artículo 114-1 tiene otro texto y ya no cita el parágrafo 8 del artículo 240."
+  },
+  {
+   "clave": "renare-155-175",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "166",
+     "cita": "los numerales 5, 6, 7 y 16 del artículo 424",
+     "pagina": 206
+    }
+   ],
+   "cambio": "Pierde objeto",
+   "nota": "La ley deroga el numeral 16 desde el 1 de enero de 2027. Hasta ese día la cita equivocada sigue ahí; después se acaba la exclusión que contenía."
+  },
+  {
+   "clave": "clausura-658",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "129",
+     "cita": "incurrirán en una sanción que será la mayor entre",
+     "pagina": 161
+    }
+   ],
+   "cambio": "Se corrige en parte",
+   "nota": "El artículo 652-1 tiene otro texto y ya no cita el 658. El artículo 735 sigue igual, así que el recurso contra la clausura todavía apunta a un artículo derogado."
+  },
+  {
+   "clave": "simple-908-num4",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "75",
+     "cita": "Actividades de expendio de comidas y bebidas",
+     "pagina": 89
+    }
+   ],
+   "cambio": "Cambia",
+   "nota": "Desde el 1 de enero de 2027 el numeral 4 vuelve a ser el de comidas y bebidas, pero la tabla del anticipo pasa al parágrafo 3. La cita al parágrafo 4 sigue equivocada."
+  },
+  {
+   "clave": "carbono-221-par3",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "55",
+     "cita": "El impuesto nacional al carbono no se causa para los sujetos pasivos que certifiquen ser carbono neutro",
+     "pagina": 61
+    }
+   ],
+   "cambio": "Cambia",
+   "nota": "El parágrafo 1 tiene texto nuevo, que ya no menciona el tope del 50 %. El reglamento sigue citando el parágrafo 3."
+  },
+  {
+   "clave": "plasticos-cec-errata",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "166",
+     "cita": "los artículos 50, 51, 52 y 53 de la Ley 2277 de 2022",
+     "pagina": 205
+    }
+   ],
+   "cambio": "Cambia",
+   "nota": "La ley deroga el impuesto. El error importa solo para corregir declaraciones de períodos anteriores."
+  },
+  {
+   "clave": "ley223-160-657-b",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "131",
+     "cita": "Se entiende por doble facturación la expedición de dos o más facturas",
+     "pagina": 163
+    }
+   ],
+   "cambio": "Sigue igual",
+   "nota": "El artículo 657 tiene otro texto y tampoco trae el literal b)."
+  }
+ ],
+ "tabla": [
+  [
+   "Neveras de reemplazo con IVA del 5 %",
+   "Estatuto, art. 468-1, num. 3",
+   "1 de enero de 2027",
+   "Decreto 1625, arts. 1.3.1.8.1.2, 1.3.1.8.1.3 y 1.3.1.8.1.6",
+   "El reglamento queda sin la tarifa que desarrolla.",
+   [
+    3272,
+    3273,
+    3276
+   ]
+  ],
+  [
+   "Servicios turísticos a residentes en el exterior",
+   "Estatuto, art. 481, lit. d)",
+   "1 de enero de 2027",
+   "Decreto 1625, arts. 1.3.1.11.1 y 1.6.1.21.15",
+   "Dejan de ser exentos. En 2027 y 2028 pagan 5 % (art. 41 de la ley).",
+   [
+    3398,
+    4360
+   ]
+  ],
+  [
+   "Celulares y tabletas de hasta 22 UVT",
+   "Estatuto, art. 424, num. 6",
+   "1 de enero de 2027",
+   "Decreto 1625, art. 1.3.1.12.10",
+   "Se acaba la exclusión de IVA.",
+   [
+    3414,
+    3415
+   ]
+  ],
+  [
+   "Computadores de hasta 50 UVT",
+   "Estatuto, art. 424, num. 5",
+   "1 de enero de 2027",
+   "Decreto 1625, art. 1.3.1.12.21",
+   "Se acaba la exclusión de IVA.",
+   [
+    3434
+   ]
+  ],
+  [
+   "Envíos urgentes que no pagaban IVA",
+   "Estatuto, art. 428, lit. j)",
+   "1 de enero de 2027",
+   "Decreto 1625, art. 1.3.1.14.21",
+   "Se acaba la exclusión.",
+   [
+    3536
+   ]
+  ],
+  [
+   "Precios de refinados para liquidar IVA",
+   "Estatuto, art. 465",
+   "1 de enero de 2027",
+   "Decreto 1625, art. 1.3.1.16.1",
+   "La fijación de precios pierde el artículo citado.",
+   [
+    3545
+   ]
+  ],
+  [
+   "Impuesto a plásticos de un solo uso",
+   "Ley 2277 de 2022, arts. 50 a 53",
+   "Promulgación",
+   "Decreto 1625, arts. 1.5.6.4.1, 1.5.6.4.2, 1.5.6.4.6 y 1.6.1.13.2.54",
+   "El reglamento queda sin impuesto. Puede servir para períodos anteriores.",
+   [
+    3857,
+    3858,
+    3865,
+    4296
+   ]
+  ],
+  [
+   "Tiquetes de máquina registradora POS",
+   "Estatuto, art. 616-1, par. 2",
+   "Promulgación",
+   "Decreto 1625, art. 1.6.1.4.26; Resolución DIAN 227, art. 1.5.3.6.2",
+   "La regla que niega costos y descuentos al comprador pierde esta base legal.",
+   [
+    4122,
+    4123,
+    6371
+   ]
+  ],
+  [
+   "Ajuste anual del impuesto al carbono",
+   "Ley 1819 de 2016, art. 222, par. 1",
+   "Promulgación",
+   "Resolución DIAN 227, art. 1.2.1.1.2",
+   "La ley fija tarifas en UVT desde 2027.",
+   [
+    5126
+   ]
+  ],
+  [
+   "Impuesto al patrimonio",
+   "Estatuto, arts. 292-3 a 298-8",
+   "1 de enero de 2027",
+   "Decreto 1625, art. 1.6.1.13.2.53; Resolución DIAN 227, art. 1.3.5.10.4; Decreto 173 de 2026, arts. 4 y 5",
+   "Las citas valen para lo causado antes de 2027.",
+   [
+    4290,
+    4292,
+    4294,
+    5287,
+    11196,
+    11199,
+    11201
+   ]
+  ]
+ ],
+ "ya": {
+  "3479": "ya estaba rota (hallazgo iva-476-renumerado)",
+  "7815": "lista derogatoria de 1998, sin efecto actual"
+ }
+}

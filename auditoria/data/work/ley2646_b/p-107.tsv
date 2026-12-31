@@ -1,0 +1,62 @@
+0.3647	0.0683	0.0734	0.0174	1.00	2646
+0.3096	0.1060	0.2936	0.0120	1.00	sección F, divisiones 41 (construcción
+0.3119	0.1192	0.2913	0.0131	1.00	de edificios) y 43 (actividades
+0.3119	0.1320	0.2913	0.0107	1.00	especializadas para la construcción
+0.3119	0.1453	0.2913	0.0116	1.00	de edificios y obras de ingeniería
+0.3084	0.1563	0.0481	0.0145	0.50	civil):
+0.3072	0.1687	0.2962	0.0151	1.00	sección H, división 53 (correo y
+0.3095	0.1818	0.1976	0.0131	1.00	servicios de mensajería):
+0.3096	0.1947	0.2936	0.0120	1.00	sección l, divisiones 55 y 56
+0.3096	0.2078	0.2913	0.0116	1.00	(alojamiento y servicios de comida);
+0.3096	0.2207	0.2913	0.0120	1.00	sección J, divisiones 58 a 60, 62 y 63,
+0.3096	0.2340	0.2890	0.0102	1.00	salvo la clase 6311 (edición, cine
+0.3094	0.2465	0.0808	0.0103	1.00	televisión,
+0.3986	0.2455	0.0632	0.0124	1.00	radio.
+0.4655	0.2466	0.0920	0.0112	1.00	desarrollo
+0.5665	0.2471	0.0367	0.0087	1.00	de
+0.3096	0.2587	0.2913	0.0120	1.00	software y servicios de información):
+0.3095	0.2714	0.0828	0.0111	1.00	secciones
+0.4335	0.2733	0.0229	0.0102	0.50	M
+0.4977	0.2718	0.1055	0.0102	1.00	(actividades
+0.3118	0.2836	0.2915	0.0130	1.00	profesionales, científicas y técnicas),
+0.3073	0.2965	0.0183	0.0116	0.50	N
+0.3463	0.2980	0.1101	0.0102	1.00	(actividades
+0.4748	0.2980	0.0367	0.0102	1.00	de
+0.5183	0.2979	0.0849	0.0103	1.00	servicios
+0.3118	0.3095	0.2915	0.0139	1.00	administrotivos y de apoyo), P
+0.3096	0.3227	0.2913	0.0116	1.00	(educación), Q (tención de la
+0.3096	0.3358	0.2936	0.0131	1.00	salud humana y de asistencia
+0.3096	0.3487	0.2936	0.0107	1.00	social), R (actividades artísticas, de
+0.3119	0.3605	0.2913	0.0116	1.00	entretenimiento y recreación), S
+0.3096	0.3733	0.2936	0.0120	1.00	(otras actividades de servicios): y las
+0.3119	0.3866	0.2913	0.0102	1.00	demás actividades de la CIIU Rev. 4
+0.3119	0.3983	0.0367	0.0116	0.50	A.C.
+0.3463	0.4012	0.0413	0.0073	0.50	no
+0.3945	0.3997	0.2087	0.0103	1.00	comprendidas en los
+0.3096	0.4113	0.2913	0.0116	1.00	sectores 1 y 2, salvo las del parágrafo
+0.3073	0.4244	0.0183	0.0102	1.00	2.
+0.1605	0.4505	0.6974	0.0161	1.00	Parágrafo 1. El umbral se calcula con la UVT vigente en la fecha de la solicitud.
+0.1606	0.4666	0.6950	0.0116	1.00	El proyecto que comprenda actividades de más de un sector se clasificará en
+0.1605	0.4792	0.6951	0.0148	1.00	el sector de la actividad que represente la mayor proporción de la inversión
+0.1628	0.4940	0.6927	0.0133	1.00	comprometida, salvo lo previsto para los proyectos de asociación público-
+0.1605	0.5077	0.4818	0.0141	1.00	privada en el literal b) del parágrafo 3 de este articulo.
+0.1605	0.5348	0.6951	0.0154	1.00	Parágrafo 2. No se podrán adherir al régimen inversiones en comercio (sección
+0.1628	0.5507	0.6927	0.0133	1.00	G), actividades financieras y de seguros (sección K), actividades inmobiliarias
+0.1606	0.5640	0.6950	0.0134	1.00	(sección L), administración pública y defensa (sección O), actividades de los
+0.1605	0.5772	0.6951	0.0157	1.00	hogares como empleadores (sección T) ni actividades de organizaciones
+0.1603	0.5902	0.2506	0.0160	1.00	extraterritoriales (sección U).
+0.1606	0.6192	0.6972	0.0131	1.00	Parágrafo 3. Los proyectos de asociación público-privada podrán adherirse al
+0.1582	0.6336	0.3970	0.0141	1.00	régimen, con las siguientes reglas especiales:
+0.1583	0.6613	0.6972	0.0160	1.00	a) Inversión privada: para el umbral, la inversión comprometida, la inversión
+0.1605	0.6745	0.6951	0.0147	1.00	ejecutada y el hito de ejecución sólo se computarán las inversiones
+0.1606	0.6904	0.6927	0.0116	1.00	efectivamente financiadas mediante aportes de capital o desembolsos de
+0.1605	0.7030	0.6928	0.0147	1.00	deuda obtenidos por el contratista. No se computa la inversión financiada con
+0.1606	0.7180	0.6927	0.0133	1.00	aportes de recursos públicos, vigencias futuras, aportes en especie de la entidad
+0.1606	0.7326	0.6927	0.0116	1.00	estatal ni recaudos de peajes, tasas o tarifas obtenidos durante las etapas de
+0.1604	0.7443	0.2849	0.0157	1.00	preconstrucción y construcción.
+0.1606	0.7747	0.6927	0.0120	1.00	b) Sector: el proyecto se clasificará en el sector que corresponda a la
+0.1603	0.7864	0.3101	0.0146	1.00	infraestructura objeto del contrato.
+0.1606	0.8153	0.6927	0.0133	1.00	c) Oportunidad: la solicitud podrá presentarse desde la adjudicación del
+0.1606	0.8299	0.6927	0.0134	1.00	contrato y hasta antes de que se haya ejecutado más del diez por ciento (10%)
+0.1581	0.8423	0.3445	0.0167	1.00	de lo inversión privada comprometida.
+0.8165	0.8706	0.0367	0.0131	1.00	107

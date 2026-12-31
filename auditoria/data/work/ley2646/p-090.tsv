@@ -1,0 +1,60 @@
+0.3409	0.0711	0.0756	0.0176	1.00	2646
+0.1601	0.1039	0.6935	0.0148	1.00	de recursos a los distritos y municipios asociados al Régimen Simple de
+0.1576	0.1197	0.1082	0.0136	1.00	Tributación.
+0.1602	0.1468	0.6934	0.0131	1.00	Parágrafo 2. Las autoridades municipales y distritales competentes deben
+0.1601	0.1596	0.6958	0.0144	1.00	informar a la Dirección de Impuestos y Aduanas Nacionales (DIAN), a más tardar
+0.1624	0.1733	0.6913	0.0150	1.00	el 31 de enero de cada año, todas las tarifas aplicables para esa vigencia a
+0.1624	0.1886	0.6935	0.0142	1.00	título del impuesto de industri y comercio consolidado dentro de su jurisdicción.
+0.1624	0.2019	0.6935	0.0140	1.00	En caso de que se modifiquen las tarifas, las autoridades municipales y distritales
+0.1624	0.2154	0.6935	0.0144	1.00	competentes deben actualizar la información respecto a las mismas dentro del
+0.1602	0.2311	0.2883	0.0131	1.00	mes siguiente a su modificación.
+0.1624	0.2576	0.6935	0.0149	1.00	El contribuyente que opte por el Régimen SIMPLE no debe liquidar los impuestos
+0.1625	0.2733	0.6934	0.0131	1.00	que incorpora el impuesto de industria y comercio consolidado ante el
+0.1601	0.2860	0.6958	0.0146	1.00	respectivo municipio o distrito y por lo tanto en los recibos electrónicos o
+0.1624	0.2997	0.6913	0.0153	1.00	declaración anual consolidada, debe informar a la Dirección de Impuestos y
+0.1623	0.3135	0.6913	0.0160	1.00	Aduanas Nacionales (DIAN) en el formulario que esta prescriba, el municipio o
+0.1601	0.3283	0.6935	0.0148	1.00	los municipios a los que corresponde el ingreso declarado, la actividad
+0.1623	0.3400	0.6914	0.0168	1.00	gravada, y el porcentaje del ingreso total que le corresponde a cada autoridad
+0.1601	0.3561	0.6935	0.0148	1.00	territorial. Esta información será compartida con todos los municipios para que
+0.2379	0.3692	0.6180	0.0153	1.00	adelantar su gestión de fiscalización cuando lo consideren
+0.1625	0.3866	0.1190	0.0116	1.00	conveniente.
+0.1625	0.4128	0.6911	0.0131	1.00	Parágrafo 3. Los contribuyentes del impuesto unificado bajo el régimen simple
+0.1625	0.4273	0.6934	0.0117	1.00	de tributación - SIMPLE están obligados a liquidar y pagar de forma bimestral un
+0.1624	0.4402	0.6912	0.0143	1.00	anticipo o título de este impuesto, a través de los recibos de pago electrónico
+0.1625	0.4562	0.6522	0.0134	1.00	del régimen SIMPLE, cuando se trote de cualquiera de los siguientes casos:
+0.1602	0.4855	0.2037	0.0131	1.00	a) Personas juridicas o;
+0.1624	0.4967	0.6958	0.0141	1.00	b) Personas naturales que hayan obtenido ingresos brutos totales iguales o
+0.1624	0.5105	0.6614	0.0143	1.00	superiores o tres mil quinientas (3.500) UVT en el periodo gravable anterior o;
+0.1624	0.5247	0.6912	0.0131	1.00	c) Personas naturales responsables del impuesto sobre las ventas - IVA o del
+0.1647	0.5387	0.6683	0.0160	1.00	mpuesto nacional al consumo, cualquiera que sea el monto de sus ingresos.
+0.1625	0.5538	0.6934	0.0116	1.00	El recibo electrónico debe incluir la información sobre los ingresos que
+0.1625	0.5668	0.3707	0.0134	1.00	corresponden o cado municipio o distrito.
+0.1625	0.5812	0.6934	0.0134	1.00	La tarifa del anticipo bimestral SIMPLE integra la tarifa consolidada del impuesto
+0.1625	0.5959	0.6934	0.0116	1.00	de industria y comercio, la cual depende de los ingresos brutos bimestrales y de
+0.1602	0.6090	0.3684	0.0116	1.00	la actividad empresarial desarrollada, así:
+0.1854	0.6380	0.5927	0.0134	1.00	1. Tiendas pequeñas, mini-mercados, micro-mercados y peluqueria:
+0.2171	0.6662	0.2431	0.0173	1.00	Ingresos brutos bimestr1les
+0.2174	0.6860	0.1922	0.0146	0.50	Igu1l o superior (UVT)
+0.2197	0.7340	0.0481	0.0131	1.00	1.000
+0.2197	0.7529	0.0504	0.0117	1.00	2.500
+0.2197	0.7703	0.0503	0.0131	1.00	5.000
+0.2194	0.7873	0.0600	0.0141	1.00	16.666
+0.5263	0.6846	0.0686	0.0131	1.00	Inferior
+0.5286	0.6977	0.0549	0.0145	0.30	(UVT)
+0.5309	0.7151	0.0481	0.0145	1.00	1.000
+0.5286	0.7340	0.0503	0.0131	1.00	2.500
+0.5286	0.7515	0.0503	0.0131	1.00	5.000
+0.5308	0.7687	0.0597	0.0135	1.00	16.666
+0.5284	0.7874	0.0622	0.0125	1.00	21.666
+0.6773	0.6846	0.0549	0.0131	0.50	Tarifa
+0.7346	0.6831	0.0870	0.0145	1.00	SIMPLE
+0.6796	0.6990	0.1145	0.0133	1.00	consolidada
+0.6796	0.7151	0.0435	0.0131	1.00	1,2%
+0.6796	0.7340	0.0435	0.0116	1.00	2.8%
+0.6792	0.7518	0.0445	0.0124	1.00	4,4%
+0.6795	0.7687	0.0438	0.0135	1.00	5,6%
+0.6782	0.7854	0.0466	0.0165	0.50	8,1 %
+0.1830	0.8164	0.6730	0.0176	1.00	2. Actividades comerciales al por mayor y detal; servicios técnicos y
+0.1831	0.8312	0.6751	0.0163	1.00	mecánicos en los que predomina el factor material sobre el intelectual, los
+0.1854	0.8445	0.6728	0.0161	1.00	electricistas, los albañiles, los servicios de construcción y los talleres mecánicos
+0.8284	0.8692	0.0275	0.0145	1.00	90

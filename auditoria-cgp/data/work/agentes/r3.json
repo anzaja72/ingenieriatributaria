@@ -1,0 +1,615 @@
+{
+ "errores_extractor": [
+  {
+   "id": 640,
+   "destino_correcto": "decreto_0042_2026 art. 7",
+   "motivo": "Es una concordancia del editor («Decreto 42 de 2026; Art. 7»), no texto de la Ley 2220 ni remisión a su propio art. 7."
+  },
+  {
+   "id": 691,
+   "destino_correcto": "ley_1563_2012 arts. 71, 73 num. 5 y 6, 76 num. 2, 77 num. 1, 88 incs. 1 y 3, 89, 90, 100, 111 y 116",
+   "motivo": "El fragmento se cortó en «76»; faltan los demás destinos de la lista. Los que resolvió son correctos."
+  },
+  {
+   "id": 698,
+   "destino_correcto": "ley_1563_2012 arts. 76 y 77",
+   "motivo": "El fragmento se cortó en «76 o»; falta el art. 77."
+  },
+  {
+   "id": 755,
+   "destino_correcto": "ley_1996_2019 arts. 16 y 17",
+   "motivo": "Falta el segundo destino, art. 17 (conciliadores)."
+  },
+  {
+   "id": 632,
+   "destino_correcto": "ley_1551_2012 art. 47 par. 2",
+   "motivo": "El destino es correcto, pero se perdió el parágrafo 2."
+  },
+  {
+   "id": 708,
+   "destino_correcto": "ley_1563_2012 art. 108 num. 1 lit. a",
+   "motivo": "El destino es correcto, pero se perdió el numeral 1."
+  },
+  {
+   "id": 709,
+   "destino_correcto": "ley_1563_2012 art. 108 num. 1 lits. b, c y d",
+   "motivo": "El destino es correcto, pero se perdieron el numeral y los literales."
+  },
+  {
+   "id": 748,
+   "destino_correcto": "ley_1561_2012 art. 6 num. 1, 3, 4, 5, 6, 7 u 8",
+   "motivo": "El destino es correcto, pero se perdieron los numerales."
+  },
+  {
+   "id": 657,
+   "destino_correcto": "ley_0023_1991 art. 65A",
+   "motivo": "El artículo sí existe en el archivo local, pero quedó con clave «65» repetida; por eso figura como inexistente."
+  },
+  {
+   "id": 658,
+   "destino_correcto": "ley_0023_1991 art. 65B",
+   "motivo": "El artículo sí existe en el archivo local, pero quedó con clave «65» repetida; por eso figura como inexistente."
+  }
+ ],
+ "sin_problema": [
+  {
+   "ids": [
+    657,
+    658
+   ],
+   "motivo": "Los arts. 65A y 65B de la Ley 23 de 1991 existieron, agregados por la Ley 446 de 1998 (arts. 73 y 75). Citarlos en una derogatoria es inocuo; el 65A ya estaba derogado por la Ley 640."
+  },
+  {
+   "ids": [
+    603,
+    604
+   ],
+   "motivo": "La Ley 2220 derogó el inciso del CGP 384 num. 6 y los arts. 620 y 621, pero el art. 68 volvió a establecer las excepciones de restitución y títulos valores y la regla general para los declarativos. No quedó vacío. La salvedad por medidas cautelares sigue en el CGP 590 par. 1 y se repite en el art. 67 par. 3 de la Ley 2220."
+  },
+  {
+   "ids": [
+    599,
+    606
+   ],
+   "motivo": "El art. 131 trata de las fórmulas de arreglo que el juez autoriza al Ministerio Público; el art. 57 num. 5 remite además al capítulo II del título V, que es el procedimiento ante ese mismo Ministerio Público. La cita es coherente."
+  },
+  {
+   "ids": [
+    736
+   ],
+   "motivo": "Solo se derogó un inciso del art. 37 de la Ley 9 de 1989; la afectación por obra pública, que es lo citado, sigue vigente."
+  },
+  {
+   "ids": [
+    781
+   ],
+   "motivo": "El estado «parcial» solo refleja que se cambió el primer inciso del CGP 68 por la propia norma de origen; el texto coincide."
+  },
+  {
+   "ids": [
+    586
+   ],
+   "motivo": "El CGP 571 num. 1 regula la descarga de saldos, que es el beneficio al que alude el art. 574; la remisión es correcta."
+  },
+  {
+   "ids": [
+    676,
+    677,
+    678,
+    679
+   ],
+   "motivo": "Las remisiones internas son correctas. Las menciones al Código de Procedimiento Civil en los arts. 20 y 37 de la Ley 1563 se leen hoy referidas al CGP; la denuncia del pleito quedó absorbida por el llamamiento en garantía (CGP 64)."
+  },
+  {
+   "ids": [
+    745,
+    746,
+    747
+   ],
+   "motivo": "El inciso final del art. 12 sí trata de los informes y planos del programa de formalización. El art. 15 incluye también el numeral 2 (posesión), pero no hay error de remisión."
+  },
+  {
+   "ids": [
+    798
+   ],
+   "motivo": "El parágrafo del art. 55 de la Ley 1116 trata de la exclusión de bienes fideicomitidos en garantía: corresponde a lo citado."
+  },
+  {
+   "ids": [
+    808,
+    809,
+    810,
+    811,
+    812
+   ],
+   "motivo": "Los destinos de insolvencia existen y tratan de lo que dice el origen: aviso a jueces, autorización del juez del concurso, facilidades de pago, retenciones y venta como unidad económica."
+  },
+  {
+   "ids": [
+    641,
+    642
+   ],
+   "motivo": "Son concordancias del editor, no remisiones de la Ley 2220; los destinos están bien."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "suspension-prescripcion-prorroga-conciliacion",
+   "titulo": "No queda claro si la prórroga de la conciliación sigue congelando la prescripción",
+   "impacto": "alto",
+   "origen": "Ley 2220 de 2022 art. 56",
+   "destino": "Ley 2220 de 2022 art. 60",
+   "que_pasa": "El art. 56 dice que la solicitud de conciliación suspende la prescripción o la caducidad hasta que venzan tres meses «o la prórroga» del art. 60, «lo que ocurra primero». Como los tres meses siempre vencen antes que su prórroga, leído literalmente la prórroga nunca alarga la suspensión y mencionarla sobra. El inciso siguiente agrega que la suspensión es «improrrogable». En lo contencioso administrativo el art. 96 sí lo resuelve de forma expresa: durante la prórroga no hay suspensión; para lo civil y de familia no hay una frase equivalente.",
+   "como_te_afecta": "Pedís conciliación cuando te quedan pocos días para que prescriba tu reclamo y acordás con la otra parte prorrogar el trámite más allá de los tres meses. Si demandás al final de la prórroga, te pueden alegar que el plazo volvió a correr desde el tercer mes y que tu derecho ya prescribió.",
+   "vigencia_y_transicion": "Rige desde el 30 de diciembre de 2022. Ninguna norma de transición resuelve la duda. Se puede defender que la mención de la prórroga debe producir algún efecto, pero el texto literal y la palabra «improrrogable» apuntan en contra. Lo prudente es contar solo tres meses.",
+   "correccion": "Decir expresamente en el art. 56 si la suspensión cubre o no la prórroga del art. 60; por ejemplo: «hasta que venza el término de tres (3) meses o, si las partes lo prorrogaron, hasta que venza la prórroga», y ajustar el inciso segundo.",
+   "confianza": "media",
+   "ids": [
+    598
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "56",
+     "cita": "hasta que se venza el término de tres (3) meses, o la prórroga a que se refiere el artículo 60 de esta ley, lo que ocurra primero"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "56",
+     "cita": "Esta suspensión operará por una sola vez y será improrrogable."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "60",
+     "cita": "Las partes por mutuo acuerdo podrán prorrogar este término, hasta por tres (3) meses más."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "96",
+     "cita": "pero en dicho lapso no operará la suspensión del término de caducidad o prescripción"
+    }
+   ]
+  },
+  {
+   "clave": "ley-2213-art-13-apelacion-laboral",
+   "titulo": "La apelación laboral de la Ley 2213 remite a un código derogado y ya no coincide con el nuevo",
+   "impacto": "medio",
+   "origen": "Ley 2213 de 2022 art. 13",
+   "destino": "Código Procesal del Trabajo anterior art. 83 (hoy Ley 2452 de 2025 arts. 261 y 262)",
+   "que_pasa": "El art. 13 de la Ley 2213 regula la segunda instancia laboral y remite al art. 83 del código procesal laboral anterior, derogado desde el 2 de abril de 2026. El nuevo código tiene su propio trámite en los arts. 261 y 262, y no es igual: la Ley 2213 da cinco días «a las partes [...] cada una, iniciando con la apelante», mientras el nuevo código habla de un traslado de cinco días a las partes, sin turnos. Además, para la apelación de autos el nuevo código no menciona traslado. El art. 331 no nombra la Ley 2213 en la lista de derogatorias.",
+   "como_te_afecta": "Demandás a tu empleador después del 2 de abril de 2026 y el caso llega al tribunal. Si no apelaste y esperás tu turno para alegar porque así lo decía la Ley 2213, podés quedarte sin alegar: el nuevo código no prevé turnos.",
+   "vigencia_y_transicion": "Procesos iniciados antes del 2 de abril de 2026: siguen con las normas anteriores (art. 330), es decir, art. 13 de la Ley 2213 y art. 83 del código viejo. Procesos iniciados desde esa fecha: rige la Ley 2452, por ser posterior, especial y completa (arts. 1, 261 y 262), y porque el art. 331 deroga las disposiciones contrarias. La derogatoria del art. 13 es tácita, no expresa.",
+   "correccion": "Derogar expresamente el art. 13 de la Ley 2213 para los procesos nuevos o cambiar la remisión al art. 262 de la Ley 2452 y unificar el traslado con el art. 261.",
+   "confianza": "alta",
+   "ids": [
+    483
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "13",
+     "cita": "se dará traslado a las partes para alegar por escrito por el término de cinco (5) días cada una, iniciando con la apelante"
+    },
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "13",
+     "cita": "se fijará la fecha de la audiencia para practicar las pruebas a que se refiere el artículo 83 del Código Procesal del Trabajo y de la Seguridad Social"
+    },
+    {
+     "norma": "codigo_procesal_trabajo",
+     "articulo": "83",
+     "cita": "Código derogado a partir del 2 de abril de 2026 por el artículo 331 de la Ley 2452 de 2025"
+    },
+    {
+     "norma": "ley_2452_2025",
+     "articulo": "261",
+     "cita": "Si no se requiere el decreto y práctica de pruebas se correrá traslado de cinco (5) días a las partes para alegar de conclusión"
+    },
+    {
+     "norma": "ley_2452_2025",
+     "articulo": "330",
+     "cita": "Todos los procesos iniciados con anterioridad a la vigencia de este código se continuarán tramitando por las normas procesales anteriores."
+    },
+    {
+     "norma": "ley_2452_2025",
+     "articulo": "331",
+     "cita": "Deróguense todas las disposiciones que le sean contrarias"
+    }
+   ]
+  },
+  {
+   "clave": "conciliacion-laboral-administrativa",
+   "titulo": "Reclamos laborales contra el Estado: la ley de conciliación no repite que conciliar es opcional",
+   "impacto": "medio",
+   "origen": "Ley 2220 de 2022 arts. 92 y 93",
+   "destino": "Ley 2220 de 2022 art. 89 incs. 4 y 5; Ley 1437 de 2011 art. 161",
+   "que_pasa": "El art. 161 del CPACA dice que en asuntos laborales y pensionales la conciliación previa es facultativa. La Ley 2220 volvió a regular el tema: el art. 92 la exige para toda nulidad con restablecimiento y, para lo laboral, solo remite a los incisos 4 y 5 del art. 89, que hablan de no renunciar a derechos y de proteger los derechos ciertos, no de si es obligatoria. La lista de casos facultativos del art. 93 omite lo laboral y pensional.",
+   "como_te_afecta": "Sos empleado público y demandás el acto que te negó una prestación, sin conciliar antes. La entidad puede sostener que faltó el requisito, y el art. 92 castiga esa falta con el rechazo de plano de la demanda.",
+   "vigencia_y_transicion": "La Ley 2220 rige desde el 30 de diciembre de 2022. Hay salida: su propio art. 67, parágrafo 1, dice que en asuntos laborales la conciliación no es requisito de procedibilidad, y la Ley 2220 no derogó expresamente el art. 161 del CPACA. La duda subsiste porque ese parágrafo está en las reglas generales y no nombra lo pensional.",
+   "correccion": "Agregar «los asuntos laborales y pensionales» a la lista del art. 93, como lo hace el art. 161 del CPACA.",
+   "confianza": "media",
+   "ids": [
+    617,
+    618
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "92",
+     "cita": "En la conciliación extrajudicial en asuntos laborales y de la seguridad social, se dará aplicación a lo previsto en los incisos 4 y 5 del artículo 89 de la presente ley."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "92",
+     "cita": "La ausencia del agotamiento del requisito de procedibilidad dará lugar al rechazo de plano de la demanda por parte del juez de conocimiento."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "89",
+     "cita": "Para la procedencia de la conciliación no será necesaria la renuncia de derechos."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "93",
+     "cita": "Será facultativo agotar la conciliación extrajudicial en materia contencioso administrativa, en los procesos ejecutivos diferentes a los regulados en la Ley 1551 de 2012"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "161",
+     "cita": "El requisito de procedibilidad será facultativo en los asuntos laborales, pensionales"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "67",
+     "cita": "La conciliación en asuntos laborales no constituye requisito de procedibilidad."
+    }
+   ]
+  },
+  {
+   "clave": "ejecucion-laudo-extranjero-competencia",
+   "titulo": "La ley de arbitraje da dos respuestas sobre quién ejecuta un laudo extranjero",
+   "impacto": "medio",
+   "origen": "Ley 1563 de 2012 art. 68",
+   "destino": "Ley 1563 de 2012 arts. 111, 113 y 116",
+   "que_pasa": "El inciso primero del art. 68 asigna al juez civil del circuito las funciones de los arts. 111 y 116, y el 116 es el que trata de la ejecución del laudo ya reconocido. El inciso segundo asigna a la Corte Suprema «el reconocimiento y ejecución previstos en el artículo 113», pero el art. 113 solo habla del reconocimiento. La misma duplicación aparece entre el juez administrativo y el Consejo de Estado cuando hay una entidad pública.",
+   "como_te_afecta": "Ganás un arbitraje en el exterior y la Corte Suprema reconoce el laudo. Al cobrarlo, el deudor puede discutir si la ejecución va ante el juez civil del circuito o ante la Corte, y eso te cuesta tiempo.",
+   "vigencia_y_transicion": "Texto vigente. La lectura que armoniza las normas es: reconocimiento ante la Corte (o el Consejo de Estado) y ejecución ante el juez del circuito (o administrativo), porque el art. 113 no regula la ejecución y el CGP art. 30 num. 5 solo le da a la Corte el exequátur.",
+   "correccion": "En los incisos segundo y cuarto del art. 68, quitar «y ejecución» y dejar solo «el reconocimiento previsto en el artículo 113».",
+   "confianza": "alta",
+   "ids": [
+    694,
+    696
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1563_2012",
+     "articulo": "68",
+     "cita": "La anulación a que se refiere el artículo 108 y el reconocimiento y ejecución previstos en el artículo 113, serán de competencia de la Sala de Casación Civil de la Corte Suprema de Justicia."
+    },
+    {
+     "norma": "ley_1563_2012",
+     "articulo": "68",
+     "cita": "88 inciso 1 y 3, 89, 90, 100, 111 y 116 será el juez civil del circuito"
+    },
+    {
+     "norma": "ley_1563_2012",
+     "articulo": "113",
+     "cita": "La decisión adoptada por la autoridad judicial competente en el trámite de reconocimiento de los laudos"
+    },
+    {
+     "norma": "ley_1563_2012",
+     "articulo": "116",
+     "cita": "Reconocido el laudo en todo o en parte, de su ejecución conocerá la autoridad judicial competente."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "30",
+     "cita": "Del exequátur de laudos arbitrales proferidos en el extranjero, de conformidad con las normas que regulan la materia."
+    }
+   ]
+  },
+  {
+   "clave": "ley-2220-art-70-cita-cgp-37",
+   "titulo": "La ley de conciliación cita el artículo 37 del CGP, que trata de comisiones, y no el 372",
+   "impacto": "bajo",
+   "origen": "Ley 2220 de 2022 art. 70",
+   "destino": "CGP art. 37 (debió ser art. 372)",
+   "que_pasa": "El art. 70 dice que, si ya hubo audiencia de conciliación sin acuerdo, se prescinde de la conciliación «prevista en el artículo 37» del CGP. Ese artículo trata de los encargos de un juez a otro. La conciliación dentro del proceso civil está en la audiencia inicial del art. 372. Parece que se perdió el último dígito.",
+   "como_te_afecta": "Intentaste conciliar antes de demandar y no hubo acuerdo. Pedís al juez civil que no repita esa etapa y, al leer la norma citada, encontrás un artículo que no habla de conciliación.",
+   "vigencia_y_transicion": "Vigente desde el 30 de diciembre de 2022. El mismo art. 70 salva el error, porque también ordena prescindir de «la oportunidad de conciliación que las normas aplicables contemplen como obligatoria».",
+   "correccion": "Cambiar «artículo 37» por «artículo 372».",
+   "confianza": "alta",
+   "ids": [
+    605
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "70",
+     "cita": "se prescindirá de la conciliación prevista en el artículo 37 del Código General del Proceso"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "37",
+     "cita": "La comisión solo podrá conferirse para la práctica de pruebas en los casos que autoriza el artículo 171"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "372",
+     "cita": "el juez citará a las partes para que concurran personalmente a rendir interrogatorio, a la conciliación, y los demás asuntos relacionados con la audiencia"
+    }
+   ]
+  },
+  {
+   "clave": "verbal-abreviado-policia-233",
+   "titulo": "El trámite para hacer cumplir acuerdos de convivencia apunta al artículo equivocado",
+   "impacto": "bajo",
+   "origen": "Ley 2220 de 2022 art. 77 (art. 234A de la Ley 1801 de 2016)",
+   "destino": "Ley 1801 de 2016 art. 233 (debió ser art. 223)",
+   "que_pasa": "La norma manda usar el «proceso verbal abreviado dispuesto en el artículo 233» del Código de Policía. El 233 define la mediación, según el texto que le dio la misma Ley 2220 en su art. 75. El proceso verbal abreviado está en el art. 223.",
+   "como_te_afecta": "Tu vecino incumple el acta en la que se comprometió a controlar el ruido. Acudís al inspector de Policía y el artículo citado no describe ningún procedimiento.",
+   "vigencia_y_transicion": "Vigente desde el 30 de diciembre de 2022. El error no deja sin trámite: la norma nombra el «proceso verbal abreviado» y ese proceso solo puede ser el del art. 223.",
+   "correccion": "Cambiar «artículo 233» por «artículo 223».",
+   "confianza": "alta",
+   "ids": [
+    613
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "77",
+     "cita": "a través del proceso verbal abreviado dispuesto en el artículo 233 de la Ley 1801"
+    },
+    {
+     "norma": "ley_1801_2016",
+     "articulo": "233",
+     "cita": "La mediación permite que el mediador escuche a las personas que se encuentran en situación de conflicto de convivencia"
+    },
+    {
+     "norma": "ley_1801_2016",
+     "articulo": "223",
+     "cita": "TRÁMITE DEL PROCESO VERBAL ABREVIADO"
+    }
+   ]
+  },
+  {
+   "clave": "constancia-no-conciliable-103",
+   "titulo": "La constancia de «asunto no conciliable» se busca en el artículo que regula el rechazo",
+   "impacto": "bajo",
+   "origen": "Ley 2220 de 2022 art. 104",
+   "destino": "Ley 2220 de 2022 art. 103 (debió ser art. 105)",
+   "que_pasa": "El art. 104 ordena expedir «la constancia de que trata el artículo 103». El art. 103 enumera las causales para rechazar la solicitud y no menciona constancias. La constancia está en el art. 105, cuyo numeral 1 prevé justamente el asunto no conciliable.",
+   "como_te_afecta": "Pedís conciliación con una entidad pública y la Procuraduría te dice que el tema no se puede conciliar. Necesitás la constancia para demandar y la norma te remite a un artículo que no la regula.",
+   "vigencia_y_transicion": "Vigente desde el 30 de diciembre de 2022. El art. 105 num. 1 permite resolverlo sin perder el derecho a la constancia.",
+   "correccion": "Cambiar «artículo 103» por «artículo 105».",
+   "confianza": "alta",
+   "ids": [
+    622
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "104",
+     "cita": "en la que ordenará la expedición de la constancia de que trata el artículo 103 de la presente ley"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "103",
+     "cita": "El agente del Ministerio Público rechazará la solicitud de conciliación en los siguientes casos:"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "105",
+     "cita": "Cuando se presente una solicitud para la celebración de una audiencia de conciliación y el asunto de que se trate no sea conciliable de conformidad con la ley."
+    }
+   ]
+  },
+  {
+   "clave": "excusa-inasistencia-108",
+   "titulo": "La excusa por faltar a la audiencia no está en el artículo que la ley cita",
+   "impacto": "bajo",
+   "origen": "Ley 2220 de 2022 art. 112",
+   "destino": "Ley 2220 de 2022 art. 108 (debió ser art. 110)",
+   "que_pasa": "El art. 112 cierra la conciliación si alguien falta y no se justifica «en los términos del artículo 108». El art. 108 explica cómo se desarrolla la audiencia y no regula excusas. Las excusas y su plazo de tres días están en el art. 110.",
+   "como_te_afecta": "No pudiste ir a la audiencia ante la Procuraduría por una emergencia. Buscás cuánto tiempo tenés para excusarte y el artículo citado no lo dice; el plazo de tres días está dos artículos después.",
+   "vigencia_y_transicion": "Vigente desde el 30 de diciembre de 2022. El art. 110 se aplica por su propio texto, así que el plazo existe aunque la cita esté mal.",
+   "correccion": "Cambiar «artículo 108» por «artículo 110».",
+   "confianza": "alta",
+   "ids": [
+    630
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "112",
+     "cita": "sin que se presente la respectiva justificación en los términos del artículo 108 de la presente ley"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "108",
+     "cita": "DESARROLLO DE LA AUDIENCIA DE CONCILIACIÓN EXTRAJUDICIAL"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "110",
+     "cita": "esta deberá informarlo dentro de los tres (3) días siguientes a la fecha en que se celebró la audiencia"
+    }
+   ]
+  },
+  {
+   "clave": "reserva-documentos-cca-20",
+   "titulo": "Una ley de 2022 pide documentos reservados con base en un código derogado",
+   "impacto": "bajo",
+   "origen": "Ley 2220 de 2022 art. 107 parágrafo",
+   "destino": "Decreto 01 de 1984 (CCA) art. 20; hoy Ley 1437 de 2011 art. 27",
+   "que_pasa": "El parágrafo del art. 107 permite a la Procuraduría pedir documentos reservados «de conformidad con» el art. 20 del Código Contencioso Administrativo. Ese código ya estaba derogado cuando se expidió la Ley 2220. La regla equivalente está en el art. 27 del CPACA.",
+   "como_te_afecta": "Estás conciliando con una entidad y la Procuraduría pide un documento reservado para cerrar el acuerdo. La entidad puede demorarse alegando que la norma citada ya no existe.",
+   "vigencia_y_transicion": "El art. 20 del CCA fue derogado por el art. 309 de la Ley 1437, con efectos diferidos a más tardar hasta el 31 de diciembre de 2014. El art. 27 del CPACA, en el texto de la Ley 1755 de 2015, cubre la misma situación y el art. 87 de la Ley 2220 remite al CPACA en lo no regulado.",
+   "correccion": "Cambiar la cita por «artículo 27 del Código de Procedimiento Administrativo y de lo Contencioso Administrativo».",
+   "confianza": "alta",
+   "ids": [
+    627
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "107",
+     "cita": "de conformidad con lo dispuesto en el artículo 20 del Código Contencioso Administrativo"
+    },
+    {
+     "norma": "decreto_0001_1984",
+     "articulo": "20",
+     "cita": "Artículo derogado por el artículo 309 de la Ley 1437 de 2011"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "27",
+     "cita": "El carácter reservado de una información o de determinados documentos, no será oponible a las autoridades judiciales, legislativas, ni a las autoridades administrativas"
+    }
+   ]
+  },
+  {
+   "clave": "comite-conciliacion-municipios-pequenos",
+   "titulo": "El comité reducido de los municipios pequeños quedó atado a artículos que no hablan de conciliar",
+   "impacto": "bajo",
+   "origen": "Ley 2220 de 2022 art. 118 parágrafo 3",
+   "destino": "Ley 1551 de 2012 art. 47 par. 2, y arts. 46 y 48",
+   "que_pasa": "Para los municipios de 4a, 5a y 6a categoría, la ley permite un comité de conciliación de solo tres personas «para los efectos» de los arts. 46 y 48 de la Ley 1551. El 46 trata de la asesoría para la defensa judicial y el 48 de la cesión gratuita de bienes de la Nación. El artículo sobre conciliación es el 47, que no aparece en esa lista. La Ley 2220 copió la cita que ya traía el parágrafo 2 del art. 47.",
+   "como_te_afecta": "Le cobrás una deuda a un municipio pequeño y llegan a un acuerdo en conciliación. Alguien puede cuestionar si el comité de tres personas servía para ese caso.",
+   "vigencia_y_transicion": "Vigente. Hay salida: el parágrafo 3 del art. 118 dice que habla de «la integración de los Comités de Conciliación» de esos municipios, lo que permite aplicar el comité reducido a las conciliaciones.",
+   "correccion": "Quitar «para los efectos de que tratan los artículos 46 y 48 ibídem» o cambiarlo por «para los efectos del artículo 47».",
+   "confianza": "media",
+   "ids": [
+    632,
+    633,
+    634
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "118",
+     "cita": "se deberá aplicar lo dispuesto en el Parágrafo 2 del artículo 47 de la Ley 1551 de 2012, para los efectos de que tratan los artículos 46 y 48 ibídem"
+    },
+    {
+     "norma": "ley_1551_2012",
+     "articulo": "47",
+     "cita": "el comité de conciliación lo conformará solo el alcalde, el jefe de la oficina jurídica a quien se le asigne la función de la defensa judicial del municipio y el encargado del manejo del presupuesto"
+    },
+    {
+     "norma": "ley_1551_2012",
+     "articulo": "48",
+     "cita": "Las entidades públicas del orden nacional deberán ceder mediante resolución administrativa a título gratuito"
+    }
+   ]
+  },
+  {
+   "clave": "revision-interdiccion-art-13",
+   "titulo": "La revisión de interdicciones cita un artículo que no trata de la voluntad de la persona",
+   "impacto": "bajo",
+   "origen": "Ley 1996 de 2019 art. 56",
+   "destino": "Ley 1996 de 2019 art. 13 (debió ser art. 4 num. 3)",
+   "que_pasa": "Al revisar una interdicción, el juez debe atender la voluntad y las preferencias de la persona «en concordancia con» el art. 13, y considerar las «condiciones establecidas» allí. El art. 13 solo ordena al Gobierno reglamentar el servicio de valoración de apoyos. La primacía de la voluntad y las preferencias está en el art. 4 num. 3.",
+   "como_te_afecta": "Pedís que revisen la interdicción de tu hermano. Al preparar la solicitud buscás los criterios que debe aplicar el juez y el artículo citado solo habla de un reglamento del Gobierno.",
+   "vigencia_y_transicion": "Vigente. El art. 4 guía la aplicación de toda la ley, así que el juez debe aplicar esos criterios aunque la cita esté corrida.",
+   "correccion": "Cambiar las dos menciones del «artículo 13» por «numeral 3 del artículo 4o».",
+   "confianza": "alta",
+   "ids": [
+    776,
+    777
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "56",
+     "cita": "en concordancia con lo dispuesto en el artículo 13 de la presente ley"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "13",
+     "cita": "reglamentará la prestación de servicios de valoración de apoyos que realicen las entidades públicas y privadas"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "4",
+     "cita": "Primacía de la voluntad y preferencias de la persona titular del acto jurídico."
+    }
+   ]
+  },
+  {
+   "clave": "asumir-cargo-apoyo-art-46",
+   "titulo": "Las reglas para asumir como persona de apoyo están en otro artículo",
+   "impacto": "bajo",
+   "origen": "Ley 1996 de 2019 art. 26",
+   "destino": "Ley 1996 de 2019 art. 46 (debió ser art. 44)",
+   "que_pasa": "El art. 26 obliga a cumplir la directiva anticipada a quienes «hayan asumido dicho cargo conforme a las reglas del artículo 46». El art. 46 enumera las obligaciones de las personas de apoyo. Cómo se asume el cargo está en el art. 44.",
+   "como_te_afecta": "Te nombraron persona de apoyo en una directiva anticipada y querés saber desde cuándo estás obligado. El artículo citado no lo dice; el 44 aclara que basta suscribirla y agotar las formalidades.",
+   "vigencia_y_transicion": "Vigente. El art. 44 num. 2 resuelve el punto directamente.",
+   "correccion": "Cambiar «artículo 46» por «artículo 44».",
+   "confianza": "alta",
+   "ids": [
+    758
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "26",
+     "cita": "que hayan asumido dicho cargo conforme a las reglas del artículo 46 de la presente ley"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "46",
+     "cita": "Las personas de apoyo tienen las siguientes obligaciones:"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "44",
+     "cita": "la simple suscripción y el agotamiento de las formalidades del mismo, cuando sean del caso, implicará que el cargo de persona de apoyo ha sido asumido"
+    }
+   ]
+  },
+  {
+   "clave": "presente-ley-apoyos-en-cgp",
+   "titulo": "«La presente ley» cambió de sentido al pasar los artículos de apoyos al CGP",
+   "impacto": "bajo",
+   "origen": "Ley 1996 de 2019 arts. 37 y 38 (CGP arts. 586 y 396)",
+   "destino": "Ley 1996 de 2019 arts. 11 y 34, no CGP arts. 11 y 34",
+   "que_pasa": "La Ley 1996 reescribió los arts. 396 y 586 del CGP y dejó dentro de ellos remisiones a los arts. 11 y 34 «de la presente ley». Leídas en el CGP, parecen apuntar a sus propios arts. 11 y 34, que tratan de la interpretación de las normas procesales y de la competencia de los jueces de familia. Las normas correctas son los arts. 11 y 34 de la Ley 1996, sobre valoración de apoyos y criterios para el juez.",
+   "como_te_afecta": "Pedís apoyos judiciales para un familiar y consultás solo el CGP. Las remisiones te llevan a dos artículos que no hablan de apoyos.",
+   "vigencia_y_transicion": "Vigente. El origen del texto y su tema permiten entender que «la presente ley» es la Ley 1996.",
+   "correccion": "En los arts. 396 y 586 del CGP, cambiar «de la presente ley» por «de la Ley 1996 de 2019».",
+   "confianza": "alta",
+   "ids": [
+    769,
+    770,
+    772,
+    773,
+    119,
+    120,
+    311,
+    312
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "396",
+     "cita": "en concordancia con el artículo 34 de la presente ley"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "586",
+     "cita": "en concordancia con el artículo 11 de la presente ley"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "34",
+     "cita": "COMPETENCIA FUNCIONAL DE LOS JUECES DE FAMILIA"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "34",
+     "cita": "En el proceso de adjudicación de apoyos, el juez de familia deberá tener presente"
+    }
+   ]
+  }
+ ]
+}

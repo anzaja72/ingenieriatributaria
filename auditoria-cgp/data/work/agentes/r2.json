@@ -1,0 +1,583 @@
+{
+ "errores_extractor": [
+  {
+   "id": 311,
+   "destino_correcto": "ley_1996_2019 11",
+   "motivo": "«la presente ley» viene de la Ley 1996 de 2019 (art. 37), que redactó el 586; el art. 11 de esa ley regula la valoración de apoyos."
+  },
+  {
+   "id": 312,
+   "destino_correcto": "ley_1996_2019 34",
+   "motivo": "Misma razón: el art. 34 de la Ley 1996 trae los criterios para la actuación judicial en adjudicación de apoyos."
+  }
+ ],
+ "sin_problema": [
+  {
+   "ids": [
+    342,
+    344,
+    345,
+    347
+   ],
+   "motivo": "Citas históricas al CPC en la regla de transición del art. 625: identifican la audiencia del régimen anterior. Los arts. 432 y 439 del CPC sí regulaban el trámite de la audiencia."
+  },
+  {
+   "ids": [
+    392,
+    400,
+    401,
+    402,
+    403
+   ],
+   "motivo": "Son objeto de la derogatoria del art. 626; el destino está pendiente por no tener copia local. La orden de derogar no necesita que el destino siga vigente."
+  },
+  {
+   "ids": [
+    325,
+    331
+   ],
+   "motivo": "Los arts. 612 y 616 están derogados por la Ley 2080 de 2021; quedan como texto histórico."
+  },
+  {
+   "ids": [
+    509
+   ],
+   "motivo": "El art. 18 de la Ley 1266 está vigente con un inciso modificado por la Ley 2157; regula las sanciones y multas, que es lo que cita el art. 545."
+  },
+  {
+   "ids": [
+    328
+   ],
+   "motivo": "El inciso 4 del numeral 3 del art. 102 de la Ley 1437 sigue siendo ubicable tras la Ley 2080 si el texto del numeral 3 se cuenta como primer inciso: es el del plazo de treinta días para decidir."
+  },
+  {
+   "ids": [
+    317
+   ],
+   "motivo": "El 595 num. 5 aplica a inmuebles proindiviso el procedimiento que el 593 num. 11 fija para muebles; es una remisión por analogía y funciona."
+  },
+  {
+   "ids": [
+    306
+   ],
+   "motivo": "Los numerales 1 a 8 del art. 577 conservan su orden tras la Ley 1996; el 6 pasó de interdicción a adjudicación de apoyos y la notificación al Ministerio Público sigue teniendo sentido."
+  },
+  {
+   "ids": [
+    469,
+    475
+   ],
+   "motivo": "El art. 30 num. 8 aparece en el numeral 1 y en el 4 del art. 627 con dos fechas de vigencia de 2012; ambas ya pasaron y hoy no tiene efecto."
+  },
+  {
+   "ids": [
+    546,
+    547
+   ],
+   "motivo": "El 563 par. 1 (apertura en el mismo auto) se concilia con el 560 (primero se intenta la reforma), porque el numeral 3 exige que el incumplimiento no haya podido subsanarse en los términos del 560."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "convalidacion-termino-574",
+   "titulo": "Te niegan la convalidación del acuerdo y la ley no dice cuánto tenés que esperar para volver a pedirla",
+   "impacto": "medio",
+   "origen": "CGP art. 562 num. 6 (Ley 2445 de 2025 art. 28)",
+   "destino": "CGP art. 574",
+   "que_pasa": "El numeral 6 prohíbe presentar otra solicitud de convalidación «durante el término previsto en el artículo 574». Pero el 574 no tiene un término: tiene varios (5, 10 y 15 años), todos para otros supuestos: acuerdo cumplido, desistimiento, liquidación con o sin beneficio. Ninguno se cuenta desde que el juez niega la convalidación. Antes de la reforma el numeral remitía al artículo 544, que sí fijaba un plazo corto.",
+   "como_te_afecta": "Presentás un acuerdo privado, un acreedor lo objeta y el juez no lo convalida. Corregís el error y querés volver a presentarlo: un operador puede exigirte años de espera y otro decirte que no hay plazo aplicable.",
+   "vigencia_y_transicion": "Rige desde el 11 de febrero de 2025 (Ley 2445). El propio numeral deja una salida: si ya estás en cesación de pagos, podés pedir negociación de deudas o liquidación directa. No hay salida expresa para quien todavía no dejó de pagar.",
+   "correccion": "Fijar el plazo y su punto de partida en el propio numeral 6, o volver a remitir al artículo 544.",
+   "confianza": "alta",
+   "ids": [
+    273,
+    544
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "562",
+     "cita": "La decisión del juez de no convalidar el acuerdo impedirá que el deudor presente una nueva solicitud de convalidación durante el término previsto en el artículo 574."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "562",
+     "cita": "impedirá que el deudor presente una nueva solicitud de convalidación durante el término previsto en el artículo 544"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "574",
+     "cita": "El deudor que cumpla un acuerdo de pago, solo podrá solicitar un nuevo procedimiento de insolvencia una vez transcurridos cinco (5) años desde la fecha de cumplimiento total del acuerdo anterior"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "574",
+     "cita": "Igual término aplicará para el deudor que desista del procedimiento de negociación de deudas"
+    }
+   ]
+  },
+  {
+   "clave": "convalidacion-encabezado-28",
+   "titulo": "No queda claro si el pequeño comerciante puede convalidar un acuerdo privado: la ley ordenó cambiar un numeral, pero transcribió otro encabezado",
+   "impacto": "medio",
+   "origen": "Ley 2445 de 2025 art. 28",
+   "destino": "CGP art. 562, inciso primero",
+   "que_pasa": "El artículo 28 ordena modificar solo «el numeral 6» del 562, pero transcribe también un encabezado nuevo que dice «la persona natural» y agrega el cierre del negocio como causa. La compilación oficial conservó el encabezado viejo, que dice «persona natural no comerciante». Quedaron dos textos del mismo inciso.",
+   "como_te_afecta": "Tenés un negocio pequeño, estás por cerrarlo y querés convalidar un acuerdo con tus acreedores. Un acreedor puede oponerse porque el artículo publicado en el Código habla solo de no comerciantes.",
+   "vigencia_y_transicion": "Rige desde el 11 de febrero de 2025. A favor del comerciante pequeño están el artículo 532 (los procedimientos del título le aplican) y el 531, posteriores al encabezado viejo. Es una salida interpretativa fuerte, pero hay que alegarla.",
+   "correccion": "Corregir la orden del artículo 28: «Modifíquense el inciso primero y el numeral 6 del artículo 562».",
+   "confianza": "alta",
+   "ids": [
+    543,
+    544
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2445_2025",
+     "articulo": "28",
+     "cita": "Modifíquese el numeral 6 del artículo 562 de la Ley 1564 de 2012, el cual quedará así"
+    },
+    {
+     "norma": "ley_2445_2025",
+     "articulo": "28",
+     "cita": "La persona natural que por la pérdida de su empleo, la liquidación de la sociedad conyugal o patrimonial, el cierre del negocio o por otras causas similares"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "562",
+     "cita": "La persona natural no comerciante que por la pérdida de su empleo, la disolución y liquidación de la sociedad conyugal"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "532",
+     "cita": "Los procedimientos contemplados en el presente título serán aplicables a las personas naturales no comerciantes, y a las personas naturales comerciantes que cuenten con activos totales por valor inferior a mil (1.000) salarios mínimos"
+    }
+   ]
+  },
+  {
+   "clave": "restitucion-paragrafo-segundo-565",
+   "titulo": "La regla sobre procesos de restitución en la liquidación remite a un parágrafo que habla de otra cosa",
+   "impacto": "medio",
+   "origen": "CGP art. 565 num. 7 (Ley 2445 de 2025 art. 31)",
+   "destino": "CGP art. 565 parágrafo 2 (debería ser el parágrafo 3)",
+   "que_pasa": "El numeral 7 dice que los procesos de restitución se remiten o no al juez de la liquidación según «el parágrafo Segundo de este artículo». Ese parágrafo trata de la publicidad del expediente y las medidas cautelares. La regla sobre restitución está en el parágrafo 3. Además, la frase exceptúa de la remisión los procesos que «no hayan de continuarse», que parece lo contrario de lo que se quiso decir.",
+   "como_te_afecta": "Tenés un leasing en mora y entrás en liquidación patrimonial. El banco pide seguir con la restitución ante el juez original y vos pedís que el proceso pase al juez de la liquidación: el numeral que debería resolverlo apunta al parágrafo equivocado.",
+   "vigencia_y_transicion": "Rige desde el 11 de febrero de 2025. El Decreto 1136 de 2025 corrigió otros errores de la ley, pero este sigue en el texto. El parágrafo 3 resuelve el caso del leasing: el proceso continúa. Para otras restituciones, como el arriendo, la duda es mayor.",
+   "correccion": "Cambiar por «salvo los que se lleven por concepto de alimentos y los de restitución de bienes que hayan de continuarse de conformidad con el parágrafo tercero de este artículo».",
+   "confianza": "alta",
+   "ids": [
+    556,
+    557
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "565",
+     "cita": "los de restitución de bienes que no hayan de continuarse de conformidad con el parágrafo Segundo de este artículo"
+    },
+    {
+     "norma": "ley_2445_2025",
+     "articulo": "31",
+     "cita": "los de restitución de bienes que no hayan de continuarse de conformidad con el parágrafo Segundo de este artículo"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "565",
+     "cita": "El decreto de medidas cautelares sobre los bienes del deudor no impedirá la publicidad del proceso"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "565",
+     "cita": "Los procesos de restitución de tenencia de los bienes entregados en leasing contra el deudor continuarán su curso."
+    }
+   ]
+  },
+  {
+   "clave": "plazo-acreedores-prensa-registro",
+   "titulo": "El plazo del acreedor para entrar a la liquidación se cuenta desde un aviso de prensa que otra norma parece dar por cumplido con el registro en línea",
+   "impacto": "medio",
+   "origen": "CGP art. 564 num. 2 y parágrafo (Ley 2445 de 2025 art. 30)",
+   "destino": "CGP arts. 108 y 566",
+   "que_pasa": "El 566 cuenta veinte días desde «la publicación en prensa del aviso», y el 564 numeral 2 ordena publicarlo en un periódico. Pero el parágrafo del 564 dice que el requisito de publicación de la providencia se entiende cumplido al inscribirla en el Registro Nacional de Personas Emplazadas. No se aclara si esa inscripción reemplaza al aviso ni si desde ella corre el plazo.",
+   "como_te_afecta": "Te deben plata y no estabas en la negociación de deudas. Contás los veinte días desde el aviso del periódico, pero el juzgado los contó desde la inscripción en el registro, que fue antes, y discuten si tu crédito llegó tarde.",
+   "vigencia_y_transicion": "La tensión ya existía en el texto de 2012 y la Ley 2445 de 2025 la mantuvo. El texto literal del 566 favorece contar desde la prensa. El artículo 576A, que remite a la Ley 2213, puede usarse para sostener lo contrario. Lo prudente es contar desde la primera de las dos fechas.",
+   "correccion": "Decir en el 566 que el plazo corre desde la inscripción en el Registro Nacional de Personas Emplazadas y eliminar el aviso de prensa, o decir que ambos son obligatorios y cuál fija el plazo.",
+   "confianza": "media",
+   "ids": [
+    282,
+    555
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "564",
+     "cita": "El requisito de publicación de la providencia de apertura se entenderá cumplido con la inscripción de la providencia en el Registro Nacional de Personas Emplazadas"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "564",
+     "cita": "para que publique un aviso en un periódico de amplia circulación nacional en el que se convoque a los acreedores del deudor"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "566",
+     "cita": "hasta el vigésimo día siguiente a la publicación en prensa del aviso que dé cuenta de la apertura de la liquidación"
+    },
+    {
+     "norma": "ley_2445_2025",
+     "articulo": "30",
+     "cita": "El requisito de publicación de la providencia de apertura se entenderá cumplido con la inscripción de la providencia en el Registro Nacional de Personas Emplazadas"
+    }
+   ]
+  },
+  {
+   "clave": "competencia-insolvencia-17-534",
+   "titulo": "Dos artículos del Código señalan jueces distintos para la insolvencia de mayor cuantía",
+   "impacto": "medio",
+   "origen": "CGP art. 534 (Ley 2445 de 2025 art. 6)",
+   "destino": "CGP art. 17 num. 9",
+   "que_pasa": "El 534 reformado reparte la competencia: juez municipal si el capital no supera la menor cuantía, juez del circuito si es de mayor cuantía. El artículo 17 numeral 9 no se modificó y sigue dando al juez municipal, sin límite de cuantía, las controversias y la liquidación de los no comerciantes.",
+   "como_te_afecta": "Debés más de 150 salarios mínimos y pedís la liquidación patrimonial. Si te guiás por el artículo 17, la presentás ante el juez municipal, que puede enviarla al del circuito, y perdés tiempo.",
+   "vigencia_y_transicion": "Debe preferirse el 534: es posterior (11 de febrero de 2025) y especial, y el 576 hace prevalecer las normas del título de insolvencia. Los asuntos presentados antes conservan su juez según el artículo 40 de la Ley 153 de 1887, modificado por el 624 del CGP.",
+   "correccion": "Ajustar el artículo 17 numeral 9 («que no superen la menor cuantía», incluidos los pequeños comerciantes) y agregar la competencia correspondiente al juez del circuito.",
+   "confianza": "alta",
+   "ids": [
+    235,
+    236,
+    237,
+    238,
+    489,
+    490,
+    491,
+    492
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "534",
+     "cita": "la competencia será del juez municipal, y cuando sea de mayor cuantía lo será el del circuito"
+    },
+    {
+     "norma": "ley_2445_2025",
+     "articulo": "6",
+     "cita": "la competencia será del juez municipal, y cuando sea de mayor cuantía lo será el del circuito"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "17",
+     "cita": "De las controversias que se susciten en los procedimientos de insolvencia de personas naturales no comerciantes y de su liquidación patrimonial"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "576",
+     "cita": "Las normas establecidas en el presente título prevalecerán sobre cualquier otra norma que le sea contraria"
+    }
+   ]
+  },
+  {
+   "clave": "liquidacion-directa-paragrafo-539a",
+   "titulo": "La liquidación directa excluye «el parágrafo» del 539A, pero ese artículo tiene dos",
+   "impacto": "bajo",
+   "origen": "CGP art. 563 num. 4 (Ley 2445 de 2025 art. 29)",
+   "destino": "CGP art. 539A parágrafos 1 y 2",
+   "que_pasa": "El numeral 4 aplica a la liquidación directa el artículo 539A, «excepto su parágrafo». El 539A tiene dos: uno amplía plazos de la negociación y otro define quiénes son núcleo familiar. El texto de la Ley 2445 decía «PARÁGRAFO 1o», y la corrección del Decreto 1136 de 2025 le quitó el número.",
+   "como_te_afecta": "Pedís con tu pareja que un mismo juez lleve las dos liquidaciones. Alguien podría discutir si la definición de núcleo familiar también quedó excluida.",
+   "vigencia_y_transicion": "Texto vigente desde el 27 de octubre de 2025. El texto anterior y la lógica indican que se excluye solo el parágrafo 1, porque los plazos de la negociación no existen en la liquidación directa.",
+   "correccion": "Restituir «excepto su parágrafo 1o».",
+   "confianza": "alta",
+   "ids": [
+    276,
+    548
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "563",
+     "cita": "a la solicitud le serán aplicables los artículos 539, excepto su numeral 2, y 539A, excepto su parágrafo"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "563",
+     "cita": "excepto su numeral 2, y 539A , excepto su PARÁGRAFO 1o."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "539A",
+     "cita": "PARÁGRAFO 1o. En este caso, los términos previstos en el primer inciso del artículo 544 se incrementarán en un cincuenta por ciento (50%)."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "539A",
+     "cita": "PARÁGRAFO 2o. Para los efectos del presente artículo se entenderá que pertenecen a un mismo núcleo familiar"
+    }
+   ]
+  },
+  {
+   "clave": "conciliacion-cautelares-590-contencioso",
+   "titulo": "El Código dice que pedir medidas cautelares te libra de conciliar ante cualquier jurisdicción, pero contra el Estado la regla es más estrecha",
+   "impacto": "medio",
+   "origen": "CGP art. 590 parágrafo primero",
+   "destino": "Ley 2220 de 2022 arts. 67 par. 3, 92 y 93",
+   "que_pasa": "El parágrafo primero del 590 exime de la conciliación previa «en todo proceso y ante cualquier jurisdicción» cuando se piden medidas cautelares. La Ley 2220 repite la frase, pero la deja a salvo de lo previsto para lo contencioso administrativo. Allí la conciliación solo es facultativa si las cautelares son «de carácter patrimonial», y si falta el requisito la demanda se rechaza de plano.",
+   "como_te_afecta": "Demandás a una entidad pública, pedís una medida cautelar no patrimonial y no conciliás porque leíste el 590. El juez administrativo puede rechazar la demanda y, mientras tanto, corre la caducidad.",
+   "vigencia_y_transicion": "La Ley 2220 rige desde el 30 de diciembre de 2022 y es posterior y especial para lo contencioso administrativo. En los procesos civiles el parágrafo del 590 se aplica sin ese límite.",
+   "correccion": "Agregar al parágrafo primero del 590: «sin perjuicio de lo previsto para los asuntos contencioso administrativos en la Ley 2220 de 2022».",
+   "confianza": "media",
+   "ids": [
+    338
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "590",
+     "cita": "En todo proceso y ante cualquier jurisdicción, cuando se solicite la práctica de medidas cautelares se podrá acudir directamente al juez, sin necesidad de agotar la conciliación prejudicial como requisito de procedibilidad."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "67",
+     "cita": "Lo anterior, sin perjuicio de lo previsto al respecto para los asuntos contencioso administrativo."
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "93",
+     "cita": "en los procesos en que el demandante pida medidas cautelares de carácter patrimonial"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "92",
+     "cita": "La ausencia del agotamiento del requisito de procedibilidad dará lugar al rechazo de plano de la demanda por parte del juez de conocimiento."
+    }
+   ]
+  },
+  {
+   "clave": "notarios-incapaces-mayores",
+   "titulo": "Los trámites notariales siguen hablando de «incapaces mayores de edad», figura que la Ley 1996 dejó atrás",
+   "impacto": "medio",
+   "origen": "CGP art. 617 nums. 1, 3 y 4",
+   "destino": "CGP art. 581; Ley 1996 de 2019 arts. 6, 53 y 56",
+   "que_pasa": "El 617 permite tramitar ante notario la venta de bienes de incapaces mayores de edad, y la custodia o el inventario de bienes del «mayor discapacitado». La Ley 1996 reconoce capacidad legal plena a todas las personas con discapacidad y prohíbe iniciar interdicciones. La remisión al 581 funciona para menores, pero para adultos casi no queda a quién aplicarla.",
+   "como_te_afecta": "Querés vender un inmueble de tu hermano adulto con discapacidad y vas a la notaría con el 617 en la mano. Te piden una sentencia de interdicción que ya no se puede tramitar. Lo que corresponde es que él firme, con apoyos si los necesita, o pedir la adjudicación judicial de apoyos.",
+   "vigencia_y_transicion": "La presunción de capacidad y la prohibición rigen desde el 26 de agosto de 2019. Queda un uso residual: quien tenía sentencia de interdicción anterior se entiende con capacidad plena cuando quede en firme la sentencia que la revisa (artículo 56, parágrafo 2).",
+   "correccion": "Limitar los numerales 1, 3 y 4 a menores de edad y remitir, para adultos con discapacidad, a los acuerdos de apoyo de la Ley 1996.",
+   "confianza": "alta",
+   "ids": [
+    332,
+    334,
+    335
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "617",
+     "cita": "De la autorización para enajenar bienes de los incapaces, sean estos mayores o menores de edad, de conformidad con el artículo 581 de este código."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "617",
+     "cita": "De la custodia del hijo menor o del mayor discapacitado y la regulación de visitas, de común acuerdo."
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "6",
+     "cita": "En ningún caso la existencia de una discapacidad podrá ser motivo para la restricción de la capacidad de ejercicio de una persona."
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "53",
+     "cita": "Queda prohibido iniciar procesos de interdicción o inhabilitación"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "56",
+     "cita": "se entenderán como personas con capacidad legal plena cuando la sentencia del proceso de revisión de la interdicción o de la inhabilitación quede ejecutoriada"
+    }
+   ]
+  },
+  {
+   "clave": "apelacion-laboral-2213-art13",
+   "titulo": "La apelación laboral de la Ley 2213 cita un código derogado y cuenta los traslados distinto del código nuevo",
+   "impacto": "medio",
+   "origen": "Ley 2213 de 2022 art. 13",
+   "destino": "CPTSS art. 83 (derogado); Ley 2452 de 2025 arts. 261 y 262",
+   "que_pasa": "El artículo 13 remite al 83 del Código Procesal del Trabajo anterior, derogado desde el 2 de abril de 2026. El contenido pasó al artículo 262 de la Ley 2452. Además, el nuevo artículo 261 ordena un traslado de cinco días «a las partes», mientras que el 13 da cinco días «cada una, iniciando con la apelante».",
+   "como_te_afecta": "Sos la parte no apelante en un proceso laboral iniciado después del 2 de abril de 2026. Esperás tus cinco días después de los del apelante, como decía la Ley 2213, y podés encontrarte con que el término ya venció para todos.",
+   "vigencia_y_transicion": "Los procesos iniciados antes de la vigencia de la Ley 2452 siguen con las normas anteriores (artículo 330), incluido el 13. A los nuevos se les aplica la Ley 2452, que deroga las disposiciones contrarias, aunque no menciona expresamente el artículo 13.",
+   "correccion": "Derogar expresamente el artículo 13 de la Ley 2213 para los procesos nuevos, o remitir a los artículos 261 y 262 de la Ley 2452.",
+   "confianza": "media",
+   "ids": [
+    483
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "13",
+     "cita": "las pruebas a que se refiere el artículo 83 del Código Procesal del Trabajo y de la Seguridad Social"
+    },
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "13",
+     "cita": "se dará traslado a las partes para alegar por escrito por el término de cinco (5) días cada una, iniciando con la apelante"
+    },
+    {
+     "norma": "codigo_procesal_trabajo",
+     "articulo": "83",
+     "cita": "Código derogado a partir del 2 de abril de 2026 por el artículo 331 de la Ley 2452 de 2025"
+    },
+    {
+     "norma": "ley_2452_2025",
+     "articulo": "261",
+     "cita": "se correrá traslado de cinco (5) días a las partes para alegar de conclusión"
+    },
+    {
+     "norma": "ley_2452_2025",
+     "articulo": "330",
+     "cita": "Todos los procesos iniciados con anterioridad a la vigencia de este código se continuarán tramitando por las normas procesales anteriores."
+    }
+   ]
+  },
+  {
+   "clave": "audiencia-virtual-paragrafo-107",
+   "titulo": "La Ley 2213 elimina la autorización para audiencias virtuales, pero cita el parágrafo equivocado",
+   "impacto": "bajo",
+   "origen": "Ley 2213 de 2022 art. 7",
+   "destino": "CGP art. 107 parágrafo segundo (debería ser el primero)",
+   "que_pasa": "El artículo 7 dice que no se requiere «la autorización de que trata el parágrafo 2 del artículo 107». La autorización del juez para participar por videoconferencia está en el parágrafo primero. El segundo trata del juez coordinador que fija fechas de audiencias.",
+   "como_te_afecta": "Te conectás a una audiencia virtual y la contraparte alega que faltó autorización del juez. La respuesta es que la Ley 2213 la eliminó, aunque cite mal el parágrafo.",
+   "vigencia_y_transicion": "Rige desde el 13 de junio de 2022. El sentido es claro: el mismo artículo 7 ordena hacer las audiencias por medios tecnológicos, así que el error no debería cambiar el resultado.",
+   "correccion": "Cambiar «parágrafo 2» por «parágrafo primero».",
+   "confianza": "alta",
+   "ids": [
+    477
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_2213_2022",
+     "articulo": "7",
+     "cita": "No se requerirá la autorización de que trata el parágrafo 2 del artículo 107 del Código General del Proceso."
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "107",
+     "cita": "podrán participar en la audiencia a través de videoconferencia, teleconferencia o por cualquier otro medio técnico, siempre que por causa justificada el juez lo autorice"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "107",
+     "cita": "podrá asignarle a un juez o magistrado coordinador la función de fijar las fechas de las audiencias"
+    }
+   ]
+  },
+  {
+   "clave": "apoyos-presente-ley-586",
+   "titulo": "El artículo sobre apoyos dice «la presente ley», pero dentro del Código esa frase apunta a los artículos equivocados",
+   "impacto": "bajo",
+   "origen": "CGP art. 586 nums. 3 y 7 (Ley 1996 de 2019 art. 37)",
+   "destino": "Ley 1996 de 2019 arts. 11 y 34 (no CGP arts. 11 y 34)",
+   "que_pasa": "El 586 fue redactado por la Ley 1996 y conservó las frases «artículo 11 de la presente ley» y «artículo 34 de la presente ley». Leídas dentro del Código llevan a la interpretación de normas procesales y a la competencia de los jueces de familia. Las correctas son la valoración de apoyos y los criterios para el juez, en la Ley 1996.",
+   "como_te_afecta": "Pedís apoyos para firmar un contrato y buscás en el Código qué entidad hace gratis la valoración. El artículo 11 del Código no dice nada de eso: está en el 11 de la Ley 1996.",
+   "vigencia_y_transicion": "El texto rige con el Capítulo V de la Ley 1996, veinticuatro meses después de su promulgación (artículo 52). El origen de la frase permite interpretarla sin dificultad.",
+   "correccion": "Cambiar «de la presente ley» por «de la Ley 1996 de 2019» en ambos numerales.",
+   "confianza": "alta",
+   "ids": [
+    311,
+    312
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "586",
+     "cita": "oficiar a los entes públicos encargados de realizarlas, en concordancia con el artículo 11 de la presente ley"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "11",
+     "cita": "INTERPRETACIÓN DE LAS NORMAS PROCESALES"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "11",
+     "cita": "La valoración de apoyos podrá ser realizada por entes públicos o privados"
+    },
+    {
+     "norma": "ley_1996_2019",
+     "articulo": "34",
+     "cita": "CRITERIOS GENERALES PARA LA ACTUACIÓN JUDICIAL"
+    }
+   ]
+  },
+  {
+   "clave": "guardador-inventario-87-44",
+   "titulo": "La entrega de bienes al guardador remite a una regla que a su vez cita un artículo derogado y equivocado",
+   "impacto": "bajo",
+   "origen": "CGP art. 582 num. 2",
+   "destino": "Ley 1306 de 2009 art. 87, que cita el art. 44 (debería ser el 86)",
+   "que_pasa": "El 582 aplica a la entrega de bienes el artículo 87 de la Ley 1306, que está vigente. Pero el 87 habla del inventario hecho «de conformidad con el artículo 44», y el 44 trataba de la rehabilitación del interdicto y está derogado. El inventario lo regula el artículo 86.",
+   "como_te_afecta": "Te nombran guardador de un sobrino menor y preparás la entrega de sus bienes. Al buscar cómo se hace el inventario, la cadena de citas termina en un artículo derogado que hablaba de otra cosa.",
+   "vigencia_y_transicion": "El artículo 44 quedó derogado por el CGP y también está en la lista de la Ley 1996. El 86 y el 87 no están en ninguna de esas dos listas y sirven para las guardas de menores, así que el error se salva leyendo «artículo 86».",
+   "correccion": "Corregir el artículo 87 de la Ley 1306 para que cite el 86, o citar en el 582 los artículos 86 y 87.",
+   "confianza": "alta",
+   "ids": [
+    307
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "582",
+     "cita": "A la entrega se aplicará, en lo pertinente, lo dispuesto en el artículo 87 de la ley 1306 de 2009."
+    },
+    {
+     "norma": "ley_1306_2009",
+     "articulo": "87",
+     "cita": "conforme al inventario realizado de conformidad con el artículo 44 de la presente ley"
+    },
+    {
+     "norma": "ley_1306_2009",
+     "articulo": "44",
+     "cita": "REHABILITACIÓN DEL INTERDICTO"
+    },
+    {
+     "norma": "ley_1306_2009",
+     "articulo": "86",
+     "cita": "El inventario contendrá la relación detallada de cada uno de los bienes y derechos del interdicto o del niño, niña y adolescente."
+    }
+   ]
+  },
+  {
+   "clave": "ausencia-legitimados-interdiccion",
+   "titulo": "Quiénes pueden pedir administrador para una persona ausente depende de una lista de interdicción ya derogada",
+   "impacto": "bajo",
+   "origen": "CGP art. 583 nums. 4 y 5",
+   "destino": "Ley 1306 de 2009 art. 115 num. 1, que depende del art. 25 (derogado)",
+   "que_pasa": "El 583 remite a la Ley 1306 para la administración de bienes del ausente. El artículo 115 de esa ley, aún vigente, da la acción a «los parientes obligados a promover la interdicción». Esa lista estaba en el artículo 25, derogado por la Ley 1996.",
+   "como_te_afecta": "Desaparece un tío y querés pedir que se nombre administrador de sus bienes. La norma que dice qué parientes pueden hacerlo se apoya en una lista que ya no está vigente.",
+   "vigencia_y_transicion": "El artículo 25 está derogado desde 2019. La cita puntual del 583 al numeral 5 del 115 es correcta. La lista vieja puede usarse como referencia histórica, y el Defensor de Familia y los acreedores siguen nombrados expresamente en el 115.",
+   "correccion": "Enumerar en el 583 quiénes pueden pedir la declaración de ausencia, sin remitir a la interdicción.",
+   "confianza": "media",
+   "ids": [
+    308
+   ],
+   "evidencia": [
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "583",
+     "cita": "las normas sobre administración de bienes previstas en la Ley 1306 de 2009"
+    },
+    {
+     "norma": "ley_1306_2009",
+     "articulo": "115",
+     "cita": "Podrán provocar el nombramiento de administrador los parientes obligados a promover la interdicción de la persona con discapacidad mental absoluta y el Defensor de Familia."
+    },
+    {
+     "norma": "ley_1306_2009",
+     "articulo": "25",
+     "cita": "Artículo derogado por el artículo 61 de la Ley 1996 de 2019"
+    },
+    {
+     "norma": "ley_1306_2009",
+     "articulo": "25",
+     "cita": "El cónyuge o compañero o compañera permanente y los parientes consanguíneos y civiles hasta el tercer grado (3o)."
+    }
+   ]
+  }
+ ]
+}

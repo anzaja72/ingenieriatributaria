@@ -1,0 +1,55 @@
+0.3319	0.0667	0.0770	0.0194	1.00	2646
+0.1376	0.1176	0.7180	0.0174	1.00	ARTÍCULO 24. A partir de la vigencia fiscal 2028, el Gobierno nacional garantizará
+0.1398	0.1326	0.7158	0.0154	1.00	que lo suma de los recursos propios y del aporte Nación en el presupuesto de cada
+0.1376	0.1467	0.7179	0.0132	1.00	una de las siguientes entidades, el Servicio Nacional de Aprendizaje (SENA) y el
+0.1353	0.1612	0.7202	0.0147	1.00	Instituto Colombiano de Bienestar Familiar (ICBF), sea, como mínimo, igual a la
+0.1376	0.1757	0.7179	0.0119	1.00	suma de dichos recursos en las apropiaciones de la respectiva entidad para la
+0.1376	0.1887	0.7180	0.0152	1.00	vigencia fiscal 2027, ajustada anualmente con la variación anual del índice de
+0.1398	0.2018	0.7158	0.0158	1.00	precios al consumidor certificada por el DANE para la vigencia anterior más dos
+0.1399	0.2179	0.0941	0.0133	1.00	(2) puntos.
+0.1376	0.2441	0.7179	0.0161	1.00	ARTÍCULO 25. Modifíquese el inciso 1 y el parágrafo 4 del ortículo 204 de la Ley 100
+0.1399	0.2600	0.2913	0.0119	1.00	de 1993, los cuales quedarán así:
+0.1628	0.2862	0.6928	0.0149	1.00	Artículo 204. Monto y distribución de los cotizaciones. Lo cotización al Régimen
+0.1628	0.3009	0.6950	0.0131	1.00	Contributivo de Solud será, o partir del primero (1°) de enero del año 2027, en el
+0.1627	0.3142	0.6928	0.0150	1.00	porcentaje del ingreso o salario base de cotización que a continuación se
+0.1606	0.3284	0.6950	0.0146	1.00	establece, el cual no podrá ser inferior al salario mínimo. La cotización a cargo
+0.1606	0.3429	0.6972	0.0149	1.00	del empleador será del 8.5%, y la cotización a cargo del empleado se
+0.1628	0.3588	0.3601	0.0119	1.00	determinorá mediante la siguiente tabla:
+0.2844	0.3895	0.2752	0.0102	1.00	Ingresos en salarios minimos
+0.2821	0.4026	0.0665	0.0131	1.00	legales
+0.3624	0.4026	0.1032	0.0102	1.00	mensuales
+0.4701	0.4025	0.0895	0.0119	1.00	vigentes
+0.2797	0.4153	0.0806	0.0139	0.30	(SMLMV)
+0.2821	0.4331	0.0780	0.0116	0.30	1 SMLMV
+0.2821	0.4520	0.2339	0.0131	0.50	> 1 SMLMV y hosta 3 SMLMV
+0.2844	0.4766	0.2317	0.0104	0.50	>3 SMLMV y hasta 4 SMLMV
+0.2821	0.4941	0.2431	0.0119	0.50	>4 SMLMV y hasta 10 SMLMV
+0.2844	0.5115	0.2500	0.0119	0.50	>10 SMLMV y hasta 20 SMLMV
+0.2819	0.5286	0.2527	0.0159	0.50	>20 SMLMV y hasta 25 SMLMV
+0.5939	0.3877	0.0919	0.0123	1.00	Cotización
+0.5917	0.4026	0.0986	0.0102	1.00	mensual en
+0.6170	0.4157	0.0482	0.0102	1.00	salud
+0.6261	0.4331	0.0298	0.0116	1.00	4%
+0.6261	0.4520	0.0275	0.0116	1.00	4%
+0.6186	0.4757	0.0426	0.0124	1.00	4,5%
+0.6193	0.4942	0.0413	0.0116	1.00	5,5%
+0.6261	0.5116	0.0275	0.0116	1.00	6%
+0.6193	0.5291	0.0436	0.0131	1.00	6,5%
+0.1628	0.5594	0.6927	0.0119	1.00	Uno punto cinco (1,5%) de total de la cotización podrá contribuir a la
+0.1606	0.5741	0.6972	0.0132	1.00	financiación de los beneficiarios del régimen subsidiado. Las cotizaciones
+0.1628	0.5869	0.6951	0.0157	1.00	establecidas en salud para los regímenes especiales y de excepción, a cargo
+0.1604	0.6010	0.3741	0.0160	1.00	del empleador, se montendrán en el 1,5%.
+0.1628	0.6293	0.6950	0.0146	1.00	A portir del 1° de enero de 2027, las cotizaciones para salud de los regímenes
+0.1628	0.6438	0.6927	0.0134	1.00	especiales y de excepción, a cargo de los trabajadores, que será destinado a
+0.1606	0.6582	0.6972	0.0134	1.00	los beneficiarios del régimen subsidiado, se incrementará en 1,5%, para salarios
+0.1628	0.6715	0.6950	0.0131	1.00	base de cotización mayores a 2 SMLMV hasta 3 SMLMV, y en 2,5%, para salarios
+0.1628	0.6860	0.6927	0.0116	1.00	base de cotización mayores o 3 SMLMV. El incremento dispuesto en el presente
+0.1605	0.6991	0.6950	0.0144	1.00	inciso no será aplicable al Sistema de Salud de las Fuerzas Militares y de la Policía
+0.1628	0.7136	0.6950	0.0131	1.00	Nacional, el cual continuará rigiéndose por lo establecido la Ley 352 de 1997, el
+0.1606	0.7281	0.6950	0.0146	1.00	Decreto Ley 1795 de 2000, Ley 1122 de 2007 y los demás normas que lo
+0.1606	0.7426	0.3647	0.0134	1.00	modifiquen, adicionen o complementen.
+0.1628	0.7689	0.6950	0.0131	1.00	A partir del primero (1°) de enero del año 2027, la cotización a cargo de los
+0.1628	0.7834	0.6927	0.0116	1.00	trabajadores independientes se determinará con su Ingreso Base de Cotización
+0.1606	0.7979	0.6950	0.0146	1.00	(IBC), calculado conforme o las disposiciones legales vigentes, mediante la
+0.1583	0.8124	0.1399	0.0132	1.00	siguiente tabla:
+0.8303	0.8706	0.0252	0.0131	1.00	33

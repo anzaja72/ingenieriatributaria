@@ -1,0 +1,928 @@
+	
+﻿<!doctype html>
+<html lang="es">
+<head>
+
+
+
+<!-- Required meta tags -->
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Decreto 341 de 1988 - Gestor Normativo" />
+<meta property="og:description" content="Por el cual se reglamenta la Ley 25 de 1981 por la cual se crea la Superintendencia del Subsidio Familiar y se dictan otras disposiciones, y la Ley 21 de 1982 por la cual se modifica el régimen del subsidio familiar y se dictan otras disposiciones." />
+<meta property="og:image" content="https://www.funcionpublica.gov.co/documents/28587425/35428802/Logo_gestor_normativo_iconos.jpg/704e6daf-bdde-be35-374c-dee67809d4d1?t=1654122375247" />
+<meta name="description" content="">
+<meta name="author" content="">
+<meta name="keywords" content="compensación,consejo,aprobación,hábiles,reunión,indicación,vigiladas,documentación,visita,afiliación,subsidio,familiar,vivienda,requisitos,superintendencia,estructura,orgánica,cajas">    <meta itemprop="dateModified" content="2015-12-01">
+<title>Decreto 341 de 1988 - Gestor Normativo - Función Pública</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="Expires" content="0">
+<!-- <meta> -->
+<!-- Bootstrap CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+<link rel="stylesheet" href="css_nuevo/style_gn.css"/>
+<!--Fontawesome-->
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+
+
+
+<script>
+	//Cambiar tamaño fuente
+	function cambia_tamano_fuente(accion){
+		<!-- console.log('Entró a cambia_tamano_fuente'); -->
+		var vcontenido;
+		
+		//div que contiene el texto de la norma
+		var divspag = document.getElementsByTagName('div'); //descripcion-contenido
+		for ( var j = 0; j < divspag.length; j++) {
+			<!-- console.log('className: ' + divspag[j].className); -->
+			if(divspag[j].className == 'descripcion-contenido'){
+				vcontenido = divspag[j];
+			}
+		}
+		
+		<!-- console.log('ENCONTRADO!!!!: ' + vcontenido.className); -->
+		
+		
+		var elementos_parrafo = vcontenido.getElementsByTagName('p');
+		var tam_actual;
+		for ( var i = 0; i < elementos_parrafo.length; i++) {
+			<!-- console.log(elementos_parrafo[i].style.fontSize); -->
+			tam_actual = parseInt(elementos_parrafo[i].style.fontSize.replace('px',''));
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(Number.isNaN(tam_actual))
+				tam_actual = 16;
+			<!-- console.log('tam_actual:' + tam_actual); -->
+			if(accion=='aumenta'){
+					elementos_parrafo[i].style.fontSize = (tam_actual + 1) + 'px';
+			}
+			if(accion=='reduce'){
+					elementos_parrafo[i].style.fontSize = (tam_actual - 1) + 'px';
+			}
+		}
+	}
+	
+	
+
+	
+</script>
+<style>
+p {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+</style>
+
+</head>
+<body>
+
+  
+
+
+<!--header-->
+<header class="header" style="margin-top:-28px;">
+  <div class="header-top d-none d-lg-block">
+    <div class="container logo-nav-container"> <a href="https://www.gov.co/home/" class="img-fluid"><img src="img_nuevo/logo-gov1.png" alt="Logo gov.co"/></a>
+      <nav class="navigation accesibilidad">
+        <ul>
+          <li class="mr-5" style="font-size: 15px;"><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">INGRESAR A LA INTRANET</a></li>
+          <li class="mr-1"> <button href="https://www.funcionpublica.gov.co/rss" type="button" role="button" class="btn btn-white" alt="Página principal de Función Pública"><i class="fa fa-rss pr-1 pl-1" aria-hidden="true"></i></button> </li>
+          <li class="mr-1">
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('aumenta')">A+</button>
+          </li>
+          <li>
+            <button type="button" class="btn btn-white" onclick="cambia_tamano_fuente('reduce')">A-</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+  <!-- 
+  <div class="navbar-right">
+		<div id="iconos_barra">
+			<a class="navbar-link link-intranet" href="/web/intranet/inicio" title="Ingresar a la intranet">INGRESAR A LA INTRANET</a>
+			<a class="opcion" href="/rss" aria-label="Rss" target="_blank"><i class="icon-rss" aria-hidden="true"></i><span class="sr-only">RSS</span></a>
+			<a class="opcion" onclick="aumentarTexto()">A+</a>
+			<a class="opcion" onclick="reducirTexto()">A-</a>
+			<a title="Reestablecer el tama?o de la fuente" class="opcion" onclick="reducirTexto()"><i class="fa fa-refresh" aria-hidden="true"></i></a>
+		</div>					
+	</div> -->
+  
+  
+  <!--Reemplazar img Banner acÃ¡-->
+  <!-- <div class="banner  d-none d-lg-block"><a href="#"><img src="img_nuevo/banner1.png" alt="" width="1440" class="img-fluid" height="120" border="0"/></a></div> -->
+  <!--fin banner--> 
+  <!--logo y buscador-->
+  <div class="container ">
+    <div class="row align-items-center logo2-search">
+      <div class="col-lg-4 col-md-6"> 
+		<a href="https://www.funcionpublica.gov.co" class="logo">
+			<!--<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-CP-2023.png/63ca9626-0978-03ad-1312-b0050ab726b0?t=1684959039170" width="285px" class="img-fluid" alt="Logo Función Pública"/>-->
+			<img src="https://www.funcionpublica.gov.co/image/layout_set_logo?img_id=224510&t=1718837174316" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a> 
+	  </div>
+      <div class="col-lg-4 col-md-6"> 
+		<!--<a href="https://www.funcionpublica.gov.co/" class="logo">
+			<img src="https://www.funcionpublica.gov.co/documents/418537/37421537/layout_set_logo_FP.png/0587270b-880a-4f78-9b74-aaf988700c87?t=1659904736491" width="285px" class="img-fluid" alt="Logo Función Pública"/>
+		</a>--> 
+	  </div>      
+	  <form action="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=maximized&amp;p_p_mode=view&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath=%2Fsearch.jsp&amp;_com_liferay_portal_search_web_portlet_SearchPortlet_redirect=http%3A%2F%2Fwww.funcionpublica.gov.co%2Fweb%2Feva%2Fcurso-para-veedurias-ciudadanas%3Fp_p_id%3Dcom_liferay_portal_search_web_portlet_SearchPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview" class="form " data-fm-namespace="_com_liferay_portal_search_web_portlet_SearchPortlet_" id="_com_liferay_portal_search_web_portlet_SearchPortlet_fm" method="get" name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"> 
+	  <div class="col d-none d-lg-block  mt-md-4 align-self-end "> <span name="btnsearch" style="cursor: pointer;" class="g-pos-abs g-right-20 d-block g-width-50 h-100"> <i class="admin-search g-absolute-centered"></i> </span>
+	    <input class="field form-control" id="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" name="_com_liferay_portal_search_web_portlet_SearchPortlet_formDate" value="1535491536559" type="hidden"> 
+		<input name="p_p_id" value="com_liferay_portal_search_web_portlet_SearchPortlet" type="hidden">
+		<input name="p_p_lifecycle" value="0" type="hidden">
+		<input name="p_p_state" value="maximized" type="hidden">
+		<input name="p_p_mode" value="view" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath" value="/search.jsp" type="hidden">
+		<input name="_com_liferay_portal_search_web_portlet_SearchPortlet_redirect" value="/web/eva/curso-para-veedurias-ciudadanas?p_p_id=com_liferay_portal_search_web_portlet_SearchPortlet&amp;p_p_lifecycle=0&amp;p_p_state=normal&amp;p_p_mode=view" type="hidden"> 
+        <input name="_com_liferay_portal_search_web_portlet_SearchPortlet_keywords" class="form-control mr-sm-2 buscador_fp" type="search" placeholder="Buscar..." aria-label="Search">
+		</div>
+	  </form>
+      
+    </div>
+  </div>
+  
+  <!--menu principal-->
+  <div class="container">
+  
+
+  
+  
+  
+  
+    <nav class="navbar navbar-expand-lg navbar-light"> <a class="navbar-brand" href="https://www.funcionpublica.gov.co/web/eva">EVA</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span class="navbar-toggler-icon"></span> </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item "> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/publicaciones">Publicaciones </a> </li>
+          <li class="nav-item active"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/red">Red de servidores</a> </li>
+          <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Cursos virtuales </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown"> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-integridad">Curso de integridad</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/programa-de-induccion-y-reinduccion">Programa de inducción y reinducción</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-para-veedurias-ciudadanas">Curso para Veedurías Ciudadanas</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-gerentes-publicos">Curso para Gerentes PÃºblicos</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-mipg">Curso MIPG</a> <a class="dropdown-item" href="https://www.funcionpublica.gov.co/web/eva/curso-de-empleo-publico">Curso de Empleo PÃºblico</a> </div>
+          </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/eva/es/formatos-administracion-publica">Formatos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/contactenos">Contáctenos</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="https://www.funcionpublica.gov.co/web/eva/preguntas-frecuentes">Preguntas frecuentes</a> </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  
+  <!---breadcrumb-->
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb"  id="spanmiga" >
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>
+        <li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>
+		<li class="breadcrumb-item active" aria-current="page">Normas de la Función Pública</li>
+      </ol>
+    </nav>
+  </div>
+  </div>
+  <!-- End Breadcrumbs --> 
+
+</header>
+
+<!---End header-->
+	
+	<script>
+	
+
+
+	
+	
+	
+	function Scrolldown() {
+			window.scroll(0,-30); 
+	}
+	function eliminateDuplicates(arr) {
+				//console.log(arr);
+			  var i,
+				  len=arr.length,
+				  out=[],
+				  obj={};
+
+			  for (i=len-1;i>=0;i--) {
+					obj[arr[i]]=0;
+			  }
+			  //console.log(obj);
+			  for (i in obj) {
+					out.push(i);
+					//console.log(i);
+			  }
+			  out.reverse();
+			  return out;
+	}
+		
+	function mostrar_ocultar_jurisprudencia(iddiv){
+		if(document.getElementById("juris"+iddiv).style.display=='none'){
+			document.getElementById("juris"+iddiv).style.display='block';
+		}else{
+			document.getElementById("juris"+iddiv).style.display='none';
+		}
+	}
+	
+	if (sessionStorage.migapan) {
+				sessionStorage.migapan = sessionStorage.migapan + '+Decreto 341/88|49123';
+				var normas = sessionStorage.migapan.split('+');
+				normas = eliminateDuplicates(normas);
+				sessionStorage.migapan = normas.join('+');
+	} else {
+				sessionStorage.migapan = 'Decreto 341/88|49123';
+	}
+	var migadepan = sessionStorage.migapan.split("+");
+	var txt_miga='<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva">EVA</a></li>'+
+        '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/web/eva/gestor-normativo">Gestor Normativo</a></li>'+
+	    '<li class="breadcrumb-item"><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/consulta_avanzada.php">Consulta</a></li>';
+	for (j=0;j<migadepan.length;j++) {
+		var xnorma=migadepan[j].split("|");
+		txt_miga+='<li class="breadcrumb-item"><a href="/eva/gestornormativo/norma.php?i='+xnorma[1]+'">'+xnorma[0]+'</a></li>'; 
+	}
+	document.getElementById("spanmiga").innerHTML=txt_miga;
+	//document.getElementById("result").innerHTML = "You have clicked the button " +
+	//sessionStorage.migapan + " time(s) in this session.";
+
+	function mostrarMensajeNoDisponible() {
+		alert("Esta funcionalidad no está disponible por el momento.");
+	}
+	
+	</script>
+	<style>
+		h2,h3,h4 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.titulo-norma{
+			  font-size: 2.441em;
+			  text-align: left;
+			}
+		h1 {
+			  text-align: center;
+			      font-size: 1em;
+			}
+		.jurisprudencia a {
+			color: #007bff!important;
+		}
+		ol {
+			padding-inline-start: 20px;
+		}
+	</style>
+  	
+  <main class="main"> 
+  <!-- Breadcrumbs -->
+  
+  <!-- getRealIP 0.0.0.0, 0.0.0.0-->  <!-- cache: cache/49123-20151201000000.fp -->  
+  
+  <div class="container">
+    <h2 class="titulo-norma"><strong>Decreto 341 de 1988</strong></h2>  
+  <div class="row" style="margin-top: 4rem">
+  <!--col left-->
+        <div class="col-lg-3 col-md-12">
+							
+		<a href="norma_pdf.php?i=49123" target="_blank">
+		<!--<a href="#" onclick="mostrarMensajeNoDisponible(); return false;" target="_blank">-->
+			<button type="button" class="btn btn-yellow">Descargar PDF</button>
+		</a>
+					 <!--accordion-->
+      <div class="accordion" id="accordion">
+	  <div class="card-accordion">
+	  <div class="card-header" id="headingOne">
+	  <h5 class="mb-0">
+	  <button class="btn btn-link collapsed  btn-accordion" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+          Fechas
+        </button>
+	  </h5>
+	  </div>
+	  <div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
+      <div class="card-body">
+			<p>Fecha de Expedición: 25 de febrero de 1988</p>
+			<p class="subrayado2"></p>
+			<p>Fecha de Entrada en Vigencia: 25 de febrero de 1988</p>
+			<p class="subrayado2"></p>
+			<p>Medio de Publicación: Diario Oficial 38229 de febrero 25 de 1988</p>
+			<p class="subrayado2"></p>
+      </div>
+    </div>
+	  </div>
+	  
+	  <div class="card-accordion">
+			<div class="card-header" id="headingTwo">
+			  <h5 class="mb-0">
+				<button class="btn btn-link collapsed ; btn-accordion" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+				 Temas (4)
+				</button>
+			  </h5>
+			</div>
+			
+			<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+			  <div class="card-body">
+			  				  <h5 class="txt-18">RÉGIMEN ESPECIAL DE LA SUPERINTENDENCIA</h5> 
+				  <h6>- Subtema: Superintendencia del Subsidio Familiar</h6>
+				  
+				  				  <p>Reglamentan la Ley 25 de 1981 "por la cual se crea la superintendencia del subsidio familiar y se dictan otras disposiciones", y la Ley 21 de 1982 "por la cual se modifica el régimen del subsidio familiar y se dictan otras disposiciones”.</p>
+										
+								  				  <h5 class="txt-18">SUBSIDIO FAMILIAR DE VIVIENDA</h5> 
+				  <h6>- Subtema: Requisitos</h6>
+				  
+				  				  <p>Establece los medios adecuados para acreditar las calidades requeridas por la ley, la fijación y cálculo de la cuota monetaria, el límite de remuneración cuando el trabajador tiene vínculos laborales con más de un empleador, el tiempo a considerar cuando la jornada del trabajador es fija diaria o variable; enumera los casos en que es necesario un concepto previo del Ministerio de Trabajo y Seguridad Social o del Instituto de Seguros Sociales o de la caja Nacional de Previción Social o de un médico legista.</p>
+										
+								  				  <h5 class="txt-18">SUPERINTENDENCIA DEL SUBSIDIO FAMILIAR</h5> 
+				  <h6>- Subtema: Cajas de Compensación Familiar</h6>
+				  
+				  				  <p>Establece los elementos y procedimientos que deben efectuarse ante la Superintendencia del Subsidio Familiar para constituir una caja de compensación familiar, con sus correspondientes términos; así como los pasos que deben ser ejecutados por la caja de compensación familiar luego de que le ha sido aprobada y reconocida la personería jurídica; el funcionamiento coordinado de las asambleas generales entre las cajas y la superintendencia; la organización del consejo directivo; las funciones del revisor fiscal; el funcionamiento para las solicitudes de afiliación, retiros, suspensiones y/o expulsiones. Fija el manejo sobre los activos fijos de las entidades vigiladas y la reserva legal. Reglamenta los planes y programas de inversión estudiados por las cajas, los cuales antes de su ejecución deben contar con un estudio y aprobación de la Superintendencia de Subsidio Familiar, entidad competente para ejercer la inspección y vigilancia de los organismos encargados de recaudar los aportes y pagar las asignaciones del Subsidio Familiar.  </p>
+										
+								  				  <h5 class="txt-18">SUPERINTENDENCIA DEL SUBSIDIO FAMILIAR</h5> 
+				  <h6>- Subtema: Estructura Orgánica</h6>
+				  
+				  				  <p>Por el cual se reglamenta la Ley 25 de 1981 por la cual se crea la Superintendencia del Subsidio Familiar y se dictan otras disposiciones, y la Ley 21 de 1982 por la cual se modifica el régimen del subsidio familiar y se dictan otras disposiciones.</p>
+										
+								  			  </div>
+			</div>
+	</div>
+	  
+		
+	
+	 <div class="card-accordion">
+    <div class="card-header" id="headingThree">
+      <h5 class="mb-0">
+		<button class="btn btn-link collapsed; btn-accordion" data-toggle="collapse" data-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+          Vigencias(0)
+        </button>
+      </h5>
+    </div>
+    <div id="collapseThree" class="collapse  show" aria-labelledby="headingThree" data-parent="#accordion">
+      <div class="card-body">
+	  	  <p class="subrayado2"></p>
+      </div>
+    </div>
+  </div> 
+
+  </div>
+	   <!--end accordion-->
+	  </div>
+	  
+	  <!--end col left-->
+
+<!--col right-->
+<div class="col-lg-9 col-md-12">
+
+			
+											
+						
+						
+											<div class="alert alert-dismissible alert-info">
+												  <!-- <button type="button" class="close" data-dismiss="alert">X</button> -->
+												  <p ><small>Los datos publicados tienen propósitos exclusivamente informativos. El Departamento Administrativo de la Función Pública no se hace responsable de la vigencia de la presente norma. Nos encontramos en un proceso permanente de actualización de los contenidos.</small></p>
+											</div>
+
+
+	<div class="descripcion-contenido">
+		
+
+
+
+
+
+
+
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DECRETO 341 DE 1988</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>(Febrero&nbsp;25)</B></P><B><I style="mso-bidi-font-style: normal">
+<P align=center>&nbsp;<A href="norma.php?i=73140#25">Reglamenta la Ley 25 de 1981</A>, <A href="norma.php?i=4827#21">Reglamenta la Ley 21 de 1982.</A></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center>&#8220;Por el cual se reglamentan la ley 25 de 1981 "por la cual se crea la superintendencia del subsidio familiar y se dictan otras disposiciones", y la ley 21 de 1982 "por la cual se modifica el régimen del subsidio familiar y se dictan otras disposiciones&#8221;</I></B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL PRESIDENTE DE LA REPÚBLICA DE COLOMBIA,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>En ejercicio de sus facultades, en especial las que le confiere el numeral 3º, del artículo 120 de la Constitución Política, y</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CONSIDERANDO:</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Que el importante desarrollo alcanzado por el sistema del Subsidio Familiar, hace necesario la expedición de disposiciones que permitan el adecuado funcionamiento de las cajas de compensación familiar, la eficacia de los mecanismos de control y el cumplimiento de las leyes sociales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Que las cajas de compensación familiar son instrumento primordial para la redistribución del ingreso en favor de los trabajadores de menores recursos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Que el control que el Estado ejerce sobre las entidades encargadas de recaudar los aportes y pagar las asignaciones del Subsidio Familiar, debe estar dirigido a que en la gestión de las cajas de compensación familiar prevalezca el interés social, sin olvidar las causas que dieron origen a la creación del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Que el manejo de los recursos financieros a cargo de las cajas de compensación familiar, debe redundar en beneficios directos para el sector laboral al que la ley ha querido conceder recursos suplementarios, y</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Que el actual Gobierno es consciente de la importancia que dentro del sector social desempeñan las cajas de compensación familiar, y que por lo tanto estima que la expedición de un estatuto que clarifique las relaciones entre aquéllas y el Estado, contribuye al mejor desempeño de las cajas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DECRETA:</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO I. </B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CONSTITUCION DE LAS CAJAS DE COMPENSACION FAMILIAR.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp1 name=1>&nbsp;</A>ARTÍCULO 1º&nbsp;</B>La constitución de una caja de compensación familiar, deberá hacerse con arreglo a lo dispuesto en los artículos 39, 40 y 41 de la Ley 21 de 1982.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los interesados deberán reunirse y suscribir el acta de constitución respectiva.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El acta de constitución deberá expresar:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. El nombre y domicilio de la persona jurídica que se constituye.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Nombre de las personas naturales o jurídicas que constituyen la respectiva entidad con la correspondiente identificación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La existencia y representación de las personas jurídicas constituyentes será debidamente acreditada y los documentos pertinentes harán parte del acta.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. La forma de elección e integración de la junta directiva provisional, con indicación del nombre e identificación de los elegidos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Nombre, identificación y domicilio del Director administrativo provisional.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Forma de elección y nombre del revisor fiscal y su suplente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Texto y forma de aprobación de los estatutos de la corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp2 name=2>&nbsp;</A>ARTÍCULO 2º&nbsp;</B>El Director Administrativo provisional, efectuará los trámites correspondientes para la aprobación y reconocimiento de la personería jurídica de la corporación ante la Superintendencia del Subsidio Familiar a la cual remitirá la siguiente documentación:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Solicitud escrita sobre aprobación y reconocimiento de la corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Original y copia del acta de constitución suscrita por los constituyentes de la corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Estudio de factibilidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp3 name=3>&nbsp;</A>ARTÍCULO 3º</B>&nbsp;El estudio de factibilidad deberá contener:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Relación de empleadores con indicación del número de trabajadores a su servicio.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Relación de trabajadores beneficiarios de la prestación del Subsidio Familiar por empleador constituyente, con indicación del número de personas a cargo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Valor de la nómina mensual de salarios por empleador.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Cálculo de los aportes a recaudar por la nueva corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Proyección de la distribución de los aportes y gastos de administración, instalación y funcionamiento.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Sustentación sobre la conveniencia económica y social de la nueva corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp4 name=4>&nbsp;</A>ARTÍCULO 4º&nbsp;</B>Recibida la solicitud de aprobación y reconocimiento de la personería jurídica de la corporación por parte de la Superintendencia del Subsidio Familiar, ésta dispondrá del término de un mes para estudiar la petición.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Si la Superintendencia del Subsidio Familiar encontrare incompleta la documentación, lo comunicará por escrito al interesado con indicación de las deficiencias encontradas a efecto de que sean subsanadas dentro de los dos (2) meses siguientes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En caso de que el interesado no dé respuesta a las observaciones efectuadas por la Superintendencia dentro del término expresado, se entenderá que ha desistido de su solicitud.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Las peticiones que fueron objeto de corrección o adición oportuna, serán decididas dentro de los quince (15) días siguientes al hecho respectivo, mediante resolución motivada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp5 name=5>&nbsp;</A>ARTÍCULO 5º&nbsp;</B>La resolución que apruebe y reconozca la personería jurídica de una corporación, tendrá vigencia y surtirá efectos a partir de la publicación en el DIARIO OFICIAL, por cuenta de la respectiva entidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Toda la documentación se conservará en los archivos de la Superintendencia.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp6 name=6>&nbsp;</A>ARTÍCULO 6º&nbsp;</B>Ejecutoriada la resolución de aprobación y reconocimiento de personería jurídica de una corporación, la entidad convocará a asamblea general dentro de los dos (2) meses siguientes, en la cual se elegirán los miembros del consejo directivo que fueren de su competencia y Revisor Fiscal y suplente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Dentro del mismo término, el Ministerio de Trabajo y Seguridad Social procederá a designar los miembros del Consejo Directivo, representantes de los trabajadores.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp7 name=7>&nbsp;</A>ARTÍCULO 7º&nbsp;</B>De conformidad con lo preceptuado en los artículos 46 y 48 de la Ley 21 de 1982, toda caja de compensación familiar estará dirigida por la asamblea general de afiliados, el Consejo Directivo y el Director Administrativo: tendrá un Revisor Fiscal principal y su respectivo suplente, elegidos por la asamblea general, con las calidades y los requisitos que la ley exige para ejercer las funciones que les son propias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO II</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>ASAMBLEA GENERAL.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp8 name=8>&nbsp;</A>ARTÍCULO 8º</B>&nbsp;La asamblea General está conformada por la reunión de los afiliados hábiles o de sus representantes debidamente acreditados. Es la máxima autoridad de la corporación, sus decisiones son obligatorias y cumplen las funciones que les señalan la ley y los estatutos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp9 name=9>&nbsp;</A>ARTÍCULO 9º</B>&nbsp;Las reuniones de la asamblea general pueden ser ordinarias o extraordinarias y se realizarán de conformidad con lo dispuesto en el presente Decreto y los estatutos de la respectiva caja de compensación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp10 name=10>&nbsp;</A>ARTÍCULO 10º.</B>&nbsp;La asamblea general deberá ser convocada por lo menos con diez (10) días hábiles de anticipación a la fecha de su celebración, en la forma estatutariamente prevista. Si los estatutos no prevén un procedimiento sobre el particular, se hará mediante aviso publicado en un periódico de amplia circulación en el domicilio principal de la corporación, o a través de comunicación dirigida a cada uno de sus afiliados suscrita por quien la convoque.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La convocatoria debe indicar el orden del día propuesto, el sitio, la fecha, la hora de la reunión, la forma y términos para presentación de poderes, inscripción de candidatos e inspección de libros y documentos; así como la fecha límite para pago de quienes deseen ponerse a paz y salvo con la corporación para efectos de la asamblea.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp11 name=11>&nbsp;</A>ARTÍCULO 11.</B>&nbsp;Las cajas de compensación familiar informarán mediante comunicación dirigida al Superintendente del Subsidio Familiar, con no menos de tres (3) días hábiles de anticipación, toda convocatoria a asamblea general, en la forma como haya sido efectuada a los afiliados, con el fin de que dicha entidad si lo estima conveniente designe un delegado.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp12 name=12>&nbsp;</A>ARTÍCULO 12.</B>&nbsp;Las asambleas ordinarias serán convocadas así:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Por los órganos de la caja previstos en los respectivos estatutos, dentro de los seis primeros meses del año.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Por orden de la Superintendencia del Subsidio Familiar en caso de no haberse efectuado la reunión en la forma contemplada en el numeral anterior.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp13 name=13>&nbsp;</A>ARTÍCULO 13.</B>&nbsp;La asamblea general ordinaria deberá realizarse anualmente y ocuparse entre otros de los siguientes aspectos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Informe del Director Administrativo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Informe del Revisor Fiscal y consideración del balance del año precedente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Elección de consejeros representantes de los empleadores y de Revisor Fiscal principal y suplente, cuando exista vencimiento del período estatutario.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Fijación del monto hasta el cual puede contratar el Director Administrativo sin autorización del Consejo Directivo, conforme a lo dispuesto en el numeral 9º del artículo 54 de la Ley 21 de 1982.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp14 name=14>&nbsp;</A>ARTÍCULO 14</B>. Lo ocurrido en las reuniones de la asamblea general de afiliados se hará constar en el libro de actas respectivo. Cada una de las actas será aprobada por la asamblea en la misma sesión o por una comisión designada para tal efecto dentro de los diez días siguientes a su celebración. Las actas se firmarán por el Presidente de la Asamblea y el Secretario.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Cada acta se encabezará con el número de orden correspondiente y deberá indicar el lugar, la fecha y la hora de la reunión: la forma de convocatoria; el número de miembros o afiliados hábiles presentes, con indicación de los casos de representación; los asuntos tratados; las decisiones adoptadas; las proposiciones aprobadas, negadas o aplazadas, con indicación del número de votos emitidos a favor, en contra en blanco o nulos; las constancias escritas presentadas por los asistentes durante la reunión; las designaciones efectuadas; la fecha y hora de terminación, y en general, todas las circunstancias que suministren una información clara y completa sobre el desarrollo de la asamblea.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp15 name=15>&nbsp;</A>ARTÍCULO 15.</B>&nbsp;El libro de actas de las reuniones de la asamblea general será registrado ante la Superintendencia del Subsidio Familiar. La copia de las actas, autorizada por el Director Administrativo, será prueba suficiente de los hechos consignados en ellas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Director Administrativo enviará a la Superintendencia del Subsidio Familiar, dentro de los quince (15) días siguientes al de la reunión una copia autorizada del acta de la respectiva asamblea.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp16 name=16>&nbsp;</A>ARTÍCULO 16.</B>&nbsp;Las reuniones extraordinarias se realizarán por convocatoria que haga el Consejo Directivo, el Director Administrativo, el Revisor Fiscal o por solicitud escrita de un número plural de afiliados que represente por lo menos una cuarta parte del total de los miembros hábiles de la corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp17 name=17>&nbsp;</A>ARTÍCULO 17.</B>&nbsp;El Superintendente del Subsidio Familiar, podrá convocar a reunión extraordinaria de la asamblea general de una caja de compensación familiar cuando a su juicio se presenten circunstancias que así lo ameriten.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp18 name=18>&nbsp;</A>ARTÍCULO 18.</B>&nbsp;Las decisiones que adopte la asamblea requieren, por regla general, la mayoría simple de votos de los afiliados hábiles presentes en la reunión, sin perjuicio de las mayorías calificadas que establezcan las normas legales y estatutarias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp19 name=19>&nbsp;</A>ARTÍCULO 19.</B>&nbsp;La asamblea general de afiliados podrá sesionar válidamente y adoptar decisiones con el quórum que los estatutos indiquen. En silencio de éstos se requerirá el 25% de los afiliados hábiles.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp20 name=20>&nbsp;</A>ARTÍCULO 20.</B>&nbsp;Transcurrida la hora señalada para la reunión si no hay quórum para deliberar y decidir, la asamblea podrá sesionar válidamente iniciando su deliberación dentro de la hora siguiente y podrá adoptar decisiones con cualquier número de afiliados hábiles presentes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Pasada la oportunidad anterior si no se realiza la asamblea general, será necesario proceder a nueva convocatoria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp21 name=21>&nbsp;</A>ARTÍCULO 21.</B>&nbsp;Cada afiliado por el solo hecho de serlo tiene derecho en las reuniones de la asamblea a un (1) voto, por lo menos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los estatutos de cada caja podrán adoptar sistemas de votación ponderada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En todo caso deberá tenerse en cuenta el número de trabajadores beneficiarios vinculados laboralmente a la empresa afiliada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp22 name=22>&nbsp;</A>ARTÍCULO 22.</B>&nbsp;Las decisiones que adopte la asamblea general con plena observancia de los requisitos de convocatoria y quórum de liberatorio y decisorio, exigidos por las normas legales y estatutarias, obligan a todos los miembros o afiliados de la caja de compensación familiar, siempre y cuando tengan carácter general y guarden armonía con la ley y con los estatutos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp23 name=23>&nbsp;</A>ARTÍCULO 23.</B>&nbsp;Las decisiones que se adopten sin observancia de los requisitos de convocatoria y quórum, sin el número de votos establecido legal o estatutariamente o excediendo el objeto legal de las cajas de compensación familiar, no serán válidas, previa calificación de la Superintendencia del Subsidio Familiar. El cumplimiento de las adoptadas con carácter individual no podrá exigirse a los afiliados ausentes o disidentes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp24 name=24>&nbsp;</A>ARTÍCULO 24</B>. Todo afiliado a la corporación puede hacerse representar en las reuniones de la asamblea mediante poder escrito.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Se estará a lo dispuesto en los respectivos estatutos para la inscripción de participantes con la calidad de afiliados hábiles y la presentación de poderes ante la dependencia de la caja señalada en la convocatoria.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Cada poder deberá ser presentado por quien lo otorga, o estar autenticado ante autoridad competente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Cuando la caja tenga oficinas en diferentes municipios los poderes podrán ser presentados en éstas por los respectivos afiliados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp25 name=25>&nbsp;</A>ARTÍCULO 25.</B>&nbsp;Para efectos de las asambleas generales de las cajas de compensación familiar, son afiliados hábiles aquéllos que al momento de la celebración de la reunión ordinaria o extraordinaria, se hallen en pleno goce de los derechos que su calidad les otorga de conformidad con la ley y los estatutos de la respectiva corporación y se encuentren a paz y salvo con ésta por todo concepto, en relación con las obligaciones exigibles.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp26 name=26>&nbsp;</A>ARTÍCULO 26.</B>&nbsp;Las decisiones de las asambleas podrán objetarse ante la Superintendencia dentro del mes siguiente a la fecha de la reunión. Esta facultad podrá ejercerse por cualquier afiliado hábil de la corporación, por el Revisor Fiscal, por el funcionario delegado por parte de la misma Superintendencia para presenciar el desarrollo de la asamblea o por cualquier persona que acredite un interés legítimo para ello.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO III.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CONSEJO DIRECTIVO.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 27.</B>&nbsp;La elección de consejeros en representación de los empleadores se efectuará mediante el sistema de cuociente electoral. Cuando se trate de la provisión de un solo renglón, se elegirá por el mayor número de votos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp28 name=28>&nbsp;</A>ARTÍCULO 28.</B>&nbsp;En caso de presentarse empate en la votación para la elección de Consejeros directivos se preferirá para la designación al afiliado que ocupe un mayor número de trabajadores beneficiarios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp29 name=29>&nbsp;</A>ARTÍCULO 29.</B>&nbsp;La inscripción de listas para la elección de Consejo Directivo debe hacerse por escrito, contener el nombre de los principales y sus suplentes personales, llevar la constancia de aceptación de los incluidos en ella, el nombre de la persona jurídica a la cual representan, y el número de identificación en caso de ser personas naturales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Las listas deben inscribirse ante la Secretaría de la respectiva caja de compensación familiar o la dependencia que se indique en la convocatoria. El término para dicha inscripción será el señalado en los estatutos de cada corporación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp30 name=30>&nbsp;</A>ARTÍCULO 30.</B>&nbsp;Los estatutos de las cajas señalarán el período de los consejos directivos junto con la fecha de iniciación del mismo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Sin embargo, el ejercicio de las funciones de los miembros de los consejos directivos requiere la previa posesión en el cargo en los términos del artículo 25 de la Ley 25 de 1981, y hasta entonces habrá prórroga automática de quienes estén desempeñándolos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 31.</B>&nbsp;La calidad de representante de los trabajadores en los consejos directivos de las cajas de compensación familiar subsistirá mientras conserven la condición de beneficiarios directos del subsidio familiar en la respectiva caja, de conformidad con los artículos 18 de la Ley 21 de 1982 y 3º de la Ley 31 de 1984.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 32.&nbsp;</B>Las listas de trabajadores a que se refiere el artículo 3º de la Ley 31 de 1984, deberán ser presentadas por las centrales obreras con personería jurídica reconocida, con indicación de los nombres completos de sus integrantes, su identificación, el nombre de la empresa o empleador con quien se encuentren vinculados laboralmente, la constancia de aceptación de su inclusión en la lista y la certificación de su vinculación laboral expedida por el empleador y de afiliación de éste a la caja. Se adicionarán copias de las hojas de servicio respectivas, así como la constancia sobre la calidad de beneficiario del subsidio familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp33 name=33>&nbsp;</A>ARTÍCULO 33.</B>&nbsp;La vacante definitiva de un miembro principal del Consejo Directivo será llenada por el respectivo suplente hasta la finalización del período estatutario.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La vacante de un miembro principal y su suplente será llenada por la asamblea general o el Ministerio de Trabajo según el caso.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp34 name=34>&nbsp;</A>ARTÍCULO 34.</B>&nbsp;La representación de los empleadores afiliados en los consejos directivos de las cajas de compensación familiar, se entenderá vacante por desafiliación del respectivo patrono.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp35 name=35>&nbsp;</A>ARTÍCULO 35.</B>&nbsp;Los consejeros suplentes sólo actuarán en las reuniones del Consejo Directivo, en ausencia del respectivo principal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp36 name=36>&nbsp;</A>ARTÍCULO 36.</B>&nbsp;La prohibición de parentesco señalada en el artículo 53 de la Ley 21 de 1982 se predica en relación tanto de los miembros del Consejo Directivo entre sí, como de éstos con el Director Administrativo y el Revisor Fiscal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Están inhabilitados para desempeñar cargos en las cajas de compensación familiar, los parientes dentro del cuarto grado de consanguinidad, segundo de afinidad y primero civil de los funcionarios del nivel directivo, asesor y ejecutivo de la Superintendencia del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO IV.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>REVISOR FISCAL.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp37 name=37>&nbsp;</A>ARTÍCULO 37.</B>&nbsp;El Revisor Fiscal presentará a la asamblea general un informe que deberá expresar:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Si los actos de los órganos de la caja de compensación se ajustan a la ley, los estatutos y a las órdenes o instrucciones de la asamblea y de la Superintendencia del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Si la correspondencia, los comprobantes de las cuentas y los libros de actas en su caso, se llevan y se conservan debidamente, y</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Si hay y son adecuadas las medidas de control interno y de conservación y custodia de los bienes de la caja de compensación familiar o de terceros, recibidos a título no traslaticio de dominio.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp38 name=38>&nbsp;</A>ARTÍCULO 38.</B>&nbsp;El dictamen o informe del Revisor Fiscal sobre los estados financieros deberá expresar, por lo menos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Si ha obtenido las informaciones necesarias para cumplir sus funciones.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Si en el curso de la revisión se han seguido los procedimientos aconsejables por la técnica de la interventoría de cuentas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Si, en su concepto, la contabilidad se lleva conforme a las normas legales y a la técnica contable y si las operaciones registradas se ajustan a los estatutos, a las decisiones de la asamblea o Consejo Directivo y a las directrices impartidas por el Gobierno Nacional o por la Superintendencia del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Si el balance y el estado de pérdidas y ganancias han sido tomados fielmente de los libros y si, en su opinión, el primero presenta en forma fidedigna, de acuerdo con las normas de contabilidad generalmente aceptadas, la respectiva situación financiera al terminar el período revisado y el segundo refleja el resultado de las operaciones en dicho período.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. La razonabilidad o no de los estados financieros y las reservas o salvedades que tengan sobre la fidelidad de los mismos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6 Las recomendaciones que deban implementarse para la adecuada gestión de la entidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO V.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>AFILIACIONES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 39.&nbsp;</B>Para efectos de la afiliación a que hace relación el artículo 57 de la Ley 21 de 1982, las solicitudes presentadas por los empleadores deberán acompañar los siguientes documentos:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Comunicación escrita dirigida a la respectiva caja de compensación familiar, en la que informe: nombre del empleador, domicilio, identificación, lugar donde se causen los salarios y manifestación sobre si estaba o no afiliado a alguna caja de compensación familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Prueba de la existencia y representación legal tratándose de personas jurídicas. En el caso de las personas naturales bastará la presentación de la cédula de ciudadanía.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Certificado de paz y salvo en el caso de afiliación anterior a otra Caja.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Relación de trabajadores y salarios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La solicitud se radicará por la respectiva caja.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp40 name=40>&nbsp;</A>ARTÍCULO 40.</B>&nbsp;Las cajas de compensación familiar fijarán en sus sedes, en lugares visibles al público, los requisitos de afiliación de que trata el presente Decreto, con indicación del lugar donde recibirá la documentación, así como del término para resolver la solicitud.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp41 name=41>&nbsp;</A>ARTÍCULO 41.&nbsp;</B>Las cajas de compensación familiar no podrán destinar recursos, ni efectuar campañas para promover la desafiliación de empleadores afiliados a otras cajas o que impliquen competencia desleal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp42 name=42>&nbsp;</A>ARTÍCULO 42.</B>&nbsp;Son afiliados a una caja de compensación familiar los empleadores que por cumplir los requisitos establecidos y los respectivos estatutos de la Corporación, hayan sido admitidos por su Consejo Directivo o por su Director Administrativo, cuando le haya sido delegada tal facultad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La calidad, derechos y obligaciones de miembro o afiliado se adquieren a partir de la fecha de comunicación de su admisión y su carácter es personal e intransferible.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los estatutos de las cajas de compensación señalarán los derechos y las obligaciones de sus miembros o afiliados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><A name=ver_207928></A><B><A id=sp43 name=43>&nbsp;</A>ARTÍCULO 43.</B>&nbsp;Para efectos de la aplicación del artículo 15 de la Ley 21 de 1982, se entiende que sólo en ausencia de una caja de compensación familiar que funcione en la ciudad o localidad donde se causen los salarios, el empleador podrá optar por una caja que funcione dentro de la ciudad o localidad más próxima dentro de los límites de los respectivos departamentos, intendencias o comisarías.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Se entiende que una caja opera en una localidad cuando cumpla con las funciones señaladas en el artículo 41 de la Ley 21 de 1982, especialmente en lo que respecta al pago de subsidio en dinero, especie y servicios a los trabajadores beneficiarios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp44 name=44>&nbsp;</A>ARTÍCULO 44.</B>&nbsp;Para definir cuál es la caja de compensación más cercana a determinada ciudad o localidad, se tendrá en cuenta el número de kilómetros por carretera con servicio público de transporte establecido.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En los casos en que no exista carretera con la condición mencionada, o haya comunicación fluvial o aérea de servicio público que demande menor tiempo y dinero para el trabajador, se tomará como base el medio que resulte más favorable a éste.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En caso de duda, la Superintendencia se pronunciará sobre el particular, con base en concepto de la Secretaría de Obras Públicas de la región o la entidad oficial competente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 45.</B>&nbsp;La Caja de Crédito Agrario, Industrial Minero, sólo podrá recibir empleadores de sectores diferentes al primario y agro-industrial, en aquellas ciudades o localidades donde no funcionen cajas de compensación familiar, siempre y cuando haya sido autorizada a prestar servicios en la forma establecida en el inciso final del artículo 77 de la Ley 21 de 1982.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp46 name=46>&nbsp;</A>ARTÍCULO 46.</B>&nbsp;La suspensión de afiliado de que trata el artículo 45 de la Ley 21 de 1982 se produce por mora en el pago de los aportes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Las cajas de compensación familiar, mientras subsista la suspensión, podrán prestar servicios a los trabajadores de la empresa suspendida.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Para efectos de la expulsión se entiende que hay reincidencia en la mora cuando el respectivo empleador deje de cancelar tres (3) mensualidades consecutivas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp47 name=47>&nbsp;</A>ARTÍCULO 47.</B>&nbsp;La calidad de afiliado se pierde por retiro voluntario o por expulsión mediante decisión motivada del Consejo Directivo de la caja de compensación familiar, fundada en causa grave.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Corresponde al Consejo Directivo adoptar el procedimiento para la expulsión de afiliados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><A name=ver_207933></A><B><A id=sp48 name=48>&nbsp;</A>ARTÍCULO 48.</B>&nbsp;El afiliado de una caja de compensación familiar puede desafiliarse mediante aviso escrito dirigido al Consejo Directivo. Las cajas de compensación familiar no podrán exigir un término superior a tres meses para efectos de desafiliación, contados a partir de la fecha de presentación de la solicitud correspondiente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En los casos de suspensión por mora o de expulsión de afiliado, las cajas informarán por escrito al Inspector de Trabajo que tenga competencia en el domicilio del empleador, indicando el número de mensualidades adeudadas, a efecto de que se adopten las providencias del caso.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp49 name=49>&nbsp;</A>ARTÍCULO 49.</B>&nbsp;Cuando el empleador incurso en suspensión o pérdida de la calidad de afiliado a una caja por no pago de aportes, cancele lo debido a la caja, ésta pagará a los trabajadores beneficiarios de aquél tantas cuotas de subsidio cuantas mensualidades haya satisfecho.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En igual obligación estará la caja cuando afilie empleadores que paguen aportes retroactivos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp50 name=50>&nbsp;</A>ARTÍCULO 50.</B>&nbsp;Los empleadores tienen obligación de enviar la respectiva nómina de salarios, cuando lo solicite la caja a que estuvieren afiliados y deben permitirle la revisión de las mismas en la sede de la empresa, o domicilio del patrono.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp51 name=51>&nbsp;</A>ARTÍCULO 51.</B>&nbsp;Las cajas de compensación, el Servicio Nacional de Aprendizaje (SENA), la Escuela Superior de Administración Pública y los trabajadores beneficiarios del empleador desafiliado por mora en el pago de sus aportes, podrán exigir judicialmente el cumplimiento de la obligación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp52 name=52>&nbsp;</A>ARTÍCULO 52.</B>&nbsp;El factor para la liquidación de aportes por concepto de salarios de los trabajadores que cumplan jornada máxima de trabajo no podrá ser inferior al mínimo legal vigente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 53.&nbsp;</B>Los rechazos a solicitudes de afiliación, las admisiones, suspensiones y retiros de afiliados a las cajas de compensación familiar y Caja de Crédito Agrario, Industrial y Minero, serán comunicados al Servicio Nacional de Aprendizaje (SENA), dentro de los diez (10) días siguientes contados a partir de que el respectivo hecho se produzca.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO VI.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>SUBSIDIOS.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp54 name=54>&nbsp;</A>ARTÍCULO 54.</B>&nbsp;Los subsidios en especie deberán brindarse en forma general e igualdad de condiciones para los beneficiarios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 55.</B>&nbsp;Para acreditar las calidades que dan derecho al subsidio familiar será suficiente el medio idóneo previsto por la ley.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp56 name=56>&nbsp;</A>ARTÍCULO 56.</B>&nbsp;La convivencia con los hijos legítimos, naturales, adoptivos e hijastros, con los hermanos huérfanos de padre y con los padres del trabajador, a que se refiere el artículo 27 de la Ley 21 de 1982 no implica la cohabitación permanente entre el trabajador beneficiario y la persona a cargo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 57.</B>&nbsp;La cuota monetaria de subsidio familiar por persona a cargo, se fijará por semestres anticipados a más tardar en los meses de junio y diciembre inmediatamente anteriores al semestre de aplicación y se calculará con base en el presupuesto de recaudos para el respectivo período, dividiendo la suma a repartir entre el número proyectado de personas a cargo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Si después de la aplicación de este procedimiento resultare que las sumas efectivamente pagadas no corresponden al 55% de lo recaudado en el respectivo año, el valor dejado de cancelar deberá contabilizarse como pasivo del ejercicio, a favor de los trabajadores beneficiarios, y se procederá a su cancelación en el primer semestre del siguiente período.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El valor dejado de pagar se distribuirá entre los trabajadores que hayan sido beneficiarios en el respectivo ejercicio y en proporción al número de cuotas a que hayan tenido derecho durante el mismo año.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp58 name=58>&nbsp;</A>ARTÍCULO 58.&nbsp;</B>Para efectos del límite de remuneración a que hace referencia el artículo 20 de la Ley 21 de 1982, en el caso de trabajadores que prestan sus servicios a más de un empleador, se tendrá en cuenta la suma de los valores recibidos en los distintos empleos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 59.</B>&nbsp;En el evento del artículo 24 de la Ley 21 de 1982, si el trabajador tiene jornada fija diaria, se considerarán como laborados con el mismo número de horas, los días correspondientes a descanso o permiso remunerado de ley, convencional o contractual.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En los casos de horario variable cuando deban demostrarse 96 horas de labor al mes para tener derecho al subsidio familiar, se tendrán como laboradas en los días de descanso, el promedio de las horas que figuren en las planillas de control llevadas por el empleador.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 60.</B>&nbsp;La calidad de estudiante a que hace referencia el artículo 28 de la Ley 21 de 1982, se demuestra con certificación de establecimiento docente aprobado provisional o definitivamente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 61.</B>&nbsp;Para efectos del pago de los subsidios contemplados en los artículos 30 y 32 de la Ley 21 de 1982, la invalidez o la disminución de la capacidad física o laboral de los hijos, hermanos y padres del trabajador, será calificada por el servicio de medicina laboral del Ministerio de Trabajo y Seguridad Social o en su defecto por alguna de las siguientes instituciones:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">a) El Instituto de Seguros Sociales, cuando éste brinde el servicio de medicina familiar;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">b) La Caja Nacional de Previsión Social, cuando se trate de empleados públicos y ésta brinde servicios de medicina familiar;</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">c) Por médico legista.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.</B>&nbsp;Se considerarán como establecimientos idóneos para los efectos de la educación o formación profesional especializada, aquellos debidamente autorizados por la autoridad competente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 62.</B>&nbsp;Los trabajadores beneficiarios con derecho a percibir subsidio familiar por los hijos o hermanos huérfanos de padre, menores de 7 años, tendrán la obligación de someterlos a controles de medicina infantil preventiva por lo menos 2 veces al año, en la caja de compensación familiar de afiliación, para lo cual las cajas adecuarán sus respectivos servicios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO VII.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>ASPECTOS GENERALES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp63 name=63>&nbsp;</A>ARTÍCULO 63.&nbsp;</B>Los activos fijos de las entidades vigiladas se depreciarán de conformidad con las disposiciones legales vigentes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp64 name=64>&nbsp;</A>ARTÍCULO 64.</B>&nbsp;El valor de los activos fijos que no se destinen específicamente a programas y servicios sociales se considerará gastos de administración, instalación y funcionamiento a través de la depreciación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp65 name=65>&nbsp;</A>ARTÍCULO 65.</B>&nbsp;Para los efectos del artículo anterior, la adquisición de los activos fijos que no se destinen específicamente a programas y servicios sociales de las cajas de compensación familiar deberá hacerse calculando que el valor de la depreciación que correspondería al activo en el respectivo ejercicio, no genere un exceso sobre el porcentaje autorizado en la ley para gastos de instalación, administración y funcionamiento.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp66 name=66>&nbsp;</A>ARTÍCULO 66.</B>&nbsp;El exceso en que incurran las corporaciones sobre el porcentaje autorizado en el artículo 43, ordinal 2º, de la Ley 21 de 1982, dará lugar a la aplicación de las sanciones legales correspondientes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp67 name=67>&nbsp;</A>ARTÍCULO 67</B>. La apropiación de los rendimientos y productos líquidos de las operaciones que efectúen las cajas de compensación familiar, así como de los remanentes presupuestales de cada ejercicio, deberán hacerla los consejos directivos dentro del semestre siguiente al ejercicio anual que generó los remanentes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Para efectuar el pago del subsidio en dinero, se tendrá como plazo máximo el 31 de diciembre del año siguiente al que arrojó remanentes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Los remanentes producidos en los programas de mercadeo social se sujetarán a las disposiciones tributarias a que hubiere lugar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp68 name=68>&nbsp;</A>ARTÍCULO 68.</B>&nbsp;La reserva legal de las cajas de compensación familiar será hasta del 3% de sus recaudos por concepto de Subsidio Familiar obtenido en el semestre inmediatamente anterior, de conformidad con lo dispuesto en el numeral 3º, del artículo 43 de la Ley 21 de 1982.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La reserva legal sólo podrá ser utilizada para atender oportunamente obligaciones de la caja, hasta la suma fijada por el Consejo Directivo conforme al artículo 58 de la misma ley.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Disminuida o agotada la reserva deberá conformarse nuevamente en los títulos correspondientes, inmediatamente la corporación supere la iliquidez que originó la utilización de aquélla.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 69.</B>&nbsp;Las cajas compensación podrán descontar al Servicio Nacional de Aprendizaje (SENA), hasta el medio por ciento (1/2%) del valor recaudado por concepto de aportes para la institución y utilizar la suma correspondiente para atender sus gastos de instalación, administración y funcionamiento, según lo dispuesto por los artículos 42 y 60 de la Ley 21 de 1982.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 70.</B>&nbsp;Los aportes con destino al Servicio Nacional de Aprendizaje (SENA) recaudados por las cajas de compensación familiar, y la Caja de Crédito Agrario, Industrial y Minero se registrarán en forma separada de los demás ingresos. La entidad recaudadora deberá incluir discriminadamente los datos correspondientes al nombre del empleador, valor y fecha en que se recibe el pago.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Las entidades recaudadoras suministrarán la información anterior periódicamente o cuando el Servicio Nacional de Aprendizaje (SENA) lo solicite.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO VIII.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>INVERSIONES.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 71.</B>&nbsp;De conformidad con el numeral segundo del artículo 54 de la Ley 21 de 1982, los planes y programas de inversión y organización de servicios sociales, aprobados por los consejos directivos de las cajas de compensación familiar, deberán ser sometidos al estudio y aprobación de la Superintendencia del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Efectuada la aprobación respectiva, la inversión y ejecución de los planes será de responsabilidad exclusiva de la Caja.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 72.</B>&nbsp;Las obras y programas sociales que organicen las cajas de compensación familiar, con el fin de atender el pago del subsidio en servicios, estarán dirigidos fundamentalmente a la atención de los trabajadores beneficiarios del subsidio familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Para la aprobación de los planes y programas que emprendan las cajas de compensación familiar, la Superintendencia del Subsidio Familiar examinará:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. La destinación al pago del subsidio en servicios a los trabajadores beneficiarios.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. La ubicación dentro del orden de prioridades a que se refiere el artículo 62 de la Ley 21 de 1982.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. La disponibilidad de recursos económicos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. La localización en zonas de fácil acceso para las clases populares.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp73 name=73>&nbsp;</A>ARTÍCULO 73.</B>&nbsp;La solicitud para aprobación de planes y programas de inversión o de organización de servicios sociales deberá contener:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Petición formal de autorización suscrita por el representante legal de la respectiva entidad.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Copia del acta del Consejo Directivo en que conste la aprobación por la mayoría calificada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Certificado del Revisor Fiscal sobre origen y disponibilidad de recursos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Descripción del proyecto con indicación de objetivos generales y específicos, cobertura proyectada, localización, costos, cuantía de las inversiones y programación de las mismas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. Evaluación social del proyecto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Cuando se trate de adquisición de bienes inmuebles se requerirá avalúo comercial practicado por perito inscrito en entidad oficial.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 74.</B>&nbsp;Para la aprobación o improbación de las negociaciones de bienes inmuebles de propiedad de las entidades vigiladas por la Superintendencia del Subsidio Familiar, aquéllas deberán acreditar:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Avalúo comercial practicado por perito inscrito en entidad oficial.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Justificación de la transacción.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Informe de la destinación que se dará a los recursos.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Copia del acta del Consejo Directivo donde se autorice la transacción, cuando la cuantía lo exija.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 75.</B>&nbsp;De conformidad con el artículo 65 de la Ley 21 de 1982, los programas de vivienda que adelanten las cajas de compensación familiar estarán dirigidos exclusivamente a los trabajadores que carezcan de ella y que tengan la calidad de beneficiarios en los términos del artículo 18 de la misma ley.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp76 name=76>&nbsp;</A>ARTÍCULO 76.</B>&nbsp;Recibida la solicitud de aprobación de un programa de inversión, la Superintendencia deberá estudiarla dentro de los 30 días siguientes a su presentación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Si la Superintendencia encontrare deficiente o incompleta la documentación, lo comunicará por escrito al interesado, con indicación de las deficiencias encontradas a efecto de que sean subsanadas dentro de los dos meses siguientes.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En caso de que el interesado no dé respuesta a las observaciones efectuadas por la Superintendencia dentro del término expresado, se entenderá que ha desistido de su solicitud.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La petición respectiva deberá estudiarse y resolverse dentro de los quince (15) días siguientes, contados a partir del recibo de la documentación corregida, en el evento de haberse formulado observaciones.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CAPÍTULO IX.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>CONTROL DE LA SUPERINTENDENCIA DEL SUBSIDIO FAMILIAR.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp77 name=77>&nbsp;</A>ARTÍCULO 77.</B>&nbsp;Corresponde a la Superintendencia del Subsidio Familiar ejercer la inspección y vigilancia de las entidades encargadas de recaudar los aportes y pagar las asignaciones del Subsidio Familiar, con el propósito de que su constitución y funcionamiento se ajusten a las leyes, los decretos y a los mismos estatutos internos de la entidad vigilada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp78 name=78>&nbsp;</A>ARTÍCULO 78.</B>&nbsp;El Control administrativo, financiero y contable que ejerza el Superintendente del Subsidio Familiar en desarrollo del literal n) del artículo 6º de la Ley 25 de 1981, deberá efectuarse con respeto de la autonomía que las entidades vigiladas tienen para establecer sus sistemas de administración financiera y contable.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>PARÁGRAFO.</B>&nbsp;La Superintendencia del Subsidio Familiar podrá solicitar la información correspondiente en los modelos diseñados para tal efecto.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp79 name=79>&nbsp;</A>ARTÍCULO 79.</B>&nbsp;Las visitas que practique la Superintendencia del Subsidio Familiar en cumplimiento de su función de inspección y vigilancia serán ordinarias y especiales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Serán visitas ordinarias aquéllas que de manera regular efectúe la Superintendencia para verificar el adecuado funcionamiento de las entidades vigiladas y la sujeción a sus planes y programas dentro del marco legal establecido para tal fin.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Serán visitas especiales las realizadas para verificar aspectos específicos de los programas o de la administración de las cajas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp80 name=80>&nbsp;</A>ARTÍCULO 80.</B>&nbsp;Durante las visitas ordinarias se verificarán entre otros aspectos, los relacionados con la situación general de la entidad vigilada, el cumplimiento de los porcentajes legales en el manejo de los recursos, la adecuada prestación de los servicios a su cargo, y el acatamiento al régimen de inhabilidades e incompatibilidades.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">La Superintendencia podrá formular recomendaciones tendientes a preservar el buen funcionamiento de las entidades vigiladas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp81 name=81>&nbsp;</A>ARTÍCULO 81.&nbsp;</B>Las visitas que efectúe la Superintendencia del Subsidio Familiar podrán realizarse de oficio o a petición de parte.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp82 name=82>&nbsp;</A>ARTÍCULO 82.</B>&nbsp;Para ordenar la práctica de las visitas a las entidades vigiladas, el Superintendente del Subsidio Familiar expedirá un acto administrativo en el cual determinará:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. La clase de visita ordenada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. El objeto de la visita.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. El término de duración.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Los funcionarios comisionados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp83 name=83>&nbsp;</A>ARTÍCULO 83.</B>&nbsp;Cuando la Superintendencia del Subsidio Familiar adelante visitas en las entidades vigiladas, motivadas en quejas de parte interesada, se informará al representante legal de la entidad, de las peticiones, documentos allegados, y demás circunstancias que sirvieron de base para ordenar la visita.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp84 name=84>&nbsp;</A>ARTÍCULO 84.</B>&nbsp;Para integrar la comisión de visitadores, la Superintendencia tendrá en cuenta la aptitud e idoneidad profesional de los funcionarios para analizar y decidir sobre los asuntos materia de la visita.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp85 name=85>&nbsp;</A>ARTÍCULO 85.</B>&nbsp;Para la práctica de las visitas a los entes vigilados por la Superintendencia del Subsidio Familiar, los funcionarios comisionados se presentarán en horas hábiles ante el representante legal de la entidad y darán a conocer el objeto de su comisión.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp86 name=86>&nbsp;</A>ARTÍCULO 86.</B>&nbsp;Los funcionarios comisionados por el Superintendente del Subsidio Familiar deberán limitarse estrictamente al objeto de la visita de conformidad con el acto administrativo que la ordene y mantendrán la reserva debida en el manejo de la información.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp87 name=87>&nbsp;</A>ARTÍCULO 87.</B>&nbsp;Las entidades vigiladas por la Superintendencia del Subsidio Familiar prestarán la debida colaboración para la práctica de las visitas que les sean ordenadas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Las copias de la documentación que sea procedente anexar al expediente, deberán ser solicitadas formalmente al representante legal de la entidad visitada o a la persona designada al efecto, las cuales no podrán negarse a suministrarlas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp88 name=88>&nbsp;</A>ARTÍCULO 88.</B>&nbsp;De las visitas practicadas por la Superintendencia del Subsidio Familiar a las entidades por ella vigiladas, se levantará acta en la que se especificarán las situaciones investigadas, las constancias que quieran dejarse, y demás pormenores pertinentes de lo realizado. El acta será firmada por quienes hayan intervenido en la visita. Una copia de la misma deberá ser entregada al representante de la entidad visitada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp89 name=89>&nbsp;</A>ARTÍCULO 89.</B>&nbsp;De toda visita que practique la Superintendencia del Subsidio Familiar, los funcionarios comisionados deberán rendir un informe escrito dentro de los diez (10) días siguientes a la fecha de terminación de la misma.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El informe deberá contener:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Nombre de la entidad visitada y del representante legal.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Relación del acto administrativo que la ordena.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Nombre de los funcionarios comisionados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Los hechos examinados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">5. La documentación incorporada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">6. Las conclusiones y recomendaciones de los funcionarios comisionados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp90 name=90>&nbsp;</A>ARTÍCULO 90.</B>&nbsp;Si del &nbsp;informe presentado se concluye que hay violación de normas legales o estatutarias, el Jefe de la Sección de Visitaduría de la Superintendencia del Subsidio Familiar, dentro de los diez (10) días siguientes correrá pliego de cargos a los presuntos responsables, quienes dispondrán de un término de diez (10) días para presentar los respectivos descargos y las pruebas que pretendan hacer valer.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Recibido los descargos y practicadas las pruebas que se consideren conducentes, el Jefe de la Sección de Visitaduría rendirá informe evaluativo al Superintendente del Subsidio Familiar, dentro de los diez (10) días siguientes, quien dentro de los quince (15) días siguientes tomará las medidas administrativas a que haya lugar, de conformidad con los artículos 13 del Decreto 2463 de 1981 y 15 de la Ley 25 de 1981. Si no hubiere mérito para imponer sanciones, ordenará el archivo del expediente.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp91 name=91>&nbsp;</A>ARTÍCULO 91.</B>&nbsp;El informe evaluativo que presente el Jefe de la Sección de Visitaduría al Superintendente del Subsidio Familiar, deberá contener:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">-Descripción sucinta de los hechos materia de investigación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">-Análisis de los cargos, de los descargos y de las pruebas en que se funde o desvirtúe la responsabilidad de los investigados.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">-Las normas que considere infringidas.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp92 name=92>&nbsp;</A>ARTÍCULO 92.&nbsp;</B>Son casos de grave violación los siguientes:</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">1. Cuando se presente incumplimiento grave de las obligaciones legales.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">2. Cuando se haya rehusado a la exigencia hecha en debida forma, de someter sus actos a la inspección de la Superintendencia del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">3. Cuando se rehusé el cumplimiento de una orden debidamente expedida y notificada de la Superintendencia del Subsidio Familiar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">4. Cuando se persista en la violación de disposiciones legales o reglamentarias después de haberse advertido por la Superintendencia del Subsidio Familiar tal situación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp93 name=93>&nbsp;</A>ARTÍCULO 93.</B>&nbsp;La intervención a que se refiere el artículo 15 de la Ley 25 de 1951, tiene por objeto la adopción de las medidas administrativas que fueren necesarias para subsanar los hechos que hayan dado lugar a aquélla.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">El Superintendente del Subsidio Familiar puede designar agentes especiales para asistirlo en la tarea de administración directa de la entidad intervenida.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">Además, cuando se requiera puede encargar temporalmente la dirección de la entidad intervenida a un particular y emplear los expertos auxiliares y consejeros que considere necesarios, con cargo a la caja intervenida.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp94 name=94>&nbsp;</A>ARTÍCULO 94</B>. Superada la situación que dio lugar a la intervención, ésta debe levantarse en forma inmediata, de oficio o a solicitud de parte.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp95 name=95>&nbsp;</A>ARTÍCULO 95.</B>&nbsp;Si ordenada la intervención de una caja conforme a los artículos anteriores, fuere imposible superar las irregularidades presentadas, la Superintendencia del Subsidio Familiar podrá decretar la suspensión o cancelación de la personería jurídica de la correspondiente entidad vigilada.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt">En este último evento, ordenará la consiguiente liquidación.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp96 name=96>&nbsp;</A>ARTÍCULO 96.</B>&nbsp;Toda decisión que adopte la Superintendencia del Subsidio Familiar en relación con las entidades sometidas a su vigilancia deberá efectuarla mediante resolución debidamente motivada, de conformidad con el Código Contencioso Administrativo.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 97.</B>&nbsp;La interposición del recurso de reposición contra el acto que decrete una intervención administrativa de la Superintendencia del Subsidio Familiar, no suspende la ejecución de dicha medida cautelar.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>NOTA: Declarado NULO por el Consejo de Estado mediante&nbsp;Fallo&nbsp;</B><A href="norma.php?i=49220#F">2019</A><B>&nbsp;de 1992.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B><A id=sp98 name=98>&nbsp;</A>ARTÍCULO 98.</B>&nbsp;Las obligaciones de carácter general que imponga la Superintendencia del Subsidio Familiar en ejercicio de sus funciones serán dispuestas mediante resolución.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO&nbsp;<A id=sp99 name=99>&nbsp;</A>99.</B>&nbsp;<A href="norma.php?i=76953#2337">Derógase el Decreto 2337 de 1982</A> y las demás disposiciones contrarias.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 100</B>. El presente Decreto reforma en lo pertinente los estatutos de las cajas de compensación familiar, de cuya adecuación formal se ocupará la asamblea general que se realice más próxima a su vigencia.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>ARTÍCULO 101.</B>&nbsp;El presente Decreto rige a partir de la fecha de su publicación en el DIARIO OFICIAL.</P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>PUBLÍQUESE Y CÚMPLASE.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>Dado en Bogotá, D. E., a los 25 días del mes de febrero de 1988.</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>VIRGILIO BARCO</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>EL MINISTRO DE TRABAJO Y SEGURIDAD SOCIAL,</B></P>
+<P class=MsoNormal style="MARGIN-BOTTOM: 7.5pt; BACKGROUND: white; TEXT-ALIGN: center; LINE-HEIGHT: 16.9pt" align=center><B>DIEGO YOUNES MORENO.</B></P>
+<P class=MsoNormal style="BACKGROUND: white; TEXT-ALIGN: justify; LINE-HEIGHT: 16.9pt"><B>NOTA: Publicado en el Diario Oficial 38229 de febrero 25 de 1988.</B></P>	</div>
+	
+		
+</div>
+<!--end col right-->
+	  
+  </div>
+    </div>
+  
+  </main>
+	
+	
+    <div class="container">
+
+		<style type="text/css">
+		.stl-1-white-blue-second {
+			background-color: transparent;
+			border: 2px solid #1E3559 !important;
+			color: #1E3559;
+			transition-duration: .4s;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-size: 1.0em;
+			font-weight: 700;
+			display: inline-block;
+		}
+
+		.stl-1-white-blue-second:hover {
+			background-color: #1E3559;
+			color: #fff;
+			border: 2px solid #1E3559;
+			border-radius: 3px;
+			padding: 10px 30px;
+			font-weight: 700;
+			text-decoration: none;
+		}
+
+		.stl-1-white-blue-second:active {
+			background-color: #bfbfbf;
+			color: white;
+		}
+
+		</style>
+		<a href="javascript:history.back(1)">
+			<div class="col-md-4"><button type="submit" class="stl-1-white-blue-second mtop20">Volver Atrás</button>
+			</div>
+		</a>
+</div>
+
+
+<footer class="footer">
+  <div class="menu-gobierno">
+    <div class="container">
+      <div class="row" style="align-items: center">
+        <div class="col-lg-4 col-md-12 text-center mb-5"> <a href="https://www.presidencia.gov.co/" class="logo img-fluid"><img width="40%" src="https://www.funcionpublica.gov.co/documents/418537/37421537/logo-gobierno.png/af775a00-cdd7-3268-7e00-d2d89fabf76b?t=1659904736649" alt="Gobierno de Colombia"/></a> </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <!-- <li><a href="https://www.presidencia.gov.co/">Presidencia</a></li> -->
+            <li><a href="https://www.vicepresidencia.gov.co/">Vicepresidencia</a></li>
+            <li><a href="https://www.minjusticia.gov.co/">MinJusticia</a></li>
+            <li><a href="https://www.mindefensa.gov.co/irj/portal/Mindefensa">MinDefensa</a></li>
+            <li><a href="https://www.mintrabajo.gov.co/web/guest/inicio">MinTrabajo</a></li>
+            <li><a href="https://www.mininterior.gov.co/">MinInterior</a></li>
+            <li><a href="https://minciencias.gov.co/">MinCiencias</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.cancilleria.gov.co/">MinRelaciones</a></li>
+            <li><a href="https://www.minhacienda.gov.co/">MinHacienda</a></li>
+            <li><a href="https://www.minsalud.gov.co/portada-covid-19.html">MinSalud</a></li>
+            <li><a href="https://www.minenergia.gov.co/">MinEnergía</a></li>
+            <li><a href="https://www.mincit.gov.co/">MinComercio</a></li>
+            <li><a href="https://www.mindeporte.gov.co/">MinDeporte</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintic.gov.co/portal/inicio/">MinTIC</a></li>
+            <li><a href="https://www.mineducacion.gov.co/portal/">MinEducacion</a></li>
+            <li><a href="https://www.mincultura.gov.co/Paginas/Inicio.aspx">MinCultura</a></li>
+            <li><a href="https://www.minagricultura.gov.co/paginas/default.aspx">MinAgricultura</a></li>
+            <li><a href="https://www.minambiente.gov.co">MinAmbiente</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3">
+          <ul>
+            <li><a href="https://www.mintransporte.gov.co/">MinTransporte</a></li>
+            <li><a href="http://www.minvivienda.gov.co/">MinVivienda</a></li>
+            <li><a href="https://www.urnadecristal.gov.co/">Urna de Cristal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-menu">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-2">
+          <div class="row text-center align-items-center">
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="https://www.funcionpublica.gov.co/o/Fpublica-2021-theme/images/logos/logofinal_gov.png" class="img-fluid p-2" alt="Logo gov.co"/></a></p>
+            </div>
+            <div class="col-lg-12 col-sm-6 mb-5">
+              <p><a haref="#"><img src="img_nuevo/colombia-co.png" class="img-fluid" alt="Logo Marca Pais Colombia"/></a></p>
+            </div>
+          </div>
+          <div class="d-none d-lg-block">
+            <p style="text-align: left; text-transform: uppercase; font-size: 17px;">entidad del sector</p>
+            <p class="subrayado1"></p>
+            <br>
+            <br>
+            <p><a haref="#"><img src="img_nuevo/logo-esap.png" class="img-fluid" alt="Logo ESAP"/></a></p>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-7">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">función publica</p>
+          <p class="subrayado1"></p>
+          <!--direccion-->
+          <div style="background-image: url(img_nuevo/map2.png); background-repeat: no-repeat;background-position: center top;">
+            <div class="d-flex">
+              <div class="mr-2"> <i class="fa fa-map-marker bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1">Carrera 6 # 12-62,<br>
+                Bogotá D.C.</p>
+            </div>
+            <!--phone-->
+            <div class="d-flex mt-1">
+              <div class="mr-2"> <i class="fa fa-phone bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+              <p class="ml-1"><strong>Código Postal: </strong>111711<br>
+                <strong>Teléfono Conmutador::</strong> (+57) 601 5956600 <br>
+                <strong>Línea gratuita nacional:</strong> 018000931186 <br>
+              </p>
+            </div>
+          </div>
+          <!--url-->
+          <div class="d-flex">
+            <div class="mr-2"> <i class="fa fa-globe bg-white-opacity-0_1 g-color-white-opacity-0_6"></i> </div>
+            <p class="ml-1" style="word-wrap: break-word"><a href="#">www.funcionpublica.gov.co</a> <br>
+              Correo de Contacto: <a href="mailto:eva@funcionpublica.gov.co">eva@funcionpublica.gov.co</a><br>
+              <span class="d-none d-lg-block d-lg-block d-md-block"> Notificaciones judiciales:<br>
+              <a style="word-wrap: break-word" href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">notificacionesjudiciales@funcionpublica.gov.co</a></span> <br>
+            </p>
+          </div>
+          <p class="mt-2" style="text-align: left; text-transform: uppercase; font-size: 17px;">contacto</p>
+          <p class="subrayado1"></p>
+          <p>Horario de atención presencial grupo de Servicio al ciudadano:<br>
+            Lunes a Viernes, 7:30 a.m a 6:00 p.m</p>
+          <p class="border-footer"></p>
+          <p>Recepción de correspondencia:<br>
+            Lunes a viernes, 8:00 am a 4:00 pm Jornada Continua</p>
+          <p class="subrayado2"></p>
+          <!--<p>Línea gratuita nacional: 018000917770</p>-->
+          <p class="subrayado2"></p>
+        </div>
+        <div class="col-lg-4 col-md-5">
+          <p style="text-align: left; text-transform: uppercase; font-size: 17px;">servicios al ciudadano</p>
+          <p class="subrayado1"></p>
+          <p><a href="mailto:notificacionesjudiciales@funcionpublica.gov.co?Subject=Notificación%20judicial" target="_top">Notificaciones judiciales</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="mailto:actosadministrativos@funcionpublica.gov.co?Subject=Notificaciones o comunicaciones de acto administrativo" target="_top">Notificación de actos administrativos</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/notificaciones-a-terceros" target="_top">Notificaciones a terceros</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/denuncias-por-actos-de-corrupci%C3%B3n">Denuncias por actos de corrupción</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/web/intranet/registrosyencuestas">Participación ciudadana</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/preguntas-frecuentes">Preguntas frecuentes</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/formule-su-peticion">Formule su petición PQRS</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/mapa-del-sitio">Mapa del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://mail.office365.com/">Ingreso correo institucional</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/estadisticas-sitio">Estadísticas del sitio</a></p>
+          <p class="subrayado2"></p>
+          <p><a href="https://www.funcionpublica.gov.co/inicio?p_p_id=com_liferay_login_web_portlet_LoginPortlet&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&saveLastPath=false&_com_liferay_login_web_portlet_LoginPortlet_mvcRenderCommandName=%2Flogin%2Flogin">Acceder</a></p>
+          <p class="subrayado2"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--redes sociales-->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 col-lg-6"> <a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso">Política de Privacidad &nbsp; | &nbsp; </a><a href="https://www.funcionpublica.gov.co/politica-de-privacidad-y-condiciones-de-uso"> Términos y condiciones de uso</a> </div>
+        <div class="col-sm-4 col-lg-6 text-left  text-md-right text-xl-right">
+          <nav class="navigation">
+            <ul>
+              <li class="mr-2"><a href="https://www.facebook.com/FuncionPublica" target="_blank" title="Icono facebook"> <i class="fa fa-facebook fa-2x g-color-white-opacity-0_6 link-footer-img"></i></a></li>
+              <li class="mr-2"><a href="https://www.linkedin.com/company/departamento-administrativo-de-la-funci%C3%B3n-p%C3%BAblica" target="_blank" title="Icono Linkedin"> <i class="fa fa-linkedin fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li class="mr-2"><a href="https://twitter.com/dafp_colombia"  target="_blank" title="Icono Twitter"> <i class="fa fa-twitter fa-2x g-color-white-opacity-0_6 link-footer-img" ></i> </a></li>
+              <li><a href="https://www.instagram.com/funcionpublicacolombia/" target="_blank" title="Icono Instagram"> <i class="fa fa fa-instagram fa-2x g-color-white-opacity-0_6 link-footer-img"></i> </a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Optional JavaScript --> 
+<!-- jQuery first, then Popper.js, then Bootstrap JS --> 
+<!-- <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script> -->
+<!-- <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>  -->
+<!-- <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script> 
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>  -->
+
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+
+
+  <!-- Script para mostrar el modal al cargar la página -->
+  <script>
+    $(document).ready(function(){
+      // Verificar si el sessionStorage tiene la fecha guardada
+      var modalShownTime = sessionStorage.getItem('modalShownTime');
+      if (!modalShownTime) {
+        // Si no hay fecha guardada, guardar la fecha actual
+        sessionStorage.setItem('modalShownTime', new Date().getTime());
+      } else {
+        // Si hay fecha guardada, verificar si han pasado 2 minutos desde entonces
+        var currentTime = new Date().getTime();
+		sessionStorage.setItem('modalShownTimeresta', (currentTime - modalShownTime));
+        if ((currentTime - modalShownTime) < (15 * 1000)) {
+          // Si han pasado menos de 2 minutos, no mostrar el modal
+          return;
+        }
+      }
+      // Verificar si el modal existe antes de mostrarlo
+      if ($('#exampleModal').length) {
+        $('#exampleModal').modal('show');
+		sessionStorage.setItem('modalShownTime', new Date().getTime());
+		
+      }
+    });
+  </script>
+  <!-- Lupa del buscador del Header -->
+<script>
+	 $('[name="btnsearch"]').click(function(){
+	  $('[name="_com_liferay_portal_search_web_portlet_SearchPortlet_fm"]').submit();
+	});
+</script>
+
+<!-- 
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'anteriorUA-///71957172-1', 'anteriorUA-///71957172-1');
+  ga('send', 'pageview');
+
+</script>
+-->
+
+			
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DVZ2E88S6R"></script>
+<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	  gtag('config', 'G-DVZ2E88S6R');
+</script>
+
+
+
+
+</body>
+</html>
