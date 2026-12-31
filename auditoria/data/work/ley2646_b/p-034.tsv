@@ -1,0 +1,63 @@
+0.2652	0.0606	0.0738	0.0184	1.00	2646
+0.2790	0.1057	0.2863	0.0137	1.00	Ingreso Base de Cotización en
+0.2787	0.1206	0.0695	0.0120	1.00	salarios
+0.3866	0.1204	0.0757	0.0107	1.00	minimos
+0.4943	0.1206	0.0709	0.0116	1.00	legales
+0.2769	0.1352	0.2586	0.0131	0.50	mensu1les vigentes (SMLMV)
+0.2791	0.1495	0.0802	0.0120	0.30	1 SMLMV
+0.2767	0.1650	0.2453	0.0148	0.50	>1 SMLMV y hasta 3 SMLMV
+0.2790	0.1816	0.2429	0.0153	0.50	>3 SMLMV y hasta 4 SMLMV
+0.2813	0.1984	0.2499	0.0133	0.50	>4 SMLMV y hasta 10 SMLMV
+0.2790	0.2150	0.2612	0.0144	0.50	> 10 SMLMV y hasta 25 SMLMV
+0.5767	0.1061	0.0984	0.0116	1.00	Cotización
+0.5789	0.1204	0.0802	0.0106	1.00	mensual
+0.5788	0.1349	0.0506	0.0093	1.00	salud
+0.6192	0.1477	0.0545	0.0144	1.00	12,5%
+0.6201	0.1657	0.0526	0.0116	1.00	12,5%
+0.6270	0.1817	0.0389	0.0131	1.00	13%
+0.6201	0.1977	0.0526	0.0131	1.00	13,5%
+0.6270	0.2151	0.0389	0.0116	1.00	14%
+0.6911	0.1221	0.0229	0.0087	1.00	en
+0.1601	0.2441	0.6958	0.0173	1.00	Parágrafo 4. A partir del 1 de enero de 2027, estarán exoneradas de la cotización
+0.1647	0.2590	0.6912	0.0144	1.00	al Régimen Contributivo de Salud del que trata este artículo, las sociedades y
+0.1624	0.2727	0.6936	0.0163	1.00	personas jurídicas y asimiladas contribuyentes declarantes del impuesto sobre la
+0.1625	0.2892	0.6934	0.0116	1.00	renta y complementarios, por sus trabajadores que devenguen hasta tres (3)
+0.1623	0.2998	0.5540	0.0175	1.00	SMLMV, en los términos del ortículo 114-1 del Estatuto Tributorio.
+0.1601	0.3275	0.6958	0.0183	1.00	Respecto de los trabajadores que devenguen, individualmente considerados,
+0.1602	0.3445	0.1098	0.0116	1.00	más de tres
+0.3661	0.3430	0.4897	0.0145	1.00	los empleadores de que trota el inciso onterior pagarán
+0.1625	0.3590	0.0915	0.0103	1.00	la cotizaci
+0.2540	0.3605	0.1350	0.0089	1.00	on al Regimen o
+0.3867	0.3590	0.4645	0.0090	1.00	Contributivo de Salua únicamente sobre el exceso de
+0.1624	0.3703	0.6935	0.0149	1.00	ingreso base de cotización del trabajador sobre tres (3) SMLMV, a la tarifa
+0.1625	0.3880	0.1945	0.0103	1.00	marginal prevista en e
+0.4735	0.3833	0.3826	0.0157	1.00	nciso segundo del rtículo 114-1 del Estatuto
+0.1596	0.4005	0.0927	0.0140	1.00	Tributario.
+0.1396	0.4273	0.7162	0.0133	1.00	ARTÍCULO 26. Modificación transitoria de la destinación de parte de los recursos del
+0.1373	0.4419	0.7185	0.0131	1.00	Fondo de Solidoridad de Fomento al Empleo y Protección al Cesante. Por el término
+0.3318	0.4549	0.5242	0.0132	1.00	tados a partir de la entrada en vigencia de la presente Ley.
+0.4783	0.4693	0.3776	0.0120	1.00	podrán destinar hasta el cien por ciento
+0.1419	0.4840	0.7140	0.0133	1.00	(100%) de los recursos de que trota el artículo 46 de la Ley 1438 de 2011,
+0.1419	0.4971	0.7117	0.0116	1.00	incorporados al Fondo de Solidaridad de Fomento al Empleo y Protección a
+0.4714	0.5100	0.3867	0.0147	1.00	al 2 del rtículo 6° de la Ley 1636 de 2013, así
+0.3638	0.5260	0.4920	0.0107	1.00	tados y no comprometidos al cierre de cada uno de los
+0.3799	0.5392	0.2838	0.0131	1.00	la vigencia 2027, con destino al:
+0.1419	0.5680	0.2609	0.0120	1.00	1. Saneamiento de los pas
+0.4050	0.5680	0.4485	0.0120	1.00	vos en salud que se encuentren debidamente
+0.1396	0.5813	0.7162	0.0147	1.00	auditados, conciliados y reconocidos, que tengan los programas de las Cajas en
+0.1419	0.5959	0.7140	0.0116	1.00	el aseguramiento en salud que se encuentren en operación, liquidación o que
+0.1396	0.6105	0.1991	0.0116	1.00	hayan sido escindidas.
+0.1396	0.6380	0.7162	0.0120	1.00	2. Saneamiento de los pasivos en salud que se encuentren debidamente
+0.1396	0.6526	0.7162	0.0147	1.00	auditados, conciliados y reconocidos por parte de las EPS de las cuales las Cajas
+0.1373	0.6672	0.7185	0.0131	1.00	sean accionistas, y que tengan con los programas de prestación de servicios de
+0.1396	0.6800	0.4805	0.0120	1.00	salud o con las IPS de las cuales las Cajas sean aco
+0.6177	0.6798	0.2406	0.0163	1.00	conistas o con los gestores
+0.1373	0.6947	0.7185	0.0133	1.00	farmacéuticos de las Cajas. En las EPS de las cuales las Cajas sean accionistas serán
+0.1396	0.7093	0.3066	0.0116	1.00	registrados sin situación de fondos.
+0.1396	0.7353	0.7185	0.0147	1.00	3. Cumplimiento de las condiciones financieras y de solvencia aplicables a los
+0.1395	0.7486	0.7187	0.0164	1.00	programas de aseguramiento en salud de las Cajas o de las Entidades Promotoras
+0.1396	0.7631	0.6224	0.0145	1.00	de Salud (EPS) en las cuales las Cajas tengan participación accionaria.
+0.1395	0.7906	0.5791	0.0171	1.00	El Ministerio de Salud y Protección Social reglamentará la materia.
+0.1396	0.8198	0.7162	0.0145	1.00	Parágrafo 1. Una vez cumplido el término de diez (10) años, los recursos de que
+0.1396	0.8327	0.7185	0.0147	1.00	trata el presente artículo volverán a tener la destinación contemplada en el
+0.8284	0.8677	0.0320	0.0145	1.00	34

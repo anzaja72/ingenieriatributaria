@@ -1,0 +1,48 @@
+0.3507	0.0581	0.0758	0.0189	1.00	2646
+0.1517	0.1074	0.7156	0.0119	1.00	ingresos netos mensuales para cada combinación de actividad económica
+0.1517	0.1221	0.2891	0.0102	1.00	principal y tamaño empresarial.
+0.1516	0.1473	0.7158	0.0147	1.00	El tamaño empresarial se determinará con base en los ingresos por actividades
+0.1493	0.1628	0.7180	0.0146	1.00	ordinorias anuales y el sector económico del contribuyente, de conformidad
+0.1516	0.1762	0.7158	0.0148	1.00	con el ortículo 2 de lo Ley 590 de 2000 y con los rangos, sectores y reglas previstos
+0.1516	0.1902	0.7181	0.0148	1.00	en el Capítulo 13 del Título 1 de lo Parte 2 del Libro 2 del Decreto 1074 de 2015,
+0.1517	0.2048	0.5071	0.0133	1.00	o las normas que los modifiquen, adicionen o sustituyan.
+0.1516	0.2325	0.7158	0.0150	1.00	El ingreso neto mensual de cada contribuyente corresponderá al ingreso neto
+0.1517	0.2470	0.7133	0.0131	1.00	anual declarado dividido entre doce (12). Para cada grupo, se utilizará la
+0.1517	0.2615	0.7156	0.0119	1.00	informoción que estadísticamente sea consistente, excluyendo los datos
+0.1515	0.2747	0.3012	0.0131	1.00	extremos que afecten el cálculo.
+0.1516	0.3022	0.7158	0.0141	1.00	El cálculo se realizará directamente cuando el grupo cuente con al menos
+0.1517	0.3169	0.7156	0.0117	1.00	treinta (30) contribuyentes con información válida. Cuando no se alcance este
+0.1514	0.3317	0.0811	0.0109	1.00	número,
+0.2299	0.3314	0.6374	0.0131	1.00	las observaciones se agruparán sucesivamente en el nivel
+0.1493	0.3444	0.7156	0.0117	1.00	inmediatamente superior de la clasificación CIIU, conservando el mismo tamaño
+0.1517	0.3589	0.7156	0.0133	1.00	empresarial. Agotados los niveles de la clasificación CIIU, se utilizará el sector
+0.1516	0.3723	0.7158	0.0145	1.00	económico correspondiente y, en último término, el conjunto de contribuyentes
+0.1517	0.3866	0.7133	0.0116	1.00	del mismo tamaño empresarial. En ningún caso podrá emplearse la medida
+0.1493	0.4012	0.1374	0.0102	1.00	representativa
+0.2891	0.4011	0.5782	0.0119	1.00	correspondiente a un tamaño empresarial superior al del
+0.1489	0.4142	0.1192	0.0133	1.00	sancionado.
+0.1493	0.4433	0.7180	0.0116	1.00	La DIAN publicará anualmente, mediante acto administrativo de carácter
+0.1516	0.4541	0.7134	0.0160	1.00	general, el número de observociones, los límites inferior y superior utilizados y la
+0.1517	0.4709	0.6659	0.0131	1.00	medida representativa y el valor máximo de la sanción para cada grupo.
+0.1492	0.4974	0.7157	0.0143	1.00	Parágrafo 2. Cuando la sanción a que se refiere el presente artículo se imponga
+0.1517	0.5130	0.7133	0.0133	1.00	mediante resolución independiente, previamente se dorá traslado de cargos a
+0.1493	0.5262	0.7156	0.0131	1.00	la persona o entidad a sancionar, quien tendrá un término de diez (10) días para
+0.1493	0.5422	0.1019	0.0102	1.00	responder.
+0.1493	0.5681	0.7180	0.0133	1.00	Parágrafo 3. Cuando exista reincidencia, el porcentaje de la sanción será del
+0.1469	0.5828	0.1943	0.0146	1.00	siete por ciento (7%).
+0.1493	0.6104	0.7180	0.0133	1.00	Para efectos de este parágrafo, habrá reincidencia siempre que el sancionado,
+0.1517	0.6250	0.7133	0.0117	1.00	por acto administrativo en firme, cometiere una nueva infracción en la misma
+0.1516	0.6379	0.7158	0.0142	1.00	conducto dentro de los dos (2) años siguientes al día en el que cobre firmeza el
+0.1516	0.6512	0.6257	0.0145	1.00	acto en sede administrativa por medio del cual se impuso la sanción.
+0.1255	0.6787	0.7395	0.0174	1.00	ARTÍCULO 130. Modifíquese el artículo 653 del Estatuto Tributario, el cual quedará
+0.1280	0.6962	0.0308	0.0102	0.50	asi:
+0.1517	0.7209	0.7133	0.0131	1.00	Artículo 653. Constancia de la no expedición de facturas o documentos
+0.1517	0.7355	0.7133	0.0131	1.00	equivolente o expedición sin el lleno de los requisitos. Cuando sobre las
+0.1493	0.7500	0.7156	0.0116	1.00	transacciones respecto de las cuales se debe expedir factura de venta o
+0.1516	0.7638	0.7111	0.0145	1.00	documento equivalente, no se cumplo con esta obligación o se cumpla sin e
+0.1493	0.7789	0.7156	0.0119	1.00	lleno de los requisitos estabiecidos en la ley o en la reglamentación, el
+0.1492	0.7910	0.7158	0.0150	1.00	funcionario comisionado por el área de fiscalización, que haya constatado la
+0.1493	0.8067	0.7156	0.0116	1.00	infracción de manera presencial, virtual o acudiendo a, cualquier, medio
+0.1515	0.8183	0.7135	0.0164	1.00	probatorio, dará fe del hecho consignándolo en un acta. El acta deberá
+0.1517	0.8343	0.7133	0.0116	1.00	contener las descripciones del hecho y las explicaciones que haya aducido
+0.8270	0.8706	0.0379	0.0131	1.00	162

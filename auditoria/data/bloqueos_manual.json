@@ -1,0 +1,5 @@
+[{"sitio":"www.cancilleria.gov.co (normograma)","motivo":"HTTP 403 con página de verificación anti-bot. No se intentó eludirla."},
+ {"sitio":"www.medellin.gov.co/normograma","motivo":"HTTP 403 en el directorio."},
+ {"sitio":"www.icbf.gov.co (normograma)","motivo":"Tiempo de espera agotado."},
+ {"sitio":"normograma.adres.gov.co","motivo":"Responde, pero con una página vacía de 281 bytes."},
+ {"sitio":"www.gov.co (fichas de trámites)","motivo":"La página descargada es una aplicación sin contenido. El texto de las fichas se leyó en la copia de datos abiertos de Croma."}]

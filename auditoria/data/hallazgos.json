@@ -1,0 +1,2570 @@
+{
+ "problemas": [
+  {
+   "clave": "renare-155-175",
+   "titulo": "La exclusión de IVA para proyectos de reducción de emisiones cita el artículo del Fondo Adaptación",
+   "impacto": "alto",
+   "origen": "Estatuto Tributario, art. 424, numeral 16",
+   "destino": "Ley 1753 de 2015, art. 155 (debía ser 175)",
+   "que_pasa": "El numeral 16 excluye de IVA la maquinaria para proyectos inscritos en el Registro Nacional de Reducción de Emisiones «definido en el artículo 155 de la Ley 1753 de 2015». El artículo 155 trata del Fondo Adaptación. El registro lo crea el artículo 175.",
+   "como_te_afecta": "Comprás equipos para un proyecto inscrito en el registro de emisiones y pedís la factura sin IVA. El proveedor abre el artículo citado, encuentra el Fondo Adaptación y puede cobrarte el IVA por precaución.",
+   "vigencia_y_transicion": "El numeral está vigente. El artículo 175 fue modificado por la Ley 2294 de 2023 y conserva el registro. La compilación de la DIAN ya advierte que la cita debe leerse como artículo 175, pero la ley no se ha corregido.",
+   "correccion": "Cambiar «artículo 155» por «artículo 175» en el numeral 16 del artículo 424.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "definido en el artículo 155 de la Ley 1753 de 2015"
+    },
+    {
+     "norma": "ley_1753_2015",
+     "articulo": "155",
+     "cita": "DEL FONDO ADAPTACIÓN"
+    },
+    {
+     "norma": "ley_1753_2015",
+     "articulo": "175",
+     "cita": "Créese el Registro Nacional de Reducción de las Emisiones"
+    }
+   ],
+   "ids": [
+    511
+   ]
+  },
+  {
+   "clave": "iva-476-renumerado",
+   "titulo": "El reglamento del IVA y el propio Estatuto citan numerales del artículo 476 que hoy tratan de otra cosa",
+   "impacto": "alto",
+   "origen": "Decreto 1625 de 2016, arts. 1.3.1.7.7, 1.3.1.13.1, 1.3.1.13.2, 1.3.1.13.3, 1.3.1.13.7, 1.3.1.13.8, 1.3.1.13.9, 1.3.1.13.11, 1.3.1.13.12 y 1.3.1.13.16; Estatuto Tributario, arts. 431, 432, 433, 442 y 461; Decreto 1625 de 2016, art. 1.3.1.13.2",
+   "destino": "Estatuto Tributario, art. 476",
+   "que_pasa": "La lista de servicios excluidos de IVA se reescribió con las Leyes 1943 de 2018 y 2010 de 2019 y cambió de numeración. Diez artículos del reglamento y cinco del Estatuto conservan los números viejos. Los numerales existen, pero el contenido no corresponde: el numeral 3, citado para intereses y comisiones de bolsa, hoy trata de planes de salud; el 2, citado para transporte, trata de seguridad social; el 20, citado para tiquetes aéreos, trata de licencias de software.",
+   "como_te_afecta": "Vendés tiquetes aéreos a una ruta sin transporte terrestre y buscás el soporte para no cobrar IVA. El reglamento te manda al numeral 20 del artículo 476, que habla de licencias de software. La exclusión aérea está en el numeral 10. Si copiás el numeral del decreto en tu soporte, quedará mal sustentado.",
+   "vigencia_y_transicion": "Las exclusiones que siguen en el artículo 476 se aplican por la ley, no por el número que cite el decreto. Algunas reglas perdieron su base: la DIAN anota derogatoria tácita para comisiones de seguros y títulos de capitalización.",
+   "correccion": "Actualizar los números: 3→16 (intereses), 17→28 (tarjetas), 3→23 (comisionistas y fondos), 2→9 (transporte), 6→5 (educación), 4→24 literal a) (distritos de riego, según la nota de la DIAN) y 20→10 (transporte aéreo). Revisar los arts. 431, 432, 433, 442 y 461 del Estatuto.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.13.16",
+     "cita": "numeral 20 del artículo 476 del Estatuto Tributario, no causan el impuesto sobre las ventas los tiquetes"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "476",
+     "cita": "20. Adquisición de licencias de software"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "476",
+     "cita": "10. El transporte aéreo nacional de pasajeros"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.7.7",
+     "cita": "numeral 3 del artículo 476 del Estatuto Tributario, dentro del concepto de intereses"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "476",
+     "cita": "16. Los intereses y rendimientos financieros por operaciones de crédito"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "432",
+     "cita": "artículo 476 numerales 10 y 11"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.13.2",
+     "cita": "Para efectos de lo dispuesto en el numeral 3 del artículo 476 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "476",
+     "cita": "comisionistas de bolsa por la administración de fondos de inversión colectiva"
+    }
+   ],
+   "ids": [
+    523,
+    524,
+    525,
+    545,
+    550,
+    3252,
+    3463,
+    3464,
+    3467,
+    3468,
+    3469,
+    3470,
+    3471,
+    3472,
+    3479
+   ]
+  },
+  {
+   "clave": "capitalizaciones-36-3",
+   "titulo": "El Estatuto y el reglamento aún ofrecen como no gravada una capitalización cuyo beneficio se derogó",
+   "impacto": "alto",
+   "origen": "Estatuto Tributario, art. 273; Decreto 1625 de 2016, arts. 1.2.1.12.1 y 1.2.1.22.27",
+   "destino": "Estatuto Tributario, arts. 36-3 y 130",
+   "que_pasa": "El artículo 273 dice que la revalorización del patrimonio se distribuye como ingreso no gravado si se capitaliza según el artículo 36-3. El reglamento repite la regla y la extiende a otras utilidades. El artículo 36-3 está derogado desde el 1 de enero de 2023 y el 130 desde la Ley 1819 de 2016.",
+   "como_te_afecta": "Sos socio y en 2026 tu empresa te entrega acciones al capitalizar la revalorización del patrimonio. El artículo 273 dice que no pagás. La DIAN sostiene lo contrario desde febrero de 2026, porque la norma que daba el beneficio ya no existe. Si no lo declarás, te exponés a una corrección con sanción.",
+   "vigencia_y_transicion": "Las capitalizaciones hechas hasta el 31 de diciembre de 2022 se rigen por el artículo 36-3 entonces vigente. El Concepto DIAN 2769 de 2026, citado en la compilación oficial, concluye que la mención del artículo 273 no mantiene vivo el beneficio.",
+   "correccion": "Suprimir en el artículo 273 la frase que remite al 36-3 o decir de forma expresa cómo tributa la capitalización. Derogar el art. 1.2.1.12.1 o limitarlo a operaciones anteriores a 2023.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "273",
+     "cita": "de conformidad con lo previsto en el artículo 36-3 de este Estatuto, en cuyo caso se distribuirá como un ingreso no gravado"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "36-3",
+     "cita": "derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "273",
+     "cita": "dicha remisión no implica la subsistencia del tratamiento fiscal especial allí previsto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.22.27",
+     "cita": "de conformidad con lo establecido en el artículo 36-3 del Estatuto Tributario"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.12.1",
+     "cita": "Dicha distribución o capitalización, es un ingreso no constitutivo de renta ni de ganancia ocasional"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "36-3",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "130",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    }
+   ],
+   "ids": [
+    360,
+    1503,
+    1504,
+    1506,
+    1989
+   ]
+  },
+  {
+   "clave": "hoteles-9-vs-15",
+   "titulo": "El reglamento de hoteles sigue en la tarifa del 9 % que la ley cambió por 15 %",
+   "ids": [
+    2498,
+    2500,
+    2503,
+    2508,
+    2511,
+    2516,
+    2519,
+    2520,
+    2521,
+    2522,
+    2529,
+    2534,
+    2535,
+    2540,
+    2545
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.28.2.1 a 1.2.1.28.3.8 (Decreto 1652 de 2021)",
+   "destino": "Estatuto Tributario, art. 240, parágrafo 5",
+   "que_pasa": "El reglamento remite a los literales a) a i) del parágrafo 5 del artículo 240 y desarrolla la tarifa del 9 %. El artículo 10 de la Ley 2277 de 2022 reemplazó ese parágrafo: hoy fija 15 % por diez años, limita los municipios y ya no tiene esos literales. En la compilación consultada no aparece un reglamento adaptado al nuevo parágrafo.",
+   "como_te_afecta": "Una sociedad que construye un hotel nuevo en 2026 lee en el decreto que cuentan los hoteles construidos hasta 2030 y que la tarifa es del 9 %. Según la ley vigente, si cumple los requisitos paga 15 %, y la obra debe terminar dentro de los cinco años siguientes a la Ley 2277.",
+   "impacto": "alto",
+   "vigencia_y_transicion": "Quien acreditó las condiciones del régimen anterior conserva el 9 % por el término otorgado (Ley 2277 de 2022, art. 96); para esa persona el reglamento sigue siendo útil. El problema afecta a los proyectos nuevos.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.28.3.1",
+     "cita": "de que tratan los literales f), g) e i) del parágrafo 5 del artículo 240 del Estatuto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.28.2.1",
+     "cita": "hoteles construidos a partir del treinta y uno (31) de diciembre del 2020 y hasta el treinta (31) de diciembre del 2030"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "240",
+     "cita": "tendrán una tarifa del quince por ciento (15%) sobre los ingresos percibidos en la prestación de servicios hoteleros"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "240",
+     "cita": "se realice en su totalidad dentro de los cinco (5) años siguientes a partir de la entrada en vigencia de la presente ley"
+    },
+    {
+     "norma": "ley_2277_2022",
+     "articulo": "96",
+     "cita": "Los contribuyentes que hubieren acreditado las condiciones para acceder a las tarifas diferenciales y demás beneficios"
+    }
+   ],
+   "correccion": "Limitar expresamente los arts. 1.2.1.28.2.1 a 1.2.1.28.3.8 a los contribuyentes con derecho consolidado y expedir la reglamentación del parágrafo 5 vigente (15 %, requisitos 1 a 5).",
+   "confianza": "alta"
+  },
+  {
+   "clave": "parqueadero-ph-residencial",
+   "titulo": "El reglamento dice que tu conjunto residencial no responde por el IVA del parqueadero; la DIAN dice que sí",
+   "ids": [
+    3211,
+    3213
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.4.6",
+   "destino": "Ley 1607 de 2012, art. 186 y su parágrafo 2",
+   "que_pasa": "El decreto dice que los conjuntos residenciales no son responsables de IVA por el parqueadero «con fundamento» en el parágrafo 2 del artículo 186 de la Ley 1607. La Ley 1819 de 2016 derogó ese artículo. El Estatuto 19-5 repite la exclusión residencial, pero para renta e ICA. El Estatuto 462-2, que regula el IVA de parqueaderos, no distingue el uso residencial.",
+   "como_te_afecta": "Administrás un conjunto residencial y cobrás parqueadero a visitantes. El decreto dice que no sos responsable de IVA. La DIAN sostuvo en 2018 y repitió en 2025 que esa regla no está vigente y que tenés que cobrarlo. Si seguís el decreto, te exponés a que te reclamen el impuesto con sanción.",
+   "impacto": "alto",
+   "vigencia_y_transicion": "El artículo reglamentario no figura derogado en la compilación. La DIAN lo considera sin vigencia porque la ley que lo sustentaba se derogó en 2016. Si el parqueadero se asigna a los propietarios por turnos o sorteo, la DIAN no lo trata como servicio gravado.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.4.6",
+     "cita": "con fundamento en lo dispuesto por el parágrafo 2o del artículo 186 de la Ley 1607 de 2012"
+    },
+    {
+     "norma": "ley_1607_2012",
+     "articulo": "186",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19-5",
+     "cita": "Se excluirán de lo dispuesto en este artículo las propiedades horizontales de uso residencial"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "462-2",
+     "cita": "son responsables del impuesto la persona jurídica constituida como propiedad horizontal"
+    },
+    {
+     "norma": "oficio_7653_2025",
+     "articulo": "_pre",
+     "cita": "no se encuentra vigente porque tiene por fundamento el artículo 186 de la Ley 1607 de 2012"
+    },
+    {
+     "norma": "oficio_16044_2018",
+     "articulo": "_pre",
+     "cita": "los conjuntos residenciales son responsables del IVA"
+    }
+   ],
+   "correccion": "Derogar expresamente el inciso del 1.3.1.4.6 o, si se quiere mantener la exclusión, escribirla en el artículo 462-2 del Estatuto.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-crs-631-4",
+   "titulo": "Las sanciones del reporte CRS siguen la numeración y el régimen del artículo 631-4 anterior a 2021",
+   "ids": [
+    6653,
+    6655,
+    6657
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.6.9.9",
+   "destino": "Estatuto Tributario, art. 631-4, parágrafos 2, 3 y 4",
+   "que_pasa": "El artículo 1.6.9.9 cita los parágrafos 2, 3 y 4 del artículo 631-4 según el texto de la Ley 1819 de 2016. La Ley 2155 de 2021 dejó solo tres parágrafos y cambió su contenido: el 1 trata la no apertura o cierre de la cuenta, el 2 entrega la fiscalización de la debida diligencia a la DIAN y el 3 fija la sanción del artículo 651. El parágrafo 4 ya no existe. Con esa cita, la resolución mantiene para la debida diligencia las sanciones de lavado de activos de la superintendencia, que la ley vigente ya no prevé.",
+   "como_te_afecta": "Trabajás en el cumplimiento CRS de un banco o una fiduciaria y falla un procedimiento de debida diligencia. La resolución te remite al régimen sancionatorio de tu superintendencia; la ley vigente, a la DIAN y al artículo 651. No es claro quién investiga ni con qué sanción, y podés discutir una sanción apoyada en el parágrafo inexistente.",
+   "impacto": "alto",
+   "vigencia_y_transicion": "La Ley 2155 rige desde septiembre de 2021 y el artículo 1.6.9.9 fue sustituido después, por la Resolución 241 de 2025. No se halló transición que conserve el parágrafo 4. Los artículos 1.6.10.10 y 1.6.11.9 de la misma resolución ya usan la numeración nueva.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.6.9.9",
+     "cita": "acarreará las sanciones relacionadas con la prevención del lavado de activos y la financiación del terrorismo"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "631-4",
+     "cita": "La función de fiscalización de los procedimientos de debida diligencia"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "631-4",
+     "cita": "El incumplimiento de lo previsto en este artículo será sancionable de conformidad con lo previsto en el artículo 651 de este Estatuto."
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.6.10.10",
+     "cita": "De conformidad con lo dispuesto en el parágrafo 3 del artículo 631-4 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Citar el parágrafo 3 para la sanción del artículo 651, el parágrafo 1 para la no apertura o cierre, y el parágrafo 2 para la debida diligencia, con fiscalización de la DIAN; suprimir la referencia a las sanciones de la superintendencia.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "sanciones-107-1",
+   "titulo": "La regla sobre multas e indemnizaciones no deducibles remite a un numeral que nunca existió",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 105, numeral 2, literal c)",
+   "destino": "Estatuto Tributario, art. 107-1, numeral 3",
+   "que_pasa": "El literal niega la deducción de multas y condenas «diferentes a las laborales con sujeción a lo prevista en el numeral 3 del artículo 107-1». El artículo 107-1 solo tiene dos numerales. Los pagos por litigios laborales están en el numeral 2. La Ley 1819 de 2016 creó ambos textos ya con el error.",
+   "como_te_afecta": "Tu empresa paga una condena laboral y quiere deducirla. El artículo 105 te envía a un numeral 3 inexistente. Tenés que sustentar que la regla aplicable es la del numeral 2, que exige cumplir los requisitos para deducir salarios.",
+   "vigencia_y_transicion": "El artículo 105 está vigente y la Corte Constitucional declaró exequible el aparte de condenas (C-324 de 2022). El texto original de la Ley 1819 confirma que nunca hubo numeral 3.",
+   "correccion": "Cambiar «numeral 3» por «numeral 2» en el literal c).",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "105",
+     "cita": "con sujeción a lo prevista en el numeral 3 del artículo 107-1"
+    },
+    {
+     "norma": "ley_1819_2016",
+     "articulo": "63",
+     "cita": "2. Los pagos salariales y prestacionales, cuando provengan de litigios laborales"
+    },
+    {
+     "norma": "ley_1819_2016",
+     "articulo": "61",
+     "cita": "numeral 3 del artículo 107-1"
+    }
+   ],
+   "ids": [
+    125
+   ]
+  },
+  {
+   "clave": "navieras-240-par8",
+   "titulo": "La excepción de aportes para empresas navieras apunta a un parágrafo que desapareció",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 114-1, parágrafo 6",
+   "destino": "Estatuto Tributario, art. 240, parágrafo 8",
+   "que_pasa": "El parágrafo 6 obliga a pagar todos los aportes a quienes liquiden la tarifa del parágrafo 8 del artículo 240. La Ley 2277 de 2022 reescribió el artículo 240, que hoy termina en el parágrafo 7. No queda una tarifa a la cual aplicar la excepción.",
+   "como_te_afecta": "Tenés una empresa naviera y calculás la nómina de 2026. Leés que no podés usar la exoneración de aportes, pero la tarifa que te excluía ya no está en la ley. Tenés que decidir si la exoneración general te cubre, y conviene pedir concepto a la DIAN.",
+   "vigencia_y_transicion": "La nota del editor en la compilación oficial señala la posible pérdida de efecto del parágrafo. Quien consolidó la tarifa anterior debe revisar el régimen de transición del artículo 96 de la Ley 2277.",
+   "correccion": "Derogar el parágrafo 6 del artículo 114-1 o limitarlo a quienes conservan la tarifa anterior.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "114-1",
+     "cita": "que liquiden la tarifa prevista en el parágrafo 8o del artículo 240 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "240",
+     "cita": "PARÁGRAFO 7o"
+    }
+   ],
+   "ids": [
+    145,
+    148
+   ]
+  },
+  {
+   "clave": "donaciones-125-num2",
+   "titulo": "Las reglas de donaciones a partidos remiten a un numeral que ya no existe",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 125-4",
+   "destino": "Estatuto Tributario, art. 125, numeral 2",
+   "que_pasa": "El artículo 125-4 extiende el beneficio del «numeral 2 del artículo 125» a otras donaciones y envía a «las condiciones previstas en el artículo 125». Desde la Ley 1819 de 2016 el artículo 125 solo regula donaciones a bibliotecas públicas y no tiene numerales.",
+   "como_te_afecta": "Hacés una donación cubierta por una norma especial y buscás qué requisitos tenés que cumplir. El artículo 125-4 te lleva a una regla sobre bibliotecas. No sabés si podés restar la donación ni con qué límite.",
+   "vigencia_y_transicion": "El cambio rige desde 2017. Las donaciones a entidades del régimen especial tienen hoy su propio descuento en el artículo 257.",
+   "correccion": "Derogar el artículo 125-4 o remitirlo al artículo 257 con el beneficio que el legislador quiera conservar.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "125-4",
+     "cita": "Para los fines previstos en el numeral 2 del artículo 125 de este Estatuto"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "125",
+     "cita": "INCENTIVO A LA DONACIÓN DEL SECTOR PRIVADO EN LA RED NACIONAL DE BIBLIOTECAS"
+    }
+   ],
+   "ids": [
+    160,
+    161
+   ]
+  },
+  {
+   "clave": "seguro-vida-223",
+   "titulo": "La retención sobre indemnizaciones excluye los seguros de vida citando un artículo derogado",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 401-2",
+   "destino": "Estatuto Tributario, art. 223 (hoy art. 303-1)",
+   "que_pasa": "El artículo 401-2 deja por fuera de su retención las indemnizaciones de los artículos 45 y 223. El 223, sobre seguros de vida, fue derogado. Las indemnizaciones por seguro de vida pasaron al artículo 303-1, que las grava como ganancia ocasional en lo que supere 3.250 UVT.",
+   "como_te_afecta": "Cobrás un seguro de vida y la aseguradora debe decidir si te retiene. La ley que excluía ese pago cita un artículo sin texto. El reglamento, en el artículo 1.2.4.9.1, sigue nombrando las indemnizaciones por seguros de vida. La aseguradora puede aplicar criterios distintos y vos tendrías que reclamar.",
+   "vigencia_y_transicion": "El artículo 223 fue derogado por las Leyes 1943 de 2018 y 2010 de 2019. El artículo 303-1 vigente es el de la Ley 2277 de 2022.",
+   "correccion": "Cambiar «223» por «303-1» y precisar si la parte gravada tiene retención.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "401-2",
+     "cita": "contempladas en los artículos 45 y 223 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "223",
+     "cita": "derogado por el artículo 122 de la Ley 1943 de 2018 y el artículo 160 de la Ley 2010 de 2019"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "303-1",
+     "cita": "Las indemnizaciones por seguros de vida están gravadas con la tarifa aplicable a las ganancias ocasionales"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.9.1",
+     "cita": "Las indemnizaciones por seguros de vida"
+    }
+   ],
+   "ids": [
+    501
+   ]
+  },
+  {
+   "clave": "clausura-658",
+   "titulo": "El recurso contra la sanción por romper sellos cita un artículo derogado",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, arts. 652-1 y 735",
+   "destino": "Estatuto Tributario, art. 658 (hoy art. 657, parágrafo 3)",
+   "que_pasa": "El artículo 735 da diez días para recurrir la sanción por incumplir la clausura «de que trata el artículo 658». Ese artículo se derogó con la Ley 1819 de 2016. La sanción pasó al parágrafo 3 del artículo 657, que duplica el cierre y no dice qué recurso procede.",
+   "como_te_afecta": "La DIAN duplica el cierre de tu local porque considera que abriste antes de tiempo. Querés recurrir y el artículo que fija el plazo de diez días menciona una sanción derogada. Presentá el recurso dentro de los diez días para no arriesgar tu defensa.",
+   "vigencia_y_transicion": "La sanción sigue viva en el artículo 657. La lectura razonable es que el recurso del artículo 735 también la cubre.",
+   "correccion": "Cambiar «artículo 658» por «parágrafo 3 del artículo 657» en ambos artículos.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "735",
+     "cita": "sanción por incumplir la clausura de que trata el artículo 658, procede el recurso de reposición"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "658",
+     "cita": "derogado por el artículo 376 de la Ley 1819 de 2016"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "657",
+     "cita": "se incrementará el término de clausura al doble del inicialmente impuesto"
+    }
+   ],
+   "ids": [
+    750,
+    807
+   ]
+  },
+  {
+   "clave": "devolucion-650-1",
+   "titulo": "El rechazo de devoluciones y una corrección con sanción reducida dependen de artículos derogados",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 588, parágrafo 2, y art. 857",
+   "destino": "Estatuto Tributario, arts. 650-1 y 650-2",
+   "que_pasa": "El artículo 857 permite inadmitir una devolución cuando la declaración se tiene por no presentada según los artículos 580 y 650-1. El 588 permite corregir con sanción del 2 % las fallas de los artículos 580, 650-1 y 650-2. Los dos últimos se derogaron con la Ley 1819 de 2016.",
+   "como_te_afecta": "Pedís la devolución de un saldo a favor y tu dirección en el RUT está desactualizada. El artículo 857 aún menciona esa causal, pero la norma que la definía no existe. Si te inadmiten solo por eso, podés discutirlo.",
+   "vigencia_y_transicion": "La parte que remite al artículo 580 sigue vigente. Solo queda sin objeto la mención de los artículos 650-1 y 650-2.",
+   "correccion": "Suprimir «650-1» y «650-2» de los artículos 588 y 857.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "857",
+     "cita": "por las causales de que tratan los artículos 580 y 650-1"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "650-1",
+     "cita": "derogado por el artículo 376 de la Ley 1819 de 2016"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "588",
+     "cita": "a), b) y d) del artículo 580, 650-1 y 650-2"
+    }
+   ],
+   "ids": [
+    662,
+    663,
+    883
+   ]
+  },
+  {
+   "clave": "consumo-506",
+   "titulo": "Las obligaciones del pequeño restaurante frente al impuesto al consumo están en un artículo derogado",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 512-14",
+   "destino": "Estatuto Tributario, art. 506",
+   "que_pasa": "El artículo 512-14 ordena al antiguo régimen simplificado del impuesto al consumo cumplir las obligaciones del artículo 506. Ese artículo fue derogado cuando desapareció el régimen simplificado del IVA.",
+   "como_te_afecta": "Tenés un restaurante pequeño que no es responsable del impuesto al consumo. Buscás qué tenés que tener al día y la ley te envía a un artículo sin texto. La regla cercana, para el IVA, es registrar tu condición de no responsable en el RUT.",
+   "vigencia_y_transicion": "El artículo 506 fue derogado por las Leyes 1943 de 2018 y 2010 de 2019. La nota de vigencia oficial remite a esos cambios.",
+   "correccion": "Escribir las obligaciones en el propio artículo 512-14 o remitir al parágrafo 3 del artículo 437.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "512-14",
+     "cita": "deberán cumplir con las obligaciones señaladas en el artículo 506 de este Estatuto"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "506",
+     "cita": "derogado por el artículo 122 de la Ley 1943 de 2018 y el artículo 160 de la Ley 2010 de 2019"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "437",
+     "cita": "deberán registrar en el Registro Único Tributario (RUT) su condición de tales"
+    }
+   ],
+   "ids": [
+    626
+   ]
+  },
+  {
+   "clave": "patrimonio-649",
+   "titulo": "La explicación por activos omitidos exige pagar una sanción que ya no existe",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 709-1",
+   "destino": "Estatuto Tributario, art. 649 (ver art. 239-1)",
+   "que_pasa": "Si la DIAN cuestiona un aumento de patrimonio, el artículo 709-1 solo acepta la explicación de que el bien venía de antes cuando se acredita el pago de la sanción del artículo 649. Esa sanción se derogó con la Ley 1819 de 2016. Hoy los activos omitidos se tratan en el artículo 239-1.",
+   "como_te_afecta": "Recibís un requerimiento porque tu patrimonio subió y respondés que el lote era tuyo desde hace años. La ley te pide el recibo de una sanción que nadie puede liquidar. Tendrás que usar la vía del artículo 239-1.",
+   "vigencia_y_transicion": "El artículo 709-1 no figura derogado, pero su condición es hoy imposible de cumplir de forma literal.",
+   "correccion": "Derogar el artículo 709-1 o remitirlo al artículo 239-1.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "709-1",
+     "cita": "acredite el pago o acuerdo de pago de la sanción de que trata el artículo 649"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "649",
+     "cita": "derogado por el artículo 376 de la Ley 1819 de 2016"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "239-1",
+     "cita": "podrán incluir como renta líquida gravable en la declaración"
+    }
+   ],
+   "ids": [
+    788
+   ]
+  },
+  {
+   "clave": "altex-428",
+   "titulo": "La exclusión de IVA para importar maquinaria industrial usa una calificación aduanera derogada",
+   "impacto": "medio",
+   "origen": "Estatuto Tributario, art. 428, literal g); Decreto 1625 de 2016, arts. 1.3.1.14.11 a 1.3.1.14.14 y 1.3.1.14.17",
+   "destino": "Decreto 2685 de 1999, art. 36, literal b); Decreto 390 de 2016, art. 675",
+   "que_pasa": "La exclusión del literal g) es para «usuarios altamente exportadores» y remite al artículo 36 del Decreto 2685 de 1999, derogado. Cinco artículos del reglamento repiten esa condición. Los parágrafos transitorios pasan el beneficio al operador económico autorizado con citas del Decreto 390 de 2016, también derogado.",
+   "como_te_afecta": "Exportás buena parte de tu producción y querés importar una máquina sin IVA. La ley y el reglamento te piden inscribirte como usuario altamente exportador, una calidad que desapareció. Según la DIAN, desde el 22 de marzo de 2020 solo accedés si sos operador económico autorizado, tipo exportador.",
+   "vigencia_y_transicion": "El beneficio subsiste con otra condición: la DIAN lo confirmó en el Oficio 23306 de 2019. Quien importó antes de esa fecha como altamente exportador conserva el beneficio si mantiene los requisitos.",
+   "correccion": "Reescribir el literal g) y los artículos reglamentarios con el operador económico autorizado como único destinatario y escribir allí el porcentaje de exportaciones exigido.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "428",
+     "cita": "requisito previsto en el literal b) del artículo 36 del Decreto 2685 de 1999"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "428",
+     "cita": "operará para los operadores económicos autorizados"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "428",
+     "cita": "numeral 1 del artículo 675 del Decreto 390 de 2016"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.14.11",
+     "cita": "Los exportadores que cumplan con los requisitos previstos en el literal b) del artículo 36 del Decreto 2685 de 1999"
+    },
+    {
+     "norma": "decreto_2685_1999",
+     "articulo": "36",
+     "cita": "<Artículo derogado a partir del 22 de marzo de 2016, por el artículo 676 del Decreto 390 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "428",
+     "cita": "el beneficio de que trata el literal g) del presente artículo operará para los operadores económicos autorizados"
+    },
+    {
+     "norma": "oficio_23306_2019",
+     "articulo": "_pre",
+     "cita": "Después del 22 de marzo de 2020, solo los Operadores Económicos Autorizados tipo usuario exportador"
+    }
+   ],
+   "ids": [
+    517,
+    518,
+    3505,
+    3513,
+    3514,
+    3515,
+    3524,
+    3525,
+    3533
+   ]
+  },
+  {
+   "clave": "carbono-221-par3",
+   "titulo": "Las reglas de carbono neutro citan el parágrafo del gas licuado",
+   "impacto": "medio",
+   "origen": "Decreto 1625 de 2016, arts. 1.5.5.1 y 1.5.5.8",
+   "destino": "Ley 1819 de 2016, art. 221, parágrafo 3 (hoy parágrafo 1)",
+   "que_pasa": "El reglamento de la no causación del impuesto al carbono remite al parágrafo 3 del artículo 221. La Ley 2277 de 2022 lo reescribió: el parágrafo 3 trata del gas licuado y la no causación está en el parágrafo 1, con un tope del 50 % del impuesto.",
+   "como_te_afecta": "Comprás combustible con certificado de carbono neutro y esperás no pagar el impuesto. El reglamento cita una regla que cambió. La ley actual solo te permite dejar de pagar hasta la mitad.",
+   "vigencia_y_transicion": "El tope del 50 % rige con la Ley 2277 de 2022. La DIAN anota que la cita debe leerse como parágrafo 1.",
+   "correccion": "Cambiar «parágrafo 3o» por «parágrafo 1» e incorporar el tope del 50 % en el reglamento.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.5.1",
+     "cita": "lo establecido en el parágrafo 3o del artículo 221 de la Ley 1819 de 2016"
+    },
+    {
+     "norma": "ley_1819_2016",
+     "articulo": "221",
+     "cita": "En el caso del gas licuado de petróleo, el impuesto solo se causa en la venta a usuarios industriales"
+    },
+    {
+     "norma": "ley_1819_2016",
+     "articulo": "221",
+     "cita": "no podrá exceder en ningún caso el cincuenta por ciento (50%) del impuesto causado"
+    }
+   ],
+   "ids": [
+    3847,
+    3851
+   ]
+  },
+  {
+   "clave": "cooperativas-19-4",
+   "titulo": "La retención sobre rendimientos de cooperativas cita un numeral que ya no existe",
+   "ids": [
+    2928,
+    2933,
+    2934,
+    2935,
+    2940,
+    2941
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.4.2.50 a 1.2.4.2.54",
+   "destino": "Estatuto Tributario, art. 19, numeral 4 (hoy art. 19-4)",
+   "que_pasa": "Cinco artículos definen a sus destinatarios como las cooperativas del numeral 4 del artículo 19. Desde la Ley 1819 de 2016 ese numeral no existe y las cooperativas están en el artículo 19-4. Ese artículo 19-4 remite, a su vez, a lo que diga el reglamento sobre esta retención: ley y reglamento se citan en círculo.",
+   "como_te_afecta": "Una cooperativa pide a su fiduciaria que no le retenga sobre los rendimientos de un fondo y cita el artículo 1.2.4.2.54. El pagador busca el numeral 4 del artículo 19, no lo encuentra y puede retener por precaución, lo que obliga a reclamar o a esperar la declaración.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La regla de no retención del 1.2.4.2.54 no figura derogada. La lectura razonable es trasladar la remisión al artículo 19-4, porque regula al mismo grupo. Los arts. 1.2.4.2.51 a 1.2.4.2.53 tienen sobre todo contenido transitorio de 1998.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.2.54",
+     "cita": "a favor de las entidades cooperativas a las que se refiere el numeral 4 del artículo 19 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19-4",
+     "cita": "solo estarán sujetas a retención en la fuente por concepto de rendimientos financieros, en los términos que señale el reglamento"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.2.50",
+     "cita": "las entidades cooperativas a las que se refiere el numeral 4 del artículo 19 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Cambiar «numeral 4 del artículo 19» por «artículo 19-4» en los arts. 1.2.4.2.50 a 1.2.4.2.54.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "becas-158-1-256",
+   "titulo": "Las donaciones para becas remiten a un artículo derogado y a un parágrafo que hoy trata de otra cosa",
+   "ids": [
+    975,
+    976,
+    977,
+    4793,
+    4794,
+    4796,
+    4804,
+    4808,
+    4814,
+    4816,
+    4843,
+    4847
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.4.1, parágrafo; Decreto 1625 de 2016, arts. 1.8.2.1.2, 1.8.2.3.1, 1.8.2.3.3, 1.8.2.3.6, 1.8.2.4.10 y 1.8.2.4.13",
+   "destino": "Estatuto Tributario, arts. 158-1 y 256, parágrafo 3",
+   "que_pasa": "Para las donaciones a programas de becas, el reglamento remite al inciso segundo del artículo 158-1 y al parágrafo 3 del artículo 256. El 158-1 está derogado desde 2023. El parágrafo 3 del 256 ahora trata de la remuneración de personal con doctorado; las becas están en el parágrafo 2.",
+   "como_te_afecta": "Una empresa dona a un programa de becas en 2026 y busca su soporte en el decreto. Si sigue la cita cree que aún puede deducir la donación por el 158-1, o no encuentra la regla de becas en el parágrafo 3. Lo vigente es el descuento del artículo 256, parágrafo 2, con sus requisitos.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La deducción del 158-1 vale para donaciones hechas hasta el año gravable 2022. Desde 2023 solo opera el descuento del 256, modificado por el artículo 21 de la Ley 2277 de 2022.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.4.1",
+     "cita": "les resulta aplicable el inciso segundo del artículo 158-1* y el parágrafo 3 del artículo 256 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158-1",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "256",
+     "cita": "El descuento previsto por la remuneración de personal con título de doctorado se causará cuando dicho personal no esté vinculado"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "256",
+     "cita": "El mismo tratamiento previsto en este artículo será aplicable en los siguientes casos: i) a las donaciones hechas a programas creados"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.8.2.4.13",
+     "cita": "crédito fiscal o bajo el esquema de deducción y descuento"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158-1",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 20"
+    }
+   ],
+   "correccion": "Suprimir la mención al 158-1 y remitir al parágrafo 2 del artículo 256 del Estatuto Tributario.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "concesiones-nulo-1-2-1-25-6",
+   "titulo": "Dos reglas de concesiones dependen de un artículo anulado por el Consejo de Estado",
+   "ids": [
+    2362,
+    2369
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.25.7 y 1.2.1.25.14",
+   "destino": "Decreto 1625 de 2016, art. 1.2.1.25.6",
+   "que_pasa": "El artículo 1.2.1.25.6 decía qué ingresos eran de la etapa de construcción y figura como nulo. Los artículos 1.2.1.25.7 y 1.2.1.25.14 siguen vigentes y remiten a él para saber qué ingresos se difieren. La definición debe buscarse ahora en el artículo 32 del Estatuto.",
+   "como_te_afecta": "Un concesionario vial que calcula en 2026 su pasivo por ingreso diferido llega a un artículo sin texto. Debe acudir al numeral 3 del artículo 32 del Estatuto y sostener qué ingresos entran, algo que la DIAN puede discutir.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La nulidad no afecta al artículo 32 del Estatuto, que conserva la regla de acumulación. Afecta a contratos de concesión y APP en etapa de construcción.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.25.6",
+     "cita": "INGRESOS ASOCIADOS A LA ETAPA DE CONSTRUCCIÓN. <Artículo NULO>"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.25.7",
+     "cita": "asociados a la etapa de construcción de que trata el artículo 1.2.1.25.6. de este Capítulo"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "32",
+     "cita": "Todos los ingresos devengados por el concesionario, asociados a la etapa de construcción, hasta su finalización y aprobación"
+    }
+   ],
+   "correccion": "Cambiar la remisión al 1.2.1.25.6 por «numeral 3 del artículo 32 del Estatuto Tributario».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "beneficiario-real-23-1",
+   "titulo": "La definición de beneficiario real en enajenaciones indirectas apunta a un parágrafo derogado",
+   "ids": [
+    2379
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.26.1",
+   "destino": "Estatuto Tributario, art. 23-1, parágrafo 4",
+   "que_pasa": "El reglamento de las enajenaciones indirectas define «beneficiario real» con el parágrafo 4 del artículo 23-1. La Ley 2155 de 2021 derogó ese parágrafo. El artículo 90-3 usa el concepto para excluir ciertas acciones cotizadas, y la definición legal cercana está ahora en el artículo 631-5, con el nombre de beneficiario final.",
+   "como_te_afecta": "Un inversionista extranjero vende acciones cotizadas de una matriz con activos en Colombia. Para saber si la concentración supera el 20 % en «un mismo beneficiario real», el decreto lo envía a una definición derogada. Debe argumentar si usa la del 631-5.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo 90-3 y su reglamento siguen vigentes. El artículo 631-5 ofrece una solución interpretativa, pero el reglamento no la adopta.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.26.1",
+     "cita": "la persona natural que cumpla con lo establecido en el parágrafo 4 del artículo 23-1 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "23-1",
+     "cita": "<Parágrafo derogado por el artículo 65 de la Ley 2155 de 2021>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "90-3",
+     "cita": "no estén concentradas en un mismo beneficiario real en más de un veinte por ciento (20%)"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "631-5",
+     "cita": "Entiéndase por beneficiario final la(s) persona(s) natural(es) que finalmente posee(n) o controla(n), directa o indirectamente"
+    }
+   ],
+   "correccion": "Remitir al artículo 631-5 del Estatuto Tributario o incluir la definición completa en el art. 1.2.1.26.1.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "inventarios-62",
+   "titulo": "El reglamento limita el costo de inventarios a los numerales 2 y 3, pero el 3 ya no existe",
+   "ids": [
+    1597
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.17.8",
+   "destino": "Estatuto Tributario, art. 62",
+   "que_pasa": "El reglamento dice que quienes declaran con firma de contador o revisor fiscal solo pueden usar los sistemas de los numerales 2 y 3 del artículo 62. Desde la Ley 1819 de 2016 ese artículo tiene dos sistemas, incluido el juego de inventarios en el numeral 1, y no hay numeral 3. Leído al pie de la letra, el decreto prohíbe un sistema que la ley permite.",
+   "como_te_afecta": "Una empresa obligada a llevar contabilidad usa juego de inventarios. Al leer el decreto cree que lo tiene prohibido y que debe cambiar de sistema, aunque la ley actual se lo permite.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La limitación venía de la Ley 174 de 1994 y desapareció con la Ley 1819 de 2016. La nota del editor señala el decaimiento; prevalece el Estatuto.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.17.8",
+     "cita": "por alguno de los sistemas previstos en los numerales 2 y 3 del artículo 62 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "62",
+     "cita": "1. El de juego de inventarios o periódicos."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "62",
+     "cita": "2. El de inventarios permanentes o continuos."
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.17.8.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "diferencia-en-cambio-80",
+   "titulo": "Las reglas de diferencia en cambio remiten al artículo 80 derogado y contradicen el 288",
+   "ids": [
+    1584,
+    1631,
+    1632
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.17.2 y 1.2.1.18.9",
+   "destino": "Estatuto Tributario, arts. 80 y 120",
+   "que_pasa": "El reglamento suma las diferencias de cambio al costo de los bienes importados y ajusta las deudas según los artículos 80 y 120. El artículo 80 fue derogado y el 120 hoy trata de regalías. El artículo 288 dispone que se mida a la tasa del reconocimiento inicial y que las fluctuaciones no tengan efecto fiscal hasta la liquidación o el pago.",
+   "como_te_afecta": "Un importador compra a crédito en dólares y el dólar sube antes del cierre. Si aplica el decreto, aumenta el costo de su mercancía. Con el artículo 288 ese aumento no se reconoce todavía, y la declaración quedaría con un costo mayor al permitido.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El régimen cambió desde el año gravable 2017 con la Ley 1819 de 2016. Para las operaciones actuales prevalece el artículo 288.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.17.2",
+     "cita": "incluidas las diferencias de cambio cuando se trate de artículos importados"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "80",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "120",
+     "cita": "LIMITACIONES A PAGOS DE REGALÍAS POR CONCEPTO DE INTANGIBLES"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "288",
+     "cita": "no tendrán efectos fiscales sino hasta el momento de la enajenación o abono en el caso de los activos"
+    }
+   ],
+   "correccion": "Quitar «incluidas las diferencias de cambio» del 1.2.1.17.2, derogar el 1.2.1.18.9 y remitir al artículo 288.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "agro-158",
+   "titulo": "El reglamento conserva una deducción agropecuaria cuya ley fue derogada",
+   "ids": [
+    1705
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.18.57",
+   "destino": "Estatuto Tributario, art. 158",
+   "que_pasa": "El reglamento permite deducir en cinco años ciertas inversiones en fincas, en cumplimiento del artículo 158. Ese artículo fue derogado por la Ley 1819 de 2016. El texto reglamentario no lo refleja.",
+   "como_te_afecta": "Una ganadera construye cercas y acueductos en 2026 y planea deducirlos en cinco partes iguales según el decreto. Sin el artículo 158 debe aplicar las reglas generales de costo, depreciación o amortización, que pueden dar plazos distintos.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Podían quedar saldos de inversiones anteriores a 2017, pero el plazo de cinco años ya terminó. Para inversiones nuevas rigen las normas generales.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.57",
+     "cita": "serán también deducibles de la renta bruta, en cinco (5) años por partes iguales"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.18.57.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ganaderia-276-93",
+   "titulo": "Las reglas de ganadería remiten a artículos derogados o que hoy regulan otra cosa",
+   "ids": [
+    1430,
+    1576
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.7.7 y 1.2.1.16.3",
+   "destino": "Estatuto Tributario, arts. 276 y 93",
+   "que_pasa": "El reglamento de la ganadería usa el artículo 276, derogado, para valorar semovientes, y el artículo 93 para la renta bruta. El artículo 93 actual trata de los activos biológicos productores de los obligados a llevar contabilidad. Las reglas nuevas están en los artículos 92 a 95.",
+   "como_te_afecta": "Dos personas tienen ganado en participación y buscan cómo calcular su utilidad. El decreto las lleva a una regla de valoración derogada y a un artículo sobre depreciación de animales productores, y deben reconstruir la regla con los artículos 92 a 95.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El cambio rige desde el año gravable 2017 (Ley 1819 de 2016). La nota del editor señala el decaimiento del art. 1.2.1.16.3.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.16.3",
+     "cita": "(hoy artículo 93 del Estatuto Tributario)"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "93",
+     "cita": "TRATAMIENTO DE LOS ACTIVOS BIOLÓGICOS PRODUCTORES"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "276",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    }
+   ],
+   "correccion": "Reescribir ambos artículos con remisión a los arts. 92 a 95 del Estatuto o derogarlos.",
+   "confianza": "media"
+  },
+  {
+   "clave": "obras-impuestos-convenio",
+   "titulo": "Obras por impuestos: la aprobación de convenios remite a criterios de priorización derogados",
+   "ids": [
+    4744,
+    4745,
+    4747,
+    4774,
+    4775
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.6.6.3.3 y 1.6.6.6.14",
+   "destino": "Decreto 1625 de 2016, arts. 1.6.6.6.11, 1.6.6.6.12, 1.6.6.6.9 y 1.6.6.3.1 par. 5; Estatuto, art. 800-1 par. 7",
+   "que_pasa": "La ART aprueba los convenios según la priorización de los artículos 1.6.6.6.11 y 1.6.6.6.12, pero el Decreto 1458 de 2023 los derogó. También quedaron citas al 1.6.6.6.9, al parágrafo 5 del 1.6.6.3.1 y al parágrafo 7 del Estatuto 800-1, todos derogados. El orden de prioridad vigente está en el 1.6.6.3.2, que el 1.6.6.3.3 no menciona.",
+   "como_te_afecta": "Una empresa que pide pagar su renta con una obra por convenio compite por un cupo limitado. Si le niegan el cupo, el artículo que regula la aprobación la envía a criterios que ya no existen y debe ubicar por su cuenta los del 1.6.6.3.2.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La opción convenio sigue vigente. El 1.6.6.3.2 modificado cubre fiducia y convenio cuando se excede el cupo y suple el vacío. La categoría de proyectos de importancia nacional del parágrafo 7 perdió su base legal con la Ley 2277 de 2022.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.3.3",
+     "cita": "conforme con la priorización de que tratan los artículos 1.6.6.6.11. y 1.6.6.6.12. del presente decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.6.11",
+     "cita": "<Artículo derogado por el artículo 7 del Decreto 1458 de 2023>"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.3.2",
+     "cita": "las manifestaciones de interés por la opción convenio para financiar proyectos, exceda el cupo máximo"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "800-1",
+     "cita": "PARÁGRAFO 7o. <Parágrafo derogado por el artículo 96 de la Ley 2277 de 2022>"
+    }
+   ],
+   "correccion": "En el 1.6.6.3.3, cambiar la cita por «la priorización de que trata el artículo 1.6.6.3.2» y suprimir su parágrafo; en el 1.6.6.6.14, suprimir las menciones a proyectos de importancia nacional.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "cesantias-336-inciso-segundo",
+   "titulo": "Cesantías acumuladas a 2016: la excepción al tope apunta a un inciso que cambió de contenido",
+   "ids": [
+    1935
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.20.7 par. 3",
+   "destino": "Estatuto, art. 336 inciso segundo",
+   "que_pasa": "El decreto dice que a las cesantías acumuladas a 31 de diciembre de 2016 no se les aplica «el inciso segundo del artículo 336», que entonces fijaba el tope a rentas exentas y deducciones. La Ley 2277 de 2022 reescribió el 336. El tope está ahora en el numeral 3 (40%, máximo 1.340 UVT) y el decreto no se actualizó.",
+   "como_te_afecta": "Un trabajador que retira en 2026 cesantías acumuladas antes de 2017 debe definir si ese retiro queda fuera del tope de 1.340 UVT. El decreto dice que sí, pero cita un inciso que ya no contiene el tope, y eso abre una discusión al declarar.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La excepción cubre saldos anteriores a 2017 que aún pueden retirarse. La lectura razonable traslada la cita al numeral 3 vigente. Queda por resolver si el decreto puede exceptuar un tope que la ley reescribió después.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.20.7",
+     "cita": "sin que sea aplicable lo dispuesto en el inciso segundo del artículo 336 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "336",
+     "cita": "siempre que no excedan el cuarenta (40%) del resultado del numeral anterior"
+    }
+   ],
+   "correccion": "Cambiar «inciso segundo del artículo 336» por «numeral 3 del artículo 336».",
+   "confianza": "media"
+  },
+  {
+   "clave": "premios-caballos-306-1",
+   "titulo": "Premios a dueños de caballos o canes: retención del 10% sobre un artículo derogado",
+   "ids": [
+    3152
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.5.4",
+   "destino": "Estatuto, art. 306-1 inciso segundo",
+   "que_pasa": "El decreto fija una retención del 10% para la retención «consagrada» en el Estatuto 306-1. La Ley 2277 de 2022 derogó ese artículo, que trataba el premio del propietario como renta ordinaria y ordenaba al Gobierno fijar la tarifa. Ya no hay regla especial, y los artículos 306 y 317 regulan loterías, rifas, apuestas «y similares» con tarifa del 20%.",
+   "como_te_afecta": "El dueño de un caballo que gana una carrera, y el hipódromo que le paga, no tienen una regla clara: retener el 10% del decreto, aplicar las reglas ordinarias de renta o tratar el premio como ganancia ocasional al 20%.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La derogatoria rige desde la reforma de 2022 y no se halló transición específica para estos premios. El artículo 1.2.5.4 no figura como derogado, pero perdió su fundamento expreso.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.5.4",
+     "cita": "Para efectos de la retención en la fuente consagrada en el inciso segundo del artículo 306-1 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "306-1",
+     "cita": "<Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "317",
+     "cita": "la tarifa del impuesto de ganancias ocasionales provenientes de loterías, rifas, apuestas y similares"
+    }
+   ],
+   "correccion": "Derogar el 1.2.5.4 o reexpedirlo con una base legal vigente que diga si el premio es renta ordinaria o ganancia ocasional.",
+   "confianza": "media"
+  },
+  {
+   "clave": "plasticos-cec-errata",
+   "titulo": "Plásticos de un solo uso: la regla que permite la devolución cita un artículo inexistente",
+   "ids": [
+    3867
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.5.6.4.7 num. 1",
+   "destino": "Decreto 1625 de 2016, art. 1.5.5.4.3 par. 1 (inexistente)",
+   "que_pasa": "El Decreto 509 de 2026 permite corregir declaraciones de 2022 a 2025 y pedir la devolución. Para ello levanta la restricción del «parágrafo 1 del artículo 1.5.5.4.3», que no existe. La restricción está en el parágrafo 1 del artículo 1.5.6.4.3.",
+   "como_te_afecta": "Una empresa que pagó de más en 2023 y obtuvo su certificación de economía circular pide la devolución. El artículo que levanta la prohibición cita mal el número, y el 1.5.6.4.3 sigue diciendo que la certificación no da lugar a devolución.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Regla vigente para el periodo del 13 de diciembre de 2022 al 31 de diciembre de 2025. El contexto deja claro que es una errata, por lo que hay solución interpretativa.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.6.4.7",
+     "cita": "prevista en el parágrafo 1 del artículo 1.5.5.4.3 del presente decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.6.4.3",
+     "cita": "sin dar lugar a la devolución del impuesto"
+    }
+   ],
+   "correccion": "Corregir la cita: «parágrafo 1 del artículo 1.5.6.4.3».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "aseo-discapacidad-19-num1",
+   "titulo": "IVA del 5% en aseo con personas con discapacidad: remite a un numeral que cambió de tema",
+   "ids": [
+    3264
+   ],
+   "origen": "Estatuto Tributario, art. 468-3, numeral 4; Decreto 1625 de 2016, art. 1.3.1.8.2, literal a)",
+   "destino": "Estatuto, art. 19 num. 1",
+   "que_pasa": "El literal exige que el prestador tenga una naturaleza jurídica «de las previstas en el numeral 1 del artículo 19». Desde la Ley 1819 de 2016 ese numeral ya no enumera entidades: solo dice «Que estén legalmente constituidas». La misma cita quedó en el Estatuto 468-3 num. 4. El decreto conserva además el «ánimo de alteridad», que la ley ya no menciona.",
+   "como_te_afecta": "Una fundación que presta aseo con trabajadores con discapacidad y factura al 5% no puede comprobar, leyendo la norma citada, qué tipos de entidad caben en la tarifa reducida.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La tarifa del 5% sigue vigente en el Estatuto 468-3 num. 4. El origen principal del defecto es legal, por el cambio simultáneo de los artículos 19 y 468-3 en la Ley 1819.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.8.2",
+     "cita": "bajo cualquier naturaleza jurídica de las previstas en el numeral 1 del artículo 19 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19",
+     "cita": "1. Que estén legalmente constituidas."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "468-3",
+     "cita": "bajo cualquier naturaleza jurídica de las previstas en el numeral 1 del artículo 19 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Enumerar en el Estatuto 468-3 num. 4 las entidades beneficiadas y ajustar el 1.3.1.8.2 a ese texto.",
+   "confianza": "media"
+  },
+  {
+   "clave": "tasa-congestion-1450",
+   "titulo": "Cobros por congestión: los criterios remiten a una ley derogada",
+   "ids": [
+    4918,
+    4919
+   ],
+   "origen": "Decreto 1625 de 2016, art. 2.1.5.1",
+   "destino": "Ley 1450 de 2011, art. 90 pars. 1 y 2",
+   "que_pasa": "El decreto fija criterios para cobrar por áreas de congestión según la Ley 1450, art. 90, derogado por la Ley 1955 de 2019. El régimen actual, en la Ley 1753 art. 33 modificada por la Ley 1955 art. 97, permite precios públicos y no menciona el umbral de 300.000 habitantes que conserva el decreto.",
+   "como_te_afecta": "Un municipio de 200.000 habitantes que estudia cobrar por entrar al centro encuentra un decreto que se lo reserva a ciudades mayores y una ley posterior que no pone ese límite.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La facultad legal vigente es distinta de la reglamentada. No se verificó si hay otro reglamento posterior ni qué cobros locales siguen apoyados en la norma anterior.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "2.1.5.1",
+     "cita": "los Municipios o Distritos con poblaciones mayores a 300.000 habitantes, podrán establecer tasas por uso de áreas de alta congestión"
+    },
+    {
+     "norma": "ley_1450_2011",
+     "articulo": "90",
+     "cita": "<Artículo derogado por el artículo 336 de la Ley 1955 de 2019>"
+    },
+    {
+     "norma": "ley_1955_2019",
+     "articulo": "97",
+     "cita": "Las autoridades territoriales podrán definir áreas de congestión en las que sea necesario condicionar o restringir"
+    }
+   ],
+   "correccion": "Derogar el 2.1.5.1 o reexpedirlo con base en el artículo 33 de la Ley 1753 de 2015 vigente.",
+   "confianza": "media"
+  },
+  {
+   "clave": "ru-indice-consignacion-plazos",
+   "titulo": "Los plazos que miden la extemporaneidad de los bancos recaudadores apuntan a artículos que no fijan plazos",
+   "ids": [
+    6781
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.8.1.1.5.2",
+   "destino": "Resolución DIAN 227 de 2025, arts. 1.8.1.1.2.1 y 1.8.1.1.2.2",
+   "que_pasa": "Para saber si un documento o archivo es extemporáneo, el artículo remite a los plazos de los artículos 1.8.1.1.2.1 y 1.8.1.1.2.2. Esos artículos tratan las modalidades de contribuyentes y los impuestos objeto de recaudo. La Resolución 8110 de 2010 remitía a sus propios artículos 2 y 3, que hoy son 1.8.1.1.4.4 (entrega de información) y 1.8.1.1.5.1 (consignación). La compilación tradujo mal la referencia.",
+   "como_te_afecta": "Sos un banco autorizado para recaudar y la DIAN te cuenta archivos extemporáneos, lo que afecta tu índice de consignación. Al buscar el plazo citado encontrás una lista de modalidades de contribuyentes. Tenés que reconstruir el plazo con la resolución de 2010.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Regla vigente para las entidades autorizadas para recaudar. Los plazos existen en otros artículos de la misma resolución, así que la interpretación resuelve el vacío.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.5.2",
+     "cita": "los plazos establecidos en los Artículo 1.8.1.1.2.1 y Artículo 1.8.1.1.2.2 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.2.1",
+     "cita": "habrá tres (3) modalidades de contribuyentes"
+    },
+    {
+     "norma": "resolucion_dian_8110_2010",
+     "articulo": "4",
+     "cita": "de acuerdo con los plazos establecidos en los artículos 2o y 3o de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.4.4",
+     "cita": "(Artículo 32, Resolución 478 de 2000, modificado por el artículo 2o de la Resolución 8110 de 2010)"
+    }
+   ],
+   "correccion": "Reemplazar la remisión por los artículos 1.8.1.1.4.4 y 1.8.1.1.5.1 y, para documentos físicos, mencionar el 1.8.1.1.3.1.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-636-derogado",
+   "titulo": "Los intereses por consignación tardía de los bancos se apoyan en el artículo 636, derogado, y cuentan un día más que la ley",
+   "ids": [
+    6783,
+    6784,
+    6794
+   ],
+   "origen": "Resolución DIAN 227 de 2025, arts. 1.8.1.1.5.7, 1.8.1.1.6.1 y 1.8.1.1.6.4",
+   "destino": "Estatuto Tributario, art. 636 (derogado)",
+   "que_pasa": "Tres artículos fundan los intereses de mora de las entidades recaudadoras en el artículo 636, que la Ley 1819 de 2016 derogó. La regla está hoy en el parágrafo 1 del artículo 634. No es idéntica: la resolución cuenta desde la fecha en que debió consignarse y la ley vigente, desde el día siguiente.",
+   "como_te_afecta": "Sos un banco recaudador y consignás un día tarde. Con el texto de la resolución se te cuenta también el día del vencimiento; con el artículo 634, el conteo empieza al día siguiente. En sumas grandes, un día de intereses importa.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo 636 está derogado desde la Ley 1819 de 2016. La obligación de pagar intereses sigue viva por el artículo 634, que prevalece como ley.",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "636",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.6.1",
+     "cita": "desde la fecha en que se debió efectuar la consignación y hasta el día en que ella se produzca"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "634",
+     "cita": "desde el día siguiente a la fecha en que se debió efectuar la consignación y hasta el día en que ella se produzca"
+    }
+   ],
+   "correccion": "Citar el parágrafo 1 del artículo 634 y contar los intereses desde el día siguiente a la fecha en que debió consignarse.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ley223-160-657-b",
+   "titulo": "La sanción por numeración duplicada remite a un literal que el artículo 657 ya no tiene",
+   "ids": [
+    7509
+   ],
+   "origen": "Ley 223 de 1995, art. 160",
+   "destino": "Estatuto Tributario, art. 657, literal b)",
+   "que_pasa": "El artículo 160 castiga las facturas con numeración duplicada con la sanción del literal b) del artículo 657. La Ley 1819 de 2016 reescribió ese artículo con numerales y sin literal b). El contenido anterior del literal b), sobre doble contabilidad y doble facturación, está hoy en esencia en el numeral 2.",
+   "como_te_afecta": "Tenés un comercio y la DIAN encuentra facturas con numeración repetida. Si te aplica el artículo 160, la clausura se apoya en un literal inexistente. La DIAN puede sostener que equivale al numeral 2 (tres días); vos podés discutir si una sanción admite esa equivalencia.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo 160 no figura derogado en los textos descargados. El artículo 657 rige con el texto de las Leyes 1819 de 2016 y 2010 de 2019. Los conceptos de la DIAN que se encontraron, de 1996 y 2003, son anteriores a la renumeración y no resuelven la equivalencia.",
+   "evidencia": [
+    {
+     "norma": "ley_0223_1995",
+     "articulo": "160",
+     "cita": "se harán acreedores a la sanción señalada en el literal b) del artículo 657"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "657",
+     "cita": "Por un término de tres (3) días, cuando se establezca que el contribuyente emplea sistemas electrónicos"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "657",
+     "cita": "lleva doble contabilidad, doble facturación o que una factura o documento equivalente"
+    }
+   ],
+   "correccion": "Sustituir «literal b)» por «numeral 2» en el artículo 160, o incorporar la numeración duplicada al artículo 657.",
+   "confianza": "media"
+  },
+  {
+   "clave": "ru-devolucion-turistas-1165-611",
+   "titulo": "El requisito de no tener condenas para operar la devolución de IVA a turistas usa una lista de delitos derogada",
+   "ids": [
+    6894
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.8.3.2.7.5",
+   "destino": "Decreto 1165 de 2019, art. 611 (derogado)",
+   "que_pasa": "Quien se postula para operar la devolución del IVA a turistas debe declarar que no hay condenas por los delitos del artículo 611 del Decreto 1165. Ese artículo regulaba la caducidad sancionatoria y mencionaba los delitos de paso. El Decreto Ley 920 lo derogó desde el 9 de junio de 2023. Hoy una lista similar está en el parágrafo 1 del artículo 20 de la Ley 2586 de 2026.",
+   "como_te_afecta": "Representás a una empresa que quiere operar la devolución de IVA a turistas. Tenés que firmar una declaración sobre los delitos de un artículo derogado y no sabés con certeza qué lista usará la DIAN para evaluarla.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El requisito opera cuando se presenta una manifestación de interés. El Decreto Ley 920 de 2023 también salió del ordenamiento: lo derogó la Ley 2586 de 2026, sin una regla de equivalencia en su artículo 114.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.3.2.7.5",
+     "cita": "la comisión de los delitos señalados en el artículo 611 del Decreto 1165 del 2 de julio de 2019"
+    },
+    {
+     "norma": "decreto_1165_2019",
+     "articulo": "611",
+     "cita": "<Artículo derogado por el artículo 155 del Decreto Ley 920 de 2023 a partir del 9 de junio de 2023>"
+    },
+    {
+     "norma": "ley_2586_2026",
+     "articulo": "20",
+     "cita": "que igualmente estén tipificadas como delitos de contrabando, contrabando de hidrocarburos y sus derivados"
+    }
+   ],
+   "correccion": "Enumerar los delitos en la resolución, o remitir al parágrafo 1 del artículo 20 de la Ley 2586 de 2026 «o la norma que la modifique o sustituya».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "reteiva-376-1",
+   "titulo": "La retención de IVA en pagos con tarjeta y las devoluciones citan un sistema derogado",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, arts. 437-2 y 857",
+   "destino": "Estatuto Tributario, art. 376-1",
+   "que_pasa": "Dos reglas remiten a la retención «a través de entidades financieras» del artículo 376-1. Ese artículo se derogó con la Ley 1819 de 2016.",
+   "como_te_afecta": "Pedís una devolución de IVA y el artículo 857 habla de retenciones consignadas por los bancos según el 376-1. Ese sistema ya no tiene norma: tu soporte es el certificado de retención ordinario.",
+   "vigencia_y_transicion": "La retención de IVA en tarjetas sigue en el artículo 437-2. Solo queda sin objeto la referencia al 376-1.",
+   "correccion": "Suprimir la mención del artículo 376-1 en ambos artículos.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "437-2",
+     "cita": "a través de entidades financieras en los términos del artículo 376-1 de este Estatuto"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "376-1",
+     "cita": "derogado por el artículo 376 de la Ley 1819 de 2016"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "857",
+     "cita": "conforme lo prevé el artículo 376-1 de este Estatuto"
+    }
+   ],
+   "ids": [
+    540,
+    881
+   ]
+  },
+  {
+   "clave": "activos-fijos-258-2",
+   "titulo": "La prohibición de sumar beneficios por IVA de activos fijos cita un artículo derogado",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, art. 491, parágrafo",
+   "destino": "Estatuto Tributario, art. 258-2",
+   "que_pasa": "El parágrafo prohíbe usar el beneficio del artículo 491 junto con el del 258-2, sobre maquinaria pesada. Ese artículo fue derogado por las Leyes 1943 de 2018 y 2010 de 2019.",
+   "como_te_afecta": "Comprás maquinaria y revisás si podés combinar beneficios. La prohibición que leés no aplica a ninguna norma vigente; las reglas actuales están en el artículo 258-1.",
+   "vigencia_y_transicion": "No hay consecuencia para compras actuales, salvo la confusión sobre qué beneficio está prohibido acumular.",
+   "correccion": "Suprimir el parágrafo o referirlo al artículo 258-1 si esa es la intención.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "491",
+     "cita": "con el que consagra el artículo 258-2 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "258-2",
+     "cita": "derogado por el artículo 122 de la Ley 1943 de 2018"
+    }
+   ],
+   "ids": [
+    590
+   ]
+  },
+  {
+   "clave": "codigo-procedimiento-civil",
+   "titulo": "Embargos y pruebas de la DIAN siguen citando el Código de Procedimiento Civil derogado",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, arts. 771-1 y 839-1",
+   "destino": "Código de Procedimiento Civil, arts. 251 y 681 (hoy Código General del Proceso)",
+   "que_pasa": "El artículo 839-1 envía al artículo 681 del Código de Procedimiento Civil para los embargos que no regula. El 771-1 cita el 251 para el valor de los documentos. Ese código fue derogado por la Ley 1564 de 2012.",
+   "como_te_afecta": "La DIAN embarga un bien que el Estatuto no regula y querés verificar el trámite. La cita te lleva a un código derogado. La regla actual sobre embargos está en el artículo 593 del Código General del Proceso.",
+   "vigencia_y_transicion": "El Código General del Proceso reemplazó al anterior y conserva reglas equivalentes, por lo que el efecto es de búsqueda.",
+   "correccion": "Cambiar las citas por los artículos 593 y 243 del Código General del Proceso.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "839-1",
+     "cita": "de acuerdo con lo dispuesto en el artículo 681 del Código de Procedimiento Civil"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "771-1",
+     "cita": "señalados en el artículo 251 del Código de Procedimiento Civil"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "593",
+     "cita": "EMBARGOS"
+    },
+    {
+     "norma": "ley_1564_2012",
+     "articulo": "243",
+     "cita": "CLASES DE DOCUMENTOS"
+    }
+   ],
+   "ids": [
+    822,
+    855
+   ]
+  },
+  {
+   "clave": "doble-contabilidad-74",
+   "titulo": "Un requisito para que la contabilidad sirva de prueba remite a un artículo derogado",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, art. 774, numeral 5",
+   "destino": "Código de Comercio, art. 74",
+   "que_pasa": "La contabilidad vale como prueba si no está en las circunstancias del artículo 74 del Código de Comercio, sobre doble contabilidad. El Código General del Proceso derogó ese artículo desde el 1 de enero de 2014.",
+   "como_te_afecta": "La DIAN cuestiona tus libros en una visita. Uno de los cinco requisitos legales te manda a un artículo sin texto, y no queda claro qué conducta debe probar la DIAN.",
+   "vigencia_y_transicion": "La doble contabilidad sigue siendo una irregularidad sancionable en el artículo 654 del Estatuto. Los otros cuatro requisitos no cambian.",
+   "correccion": "Cambiar la remisión por una prohibición expresa de llevar doble contabilidad.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "774",
+     "cita": "No encontrarse en las circunstancias del artículo 74 del Código de Comercio"
+    },
+    {
+     "norma": "codigo_comercio",
+     "articulo": "74",
+     "cita": "derogado por el literal c) del artículo 626 de la Ley 1564 de 2012"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "654",
+     "cita": "doble contabilidad"
+    }
+   ],
+   "ids": [
+    831
+   ]
+  },
+  {
+   "clave": "no-residentes-411",
+   "titulo": "El Estatuto y el reglamento citan el artículo 411, derogado, para pagos al exterior por software",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, art. 592, numeral 2; Decreto 1625 de 2016, arts. 1.2.4.3.1 y 1.6.1.11.7",
+   "destino": "Estatuto Tributario, art. 411",
+   "que_pasa": "El extranjero sin residencia no declara si todos sus ingresos tuvieron la retención de los artículos 407 a 411. El 411, sobre programas de computador, fue derogado por las Leyes 1943 de 2018 y 2010 de 2019.",
+   "como_te_afecta": "Sos un desarrollador extranjero y licenciás software a una empresa colombiana. Buscás si la retención te libera de declarar y uno de los artículos del rango está vacío. Tenés que ubicar tu pago en los artículos 407 a 410.",
+   "vigencia_y_transicion": "Los artículos 407 a 410 siguen vigentes, de modo que la excepción opera para los pagos que cubren.",
+   "correccion": "Cambiar «407 a 411» por «407 a 410».",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "592",
+     "cita": "de que tratan los artículos 407 a 411, inclusive"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "411",
+     "cita": "derogado por el artículo 122 de la Ley 1943 de 2018"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.3.1",
+     "cita": "sin perjuicio de lo establecido en los artículos 406 y 411 del Estatuto"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "411",
+     "cita": "<Artículo derogado por el artículo 122 de la Ley 1943 de 2018 y el artículo 160 de la Ley 2010 de 2019>"
+    }
+   ],
+   "ids": [
+    675,
+    3021,
+    4156
+   ]
+  },
+  {
+   "clave": "fiducia-90-1",
+   "titulo": "La fiducia gratuita remite a una regla de inmuebles derogada en 2003",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, art. 102",
+   "destino": "Estatuto Tributario, art. 90-1",
+   "que_pasa": "Para transferencias gratuitas por fiducia, el artículo 102 aplica los artículos 90 y 90-1. El 90-1, sobre el valor de venta de inmuebles, fue derogado por la Ley 863 de 2003.",
+   "como_te_afecta": "Recibís un apartamento por una fiducia familiar y buscás con qué valor calcular el impuesto. Una de las dos normas citadas no existe. La regla vigente está en el artículo 90.",
+   "vigencia_y_transicion": "El artículo 90 regula hoy el precio de enajenación, también de inmuebles.",
+   "correccion": "Suprimir «y 90-1».",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "102",
+     "cita": "previstas en los artículos 90 y 90-1 de este Estatuto"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "90-1",
+     "cita": "derogado por el artículo 69 de la Ley 863 de 2003"
+    }
+   ],
+   "ids": [
+    117
+   ]
+  },
+  {
+   "clave": "dividendo-30-num3",
+   "titulo": "La liquidación de sociedades cita un numeral que el concepto de dividendo ya no tiene",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, art. 301",
+   "destino": "Estatuto Tributario, art. 30, numeral 3",
+   "que_pasa": "El artículo 301 se apoya en el numeral 3 del artículo 30 para tratar como dividendo lo que se reparte al liquidar una sociedad. Desde la Ley 1819 de 2016 el artículo 30 tiene dos numerales.",
+   "como_te_afecta": "Liquidás tu sociedad y repartís utilidades acumuladas. Querés saber qué parte es dividendo y qué parte ganancia ocasional, y el numeral citado no existe. Tenés que apoyarte en el numeral 1, que cubre toda distribución de beneficios.",
+   "vigencia_y_transicion": "La definición amplia del numeral 1 permite llegar al mismo resultado desde 2017.",
+   "correccion": "Cambiar «artículo 30 numeral 3o.» por «artículo 30, numeral 1».",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "301",
+     "cita": "según lo previsto en el artículo 30 numeral 3o."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "30",
+     "cita": "1. Toda distribución de beneficios, en dinero o en especie"
+    }
+   ],
+   "ids": [
+    403
+   ]
+  },
+  {
+   "clave": "residuos-et",
+   "titulo": "Citas residuales del Estatuto a artículos derogados o cambiados, sin efecto en la liquidación actual",
+   "impacto": "bajo",
+   "origen": "Estatuto Tributario, arts. 74-1, 89, 169, 191, 239, 437 (literal e), 551 y 562",
+   "destino": "Estatuto Tributario, arts. 158-1, 57, 171, 207-2, 42, 485-1 y 548; Ley 1819 de 2016, art. 333",
+   "que_pasa": "Ocho artículos conservan citas a normas derogadas o que hoy tratan de otro tema. Cada una tiene su propia derogatoria, pero comparten el efecto: la regla que citaban ya se agotó. Se cuentan como un solo hallazgo de depuración.",
+   "como_te_afecta": "Estudiás la composición de la renta bruta y el artículo 89 te envía a los artículos 36 a 57. El 57 ya no existe y otros del rango están derogados. Perdés tiempo comprobando si te aplican; ninguno de estos casos cambia el impuesto que pagás.",
+   "vigencia_y_transicion": "Las derogatorias son de 1998 a 2022. No se encontró un contribuyente actual al que la cita rota le cambie el resultado.",
+   "correccion": "Incluir estos ocho artículos en la próxima ley de depuración normativa.",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "89",
+     "cita": "exceptuados expresamente en los artículos 36 a 57, y 300 a 305"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "57",
+     "cita": "derogado a partir del 1 de enero de 2023"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "239",
+     "cita": "deuda pública externa de que trata el artículo 42"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "42",
+     "cita": "RECOMPENSAS"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "551",
+     "cita": "previsto en los artículos 548 y 549"
+    }
+   ],
+   "ids": [
+    96,
+    104,
+    206,
+    220,
+    258,
+    531,
+    635,
+    645
+   ]
+  },
+  {
+   "clave": "alimentos-424-10",
+   "titulo": "El IVA de los alimentos donados cita el numeral de los taxis",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.12.13",
+   "destino": "Estatuto Tributario, art. 424, numeral 10 (hoy numeral 9)",
+   "que_pasa": "El reglamento excluye de IVA los alimentos donados a bancos de alimentos con base en el numeral 10 del artículo 424. Ese numeral hoy trata de vehículos de transporte público. La regla de los alimentos está en el numeral 9.",
+   "como_te_afecta": "Tu empresa dona mercado a un banco de alimentos y anota el soporte legal que indica el decreto. Quien revise la factura encontrará una norma sobre vehículos.",
+   "vigencia_y_transicion": "La exclusión sigue vigente en el numeral 9, que además incluye bienes de higiene y aseo. La DIAN lo advierte en una nota.",
+   "correccion": "Cambiar «numeral 10» por «numeral 9».",
+   "confianza": "alta",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.12.13",
+     "cita": "De conformidad con el numeral 10 del artículo 424 del Estatuto se encuentra excluida"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "10. Los vehículos, automotores, destinados al transporte público de pasajeros"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "Los alimentos aptos para el consumo humano, así como bienes de higiene y aseo, donados"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.12.13",
+     "cita": "conforme con lo dispuesto en el artículo 424, numeral 10 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "donados a favor de los bancos de alimentos"
+    }
+   ],
+   "ids": [
+    3419,
+    3420
+   ]
+  },
+  {
+   "clave": "depreciacion-autorizacion",
+   "titulo": "Se conserva un permiso previo de depreciación que la ley ya no prevé, y con la cita mal copiada",
+   "ids": [
+    1624
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.18.2",
+   "destino": "Decreto 2053 de 1974, art. 5 (debía ser 59); Estatuto Tributario, art. 138",
+   "que_pasa": "El reglamento exige pedir con tres meses de anticipación autorización para usar otro sistema de depreciación u otra vida útil. Cita el artículo 5 del Decreto 2053 de 1974, que trata de sociedades limitadas; el texto de origen decía artículo 59. El artículo 138 del Estatuto, que preveía el permiso sobre vida útil, está derogado.",
+   "como_te_afecta": "Una empresa quiere depreciar una máquina con otro método contable y cree que necesita permiso previo de la DIAN. Para los obligados a llevar contabilidad, el Estatuto acepta los métodos de la técnica contable dentro de las tasas máximas.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Desde 2017 rigen los artículos 134 y 137 del Estatuto, modificados por la Ley 1819 de 2016.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.2",
+     "cita": "de conformidad con los numerales 1 y 6 del artículo 5 del Decreto 2053 de 1974"
+    },
+    {
+     "norma": "decreto_0187_1975",
+     "articulo": "34",
+     "cita": "de conformidad con los numerales 1 y 6 del artículo 59 del Decreto 2053 de 1974"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "138",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "134",
+     "cita": "los métodos de depreciación de los activos depreciables, serán los establecidos en la técnica contable"
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.18.2.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "aportes-25-ley1607",
+   "titulo": "La deducción sin aportes parafiscales remite a una ley derogada",
+   "ids": [
+    1634
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.18.15",
+   "destino": "Ley 1607 de 2012, art. 25 (hoy Estatuto Tributario, art. 114-1)",
+   "que_pasa": "El reglamento libera del requisito de paz y salvo del artículo 108 a los empleadores exonerados según el artículo 25 de la Ley 1607 de 2012. Ese artículo fue derogado y la exoneración pasó al artículo 114-1 del Estatuto. La remisión no se actualizó.",
+   "como_te_afecta": "Una persona natural con tres empleados, exonerada de SENA e ICBF, busca en el decreto por qué puede deducir los salarios sin esos aportes. La cita la lleva a un artículo derogado; su exoneración vigente está en el artículo 114-1.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exoneración continúa en el artículo 114-1 desde la Ley 1819 de 2016, de modo que el beneficio no se perdió.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.15",
+     "cita": "en los términos del artículo 25 de la Ley 1607 de 2012"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "114-1",
+     "cita": "Así mismo las personas naturales empleadoras estarán exoneradas de la obligación de pago de los aportes parafiscales"
+    }
+   ],
+   "correccion": "Cambiar la cita por «artículo 114-1 del Estatuto Tributario».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "dividendos-27-literal-b",
+   "titulo": "La realización de dividendos cita un literal que hoy es un numeral",
+   "ids": [
+    1553,
+    1555
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.14.8 y 1.2.1.14.9",
+   "destino": "Estatuto Tributario, art. 27, literal b)",
+   "que_pasa": "El reglamento fija cuándo se realiza el ingreso por dividendos de sucursales con base en el literal b) del artículo 27. Tras la Ley 1819 de 2016 la regla está en el numeral 1 de ese artículo.",
+   "como_te_afecta": "Una empresa extranjera con sucursal en Colombia busca cuándo se entiende realizado el dividendo y no encuentra el literal citado. La regla existe en el numeral 1, así que el efecto es de búsqueda y no de tarifa.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La regla de fondo sobre la transferencia de utilidades al exterior se conserva en el texto actual.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.14.8",
+     "cita": "para efectos de lo previsto en el literal b) del artículo 27 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "27",
+     "cita": "1. Los ingresos por concepto de dividendos o participaciones en utilidades, se entienden realizados por los respectivos accionistas"
+    }
+   ],
+   "correccion": "Cambiar «literal b)» por «numeral 1».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "particion-adicional",
+   "titulo": "El impuesto en la partición adicional de una herencia se calcula con normas derogadas",
+   "ids": [
+    2667,
+    2668,
+    2670
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.3.2",
+   "destino": "Decreto 2053 de 1974, arts. 103 y 104; Ley 20 de 1979, art. 7",
+   "que_pasa": "Para liquidar la ganancia ocasional en una partición adicional, el reglamento remite a los artículos 103 y 104 del Decreto 2053 de 1974 y da como equivalencia los artículos 6 y 7 de la Ley 20 de 1979. El artículo 7 también está derogado. La tarifa vigente para residentes está en el artículo 314 del Estatuto.",
+   "como_te_afecta": "Aparece un lote después de repartir una herencia y se hace una partición adicional otro año. El heredero sigue el decreto y llega a normas derogadas; debe usar las reglas de ganancia ocasional del Estatuto.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El procedimiento de sumar y restar lo ya liquidado sigue siendo entendible con las normas del Estatuto; por eso el efecto práctico es limitado.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.3.2",
+     "cita": "(hoy artículos 6o y 7o de la Ley 20 de 1979)"
+    },
+    {
+     "norma": "ley_0020_1979",
+     "articulo": "7",
+     "cita": "<Artículo derogado por el artículo 108 de la Ley 75 de 1986>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "314",
+     "cita": "La tarifa única del impuesto correspondiente a las ganancias ocasionales de las personas naturales residentes en el país"
+    }
+   ],
+   "correccion": "Remitir a los artículos 302 y 314 del Estatuto Tributario.",
+   "confianza": "media"
+  },
+  {
+   "clave": "megainversion-535-575",
+   "titulo": "Las reglas de megainversión citan el decreto legislativo equivocado",
+   "ids": [
+    2444,
+    2492
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.28.1.9 y 1.2.1.28.1.30",
+   "destino": "Decreto Legislativo 535 de 2020, art. 11 (debía ser Decreto Legislativo 575 de 2020)",
+   "que_pasa": "Dos artículos sobre verificación e inaplicación de las megainversiones citan el artículo 11 del Decreto Legislativo 535 de 2020. Ese decreto no tiene artículo 11. La norma que adicionó el artículo 235-3 es el artículo 11 del Decreto Legislativo 575 de 2020.",
+   "como_te_afecta": "Una empresa aeronáutica con megainversión calificada recibe un requerimiento basado en estas reglas y no encuentra la norma citada. El requisito real está en el Decreto Legislativo 575.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El régimen fue derogado por la Ley 2277 de 2022, pero sigue para quienes acreditaron las condiciones. La errata solo les interesa a ellos.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.28.1.30",
+     "cita": "el artículo 11 del Decreto Legislativo 535 de 2020"
+    },
+    {
+     "norma": "decreto_0575_2020",
+     "articulo": "11",
+     "cita": "Adiciónese un parágrafo al artículo 235-3 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Cambiar «535» por «575» en ambos artículos.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "erratas-de-numero",
+   "titulo": "Números de artículo mal escritos o sin convertir a la numeración del decreto único",
+   "ids": [
+    1664,
+    1920,
+    3354,
+    4916,
+    4922
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.18.43, 1.2.1.20.4, 1.3.1.10.9, 2.1.4.7 y 2.2.1.1.2",
+   "destino": "Artículos «12.1.18.40», «3.32», «2.2.1.77.3», «cuarto» y «2.21.1.13», que no existen con esa numeración",
+   "que_pasa": "Cinco citas llevan a números inexistentes. «12.1.18.40» debe ser 1.2.1.18.40. «Artículo 3.32 del Estatuto» debe ser 332. «2.2.1.77.3» del Decreto 1079 debe ser 2.2.1.7.7.3. «Artículo cuarto del presente decreto» conserva la numeración del decreto compilado y corresponde al 2.1.4.4. «2.21.1.13» debe ser 2.2.1.1.13.",
+   "como_te_afecta": "Cambiás un camión viejo por uno nuevo y querés la exención de IVA. El requisito de equivalencia te manda al artículo 2.2.1.77.3, que no existe; está en el 2.2.1.7.7.3. Lo mismo te pasa si buscás el «artículo 3.32» del Estatuto: es el 332.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Los cinco destinos correctos existen y el contexto permite identificarlos.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.43",
+     "cita": "de los productos indicados en el artículo 12.1.18.40 de este decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.20.4",
+     "cita": "de conformidad con lo establecido en el artículo 3.32 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "332",
+     "cita": "No se podrá imputar en más de una cédula una misma renta exenta o deducción"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "2.1.4.7",
+     "cita": "conforme a los criterios señalados en el artículo cuarto del presente decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.10.9",
+     "cita": "la equivalencia señalada en el artículo 2.2.1.77.3 Decreto número 1079 de 2015"
+    },
+    {
+     "norma": "decreto_1079_2015",
+     "articulo": "2.2.1.7.7.3",
+     "cita": "EQUIVALENCIA PARA LA REPOSICIÓN"
+    }
+   ],
+   "correccion": "Corregir a «1.2.1.18.40», «332», «2.2.1.7.7.3», «2.1.4.4» y «2.2.1.1.13».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "rut-propiedad-horizontal",
+   "titulo": "El registro de la propiedad horizontal en el RUT cita un numeral reorganizado",
+   "ids": [
+    1376
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.5.4.10",
+   "destino": "Decreto 1625 de 2016, art. 1.6.1.2.11, literal a), numeral 3",
+   "que_pasa": "El artículo remite al numeral 3 del literal a) del 1.6.1.2.11 para los documentos del RUT de la propiedad horizontal. El Decreto 678 de 2022 reorganizó ese artículo. Los documentos están ahora en los numerales 1.3 y 1.4.",
+   "como_te_afecta": "La administradora de un edificio con locales comerciales busca qué documentos llevar para el RUT y no encuentra el literal citado. Debe leer el numeral 1.3, o el 1.4 si el uso es residencial.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El requisito existe en el artículo vigente con otra numeración.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.5.4.10",
+     "cita": "numeral 3 del literal a) del artículo 1.6.1.2.11. de este decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.2.11",
+     "cita": "1.3. En el caso de las personas jurídicas originadas en la constitución de propiedad horizontal para uso comercial, industrial o mixto"
+    }
+   ],
+   "correccion": "Cambiar la remisión por «numerales 1.3 y 1.4 del artículo 1.6.1.2.11».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "titulos-globales-2555",
+   "titulo": "La cita sobre títulos globales lleva a un artículo que ya no existe en el Decreto 2555",
+   "ids": [
+    2912,
+    2913
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.4.2.29",
+   "destino": "Decreto 2555 de 2010, art. 2.14.2.2.2",
+   "que_pasa": "El artículo sobre retención en títulos globales da como equivalencia el artículo 2.14.2.2.2 del Decreto 2555 de 2010. En el texto vigente ese título solo llega al 2.14.2.1.5. Los títulos globales se regulan en el artículo 2.14.3.1.6, según el Decreto 3960 de 2010.",
+   "como_te_afecta": "Un depósito de valores que revisa cómo dejar constancia de la retención busca la norma citada y no la encuentra. La regla de retención sigue siendo comprensible, así que el efecto es de búsqueda.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La regla tributaria del 1.2.4.2.29 no cambia. El Decreto 3960 de 2010 ya había modificado esos artículos cuando se expidió el decreto único.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.2.29",
+     "cita": "(hoy Libro 14, Título 2, Capítulo 2, artículo 2.14.2.2.2 del Decreto 2555 de 2010)"
+    },
+    {
+     "norma": "decreto_2555_2010",
+     "articulo": "2.14.3.1.6",
+     "cita": "TÍTULOS GLOBALES. <Artículo modificado por el artículo 1 del Decreto 3960 de 2010."
+    }
+   ],
+   "correccion": "Cambiar la equivalencia por «artículo 2.14.3.1.6 del Decreto 2555 de 2010».",
+   "confianza": "media"
+  },
+  {
+   "clave": "armas-guerra-424-477",
+   "titulo": "La definición de armas de guerra para el IVA apunta al artículo equivocado",
+   "ids": [
+    3201
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.2.3",
+   "destino": "Estatuto Tributario, art. 424 (hoy art. 477)",
+   "que_pasa": "El reglamento define «armas de guerra» para efectos del artículo 424, que lista bienes excluidos de IVA. El texto vigente del 424 no menciona armas de guerra. La partida 93.01 está en el artículo 477, que lista bienes exentos.",
+   "como_te_afecta": "Un proveedor de repuestos navales para la defensa lee el decreto y clasifica su venta como excluida. Si el bien está en el artículo 477 es exento, y eso cambia si puede pedir la devolución del IVA pagado.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El artículo 477 vigente trae su propia lista de material de guerra, lo que resuelve la mayoría de los casos sin usar la definición reglamentaria.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.2.3",
+     "cita": "Para efectos de lo previsto en el artículo 424 del Estatuto Tributario, se consideran armas de guerra las naves, artefactos navales y aeronaves"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "477",
+     "cita": "93.01 Armas de guerra, excepto los revólveres, pistolas y armas blancas, de uso privativo de"
+    }
+   ],
+   "correccion": "Cambiar la remisión al artículo 424 por el artículo 477.",
+   "confianza": "media"
+  },
+  {
+   "clave": "autorretencion-agricola",
+   "titulo": "Autorretención agrícola: la regla para otros ingresos remite a un artículo eliminado",
+   "ids": [
+    3173
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.6.7 num. 9",
+   "destino": "Decreto 1625 de 2016, art. 1.5.1.5.2",
+   "que_pasa": "El numeral 9 envía los ingresos no agrícolas de estas empresas al artículo 1.5.1.5.2, de la autorretención del CREE. El mismo Decreto 2201 de 2016 que adicionó el 1.2.6.7 eliminó ese artículo. Las tarifas vigentes están en el 1.2.6.8.",
+   "como_te_afecta": "Una comercializadora de café que también arrienda bodegas busca la regla de autorretención de ese arriendo y llega a un artículo eliminado. Debe aplicar el 1.2.6.8.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La autorretención de renta sigue vigente; el 1.2.6.8 fue sustituido por el Decreto 572 de 2025.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.6.7",
+     "cita": "se regirá por lo previsto en el artículo 1.5.1.5.2. del Decreto 1625 de 2016"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.1.5.2",
+     "cita": "<Artículo eliminado por el artículo 3 del Decreto 2201 de 2016>"
+    }
+   ],
+   "correccion": "Cambiar la cita por «artículo 1.2.6.8».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "beneficio-auditoria-689",
+   "titulo": "Beneficio de auditoría: el plazo de devolución cita el artículo agotado",
+   "ids": [
+    4384
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.21.18",
+   "destino": "Estatuto, art. 689-1",
+   "que_pasa": "El plazo para pedir devoluciones de declaraciones con beneficio de auditoría remite al Estatuto 689-1, que agotó su objeto. El beneficio vigente está en el 689-3, cuyo parágrafo 3 trae la misma regla.",
+   "como_te_afecta": "Quien declara con beneficio de auditoría y saldo a favor puede creer que tiene los dos años generales. El Estatuto 689-3 le fija un plazo menor, igual al de firmeza.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El 689-3 se aplica a 2022 y 2023 y fue prorrogado para 2024, 2025 y 2026. Su parágrafo 3 cubre el vacío.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.21.18",
+     "cita": "será el previsto en el artículo 689-1 del Estatuto para la firmeza de la declaración"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "689-1",
+     "cita": "<Agotó su objeto por cumplimiento del término para el cual fue expedido>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "689-3",
+     "cita": "el término para solicitar la devolución y/o compensación será el previsto en este artículo, para la firmeza de la declaración"
+    }
+   ],
+   "correccion": "Citar el artículo 689-3 o «la norma que regule el beneficio de auditoría».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "adn-tccs",
+   "titulo": "Obras por impuestos: las Áreas de Desarrollo Naranja perdieron su artículo de base",
+   "ids": [
+    4768,
+    4769,
+    4772
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.6.6.6.6 y 1.6.6.6.14",
+   "destino": "Ley 1955 de 2019, art. 179",
+   "que_pasa": "El decreto define las Áreas de Desarrollo Naranja con el artículo 179 de la Ley 1955, derogado por la Ley 2294 de 2023. Esta ley creó los Territorios Culturales, Creativos y de los Saberes y ordenó una transición. Solo una de las citas dice «o las normas que los modifiquen, adicionen o sustituyan».",
+   "como_te_afecta": "Un municipio con un área naranja que busca financiar un proyecto por esta vía debe probar una categoría cuya ley de base fue derogada y revisar si ya pasó a la nueva.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La Ley 2294, art. 187, prevé un régimen de transición que debía reglamentar el Gobierno. No se verificó si ese reglamento se expidió.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.6.6",
+     "cita": "de conformidad con lo previsto en el artículo 179 de la Ley 1955 de 2019"
+    },
+    {
+     "norma": "ley_1955_2019",
+     "articulo": "179",
+     "cita": "<Artículo derogado por el artículo 372 de la Ley 2294 de 2023>"
+    },
+    {
+     "norma": "ley_2294_2023",
+     "articulo": "187",
+     "cita": "establecerá un régimen de transición para que las Áreas de Desarrollo Naranja (ADN)"
+    }
+   ],
+   "correccion": "Referir a los Territorios Culturales, Creativos y de los Saberes de la Ley 2294, art. 187, con su transición.",
+   "confianza": "media"
+  },
+  {
+   "clave": "512-22-numero-reutilizado",
+   "titulo": "El reglamento del consumo de inmuebles apunta a un 512-22 que hoy trata de juegos por internet",
+   "ids": [
+    3626,
+    3627,
+    3629,
+    3635,
+    3637,
+    3631
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.3.3.13, 1.3.3.14, 1.3.3.18, 1.3.3.25 y 1.3.3.26",
+   "destino": "Estatuto, art. 512-22",
+   "que_pasa": "Estos artículos reglamentan el impuesto al consumo de bienes inmuebles, que fue declarado inexequible. En 2026 el número 512-22 se reutilizó para la tarifa de los juegos de suerte y azar por internet. La remisión llega a un artículo existente, pero de otro impuesto.",
+   "como_te_afecta": "Quien vende un inmueble y consulta el decreto encuentra requisitos de un impuesto que ya no se cobra, y al buscar el 512-22 llega a una norma sobre apuestas en línea.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El impuesto a inmuebles no se cobra. El 512-22 actual fue adicionado solo por el año 2026.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.3.13",
+     "cita": "Para efectos de la exención del impuesto nacional al consumo de bienes inmuebles de que trata el parágrafo 4 del artículo 512-22"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "512-22",
+     "cita": "Los juegos de suerte y azar operados exclusivamente por internet estarán gravados con la tarifa del dieciséis por ciento (16%)"
+    }
+   ],
+   "correccion": "Derogar expresamente los artículos reglamentarios del impuesto al consumo de bienes inmuebles.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "simple-908-num4",
+   "titulo": "SIMPLE para restaurantes: la tarifa del 8% cita un numeral inexequible",
+   "ids": [
+    3920
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.5.8.3.7 num. 3",
+   "destino": "Estatuto, art. 908 par. 4 num. 4",
+   "que_pasa": "El decreto apoya el 8% del impuesto al consumo en el numeral 4 del parágrafo 4 del Estatuto 908, que hoy figura inexequible. Las comidas y bebidas están en el numeral 3 y la adición del 8% consta en el parágrafo 1.",
+   "como_te_afecta": "Un restaurante del SIMPLE que revisa por qué suma el 8% en su anticipo llega a un numeral inexequible. La tarifa no cambia.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La tarifa del 8% sigue vigente por el Estatuto 908 par. 1.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.8.3.7",
+     "cita": "de conformidad con el numeral 4 del parágrafo 4 del artículo 908 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "908",
+     "cita": "4. <Numeral INEXEQUIBLE>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "908",
+     "cita": "se adicionará la tarifa del ocho por ciento (8%) por concepto del impuesto de consumo a la tarifa SIMPLE consolidada"
+    }
+   ],
+   "correccion": "Citar el parágrafo 1 y el numeral 3 del parágrafo 4 del artículo 908.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "iva-exterior-420",
+   "titulo": "IVA de servicios desde el exterior: cita un numeral que el parágrafo ya no tiene",
+   "ids": [
+    3206
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.3.2",
+   "destino": "Estatuto, art. 420 par. 3 num. 3",
+   "que_pasa": "El decreto cita el numeral 3 del parágrafo 3 del Estatuto 420. Desde la Ley 1819 de 2016 ese parágrafo no tiene numerales, aunque sigue tratando los servicios prestados desde el exterior.",
+   "como_te_afecta": "Una empresa que contrata software en el exterior debe retener el IVA. La cita está desactualizada, pero la obligación consta en el Estatuto 437-2 num. 3.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La regla sustancial sigue vigente en el Estatuto 420 par. 3 y 437-2 num. 3.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.3.2",
+     "cita": "Para efectos de lo dispuesto en el numeral 3 del parágrafo 3o del artículo 420 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "420",
+     "cita": "los servicios prestados y los intangibles adquiridos o licenciados desde el exterior se entenderán prestados, licenciados o adquiridos en el territorio nacional"
+    }
+   ],
+   "correccion": "Citar «el parágrafo 3 del artículo 420».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "arrendamiento-intermediacion",
+   "titulo": "Arriendos por inmobiliaria: las citas de facturación apuntan a artículos desaparecidos",
+   "ids": [
+    3191,
+    3192
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.1.5 num. 3",
+   "destino": "Decreto 1625 de 2016, arts. 1.6.1.4.40 y 1.6.1.4.41",
+   "que_pasa": "El artículo obliga a la inmobiliaria a facturar según los artículos 1.6.1.4.3, 1.6.1.4.40 y 1.6.1.4.41. El Decreto 358 de 2020 sustituyó el capítulo: los dos últimos ya no existen y el 1.6.1.4.3 trata de los sujetos no obligados a facturar.",
+   "como_te_afecta": "Una inmobiliaria que busca cómo facturar el arriendo de un local llega a una lista de quienes no deben facturar. La regla útil está en el 1.6.1.4.9, sobre mandato.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El deber de facturar sigue vigente y el 1.6.1.4.9 regula la facturación en mandato.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.1.5",
+     "cita": "deberá expedir las facturas y cumplir las demás obligaciones señaladas en el artículo 1.6.1.4.3 del presente decreto y en los artículos 1.6.1.4.40, 1.6.1.4.41."
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.4.3",
+     "cita": "SUJETOS NO OBLIGADOS A EXPEDIR FACTURA DE VENTA Y/O DOCUMENTO EQUIVALENTE"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.4.9",
+     "cita": "las facturas de venta y/o documentos equivalentes deberán ser expedidas en todos los casos por el mandatario"
+    }
+   ],
+   "correccion": "Remitir al 1.6.1.4.9 y a las reglas vigentes del capítulo de facturación.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "timbre-credito-publico-asimiladas",
+   "titulo": "Timbre: el rango de operaciones de crédito público dejó fuera las asimiladas",
+   "ids": [
+    3680
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.4.1.7.10",
+   "destino": "Decreto 1068 de 2015, arts. 2.2.1.1.2 a 2.2.1.1.4",
+   "que_pasa": "El artículo define las operaciones asimiladas, de manejo y conexas con el rango 2.2.1.1.2 a 2.2.1.1.4. El Decreto 1575 de 2022 renumeró esas reglas. Las asimiladas están ahora en el 2.2.1.1.1, fuera del rango, y el 2.2.1.1.4 fue eliminado.",
+   "como_te_afecta": "Una entidad estatal que firma un leasing financiero y revisa la exención de timbre no encuentra las operaciones asimiladas en el rango citado. La exención legal del Estatuto 530 las cubre de todos modos.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El Estatuto 530 num. 14 exime directamente las operaciones asimiladas. La tarifa transitoria de timbre del 1% rigió hasta el 31 de diciembre de 2025.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.1.7.10",
+     "cita": "las previstas en los artículos 2.2.1.1.2. al 2.2.1.1.4 y 2.2.2.1.1 del Decreto 1068 de 2015"
+    },
+    {
+     "norma": "decreto_1068_2015",
+     "articulo": "2.2.1.1.4",
+     "cita": "<numeración eliminada por el artículo 5 del Decreto 1575 de 2022>"
+    },
+    {
+     "norma": "decreto_1068_2015",
+     "articulo": "2.2.1.1.1",
+     "cita": "Son operaciones asimiladas a las operaciones de crédito público"
+    }
+   ],
+   "correccion": "Cambiar el rango por «artículos 2.2.1.1.1 a 2.2.1.1.3».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "divisas-res8-2000",
+   "titulo": "Cambistas: la autorización de la DIAN cita una resolución derogada",
+   "ids": [
+    4012
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.2.1 par. 2",
+   "destino": "Resolución Externa 8 de 2000 del Banco de la República, art. 75 num. 2",
+   "que_pasa": "El parágrafo, reescrito en 2022, exige a los cambistas una autorización según el artículo 75 de la Resolución Externa 8 de 2000. Esa resolución ya había sido reemplazada en 2018. La actividad se regula hoy en el artículo 84 de la Resolución Externa 1 de 2018.",
+   "como_te_afecta": "Quien quiere abrir una casa de cambio y busca los requisitos en la norma citada encuentra un texto derogado. Debe consultar el artículo 84 vigente y las reglas de la DIAN.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exigencia de registro ante la DIAN subsiste en la norma cambiaria vigente.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.2.1",
+     "cita": "de acuerdo con lo dispuesto por el numeral 2 del artículo 75 de la Resolución Externa número 8 de 2000"
+    },
+    {
+     "norma": "resolucion_banrepublica_jd-0001_2018",
+     "articulo": "84",
+     "cita": "Los residentes podrán comprar y vender de manera profesional divisas y cheques de viajero, previa inscripción en el registro mercantil"
+    }
+   ],
+   "correccion": "Citar el artículo 84 de la Resolución Externa 1 de 2018 «o la norma que la modifique o sustituya».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "registros-migratorios-1755",
+   "titulo": "Devolución de IVA a visitantes: cita mal la ley que permite pedir registros migratorios",
+   "ids": [
+    4419
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.24.6 par. 3",
+   "destino": "Ley 1755 de 2015, art. 27 (inexistente)",
+   "que_pasa": "El parágrafo cita el «artículo 27 de la Ley 1755 de 2015», que no existe como tal. Es el artículo 27 de la Ley 1437 de 2011, modificado por el artículo 1 de la Ley 1755. El 1.6.1.23.5 del mismo decreto lo cita bien.",
+   "como_te_afecta": "Un visitante extranjero que pide la devolución no pierde nada. La DIAN conserva la facultad de verificar su estatus, aunque la cita sea incorrecta.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La facultad está vigente en la Ley 1437, art. 27.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.24.6",
+     "cita": "en virtud de la autorización legal conferida por el artículo 27 de la Ley 1755 de 2015"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.23.5",
+     "cita": "el artículo 27 de la Ley 1437 de 2011, modificado por el artículo 1o de la Ley 1755 de 2015"
+    }
+   ],
+   "correccion": "Usar la misma cita del 1.6.1.23.5.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "doble-nacionalidad-ley43",
+   "titulo": "Devolución de IVA: la regla de doble nacionalidad cita una ley derogada",
+   "ids": [
+    4414
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.24.2 par.",
+   "destino": "Ley 43 de 1993, art. 22",
+   "que_pasa": "El parágrafo niega la devolución de IVA a colombianos con doble nacionalidad y se apoya en la Ley 43 de 1993. Esa ley fue derogada por la Ley 2332 de 2023.",
+   "como_te_afecta": "Un colombiano con otro pasaporte que compra durante una visita sigue excluido por el texto del decreto, pero la ley citada como apoyo ya no rige.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exclusión está escrita en el propio decreto y no depende de la cita. La Ley 2332 de 2023 derogó la Ley 43 y conserva la regla de doble nacionalidad en su artículo 34.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.24.2",
+     "cita": "conforme con lo previsto en el artículo 22 de la Ley 43 de 1993"
+    },
+    {
+     "norma": "ley_0043_1993",
+     "articulo": "22",
+     "cita": "<Ley derogada por el artículo 54 de la Ley 2332 de 2023>"
+    },
+    {
+     "norma": "ley_2332_2023",
+     "articulo": "34",
+     "cita": "El nacional colombiano que posea doble nacionalidad"
+    }
+   ],
+   "correccion": "Cambiar la cita por el artículo 34 de la Ley 2332 de 2023.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-renumeracion-defectuosa",
+   "titulo": "Remisiones internas que la Resolución Única no actualizó o actualizó mal",
+   "ids": [
+    5735,
+    6478,
+    6799
+   ],
+   "origen": "Resolución DIAN 227 de 2025, arts. 1.3.7.3.1, 1.5.4.8.7 y 1.8.1.2.2",
+   "destino": "Artículos de la misma resolución citados con numeración vieja o equivocada",
+   "que_pasa": "El artículo 1.3.7.3.1 cita «el artículo 46 de la presente resolución», número de la Resolución 162 de 2023 que hoy corresponde al 1.3.6.1.1. El 1.5.4.8.7 conserva «artículo 13» junto al número nuevo. El 1.8.1.2.2 cita el numeral 3 del artículo 1.8.1.1.2.1, que no tiene numerales; los usuarios aduaneros están en el numeral 3 del 1.8.1.2.1.",
+   "como_te_afecta": "Preparás el reporte de una cámara de comercio o revisás desde cuándo un usuario aduanero debe declarar en forma virtual. Seguís la cita y no encontrás la regla; tenés que buscarla por tema.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La resolución está vigente. El sentido se recupera con las notas de origen que ella misma trae al pie de cada artículo.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.7.3.1",
+     "cita": "sin perjuicio de la aplicación de lo dispuesto en el artículo 46 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.4.8.7",
+     "cita": "en el Artículo 1.5.4.6.1 artículo 13 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.2.2",
+     "cita": "contempladas en el numeral 3 del Artículo 1.8.1.1.2.1 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.2.1",
+     "cita": "3. Los usuarios aduaneros clasificados con alguna de las siguientes calidades"
+    }
+   ],
+   "correccion": "Citar 1.3.6.1.1 en el primero, eliminar «artículo 13» en el segundo y citar el numeral 3 del artículo 1.8.1.2.1 en el tercero.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-rut-precios-transferencia",
+   "titulo": "Los códigos del RUT para precios de transferencia citan el artículo equivocado y un decreto derogado",
+   "ids": [
+    5059,
+    5060,
+    5061,
+    5062
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.1.1.18, códigos 24 y 26",
+   "destino": "Estatuto Tributario, art. 260-8, y Decreto 4349 de 2004, arts. 2 y 3 (derogado)",
+   "que_pasa": "Los códigos 24 y 26 fundan la obligación de declarar en el artículo 260-8 y en el Decreto 4349 de 2004. Hoy la declaración informativa está en el artículo 260-9 y el decreto fue derogado por el Decreto 3030 de 2013. La cita viene de una resolución de 2007.",
+   "como_te_afecta": "Actualizás el RUT de una empresa con operaciones con vinculados del exterior. La norma citada para elegir el código no te dice si debés declarar; los topes están en el artículo 260-9.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La obligación sigue vigente en el artículo 260-9. El error no la crea ni la elimina.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.1.1.18",
+     "cita": "de acuerdo con el artículo 260-8 del Estatuto Tributario y el artículo 3o del Decreto Reglamentario 4349 de 2004"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "260-9",
+     "cita": "OBLIGACIÓN DE PRESENTAR DECLARACIÓN INFORMATIVA"
+    },
+    {
+     "norma": "decreto_4349_2004",
+     "articulo": "3",
+     "cita": "<Decreto derogado por el artículo 26 del Decreto 3030 de 2013>"
+    }
+   ],
+   "correccion": "Citar el artículo 260-9 del Estatuto Tributario y su reglamentación vigente en el Decreto 1625 de 2016, y revisar si el código 24 conserva objeto.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-nomina-616-1-par6",
+   "titulo": "La nómina electrónica cita un parágrafo 6 que el artículo 616-1 ya no tiene",
+   "ids": [
+    6328
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.5.3.2.1",
+   "destino": "Estatuto Tributario, art. 616-1, parágrafo 6",
+   "que_pasa": "La resolución funda el documento soporte de nómina electrónica en el parágrafo 6 del artículo 616-1. La Ley 2155 de 2021 reescribió el artículo con cuatro parágrafos y uno transitorio. La habilitación general está hoy en el parágrafo 4.",
+   "como_te_afecta": "Tu empresa busca la base legal de la obligación de transmitir la nómina electrónica y no encuentra el parágrafo citado. La obligación no desaparece: el parágrafo 4 permite a la DIAN extender el sistema a otras operaciones.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Obligación vigente para empleadores que soportan costos o deducciones de nómina. El cambio de numeración no la suprime.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.3.2.1",
+     "cita": "De conformidad con lo establecido en el parágrafo 6 del artículo 616-1"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "616-1",
+     "cita": "El sistema de facturación a que se refiere el presente artículo será aplicable a otras operaciones que determine"
+    }
+   ],
+   "correccion": "Citar el parágrafo 4 del artículo 616-1.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-doc-equivalente-num13",
+   "titulo": "La factura de talonario remite a un numeral 13 que no existe",
+   "ids": [
+    6196
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.5.1.5.9.1",
+   "destino": "Resolución DIAN 227 de 2025, art. 1.5.1.3.2.5, numeral 13",
+   "que_pasa": "El artículo menciona los documentos equivalentes de los numerales 6, 7, 12 y 13 del artículo 1.5.1.3.2.5, pero la lista termina en el 12. El error ya estaba en la Resolución 165 de 2023.",
+   "como_te_afecta": "Emitís documentos equivalentes y querés saber si la regla especial de expedición te cubre. Tres numerales existen; el cuarto no permite identificar ningún documento.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Artículo vigente. Los numerales 6, 7 y 12 funcionan; solo el 13 queda sin contenido.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.1.5.9.1",
+     "cita": "los numerales 6, 7, 12 y 13 del Artículo 1.5.1.3.2.5 de esta resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.1.3.2.5",
+     "cita": "12. Tratándose de la boleta de ingreso a espectáculos públicos de las artes escénicas"
+    }
+   ],
+   "correccion": "Eliminar la mención del numeral 13 o precisar el documento que se quiso incluir.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-rut-literales-e-f",
+   "titulo": "El RUT del inversionista extranjero remite a literales que el decreto reemplazó por numerales",
+   "ids": [
+    5135
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.2.2.7",
+   "destino": "Decreto 1625 de 2016, art. 1.6.1.2.11, literales e) y f)",
+   "que_pasa": "La resolución pide cumplir los requisitos de los literales e) y f) del artículo 1.6.1.2.11. Ese artículo está hoy organizado por numerales. Por materia, la regla de los inversionistas extranjeros sin domicilio es el numeral 5.",
+   "como_te_afecta": "Sos apoderado de un inversionista extranjero y preparás su inscripción en el RUT. La cita no te lleva a la lista de documentos; está en el numeral 5, separada entre personas naturales y jurídicas.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Los requisitos siguen vigentes. La equivalencia con el numeral 5 se dedujo por materia; los textos descargados no conservan los literales anteriores.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.2.2.7",
+     "cita": "los requisitos señalados en los literales e) y f) del artículo 1.6.1.2.11."
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.2.11",
+     "cita": "5. Inversionistas extranjeros sin domicilio en Colombia, obligados a cumplir deberes formales."
+    }
+   ],
+   "correccion": "Citar el numeral 5 del artículo 1.6.1.2.11.",
+   "confianza": "media"
+  },
+  {
+   "clave": "ru-exogena-citas-erradas",
+   "titulo": "Las tablas de información exógena arrastran citas del Estatuto derogadas o equivocadas",
+   "ids": [
+    5210,
+    5215,
+    5236,
+    5398,
+    5435,
+    5632
+   ],
+   "origen": "Resolución DIAN 227 de 2025, arts. 1.3.5.2.1, 1.3.5.10.7 y 1.3.5.11.2",
+   "destino": "Estatuto Tributario, arts. 158-1, 20-3, 16 y 4",
+   "que_pasa": "Las tablas citan el artículo 158-1, derogado desde 2023, para donaciones e inversiones en investigación. También atribuyen el agotamiento de hidrocarburos al artículo 16 y las recompensas al 4, cuando están en el 166 y el 42. El concepto 5105 cita el «inciso 2» del artículo 20-3, que se organiza en numerales.",
+   "como_te_afecta": "Preparás la exógena y validás cada concepto contra la norma citada. Algunas citas te llevan a una regla derogada o de otro tema. La descripción del concepto alcanza para reportar, pero no prueba que la deducción siga vigente.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La Ley 2277 de 2022 derogó el artículo 158-1 desde el 1 de enero de 2023, salvo situaciones consolidadas. El reporte no crea el beneficio. Las citas a los artículos 4 y 16 ya estaban en la Resolución 162 de 2023.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.5.2.1",
+     "cita": "a las entidades señaladas en los artículos 125, 125-4, 126-2 y 158-1 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158-1",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.5.10.7",
+     "cita": "factor especial de agotamiento en explotación de hidrocarburos, E.T. art. 16"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "166",
+     "cita": "DEDUCCIÓN POR FACTOR ESPECIAL DE AGOTAMIENTO EN EXPLOTACIÓN DE HIDROCARBUROS"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.5.11.2",
+     "cita": "recompensa. E.T., art. 4o."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "42",
+     "cita": "ARTICULO 42. RECOMPENSAS."
+    }
+   ],
+   "correccion": "Retirar el artículo 158-1 o limitarlo a situaciones consolidadas; citar los artículos 166 y 42; y cambiar «inciso 2» por «numeral 2» del artículo 20-3.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ley6-cobro-coactivo-cca",
+   "titulo": "El cobro coactivo de entidades nacionales sigue citando el código administrativo derogado",
+   "ids": [
+    7203,
+    7204,
+    7224,
+    7225
+   ],
+   "origen": "Ley 6 de 1992, arts. 112 y 136",
+   "destino": "Código Contencioso Administrativo (Decreto 01 de 1984), arts. 68 y 79",
+   "que_pasa": "Los dos artículos fundan la jurisdicción coactiva en los artículos 68 y 79 del Decreto 01 de 1984. La Ley 1437 de 2011 derogó ese decreto. La facultad está hoy en el artículo 98 de la Ley 1437 y en el artículo 5 de la Ley 1066 de 2006.",
+   "como_te_afecta": "Una entidad nacional te cobra una deuda por vía coactiva y cita la Ley 6 de 1992. La cita interna está vencida, pero la facultad de cobro existe en leyes posteriores; por sí sola no te sirve para frenar el cobro.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El Decreto 01 de 1984 está derogado. La facultad continúa en normas vigentes, así que no se identificó un efecto práctico.",
+   "evidencia": [
+    {
+     "norma": "ley_0006_1992",
+     "articulo": "112",
+     "cita": "De conformidad con los artículos 68 y 79 del Código Contencioso Administrativo"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "309",
+     "cita": "el Decreto 01 de 1984"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "98",
+     "cita": "DEBER DE RECAUDO Y PRERROGATIVA DEL COBRO COACTIVO"
+    }
+   ],
+   "correccion": "Sustituir la cita por los artículos 98 y siguientes de la Ley 1437 de 2011 y el artículo 5 de la Ley 1066 de 2006.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ley863-48-fonpet-num11",
+   "titulo": "El seguimiento del pasivo pensional territorial se carga a un numeral que ya no existe",
+   "ids": [
+    8244
+   ],
+   "origen": "Ley 863 de 2003, art. 48",
+   "destino": "Ley 549 de 1999, art. 2, numeral 11",
+   "que_pasa": "El artículo 48 carga el seguimiento de los cálculos actuariales a los recursos del numeral 11 del artículo 2 de la Ley 549. La Ley 2468 de 2025 reescribió ese artículo y su lista termina en el numeral 9.",
+   "como_te_afecta": "Trabajás en la hacienda de un municipio y querés saber qué recursos del Fonpet pagan el seguimiento actuarial. La cita no identifica ninguna fuente actual. No cambia el impuesto de ningún contribuyente.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La Ley 2468 de 2025 modificó el artículo 2. El corpus no conserva el texto anterior del numeral 11, por lo que no se propone una equivalencia segura.",
+   "evidencia": [
+    {
+     "norma": "ley_0863_2003",
+     "articulo": "48",
+     "cita": "con cargo a los recursos de que trata el numeral 11 del artículo segundo de la Ley 549 de 1999"
+    },
+    {
+     "norma": "ley_0549_1999",
+     "articulo": "2",
+     "cita": "<Artículo modificado por el artículo 3 de la Ley 2468 de 2025. El nuevo texto es el siguiente:>"
+    }
+   ],
+   "correccion": "Precisar en el artículo 48 cuál fuente del artículo 2 vigente cubre el seguimiento actuarial.",
+   "confianza": "media"
+  },
+  {
+   "clave": "ley-21-de-1932",
+   "titulo": "El 4 por mil del Banco de la República cita una ley de correos de 1932",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 1.4.2.1.1, inciso 3",
+   "destino": "Ley 21 de 1932, art. 27 (no existe)",
+   "que_pasa": "El inciso trata como una sola operación el traslado de utilidades del Banco de la República «de conformidad con el artículo 27 de la Ley 21 de 1932». Esa ley tiene cinco artículos y trata de correos y telégrafos. La cita correcta es el artículo 27 de la Ley 31 de 1992. El Decreto 522 de 2003 ya lo había aclarado, pero el decreto único de 2016 copió la versión equivocada.",
+   "como_te_afecta": "Trabajás en una tesorería pública o en un banco que registra ese traslado y tenés que justificar por qué no cobrás el gravamen dos veces. La norma citada no te sirve de soporte: tenés que usar la aclaración de 2003.",
+   "vigencia_y_transicion": "La regla sigue vigente. La nota oficial de vigencia del propio artículo recoge la aclaración, así que hay solución interpretativa.",
+   "correccion": "Cambiar «Ley 21 de 1932» por «Ley 31 de 1992».",
+   "confianza": "alta",
+   "ids": [
+    3690
+   ],
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.2.1.1",
+     "cita": "de conformidad con el artículo 27 de la Ley 21 de 1932"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.2.1.1",
+     "cita": "se efectúa de conformidad con el artículo 27 de la Ley 31 de 1992 y no como allí aparece"
+    }
+   ]
+  },
+  {
+   "clave": "conciliacion-1069",
+   "titulo": "Las funciones del comité de conciliación de la DIAN remiten a un artículo que salió del decreto de justicia",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 1.6.4.1.1",
+   "destino": "Decreto 1069 de 2015, art. 2.2.4.3.1.2.5 (ya no está)",
+   "que_pasa": "El reglamento define las funciones del comité «además de» las del artículo 2.2.4.3.1.2.5 del Decreto 1069. Ese número no aparece en el texto vigente. El Decreto 42 de 2026 reescribió la sección, que hoy solo tiene los artículos 2.2.4.3.1.1 y 2.2.4.3.1.2. Las funciones de los comités están en el artículo 120 de la Ley 2220 de 2022.",
+   "como_te_afecta": "Pedís conciliar un pleito tributario y querés saber qué puede decidir el comité de la DIAN. La cita no te lleva a ninguna lista de funciones; tenés que ir a la Ley 2220 de 2022.",
+   "vigencia_y_transicion": "El comité conserva sus funciones por la ley. El artículo reglamentario además desarrolla la Ley 2155 de 2021, cuyas conciliaciones tuvieron plazo.",
+   "correccion": "Remitir al artículo 120 de la Ley 2220 de 2022.",
+   "confianza": "alta",
+   "ids": [
+    4634
+   ],
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.4.1.1",
+     "cita": "y el artículo 2.2.4.3.1.2.5. del Decreto 1069 de 2015"
+    },
+    {
+     "norma": "decreto_1069_2015",
+     "articulo": "2.2.4.3.1.2",
+     "cita": "Artículo modificado por el artículo 8 del Decreto 42 de 2026"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "120",
+     "cita": "El Comité de Conciliación ejercerá las siguientes funciones"
+    }
+   ]
+  },
+  {
+   "clave": "licores-ley14-61",
+   "titulo": "El monopolio de licores se apoya en un artículo derogado en 2016",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 2.2.1.8.4",
+   "destino": "Ley 14 de 1983, art. 61",
+   "que_pasa": "El reglamento dice que los departamentos ejercen el monopolio «en desarrollo del artículo 61 de la Ley 14 de 1983». La Ley 1816 de 2016 derogó ese artículo y fijó el régimen actual.",
+   "como_te_afecta": "Vendés licores en un departamento y revisás si hay monopolio o impuesto al consumo. El decreto te manda a una ley derogada; las reglas que te aplican están en la Ley 1816 de 2016.",
+   "vigencia_y_transicion": "La derogatoria rige desde el 1 de enero de 2017. El monopolio subsiste con la ley nueva.",
+   "correccion": "Citar la Ley 1816 de 2016 o derogar el artículo reglamentario.",
+   "confianza": "alta",
+   "ids": [
+    4960
+   ],
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "2.2.1.8.4",
+     "cita": "En desarrollo del artículo 61 de la Ley 14 de 1983"
+    },
+    {
+     "norma": "ley_1816_2016",
+     "articulo": "42",
+     "cita": "deroga los artículos 61, 62, 63, 65, 66, 69 y 70 de la Ley 14 de 1983"
+    }
+   ]
+  }
+ ]
+}

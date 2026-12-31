@@ -1,0 +1,46 @@
+0.3547	0.0712	0.0755	0.0189	1.00	2646
+0.1419	0.1192	0.7162	0.0131	1.00	No constituye hecho generador la energía producida por autogeneradores,
+0.1442	0.1337	0.7117	0.0131	1.00	cogeneradores y generadores distribuidos, ya sea para su propio consumo o para
+0.1392	0.1477	0.1563	0.0164	1.00	su entrega al SIN.
+0.1395	0.1738	0.7187	0.0168	1.00	4. Base gravable. La base gravable de la contribución se define para cada
+0.1419	0.1887	0.4714	0.0134	1.00	actividad del servicio como se indica a continuación:
+0.1624	0.2163	0.6843	0.0163	1.00	a. Generadores: Generación real mensual expresada en Kilovatios hora (kWh).
+0.1625	0.2311	0.6934	0.0145	1.00	b. Transmisores: Cantidad de energía, expresada en Kilovatios hora (kWh) que
+0.1876	0.2453	0.3753	0.0120	1.00	mensualmente sea transportada en el STN.
+0.1601	0.2585	0.6981	0.0163	1.00	c. Operadores de red y transmisores regionales: Cantidad de energía mensual,
+0.1854	0.2733	0.5286	0.0147	1.00	expresada en Kilovatios horo (kWh), del respectivo
+0.7183	0.2729	0.1379	0.0134	1.00	mercado de
+0.1854	0.2878	0.4943	0.0131	1.00	comerciolización conformado por redes del STR y el SDL.
+0.1602	0.3007	0.6957	0.0147	1.00	d. Comercializadores: Cantidad de energía, expresada en Kilovatios hora (kWh)
+0.1899	0.3147	0.6683	0.0138	1.00	que mensualmente corresponda con la demanda real que no incluye las
+0.1854	0.3299	0.1556	0.0134	1.00	pérdidas del STN.
+0.1419	0.3573	0.7140	0.0133	1.00	5. Tarifas. Las tarifas de la contribución se definen para cada actividad del servicio
+0.1396	0.3720	0.2815	0.0133	1.00	como se indica a continuación:
+0.1648	0.3997	0.3822	0.0145	1.00	a. Generodores, $10,34 por kWh generado.
+0.1624	0.4127	0.4670	0.0158	1.00	b. Transmisores, $1.71 por kWh transportodo en el STN.
+0.1648	0.4273	0.6728	0.0116	1.00	c. Distribuidores, $8,37 por kWh del respectivo mercado de comercialización.
+0.1625	0.4419	0.6957	0.0148	1.00	d. Comercializadores, $4,83 por kWh de la demanda real que no incluye las
+0.1850	0.4549	0.1515	0.0147	1.00	pérdidas del STN.
+0.1417	0.4811	0.7142	0.0160	1.00	Las taritas se reajustarán el 1 de enero de cada año, según la variación anual del
+0.1418	0.4956	0.7118	0.0136	1.00	Índice de Precios al Consumidor (IPC) del oño anterior, certificada por e
+0.1396	0.5113	0.7185	0.0148	1.00	Departamento Administrativo Nacional de Estadística (DANE) o quien haga sus
+0.1419	0.5538	0.7162	0.0116	1.00	6. Causación, liquidación, recaudo y pago. La contribución se causa por cada mes
+0.1396	0.5680	0.7162	0.0134	1.00	calendario, a partir del 1 de julio de 2027, por el tiempo necesario para cubrir el
+0.1396	0.5813	0.7162	0.0147	1.00	pago de las operaciones de crédito, de financiomiento o tesorería de la
+0.1419	0.5959	0.7140	0.0116	1.00	subcuenta respaldadas con ella, cuyo recurso se destine exclusivamente al objeto
+0.1395	0.6085	0.7164	0.0166	1.00	previsto en el presente artículo. XM, o quien hoga las funciones de ASIC y de
+0.1396	0.6233	0.7162	0.0147	1.00	Liquidador y Administrador de Cuentas (LAC), liquidará y recaudará la
+0.1396	0.6380	0.7162	0.0147	1.00	contribución. Lo recaudado se girará a la Subcuenta para la Estabilización y
+0.1373	0.6497	0.7185	0.0163	1.00	Sostenibilidad del Servicio de Energía Eléctrica del FONDES dentro de los cinco (5)
+0.1394	0.6652	0.3230	0.0164	1.00	días hábiles siguientes a su recaudo.
+0.1395	0.6927	0.7187	0.0151	1.00	Lo recaudado no forma parte del patrimonio de XM y, como agente recaudador.
+0.1419	0.7093	0.5309	0.0134	1.00	no responderá por lo que los sujetos posivos dejen de pagar.
+0.1396	0.7353	0.7185	0.0147	1.00	7. Fiscalización y funciones de cobro coactivo. La Superintendencia de Servicios
+0.1419	0.7500	0.7140	0.0133	1.00	Públicos Domiciliarios adelantará la fiscalización, determinación, discusión,
+0.1419	0.7645	0.7140	0.0116	1.00	devoluciones y cobro, incluidas las funciones de cobro coactivo en favor de la
+0.1373	0.7773	0.7185	0.0148	1.00	Subcuenta, conforme al procedimiento del Estatuto Tributario y del Código de
+0.1396	0.7920	0.7162	0.0133	1.00	Procedimiento Administrativo y de lo Contencioso Administrativo en lo que resulte
+0.1419	0.8067	0.7162	0.0116	1.00	compatible. Las sumas no pagadas oportunamente generarán intereses
+0.1418	0.8181	0.5951	0.0148	1.00	moratorios a la tasa prevista en el artículo 635 del Estatuto Tributario.
+0.1442	0.8473	0.5492	0.0147	1.00	El Gobierno nacional reglamentará lo previsto en este artículo.
+0.8284	0.8721	0.0275	0.0116	1.00	76

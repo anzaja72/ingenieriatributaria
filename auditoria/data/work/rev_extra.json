@@ -1,0 +1,204 @@
+{
+ "casos": [
+  {
+   "caso": null,
+   "veredicto": "salvada",
+   "nota": "El artículo 617 tiene dos parágrafos sin número; la derogatoria se entiende referida a los dos.",
+   "ids": [
+    11853
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "historica_valida",
+   "nota": "Texto sobre reforma agraria con la redacción original transcrita; la cita describe el régimen de 1988.",
+   "ids": [
+    228,
+    234
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "error_extractor",
+   "nota": "El texto de la norma cita bien; el enlace del normograma apunta a otro artículo. Se cuenta como hallazgo de página oficial.",
+   "ids": [
+    162,
+    163,
+    818,
+    913,
+    914,
+    916,
+    918,
+    919
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "historica_valida",
+   "nota": "La cita opera para inversiones o períodos anteriores a la derogatoria.",
+   "ids": [
+    193,
+    272,
+    294,
+    295
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "historica_valida",
+   "nota": "La lista de formularios de transición conserva referencias a regímenes anteriores.",
+   "ids": [
+    378,
+    379
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "historica_valida",
+   "nota": "La remisión está escrita para el año gravable 2022.",
+   "ids": [
+    625
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "salvada",
+   "nota": "El artículo 555-2 ordena leer las menciones al antiguo registro como referidas al RUT.",
+   "ids": [
+    688,
+    689,
+    879
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "salvada",
+   "nota": "El artículo fue incorporado en el Decreto 1333 de 1986 (arts. 196 y 259); la compilación solo muestra la nota de traslado.",
+   "ids": [
+    4882,
+    4883,
+    4884,
+    4886
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "problema",
+   "nota": "titulos-globales-2555",
+   "ids": [
+    2912
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "problema",
+   "nota": "erratas-de-numero",
+   "ids": [
+    3354,
+    4922
+   ]
+  },
+  {
+   "caso": null,
+   "veredicto": "historica_valida",
+   "nota": "Saneamiento o derogatoria con efecto ya cumplido.",
+   "ids": [
+    7041,
+    7043,
+    7246
+   ]
+  }
+ ],
+ "tema": [],
+ "problemas": [
+  {
+   "clave": "ley-21-de-1932",
+   "titulo": "El 4 por mil del Banco de la República cita una ley de correos de 1932",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 1.4.2.1.1, inciso 3",
+   "destino": "Ley 21 de 1932, art. 27 (no existe)",
+   "que_pasa": "El inciso trata como una sola operación el traslado de utilidades del Banco de la República «de conformidad con el artículo 27 de la Ley 21 de 1932». Esa ley tiene cinco artículos y trata de correos y telégrafos. La cita correcta es el artículo 27 de la Ley 31 de 1992. El Decreto 522 de 2003 ya lo había aclarado, pero el decreto único de 2016 copió la versión equivocada.",
+   "como_te_afecta": "Trabajás en una tesorería pública o en un banco que registra ese traslado y tenés que justificar por qué no cobrás el gravamen dos veces. La norma citada no te sirve de soporte: tenés que usar la aclaración de 2003.",
+   "vigencia_y_transicion": "La regla sigue vigente. La nota oficial de vigencia del propio artículo recoge la aclaración, así que hay solución interpretativa.",
+   "correccion": "Cambiar «Ley 21 de 1932» por «Ley 31 de 1992».",
+   "confianza": "alta",
+   "casos": [],
+   "ids": [
+    3690
+   ],
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.2.1.1",
+     "cita": "de conformidad con el artículo 27 de la Ley 21 de 1932"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.2.1.1",
+     "cita": "se efectúa de conformidad con el artículo 27 de la Ley 31 de 1992 y no como allí aparece"
+    }
+   ]
+  },
+  {
+   "clave": "conciliacion-1069",
+   "titulo": "Las funciones del comité de conciliación de la DIAN remiten a un artículo que salió del decreto de justicia",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 1.6.4.1.1",
+   "destino": "Decreto 1069 de 2015, art. 2.2.4.3.1.2.5 (ya no está)",
+   "que_pasa": "El reglamento define las funciones del comité «además de» las del artículo 2.2.4.3.1.2.5 del Decreto 1069. Ese número no aparece en el texto vigente. El Decreto 42 de 2026 reescribió la sección, que hoy solo tiene los artículos 2.2.4.3.1.1 y 2.2.4.3.1.2. Las funciones de los comités están en el artículo 120 de la Ley 2220 de 2022.",
+   "como_te_afecta": "Pedís conciliar un pleito tributario y querés saber qué puede decidir el comité de la DIAN. La cita no te lleva a ninguna lista de funciones; tenés que ir a la Ley 2220 de 2022.",
+   "vigencia_y_transicion": "El comité conserva sus funciones por la ley. El artículo reglamentario además desarrolla la Ley 2155 de 2021, cuyas conciliaciones tuvieron plazo.",
+   "correccion": "Remitir al artículo 120 de la Ley 2220 de 2022.",
+   "confianza": "alta",
+   "casos": [],
+   "ids": [
+    4634
+   ],
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.4.1.1",
+     "cita": "y el artículo 2.2.4.3.1.2.5. del Decreto 1069 de 2015"
+    },
+    {
+     "norma": "decreto_1069_2015",
+     "articulo": "2.2.4.3.1.2",
+     "cita": "Artículo modificado por el artículo 8 del Decreto 42 de 2026"
+    },
+    {
+     "norma": "ley_2220_2022",
+     "articulo": "120",
+     "cita": "El Comité de Conciliación ejercerá las siguientes funciones"
+    }
+   ]
+  },
+  {
+   "clave": "licores-ley14-61",
+   "titulo": "El monopolio de licores se apoya en un artículo derogado en 2016",
+   "impacto": "bajo",
+   "origen": "Decreto 1625 de 2016, art. 2.2.1.8.4",
+   "destino": "Ley 14 de 1983, art. 61",
+   "que_pasa": "El reglamento dice que los departamentos ejercen el monopolio «en desarrollo del artículo 61 de la Ley 14 de 1983». La Ley 1816 de 2016 derogó ese artículo y fijó el régimen actual.",
+   "como_te_afecta": "Vendés licores en un departamento y revisás si hay monopolio o impuesto al consumo. El decreto te manda a una ley derogada; las reglas que te aplican están en la Ley 1816 de 2016.",
+   "vigencia_y_transicion": "La derogatoria rige desde el 1 de enero de 2017. El monopolio subsiste con la ley nueva.",
+   "correccion": "Citar la Ley 1816 de 2016 o derogar el artículo reglamentario.",
+   "confianza": "alta",
+   "casos": [],
+   "ids": [
+    4960
+   ],
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "2.2.1.8.4",
+     "cita": "En desarrollo del artículo 61 de la Ley 14 de 1983"
+    },
+    {
+     "norma": "ley_1816_2016",
+     "articulo": "42",
+     "cita": "deroga los artículos 61, 62, 63, 65, 66, 69 y 70 de la Ley 14 de 1983"
+    }
+   ]
+  }
+ ]
+}

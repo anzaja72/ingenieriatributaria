@@ -1,0 +1,10 @@
+ACEPTA  original (debe pasar) 
+RECHAZA fragmento alterado — Control1.lean:8:831: error: Tactic `decide` proved that the proposition
+RECHAZA posición corrida un byte — Control2.lean:8:831: error: Tactic `decide` proved that the proposition
+RECHAZA artículo inexistente declarado vigente — Control3.lean:8:838: error: Tactic `decide` proved that the proposition
+RECHAZA vigente declarado derogado — Control4.lean:8:831: error: Tactic `decide` proved that the proposition
+RECHAZA existente declarado inexistente — Control5.lean:8:831: error: Tactic `decide` proved that the proposition
+RECHAZA sin destino y sin marcar pendiente — Control6.lean:8:811: error: Tactic `decide` proved that the proposition
+RECHAZA catálogo desordenado — Control9.lean:4:61: error: Tactic `decide` proved that the proposition
+CONTROLES OK
+python3 scripts/controles_negativos.py  1.33s user 3.59s system 160% cpu 3.065 total

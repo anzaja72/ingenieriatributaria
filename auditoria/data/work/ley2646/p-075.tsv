@@ -1,0 +1,50 @@
+0.3739	0.0669	0.0757	0.0189	1.00	2646
+0.1606	0.1061	0.6972	0.0146	1.00	Parágrafo 2. No están sujetos al INCAT los arrendamientos de inmuebles para
+0.1628	0.1206	0.5803	0.0116	1.00	vivienda y los servicios de alojomiento exentos o excluidos del IVA.
+0.1606	0.1482	0.6950	0.0146	1.00	Parágrafo 3. En caso de cancelación, devolución o reembolso total o parcial
+0.1628	0.1627	0.6927	0.0119	1.00	del precio del alojamiento, el operador podrá descontar el impuesto
+0.1628	0.1748	0.6928	0.0154	1.00	correspondiente en la decloración del periodo en que ocurra el reembolso
+0.1583	0.1904	0.6972	0.0146	1.00	siempre que se hubiera declarado y pagado. No habrá lugar al INCAT cuando
+0.1603	0.2024	0.3445	0.0171	1.00	el servicio de alojamiento no se preste.
+0.1375	0.2295	0.7204	0.0188	1.00	ARTÍCULO 67. Contribución parafiscal para la estabilidad y continuidad del servicio
+0.1399	0.2455	0.7179	0.0132	1.00	de energía eléctrica. Créase la contribución parafiscal para la estabilidad y
+0.1399	0.2600	0.7156	0.0134	1.00	continuidad del servicio de energía eléctrica, a cargo de los prestadores que
+0.1376	0.2747	0.1009	0.0116	1.00	desarrollan
+0.2431	0.2747	0.4633	0.0132	1.00	las actividades de generación, transmisión,
+0.7041	0.2747	0.1239	0.0116	1.00	distribución
+0.1376	0.2892	0.7179	0.0131	1.00	comercialización de energia eléctrica en el Sistema Interconectado Nacional
+0.1376	0.3014	0.7180	0.0154	1.00	(SIN). Los recursos de lo Contribución se destinorán exclusivamente para prevenir y
+0.1399	0.3169	0.7133	0.0116	1.00	mitigar el riesgo asociado a que el incumplimiento, la insolvencia o la salida del
+0.1399	0.3314	0.7179	0.0117	1.00	mercado de uno o varios agentes afecte de forma sistémica la cadena de pagos
+0.1376	0.3444	0.7179	0.0147	1.00	del Mercado de Energío Mayorista (MEM), los cargos por uso de las redes o lo
+0.1399	0.3588	0.7179	0.0119	1.00	continuidad del servicio a los usuorios del SIN. Sus elementos esenciales son los
+0.1352	0.3716	0.0990	0.0155	1.00	siguientes:
+0.1399	0.4012	0.7179	0.0131	1.00	1. Sujeto activo. El sujeto activo de la contribución es el Fondo Nacional para el
+0.1398	0.4137	0.7180	0.0149	1.00	Desarrollo de la Infraestructura (FONDES), quién administrará directamente o por el
+0.1398	0.4269	0.7181	0.0151	1.00	Ministerio de Hacienda y Crédito Público o por la entidad que este último designe,
+0.1376	0.4432	0.7179	0.0119	1.00	la Subcuenta para la Estabilización y Sostenibilidad del Servicio de Energía Eléctrica
+0.1376	0.4578	0.7179	0.0117	1.00	(en adelante, la subcuenta) de que trata el articulo 68 de esta ley. Lo anterior sin
+0.1399	0.4688	0.7157	0.0155	1.00	perjuicio de las facultades de fiscalización y cobro coactivo asignadas a la
+0.1375	0.4841	0.4612	0.0131	1.00	Superintendencia de Servicios Públicos Domiciliarios.
+0.1353	0.5130	0.5023	0.0132	1.00	2. Sujetos pasivos. Son sujetos posivos de la contribución:
+0.1651	0.5363	0.6904	0.0131	1.00	a. Los generadores cuya energía liquide el Administrador del Sistema de
+0.1950	0.5509	0.6606	0.0131	1.00	Intercambios Comerciales (ASIC) en el MEM, incluidas las plontas no
+0.1971	0.5652	0.2526	0.0133	1.00	despachadas centralmente.
+0.1674	0.5799	0.5436	0.0119	1.00	b. Los transmisores del Sistema de Transmisión Nacional (STN).
+0.1674	0.5916	0.6881	0.0147	1.00	c. Los operadores de red de los Sistemas de Tronsmisión Regional (STR) y de
+0.1948	0.6061	0.2114	0.0132	1.00	Distribución Local (SDL).
+0.1674	0.6206	0.6881	0.0131	1.00	d. Los comercializadores que atiendan usuarios finales, regulados y no
+0.1946	0.6354	0.0970	0.0141	1.00	regulados.
+0.1352	0.6607	0.7204	0.0193	1.00	Quien desarrolle varias de las actividades gravadas será sujeto pasivo por cada
+0.1353	0.6772	0.7225	0.0147	1.00	una de ellas. No son sujetos pasivos los autogeneradores, los cogeneradores ni los
+0.1353	0.6904	0.7202	0.0161	1.00	generadores distribuidos, respecto de ninguna energía que produzcan, ya sea
+0.1353	0.7049	0.4381	0.0146	1.00	para su propio consumo o para su entrega al SIN.
+0.1353	0.7325	0.7202	0.0160	1.00	3. Hecho generador. Constituye hecho generador de lo contribución el desarrollo
+0.1353	0.7456	0.7226	0.0166	1.00	efectivo en el Sistema Interconectado Nacional (SIN) de alguna de las siguientes
+0.1352	0.7596	0.1129	0.0145	1.00	actividades:
+0.1560	0.7878	0.6995	0.0161	1.00	a. La generación de energía liquidado por el ASIC en el MEM, incluida la de
+0.1789	0.8038	0.3624	0.0146	1.00	plantas no despachadas centralmente.
+0.1583	0.8169	0.3394	0.0145	1.00	b. Lo tronsmisión de energía en el STN.
+0.1606	0.8314	0.2867	0.0117	1.00	c. La operación de los STR y SDL.
+0.1583	0.8444	0.6904	0.0161	1.00	d. La comercialización de energía a usuarios finales, regulados y no regulados.
+0.8303	0.8721	0.0252	0.0131	1.00	75

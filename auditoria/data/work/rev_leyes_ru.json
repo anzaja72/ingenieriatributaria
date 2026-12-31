@@ -1,0 +1,1833 @@
+{
+ "casos": [
+  {
+   "caso": 291,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-rut-precios-transferencia."
+  },
+  {
+   "caso": 292,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-rut-precios-transferencia."
+  },
+  {
+   "caso": 293,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-rut-literales-e-f."
+  },
+  {
+   "caso": 294,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-exogena-citas-erradas."
+  },
+  {
+   "caso": 295,
+   "veredicto": "historica_valida",
+   "nota": "Cita de beneficio derogado que puede subsistir para situaciones consolidadas o contratos de estabilidad; no se verificó beneficiario concreto."
+  },
+  {
+   "caso": 296,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-exogena-citas-erradas."
+  },
+  {
+   "caso": 297,
+   "veredicto": "historica_valida",
+   "nota": "Numerales derogados desde 2023, pero la Ley 2277 art. 96 conserva el beneficio por el término ya otorgado."
+  },
+  {
+   "caso": 298,
+   "veredicto": "historica_valida",
+   "nota": "Numerales derogados desde 2023, pero la Ley 2277 art. 96 conserva el beneficio por el término ya otorgado."
+  },
+  {
+   "caso": 299,
+   "veredicto": "error_extractor",
+   "nota": "El artículo 101 es de la Ley 100 de 1993, no del Estatuto Tributario."
+  },
+  {
+   "caso": 300,
+   "veredicto": "error_extractor",
+   "nota": "El artículo 15 es de la Decisión 578 de la CAN, no de la norma asignada."
+  },
+  {
+   "caso": 301,
+   "veredicto": "historica_valida",
+   "nota": "Cita de beneficio derogado que puede subsistir para situaciones consolidadas o contratos de estabilidad; no se verificó beneficiario concreto."
+  },
+  {
+   "caso": 302,
+   "veredicto": "error_extractor",
+   "nota": "El artículo citado es del Estatuto Tributario; se asignó al Decreto 1625 de 2016."
+  },
+  {
+   "caso": 303,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-exogena-citas-erradas."
+  },
+  {
+   "caso": 304,
+   "veredicto": "historica_valida",
+   "nota": "Cita de beneficio derogado que puede subsistir para situaciones consolidadas o contratos de estabilidad; no se verificó beneficiario concreto."
+  },
+  {
+   "caso": 305,
+   "veredicto": "historica_valida",
+   "nota": "El propio texto advierte que la norma citada está derogada."
+  },
+  {
+   "caso": 306,
+   "veredicto": "historica_valida",
+   "nota": "El propio texto advierte que la norma citada está derogada."
+  },
+  {
+   "caso": 307,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 308,
+   "veredicto": "error_extractor",
+   "nota": "El artículo citado es del Estatuto Tributario; se asignó al Decreto 1625 de 2016."
+  },
+  {
+   "caso": 309,
+   "veredicto": "historica_valida",
+   "nota": "Cita de beneficio derogado que puede subsistir para situaciones consolidadas o contratos de estabilidad; no se verificó beneficiario concreto."
+  },
+  {
+   "caso": 310,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-renumeracion-defectuosa."
+  },
+  {
+   "caso": 311,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 312,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 313,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 314,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 315,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 316,
+   "veredicto": "error_extractor",
+   "nota": "El «inciso 4» pertenece al parágrafo 2 del artículo 437; se buscó en el cuerpo del artículo."
+  },
+  {
+   "caso": 317,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 318,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 319,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 320,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-doc-equivalente-num13."
+  },
+  {
+   "caso": 321,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 322,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 323,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 324,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 325,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 326,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-nomina-616-1-par6."
+  },
+  {
+   "caso": 327,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 328,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 329,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 330,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 331,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 332,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 333,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 334,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 335,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-renumeracion-defectuosa."
+  },
+  {
+   "caso": 336,
+   "veredicto": "salvada",
+   "nota": "La propia resolución da la equivalencia («hoy artículo…») o la norma citada sigue aplicando por su calendario de implementación."
+  },
+  {
+   "caso": 337,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 338,
+   "veredicto": "error_extractor",
+   "nota": "El parágrafo existe: la Ley 1739 art. 25 lo creó como «Parágrafo 2o»; la compilación omite el número."
+  },
+  {
+   "caso": 339,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-crs-631-4."
+  },
+  {
+   "caso": 340,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-636-derogado."
+  },
+  {
+   "caso": 341,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-636-derogado."
+  },
+  {
+   "caso": 342,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-636-derogado."
+  },
+  {
+   "caso": 343,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-renumeracion-defectuosa."
+  },
+  {
+   "caso": 344,
+   "veredicto": "error_extractor",
+   "nota": "El artículo citado es del Decreto 1625 de 2016, no de la propia resolución."
+  },
+  {
+   "caso": 345,
+   "veredicto": "error_extractor",
+   "nota": "Se leyó «1625 de 2021»: el original trae «20216», dígito sobrante por 2016; norma y enlace son identificables."
+  },
+  {
+   "caso": 346,
+   "veredicto": "problema",
+   "nota": "Ver problema ru-devolucion-turistas-1165-611."
+  },
+  {
+   "caso": 347,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 348,
+   "veredicto": "error_extractor",
+   "nota": "El numeral 12 del artículo 76 es de la Constitución de 1886 (facultades extraordinarias), no de la norma asignada."
+  },
+  {
+   "caso": 349,
+   "veredicto": "error_extractor",
+   "nota": "El numeral 12 del artículo 76 es de la Constitución de 1886 (facultades extraordinarias), no de la norma asignada."
+  },
+  {
+   "caso": 350,
+   "veredicto": "error_extractor",
+   "nota": "El numeral 12 del artículo 76 es de la Constitución de 1886 (facultades extraordinarias), no de la norma asignada."
+  },
+  {
+   "caso": 351,
+   "veredicto": "error_extractor",
+   "nota": "El numeral 12 del artículo 76 es de la Constitución de 1886 (facultades extraordinarias), no de la norma asignada."
+  },
+  {
+   "caso": 352,
+   "veredicto": "error_extractor",
+   "nota": "El numeral 12 del artículo 76 es de la Constitución de 1886 (facultades extraordinarias), no de la norma asignada."
+  },
+  {
+   "caso": 353,
+   "veredicto": "error_extractor",
+   "nota": "El numeral 12 del artículo 76 es de la Constitución de 1886 (facultades extraordinarias), no de la norma asignada."
+  },
+  {
+   "caso": 354,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 355,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 356,
+   "veredicto": "problema",
+   "nota": "Ver problema ley6-cobro-coactivo-cca."
+  },
+  {
+   "caso": 357,
+   "veredicto": "problema",
+   "nota": "Ver problema ley6-cobro-coactivo-cca."
+  },
+  {
+   "caso": 358,
+   "veredicto": "error_extractor",
+   "nota": "El artículo citado es del Decreto 1730 de 1991, no de la norma asignada."
+  },
+  {
+   "caso": 359,
+   "veredicto": "problema",
+   "nota": "Ver problema ley6-cobro-coactivo-cca."
+  },
+  {
+   "caso": 360,
+   "veredicto": "problema",
+   "nota": "Ver problema ley6-cobro-coactivo-cca."
+  },
+  {
+   "caso": 361,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 362,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 363,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 364,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 365,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 366,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 367,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 368,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 369,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 370,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 371,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 372,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 373,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 374,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 375,
+   "veredicto": "origen_agotado",
+   "nota": "El artículo 107 ya estaba derogado (Decreto 2117 de 1992) y el esquema de participaciones aduaneras citado fue suprimido."
+  },
+  {
+   "caso": 376,
+   "veredicto": "problema",
+   "nota": "Ver problema ley223-160-657-b."
+  },
+  {
+   "caso": 377,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 378,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 379,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 380,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 381,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 382,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 383,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 384,
+   "veredicto": "origen_agotado",
+   "nota": "La sanción penal citada fue derogada por la Ley 599 de 2000; la regla quedó sin objeto propio."
+  },
+  {
+   "caso": 385,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 386,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 387,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 388,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 389,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 390,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 391,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 392,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 393,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 394,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 395,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 396,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 397,
+   "veredicto": "origen_agotado",
+   "nota": "El origen regula un tributo, tarifa, plazo o cuantía que ya no produce efectos."
+  },
+  {
+   "caso": 398,
+   "veredicto": "problema",
+   "nota": "Ver problema ley863-48-fonpet-num11."
+  },
+  {
+   "caso": 399,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 400,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 401,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 402,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 403,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 404,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 405,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 406,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 407,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 408,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el conflicto viene de un enlace editorial mal puesto."
+  },
+  {
+   "caso": 409,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 410,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 411,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 412,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 413,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 414,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria, modificatoria, transitoria o de periodo pasado; no exige aplicar hoy el destino."
+  },
+  {
+   "caso": 415,
+   "veredicto": "origen_agotado",
+   "nota": "Excepción por tres años desde la Ley 1819 de 2016; el término ya venció."
+  },
+  {
+   "caso": 416,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 417,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 418,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 419,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 420,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 421,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 422,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 423,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 424,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 425,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 426,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 427,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 428,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 429,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 430,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 431,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 432,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 433,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 434,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 435,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 436,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 437,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 438,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 439,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 440,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 441,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 442,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 443,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 444,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 445,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 446,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 447,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 448,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 449,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 450,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 451,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 452,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 453,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 454,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 455,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 456,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 457,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 458,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 459,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 460,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 461,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 462,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 463,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 464,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 465,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 466,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 467,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 468,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 469,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 470,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 471,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 472,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 473,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 474,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 475,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 476,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 477,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 478,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 479,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 480,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 481,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 482,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 483,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 484,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 485,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 486,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 487,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 488,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 489,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 490,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 491,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 492,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 493,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 494,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 495,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 496,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 497,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 498,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 499,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 500,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 501,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 502,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 503,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 504,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 505,
+   "veredicto": "historica_valida",
+   "nota": "Tabla derogatoria del artículo 376 de la Ley 1819: nombra lo que deroga."
+  },
+  {
+   "caso": 506,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 507,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 508,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 509,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 510,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 511,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 512,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 513,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 514,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 515,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 516,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 517,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 518,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 519,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 520,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 521,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 522,
+   "veredicto": "historica_valida",
+   "nota": "Encargo temporal a una comisión de estudio, ya cumplido en su plazo; no crea obligación actual."
+  },
+  {
+   "caso": 523,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 524,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 525,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 526,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 527,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 528,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 529,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 530,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 531,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 532,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 533,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 534,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 535,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 536,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 537,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 538,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 539,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 540,
+   "veredicto": "historica_valida",
+   "nota": "Cláusula derogatoria o condición de beneficio temporal ya cerrado: identifica normas y acuerdos anteriores."
+  },
+  {
+   "caso": 541,
+   "veredicto": "origen_agotado",
+   "nota": "Beneficio hasta el 30 de abril de 2026, cuando el Decreto Ley 920 regía; además prevé «el que lo modifique o sustituya»."
+  }
+ ],
+ "tema": [
+  {
+   "id": 5059,
+   "veredicto": "problema",
+   "nota": "Ver ru-rut-precios-transferencia: la declaración informativa está en el artículo 260-9."
+  },
+  {
+   "id": 5398,
+   "veredicto": "problema",
+   "nota": "Ver ru-exogena-citas-erradas: el agotamiento de hidrocarburos está en el artículo 166."
+  },
+  {
+   "id": 5632,
+   "veredicto": "problema",
+   "nota": "Ver ru-exogena-citas-erradas: las recompensas están en el artículo 42."
+  },
+  {
+   "id": 5337,
+   "veredicto": "error_extractor",
+   "nota": "Artículo de la Decisión 578 de la CAN, asignado a otra norma."
+  },
+  {
+   "id": 5338,
+   "veredicto": "error_extractor",
+   "nota": "Artículo de la Decisión 578 de la CAN, asignado a otra norma."
+  },
+  {
+   "id": 5340,
+   "veredicto": "error_extractor",
+   "nota": "Artículo de la Decisión 578 de la CAN, asignado a otra norma."
+  },
+  {
+   "id": 5341,
+   "veredicto": "error_extractor",
+   "nota": "Artículo de la Decisión 578 de la CAN, asignado a otra norma."
+  },
+  {
+   "id": 5342,
+   "veredicto": "error_extractor",
+   "nota": "Artículo de la Decisión 578 de la CAN, asignado a otra norma."
+  },
+  {
+   "id": 5344,
+   "veredicto": "error_extractor",
+   "nota": "Artículo de la Decisión 578 de la CAN, asignado a otra norma."
+  },
+  {
+   "id": 5893,
+   "veredicto": "error_extractor",
+   "nota": "Artículo del Código Sustantivo del Trabajo, asignado al Estatuto Tributario."
+  },
+  {
+   "id": 5894,
+   "veredicto": "error_extractor",
+   "nota": "Artículo del Código Sustantivo del Trabajo, asignado al Estatuto Tributario."
+  },
+  {
+   "id": 5902,
+   "veredicto": "error_extractor",
+   "nota": "Artículo del Código Sustantivo del Trabajo, asignado al Estatuto Tributario."
+  },
+  {
+   "id": 5903,
+   "veredicto": "error_extractor",
+   "nota": "Artículo del Código Sustantivo del Trabajo, asignado al Estatuto Tributario."
+  },
+  {
+   "id": 5328,
+   "veredicto": "error_extractor",
+   "nota": "El artículo 101 es de la Ley 100 de 1993."
+  },
+  {
+   "id": 5648,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de la Ley 3 de 1991."
+  },
+  {
+   "id": 9872,
+   "veredicto": "error_extractor",
+   "nota": "El artículo 434A es del Código Penal."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "ru-crs-631-4",
+   "titulo": "Las sanciones del reporte CRS siguen la numeración y el régimen del artículo 631-4 anterior a 2021",
+   "casos": [
+    339
+   ],
+   "ids": [
+    6653,
+    6655,
+    6657
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.6.9.9",
+   "destino": "Estatuto Tributario, art. 631-4, parágrafos 2, 3 y 4",
+   "que_pasa": "El artículo 1.6.9.9 cita los parágrafos 2, 3 y 4 del artículo 631-4 según el texto de la Ley 1819 de 2016. La Ley 2155 de 2021 dejó solo tres parágrafos y cambió su contenido: el 1 trata la no apertura o cierre de la cuenta, el 2 entrega la fiscalización de la debida diligencia a la DIAN y el 3 fija la sanción del artículo 651. El parágrafo 4 ya no existe. Con esa cita, la resolución mantiene para la debida diligencia las sanciones de lavado de activos de la superintendencia, que la ley vigente ya no prevé.",
+   "como_te_afecta": "Trabajás en el cumplimiento CRS de un banco o una fiduciaria y falla un procedimiento de debida diligencia. La resolución te remite al régimen sancionatorio de tu superintendencia; la ley vigente, a la DIAN y al artículo 651. No es claro quién investiga ni con qué sanción, y podés discutir una sanción apoyada en el parágrafo inexistente.",
+   "impacto": "alto",
+   "vigencia_y_transicion": "La Ley 2155 rige desde septiembre de 2021 y el artículo 1.6.9.9 fue sustituido después, por la Resolución 241 de 2025. No se halló transición que conserve el parágrafo 4. Los artículos 1.6.10.10 y 1.6.11.9 de la misma resolución ya usan la numeración nueva.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.6.9.9",
+     "cita": "acarreará las sanciones relacionadas con la prevención del lavado de activos y la financiación del terrorismo"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "631-4",
+     "cita": "La función de fiscalización de los procedimientos de debida diligencia"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "631-4",
+     "cita": "El incumplimiento de lo previsto en este artículo será sancionable de conformidad con lo previsto en el artículo 651 de este Estatuto."
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.6.10.10",
+     "cita": "De conformidad con lo dispuesto en el parágrafo 3 del artículo 631-4 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Citar el parágrafo 3 para la sanción del artículo 651, el parágrafo 1 para la no apertura o cierre, y el parágrafo 2 para la debida diligencia, con fiscalización de la DIAN; suprimir la referencia a las sanciones de la superintendencia.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-indice-consignacion-plazos",
+   "titulo": "Los plazos que miden la extemporaneidad de los bancos recaudadores apuntan a artículos que no fijan plazos",
+   "casos": [],
+   "ids": [
+    6781
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.8.1.1.5.2",
+   "destino": "Resolución DIAN 227 de 2025, arts. 1.8.1.1.2.1 y 1.8.1.1.2.2",
+   "que_pasa": "Para saber si un documento o archivo es extemporáneo, el artículo remite a los plazos de los artículos 1.8.1.1.2.1 y 1.8.1.1.2.2. Esos artículos tratan las modalidades de contribuyentes y los impuestos objeto de recaudo. La Resolución 8110 de 2010 remitía a sus propios artículos 2 y 3, que hoy son 1.8.1.1.4.4 (entrega de información) y 1.8.1.1.5.1 (consignación). La compilación tradujo mal la referencia.",
+   "como_te_afecta": "Sos un banco autorizado para recaudar y la DIAN te cuenta archivos extemporáneos, lo que afecta tu índice de consignación. Al buscar el plazo citado encontrás una lista de modalidades de contribuyentes. Tenés que reconstruir el plazo con la resolución de 2010.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Regla vigente para las entidades autorizadas para recaudar. Los plazos existen en otros artículos de la misma resolución, así que la interpretación resuelve el vacío.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.5.2",
+     "cita": "los plazos establecidos en los Artículo 1.8.1.1.2.1 y Artículo 1.8.1.1.2.2 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.2.1",
+     "cita": "habrá tres (3) modalidades de contribuyentes"
+    },
+    {
+     "norma": "resolucion_dian_8110_2010",
+     "articulo": "4",
+     "cita": "de acuerdo con los plazos establecidos en los artículos 2o y 3o de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.4.4",
+     "cita": "(Artículo 32, Resolución 478 de 2000, modificado por el artículo 2o de la Resolución 8110 de 2010)"
+    }
+   ],
+   "correccion": "Reemplazar la remisión por los artículos 1.8.1.1.4.4 y 1.8.1.1.5.1 y, para documentos físicos, mencionar el 1.8.1.1.3.1.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-636-derogado",
+   "titulo": "Los intereses por consignación tardía de los bancos se apoyan en el artículo 636, derogado, y cuentan un día más que la ley",
+   "casos": [
+    340,
+    341,
+    342
+   ],
+   "ids": [
+    6783,
+    6784,
+    6794
+   ],
+   "origen": "Resolución DIAN 227 de 2025, arts. 1.8.1.1.5.7, 1.8.1.1.6.1 y 1.8.1.1.6.4",
+   "destino": "Estatuto Tributario, art. 636 (derogado)",
+   "que_pasa": "Tres artículos fundan los intereses de mora de las entidades recaudadoras en el artículo 636, que la Ley 1819 de 2016 derogó. La regla está hoy en el parágrafo 1 del artículo 634. No es idéntica: la resolución cuenta desde la fecha en que debió consignarse y la ley vigente, desde el día siguiente.",
+   "como_te_afecta": "Sos un banco recaudador y consignás un día tarde. Con el texto de la resolución se te cuenta también el día del vencimiento; con el artículo 634, el conteo empieza al día siguiente. En sumas grandes, un día de intereses importa.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo 636 está derogado desde la Ley 1819 de 2016. La obligación de pagar intereses sigue viva por el artículo 634, que prevalece como ley.",
+   "evidencia": [
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "636",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.1.6.1",
+     "cita": "desde la fecha en que se debió efectuar la consignación y hasta el día en que ella se produzca"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "634",
+     "cita": "desde el día siguiente a la fecha en que se debió efectuar la consignación y hasta el día en que ella se produzca"
+    }
+   ],
+   "correccion": "Citar el parágrafo 1 del artículo 634 y contar los intereses desde el día siguiente a la fecha en que debió consignarse.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ley223-160-657-b",
+   "titulo": "La sanción por numeración duplicada remite a un literal que el artículo 657 ya no tiene",
+   "casos": [
+    376
+   ],
+   "ids": [
+    7509
+   ],
+   "origen": "Ley 223 de 1995, art. 160",
+   "destino": "Estatuto Tributario, art. 657, literal b)",
+   "que_pasa": "El artículo 160 castiga las facturas con numeración duplicada con la sanción del literal b) del artículo 657. La Ley 1819 de 2016 reescribió ese artículo con numerales y sin literal b). El contenido anterior del literal b), sobre doble contabilidad y doble facturación, está hoy en esencia en el numeral 2.",
+   "como_te_afecta": "Tenés un comercio y la DIAN encuentra facturas con numeración repetida. Si te aplica el artículo 160, la clausura se apoya en un literal inexistente. La DIAN puede sostener que equivale al numeral 2 (tres días); vos podés discutir si una sanción admite esa equivalencia.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo 160 no figura derogado en el corpus. El artículo 657 rige con el texto de las Leyes 1819 de 2016 y 2010 de 2019. No se buscó doctrina de la DIAN sobre la equivalencia.",
+   "evidencia": [
+    {
+     "norma": "ley_0223_1995",
+     "articulo": "160",
+     "cita": "se harán acreedores a la sanción señalada en el literal b) del artículo 657"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "657",
+     "cita": "Por un término de tres (3) días, cuando se establezca que el contribuyente emplea sistemas electrónicos"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "657",
+     "cita": "lleva doble contabilidad, doble facturación o que una factura o documento equivalente"
+    }
+   ],
+   "correccion": "Sustituir «literal b)» por «numeral 2» en el artículo 160, o incorporar la numeración duplicada al artículo 657.",
+   "confianza": "media"
+  },
+  {
+   "clave": "ru-devolucion-turistas-1165-611",
+   "titulo": "El requisito de no tener condenas para operar la devolución de IVA a turistas usa una lista de delitos derogada",
+   "casos": [
+    346
+   ],
+   "ids": [
+    6894
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.8.3.2.7.5",
+   "destino": "Decreto 1165 de 2019, art. 611 (derogado)",
+   "que_pasa": "Quien se postula para operar la devolución del IVA a turistas debe declarar que no hay condenas por los delitos del artículo 611 del Decreto 1165. Ese artículo regulaba la caducidad sancionatoria y mencionaba los delitos de paso. El Decreto Ley 920 lo derogó desde el 9 de junio de 2023. Hoy una lista similar está en el parágrafo 1 del artículo 20 de la Ley 2586 de 2026.",
+   "como_te_afecta": "Representás a una empresa que quiere operar la devolución de IVA a turistas. Tenés que firmar una declaración sobre los delitos de un artículo derogado y no sabés con certeza qué lista usará la DIAN para evaluarla.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El requisito opera cuando se presenta una manifestación de interés. El Decreto Ley 920 de 2023 también salió del ordenamiento: lo derogó la Ley 2586 de 2026, sin una regla de equivalencia en su artículo 114.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.3.2.7.5",
+     "cita": "la comisión de los delitos señalados en el artículo 611 del Decreto 1165 del 2 de julio de 2019"
+    },
+    {
+     "norma": "decreto_1165_2019",
+     "articulo": "611",
+     "cita": "<Artículo derogado por el artículo 155 del Decreto Ley 920 de 2023 a partir del 9 de junio de 2023>"
+    },
+    {
+     "norma": "ley_2586_2026",
+     "articulo": "20",
+     "cita": "que igualmente estén tipificadas como delitos de contrabando, contrabando de hidrocarburos y sus derivados"
+    }
+   ],
+   "correccion": "Enumerar los delitos en la resolución, o remitir al parágrafo 1 del artículo 20 de la Ley 2586 de 2026 «o la norma que la modifique o sustituya».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-renumeracion-defectuosa",
+   "titulo": "Remisiones internas que la Resolución Única no actualizó o actualizó mal",
+   "casos": [
+    310,
+    335,
+    343
+   ],
+   "ids": [
+    5735,
+    6478,
+    6799
+   ],
+   "origen": "Resolución DIAN 227 de 2025, arts. 1.3.7.3.1, 1.5.4.8.7 y 1.8.1.2.2",
+   "destino": "Artículos de la misma resolución citados con numeración vieja o equivocada",
+   "que_pasa": "El artículo 1.3.7.3.1 cita «el artículo 46 de la presente resolución», número de la Resolución 162 de 2023 que hoy corresponde al 1.3.6.1.1. El 1.5.4.8.7 conserva «artículo 13» junto al número nuevo. El 1.8.1.2.2 cita el numeral 3 del artículo 1.8.1.1.2.1, que no tiene numerales; los usuarios aduaneros están en el numeral 3 del 1.8.1.2.1.",
+   "como_te_afecta": "Preparás el reporte de una cámara de comercio o revisás desde cuándo un usuario aduanero debe declarar en forma virtual. Seguís la cita y no encontrás la regla; tenés que buscarla por tema.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La resolución está vigente. El sentido se recupera con las notas de origen que ella misma trae al pie de cada artículo.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.7.3.1",
+     "cita": "sin perjuicio de la aplicación de lo dispuesto en el artículo 46 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.4.8.7",
+     "cita": "en el Artículo 1.5.4.6.1 artículo 13 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.2.2",
+     "cita": "contempladas en el numeral 3 del Artículo 1.8.1.1.2.1 de la presente resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.8.1.2.1",
+     "cita": "3. Los usuarios aduaneros clasificados con alguna de las siguientes calidades"
+    }
+   ],
+   "correccion": "Citar 1.3.6.1.1 en el primero, eliminar «artículo 13» en el segundo y citar el numeral 3 del artículo 1.8.1.2.1 en el tercero.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-rut-precios-transferencia",
+   "titulo": "Los códigos del RUT para precios de transferencia citan el artículo equivocado y un decreto derogado",
+   "casos": [
+    291,
+    292
+   ],
+   "ids": [
+    5059,
+    5060,
+    5061,
+    5062
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.1.1.18, códigos 24 y 26",
+   "destino": "Estatuto Tributario, art. 260-8, y Decreto 4349 de 2004, arts. 2 y 3 (derogado)",
+   "que_pasa": "Los códigos 24 y 26 fundan la obligación de declarar en el artículo 260-8 y en el Decreto 4349 de 2004. Hoy la declaración informativa está en el artículo 260-9 y el decreto fue derogado por el Decreto 3030 de 2013. La cita viene de una resolución de 2007.",
+   "como_te_afecta": "Actualizás el RUT de una empresa con operaciones con vinculados del exterior. La norma citada para elegir el código no te dice si debés declarar; los topes están en el artículo 260-9.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La obligación sigue vigente en el artículo 260-9. El error no la crea ni la elimina.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.1.1.18",
+     "cita": "de acuerdo con el artículo 260-8 del Estatuto Tributario y el artículo 3o del Decreto Reglamentario 4349 de 2004"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "260-9",
+     "cita": "OBLIGACIÓN DE PRESENTAR DECLARACIÓN INFORMATIVA"
+    },
+    {
+     "norma": "decreto_4349_2004",
+     "articulo": "3",
+     "cita": "<Decreto derogado por el artículo 26 del Decreto 3030 de 2013>"
+    }
+   ],
+   "correccion": "Citar el artículo 260-9 del Estatuto Tributario y su reglamentación vigente en el Decreto 1625 de 2016, y revisar si el código 24 conserva objeto.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-nomina-616-1-par6",
+   "titulo": "La nómina electrónica cita un parágrafo 6 que el artículo 616-1 ya no tiene",
+   "casos": [
+    326
+   ],
+   "ids": [
+    6328
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.5.3.2.1",
+   "destino": "Estatuto Tributario, art. 616-1, parágrafo 6",
+   "que_pasa": "La resolución funda el documento soporte de nómina electrónica en el parágrafo 6 del artículo 616-1. La Ley 2155 de 2021 reescribió el artículo con cuatro parágrafos y uno transitorio. La habilitación general está hoy en el parágrafo 4.",
+   "como_te_afecta": "Tu empresa busca la base legal de la obligación de transmitir la nómina electrónica y no encuentra el parágrafo citado. La obligación no desaparece: el parágrafo 4 permite a la DIAN extender el sistema a otras operaciones.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Obligación vigente para empleadores que soportan costos o deducciones de nómina. El cambio de numeración no la suprime.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.3.2.1",
+     "cita": "De conformidad con lo establecido en el parágrafo 6 del artículo 616-1"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "616-1",
+     "cita": "El sistema de facturación a que se refiere el presente artículo será aplicable a otras operaciones que determine"
+    }
+   ],
+   "correccion": "Citar el parágrafo 4 del artículo 616-1.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-doc-equivalente-num13",
+   "titulo": "La factura de talonario remite a un numeral 13 que no existe",
+   "casos": [
+    320
+   ],
+   "ids": [
+    6196
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.5.1.5.9.1",
+   "destino": "Resolución DIAN 227 de 2025, art. 1.5.1.3.2.5, numeral 13",
+   "que_pasa": "El artículo menciona los documentos equivalentes de los numerales 6, 7, 12 y 13 del artículo 1.5.1.3.2.5, pero la lista termina en el 12. El error ya estaba en la Resolución 165 de 2023.",
+   "como_te_afecta": "Emitís documentos equivalentes y querés saber si la regla especial de expedición te cubre. Tres numerales existen; el cuarto no permite identificar ningún documento.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Artículo vigente. Los numerales 6, 7 y 12 funcionan; solo el 13 queda sin contenido.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.1.5.9.1",
+     "cita": "los numerales 6, 7, 12 y 13 del Artículo 1.5.1.3.2.5 de esta resolución"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.5.1.3.2.5",
+     "cita": "12. Tratándose de la boleta de ingreso a espectáculos públicos de las artes escénicas"
+    }
+   ],
+   "correccion": "Eliminar la mención del numeral 13 o precisar el documento que se quiso incluir.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ru-rut-literales-e-f",
+   "titulo": "El RUT del inversionista extranjero remite a literales que el decreto reemplazó por numerales",
+   "casos": [
+    293
+   ],
+   "ids": [
+    5135
+   ],
+   "origen": "Resolución DIAN 227 de 2025, art. 1.2.2.7",
+   "destino": "Decreto 1625 de 2016, art. 1.6.1.2.11, literales e) y f)",
+   "que_pasa": "La resolución pide cumplir los requisitos de los literales e) y f) del artículo 1.6.1.2.11. Ese artículo está hoy organizado por numerales. Por materia, la regla de los inversionistas extranjeros sin domicilio es el numeral 5.",
+   "como_te_afecta": "Sos apoderado de un inversionista extranjero y preparás su inscripción en el RUT. La cita no te lleva a la lista de documentos; está en el numeral 5, separada entre personas naturales y jurídicas.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Los requisitos siguen vigentes. La equivalencia con el numeral 5 se dedujo por materia; el corpus no conserva los literales anteriores.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.2.2.7",
+     "cita": "los requisitos señalados en los literales e) y f) del artículo 1.6.1.2.11."
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.2.11",
+     "cita": "5. Inversionistas extranjeros sin domicilio en Colombia, obligados a cumplir deberes formales."
+    }
+   ],
+   "correccion": "Citar el numeral 5 del artículo 1.6.1.2.11.",
+   "confianza": "media"
+  },
+  {
+   "clave": "ru-exogena-citas-erradas",
+   "titulo": "Las tablas de información exógena arrastran citas del Estatuto derogadas o equivocadas",
+   "casos": [
+    294,
+    296,
+    303
+   ],
+   "ids": [
+    5210,
+    5215,
+    5236,
+    5398,
+    5435,
+    5632
+   ],
+   "origen": "Resolución DIAN 227 de 2025, arts. 1.3.5.2.1, 1.3.5.10.7 y 1.3.5.11.2",
+   "destino": "Estatuto Tributario, arts. 158-1, 20-3, 16 y 4",
+   "que_pasa": "Las tablas citan el artículo 158-1, derogado desde 2023, para donaciones e inversiones en investigación. También atribuyen el agotamiento de hidrocarburos al artículo 16 y las recompensas al 4, cuando están en el 166 y el 42. El concepto 5105 cita el «inciso 2» del artículo 20-3, que se organiza en numerales.",
+   "como_te_afecta": "Preparás la exógena y validás cada concepto contra la norma citada. Algunas citas te llevan a una regla derogada o de otro tema. La descripción del concepto alcanza para reportar, pero no prueba que la deducción siga vigente.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La Ley 2277 de 2022 derogó el artículo 158-1 desde el 1 de enero de 2023, salvo situaciones consolidadas. El reporte no crea el beneficio. Las citas a los artículos 4 y 16 ya estaban en la Resolución 162 de 2023.",
+   "evidencia": [
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.5.2.1",
+     "cita": "a las entidades señaladas en los artículos 125, 125-4, 126-2 y 158-1 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158-1",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.5.10.7",
+     "cita": "factor especial de agotamiento en explotación de hidrocarburos, E.T. art. 16"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "166",
+     "cita": "DEDUCCIÓN POR FACTOR ESPECIAL DE AGOTAMIENTO EN EXPLOTACIÓN DE HIDROCARBUROS"
+    },
+    {
+     "norma": "resolucion_dian_0227_2025",
+     "articulo": "1.3.5.11.2",
+     "cita": "recompensa. E.T., art. 4o."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "42",
+     "cita": "ARTICULO 42. RECOMPENSAS."
+    }
+   ],
+   "correccion": "Retirar el artículo 158-1 o limitarlo a situaciones consolidadas; citar los artículos 166 y 42; y cambiar «inciso 2» por «numeral 2» del artículo 20-3.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ley6-cobro-coactivo-cca",
+   "titulo": "El cobro coactivo de entidades nacionales sigue citando el código administrativo derogado",
+   "casos": [
+    356,
+    357,
+    359,
+    360
+   ],
+   "ids": [
+    7203,
+    7204,
+    7224,
+    7225
+   ],
+   "origen": "Ley 6 de 1992, arts. 112 y 136",
+   "destino": "Código Contencioso Administrativo (Decreto 01 de 1984), arts. 68 y 79",
+   "que_pasa": "Los dos artículos fundan la jurisdicción coactiva en los artículos 68 y 79 del Decreto 01 de 1984. La Ley 1437 de 2011 derogó ese decreto. La facultad está hoy en el artículo 98 de la Ley 1437 y en el artículo 5 de la Ley 1066 de 2006.",
+   "como_te_afecta": "Una entidad nacional te cobra una deuda por vía coactiva y cita la Ley 6 de 1992. La cita interna está vencida, pero la facultad de cobro existe en leyes posteriores; por sí sola no te sirve para frenar el cobro.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El Decreto 01 de 1984 está derogado. La facultad continúa en normas vigentes, así que no se identificó un efecto práctico.",
+   "evidencia": [
+    {
+     "norma": "ley_0006_1992",
+     "articulo": "112",
+     "cita": "De conformidad con los artículos 68 y 79 del Código Contencioso Administrativo"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "309",
+     "cita": "el Decreto 01 de 1984"
+    },
+    {
+     "norma": "ley_1437_2011",
+     "articulo": "98",
+     "cita": "DEBER DE RECAUDO Y PRERROGATIVA DEL COBRO COACTIVO"
+    }
+   ],
+   "correccion": "Sustituir la cita por los artículos 98 y siguientes de la Ley 1437 de 2011 y el artículo 5 de la Ley 1066 de 2006.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ley863-48-fonpet-num11",
+   "titulo": "El seguimiento del pasivo pensional territorial se carga a un numeral que ya no existe",
+   "casos": [
+    398
+   ],
+   "ids": [
+    8244
+   ],
+   "origen": "Ley 863 de 2003, art. 48",
+   "destino": "Ley 549 de 1999, art. 2, numeral 11",
+   "que_pasa": "El artículo 48 carga el seguimiento de los cálculos actuariales a los recursos del numeral 11 del artículo 2 de la Ley 549. La Ley 2468 de 2025 reescribió ese artículo y su lista termina en el numeral 9.",
+   "como_te_afecta": "Trabajás en la hacienda de un municipio y querés saber qué recursos del Fonpet pagan el seguimiento actuarial. La cita no identifica ninguna fuente actual. No cambia el impuesto de ningún contribuyente.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La Ley 2468 de 2025 modificó el artículo 2. El corpus no conserva el texto anterior del numeral 11, por lo que no se propone una equivalencia segura.",
+   "evidencia": [
+    {
+     "norma": "ley_0863_2003",
+     "articulo": "48",
+     "cita": "con cargo a los recursos de que trata el numeral 11 del artículo segundo de la Ley 549 de 1999"
+    },
+    {
+     "norma": "ley_0549_1999",
+     "articulo": "2",
+     "cita": "<Artículo modificado por el artículo 3 de la Ley 2468 de 2025. El nuevo texto es el siguiente:>"
+    }
+   ],
+   "correccion": "Precisar en el artículo 48 cuál fuente del artículo 2 vigente cubre el seguimiento actuarial.",
+   "confianza": "media"
+  }
+ ]
+}

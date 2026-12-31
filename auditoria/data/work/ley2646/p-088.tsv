@@ -1,0 +1,59 @@
+0.3432	0.0698	0.0755	0.0174	1.00	2646
+0.1601	0.1181	0.6935	0.0148	1.00	En cualquier caso, la transferencia a los distritos y municipios por concepto de
+0.1601	0.1315	0.6935	0.0147	1.00	impuesto de industria y comercio consolidado no podrán superar las tarifas
+0.1625	0.1468	0.4279	0.0131	1.00	definidas en el artículo 908 del presente Estatuto.
+0.1601	0.1743	0.6935	0.0148	1.00	Parágrafo transitorio. Los concejos municipales y distritales expedirán los
+0.1624	0.1880	0.6912	0.0143	1.00	acuerdos para establecer las tarifas del impuesto de industria y comercio
+0.1625	0.2035	0.6911	0.0116	1.00	consolidado dentro de los límites previstos en el numeral 3 de este articulo y en
+0.1601	0.2167	0.6935	0.0135	1.00	los términos del parágrafo 2 del artículo 908 de este Estatuto. Los municipios y
+0.1624	0.2304	0.6935	0.0156	1.00	distritos que, a la entrada en vigencia de la presente ley, tengan adoptadas
+0.1578	0.2441	0.6958	0.0149	1.00	tarifas superiores a dichos límites deberán ajustarlas dentro de los cuatro (4) años
+0.1601	0.2584	0.6958	0.0149	1.00	siguientes a la entrada en vigencia de esta ley. Mientras se efectúa el ajuste,
+0.1625	0.2747	0.6911	0.0102	1.00	continuarán aplicándose las taritas adoptadas por los concejos municipales y
+0.1625	0.2878	0.6911	0.0116	1.00	distritales, las cuales no podrán incrementarse. Durante el término establecido
+0.1624	0.3004	0.6935	0.0146	1.00	en el presente parágrafo transitorio, la transferencia a los distritos y municipios
+0.1624	0.3144	0.6935	0.0143	1.00	por concepto de impuesto de industria y comercio consolidodo, no podrán
+0.1602	0.3299	0.5881	0.0132	1.00	superar las tarifas definidas en el ortículo 908 del presente estatuto.
+0.1624	0.3566	0.6935	0.0149	1.00	A partir de la entrada en vigencia de la presente ley, los acuerdos que adopten
+0.1624	0.3701	0.6935	0.0150	1.00	o modifiquen tarifas del impuesto de industria y comercio consolidado deberán
+0.1602	0.3850	0.5469	0.0134	1.00	sujetarse a los límites previstos en el numeral 3 de este artículo.
+0.1624	0.4123	0.6935	0.0142	1.00	Vencido el plazo señalado, las tarifas que superen los límites se entenderán
+0.1601	0.4263	0.6958	0.0144	1.00	reducidas por ministerio de lo ley al límite máximo que corresponda según la
+0.1624	0.4395	0.6936	0.0160	1.00	actividad y la jurisdicción, sin que se requiera acuerdo municipal o distrital. Las
+0.1602	0.4549	0.6957	0.0132	1.00	tarifas inferiores a dichos límites no se modifican en virtud de este parágrafo. La
+0.1624	0.4688	0.6935	0.0144	1.00	Dirección de Impuestos y Aduanas Nacionales - DIAN aplicará las tarifas así
+0.1602	0.4840	0.6957	0.0116	1.00	reducidas en los sistemas de declaración y pago del SIMPLE, con base en la
+0.1625	0.4970	0.5332	0.0131	1.00	información de tarifas reportada por los municipios y distritos.
+0.1396	0.5247	0.7185	0.0161	1.00	ARTÍCULO 75. Modifíquese el artículo 908 del Estatuto Tributario, el cual quedará así:
+0.1625	0.5523	0.6934	0.0146	1.00	Artículo 908. Tarifa. La tarifa del impuesto unificado bajo el régimen simple de
+0.1624	0.5667	0.6935	0.0147	1.00	tributación - SIMPLE depende de los ingresos brutos anuales y de la actividad
+0.1620	0.5809	0.1453	0.0186	1.00	empresarial, así:
+0.1647	0.6089	0.5951	0.0155	1.00	1. Tiendas pequeñas, mini-mercados, micro-mercados y peluquería:
+0.2493	0.6401	0.2086	0.0128	1.00	Ingresos brutos anuales
+0.2563	0.6642	0.1899	0.0145	1.00	Igual o superior (UVT)
+0.2174	0.7049	0.0503	0.0131	1.00	6.000
+0.2196	0.7237	0.0573	0.0133	1.00	15.000
+0.2173	0.7411	0.0597	0.0135	1.00	30.000
+0.2197	0.7573	0.0686	0.0131	1.00	100.000
+0.5011	0.6628	0.1190	0.0160	0.50	Inferior (UVT)
+0.5286	0.6875	0.0503	0.0131	1.00	6.000
+0.5309	0.7049	0.0595	0.0131	1.00	15.000
+0.5286	0.7238	0.0618	0.0116	1.00	30.000
+0.5286	0.7412	0.0710	0.0132	1.00	100.000
+0.5285	0.7570	0.0712	0.0137	1.00	130.000
+0.6681	0.6553	0.1169	0.0151	1.00	Tarifa SIMPLE
+0.6704	0.6713	0.1122	0.0134	1.00	consolidada
+0.6796	0.6875	0.0435	0.0131	1.00	1,2%
+0.6796	0.7049	0.0435	0.0131	1.00	2.8%
+0.6796	0.7238	0.0435	0.0116	1.00	4,4%
+0.6796	0.7413	0.0435	0.0131	1.00	5.6%
+0.6783	0.7564	0.0463	0.0163	0.50	8,1%
+0.1579	0.7878	0.7002	0.0160	1.00	2. Actividades comerciales al por mayor y detal; servicios técnicos y mecánicos
+0.1829	0.8006	0.6708	0.0192	1.00	en los que predomina el factor material sobre el intelectual, los electricistas,
+0.1853	0.8151	0.6707	0.0175	1.00	los alboñiles, los servicios de construcción y los talleres mecánicos de
+0.1829	0.8282	0.6731	0.0197	1.00	vehículos y electrodomésticos; actividodes industriales, incluidas las de
+0.1829	0.8447	0.1284	0.0153	1.00	agroindustria,
+0.3295	0.8445	0.1236	0.0131	0.50	minindustria
+0.4986	0.8428	0.1608	0.0164	0.50	microindustria;
+0.6842	0.8429	0.1145	0.0149	1.00	actividades
+0.8307	0.8692	0.0252	0.0145	1.00	88

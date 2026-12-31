@@ -1,0 +1,46 @@
+0.3128	0.0699	0.0746	0.0180	1.00	2646
+0.1647	0.1036	0.6889	0.0142	1.00	a) Balance fiscal total: es el resultado de la diferencia entre el ingreso total y e
+0.1647	0.1178	0.6912	0.0145	1.00	gasto total del Gobierno nacional Central, de acuerdo con la metodología que
+0.1648	0.1337	0.5904	0.0116	1.00	para tal efecto defina el Consejo Superior de Política Fiscal (Contis).
+0.1648	0.1613	0.6888	0.0116	1.00	b) Balance primario neto: equivale al balance fiscal total del Gobierno nacional
+0.1648	0.1744	0.6911	0.0131	1.00	Central, sin incluir en su cálculo el gasto de intereses ni los ingresos por
+0.1625	0.1887	0.6934	0.0120	1.00	rendimientos financieros, de acuerdo con la metodología que para tal efecto
+0.1648	0.2033	0.4531	0.0120	1.00	defina el Consejo Superior de Política Fiscal (Confis).
+0.1648	0.2311	0.6934	0.0116	1.00	c) Transacciones de única vez: son las que tienen un efecto transitorio sobre el
+0.1647	0.2444	0.6935	0.0150	1.00	balance primario neto, y que por lo tanto no conducen a cambios sostenidos
+0.1648	0.2600	0.6911	0.0107	1.00	en la situación de las finanzas públicas. Corresponden a las transacciones tanto
+0.1647	0.2723	0.6912	0.0143	1.00	de los ingresos como de los gastos fiscales, que los aumentan o disminuyen de
+0.1622	0.2864	0.1516	0.0131	1.00	forma transitoria.
+0.1648	0.3153	0.6911	0.0147	1.00	d) Ingreso petrolero: corresponde a los ingresos obtenidos por parte del
+0.1625	0.3285	0.6934	0.0162	1.00	Gobierno Nacional Central, derivados de la actividad petrolera. El Consejo
+0.1602	0.3430	0.6957	0.0145	1.00	Superior de Política Fiscal (Confis) determinará la metodología para el cálculo
+0.1646	0.3550	0.6913	0.0165	1.00	de este ingreso, y pondrá a disposición del público un documento con su
+0.1625	0.3720	0.6934	0.0147	1.00	estimación. En ningún coso, estos ingresos incluirán los recursos provenientes del
+0.1602	0.4127	0.6979	0.0147	1.00	e) Ingreso estructural petrolero: equivale al promedio de los ingresos petroleros
+0.1648	0.4273	0.6911	0.0116	1.00	del Gobierno nacional Central de las siete (7) vigencias fiscales anteriores, sin
+0.1625	0.4419	0.3890	0.0131	1.00	incluir lo vigencia actual, medidos como por
+0.5561	0.4419	0.2998	0.0116	1.00	centaje del PIB, excluyendo su valor
+0.1648	0.4547	0.6911	0.0134	1.00	máximo y mínimo dentro de este periodo de siete años. El Consejo Superior de
+0.1624	0.4678	0.5151	0.0150	1.00	Política Fiscal (Confis) efectuará el cálculo de este ingreso.
+0.1602	0.4971	0.6957	0.0145	1.00	f) Ciclo petrolero: corresponde a lo diferencia entre el ingreso petrolero y el
+0.1602	0.5113	0.6979	0.0148	1.00	ingreso estructural petrolero, medido en volores nominales o precios corrientes.
+0.1648	0.5247	0.6911	0.0133	1.00	El Consejo Superior de Política Fiscal (Confis) efectuará el cálculo de este ciclo.
+0.1625	0.5538	0.6957	0.0145	1.00	g) Ciclo económico: equivole ol efecto experimentado en los ingresos fiscales
+0.1648	0.5667	0.6888	0.0133	1.00	como consecuencia de las fluctuaciones de la actividad económica. E
+0.1625	0.5813	0.6934	0.0147	1.00	Gobierno Nacional reglamentará la metodología de cálculo de este ciclo, y el
+0.1647	0.5943	0.5585	0.0148	1.00	Consejo Superior de Política Fiscal (Confis) efectuará su cálculo.
+0.1602	0.6233	0.6957	0.0147	1.00	h) Balance primario neto estructural: equivale al balance primario neto del
+0.1648	0.6380	0.6911	0.0120	1.00	Gobierno Nacional Central, excluyendo el efecto de las transacciones de única
+0.1602	0.6512	0.6934	0.0162	1.00	vez, el ciclo petrolero y el ciclo económico. El Consejo Superior de Política Fisca
+0.1602	0.6657	0.4119	0.0145	1.00	(Confis) efectuará el cálculo de este bolance.
+0.1601	0.6919	0.6958	0.0160	1.00	i) Deuda bruta: corresponde al valor nominal de todas aquellas deudas del
+0.1625	0.7078	0.6957	0.0148	1.00	Gobierno Nacional Central que están en manos de agentes privados y públicos
+0.1625	0.7224	0.6934	0.0145	1.00	dentro y fuera del país, de acuerdo con lo metodologia que para tal efecto
+0.1625	0.7353	0.4554	0.0147	1.00	defina el Consejo Superior de Político Fiscal (Confis).
+0.1601	0.7616	0.6958	0.0175	1.00	j) Deuda neta: corresponde a la deuda bruta del Gobierno Nacional Central,
+0.1625	0.7773	0.6934	0.0148	1.00	menos sus activos financieros, de acuerdo con la metodología que para tal
+0.1625	0.7920	0.5195	0.0147	1.00	efecto defina el Consejo Superior de Política Fiscal (Confis).
+0.1625	0.8198	0.6934	0.0145	1.00	k) Límite de deuda: nivel de la deuda neta por encima del cual aumenta
+0.1625	0.8340	0.6934	0.0148	1.00	aceleradamente la probabilidad de que se materialice un escenario de
+0.1625	0.8473	0.3501	0.0147	1.00	insostenibilidad de las finanzas públicas.
+0.8192	0.8706	0.0366	0.0131	1.00	126

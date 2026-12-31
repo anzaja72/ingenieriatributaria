@@ -1,0 +1,26 @@
+{
+ "respuestas": 1211,
+ "sha_mal": [],
+ "fragmentos": 11883,
+ "parrafos": 7039,
+ "parrafos_sin_hallar": [],
+ "ley_parrafos": 417,
+ "ley_dudosos": [],
+ "destinos": 2960,
+ "destinos_sin_encabezado": {
+  "ley_0052_1977": [
+   "5"
+  ],
+  "decreto_0584_1975": [
+   "1"
+  ],
+  "ley_0077_1981": [
+   "4",
+   "7",
+   "8"
+  ],
+  "ley_0014_1982": [
+   "1"
+  ]
+ }
+}

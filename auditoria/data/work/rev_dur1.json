@@ -1,0 +1,1451 @@
+{
+ "casos": [
+  {
+   "caso": 51,
+   "veredicto": "problema",
+   "nota": "158-1 derogado desde 2023; las becas pasaron al parágrafo 2 del 256 y el 3 cambió de tema."
+  },
+  {
+   "caso": 52,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 53,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 54,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 55,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 56,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 57,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 58,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el hipervínculo del normograma apunta a otra norma y eso generó el conflicto."
+  },
+  {
+   "caso": 59,
+   "veredicto": "error_extractor",
+   "nota": "«Artículo 87 de este Código» es del CPACA (Ley 1437/2011), no del Estatuto Tributario."
+  },
+  {
+   "caso": 60,
+   "veredicto": "error_extractor",
+   "nota": "El inciso 2 del parágrafo 2 del 1.2.1.5.1.2 sí existe; se contó mal el inciso."
+  },
+  {
+   "caso": 61,
+   "veredicto": "problema",
+   "nota": "El Decreto 678/2022 reorganizó el artículo; hoy son los numerales 1.3 y 1.4."
+  },
+  {
+   "caso": 62,
+   "veredicto": "problema",
+   "nota": "276 derogado; la valoración de semovientes se rige hoy por los artículos 92 a 95."
+  },
+  {
+   "caso": 63,
+   "veredicto": "historica_valida",
+   "nota": "Dividendos de megainversión: el tratamiento subsiste para contratos de estabilidad firmados hasta el 31 de diciembre de 2022."
+  },
+  {
+   "caso": 64,
+   "veredicto": "historica_valida",
+   "nota": "Dividendos de megainversión: el tratamiento subsiste para contratos de estabilidad firmados hasta el 31 de diciembre de 2022."
+  },
+  {
+   "caso": 65,
+   "veredicto": "problema",
+   "nota": "El beneficio del 36-3 está derogado desde 2023 y la reserva del 130 desde 2016; el reglamento sigue afirmándolo."
+  },
+  {
+   "caso": 66,
+   "veredicto": "problema",
+   "nota": "El beneficio del 36-3 está derogado desde 2023 y la reserva del 130 desde 2016; el reglamento sigue afirmándolo."
+  },
+  {
+   "caso": 67,
+   "veredicto": "origen_agotado",
+   "nota": "Los literales citados de 319-4/319-6 fueron derogados; la nota del editor señala decaimiento."
+  },
+  {
+   "caso": 68,
+   "veredicto": "problema",
+   "nota": "El literal b) del 27 es hoy el numeral 1; la regla de fondo se mantiene."
+  },
+  {
+   "caso": 69,
+   "veredicto": "problema",
+   "nota": "El literal b) del 27 es hoy el numeral 1; la regla de fondo se mantiene."
+  },
+  {
+   "caso": 70,
+   "veredicto": "salvada",
+   "nota": "El propio texto añade «o la norma que lo modifique, adicione o sustituya»."
+  },
+  {
+   "caso": 71,
+   "veredicto": "problema",
+   "nota": "80 derogado y 120 cambió de tema; hoy rige el 288, con regla distinta."
+  },
+  {
+   "caso": 72,
+   "veredicto": "error_extractor",
+   "nota": "La cita es a la Ley 14 de 1983, artículo 6; el enlace oficial está equivocado."
+  },
+  {
+   "caso": 73,
+   "veredicto": "problema",
+   "nota": "El 62 vigente solo tiene numerales 1 y 2 y permite el juego de inventarios que el reglamento excluye."
+  },
+  {
+   "caso": 74,
+   "veredicto": "problema",
+   "nota": "Errata: era artículo 59, no 5; además el permiso del 138 ET fue derogado."
+  },
+  {
+   "caso": 75,
+   "veredicto": "problema",
+   "nota": "80 derogado y 120 cambió de tema; hoy rige el 288, con regla distinta."
+  },
+  {
+   "caso": 76,
+   "veredicto": "problema",
+   "nota": "Artículo derogado; la exoneración equivalente está en el 114-1 ET."
+  },
+  {
+   "caso": 77,
+   "veredicto": "error_extractor",
+   "nota": "El ordinal 1 del artículo 7 es del Decreto 2348/1974, no del Estatuto Tributario."
+  },
+  {
+   "caso": 78,
+   "veredicto": "error_extractor",
+   "nota": "Cita correcta; solo el hipervínculo del normograma apunta a otra norma."
+  },
+  {
+   "caso": 79,
+   "veredicto": "problema",
+   "nota": "Errata de numeración; el destino correcto se identifica por el contexto."
+  },
+  {
+   "caso": 80,
+   "veredicto": "problema",
+   "nota": "El 158 fue derogado por Ley 1819/2016; el reglamento sigue ofreciendo la deducción a cinco años."
+  },
+  {
+   "caso": 81,
+   "veredicto": "origen_agotado",
+   "nota": "Regla ligada a renta presuntiva, hoy con tarifa cero; sin efecto práctico."
+  },
+  {
+   "caso": 82,
+   "veredicto": "historica_valida",
+   "nota": "Hoteles del 207-2: derogado, pero subsisten rentas exentas ya consolidadas (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 83,
+   "veredicto": "problema",
+   "nota": "Errata de numeración; el destino correcto se identifica por el contexto."
+  },
+  {
+   "caso": 84,
+   "veredicto": "origen_agotado",
+   "nota": "Leasing habitacional del 207-2, numeral 7: solo contratos suscritos dentro de los diez años desde 2002."
+  },
+  {
+   "caso": 85,
+   "veredicto": "origen_agotado",
+   "nota": "Exención de energía por 15 años desde 2003, terminada en 2017; rige otra norma."
+  },
+  {
+   "caso": 86,
+   "veredicto": "historica_valida",
+   "nota": "Beneficio forestal derogado; Ley 2277/2022, art. 96, respeta a quien acreditó condiciones."
+  },
+  {
+   "caso": 87,
+   "veredicto": "historica_valida",
+   "nota": "Beneficio forestal derogado; Ley 2277/2022, art. 96, respeta a quien acreditó condiciones."
+  },
+  {
+   "caso": 88,
+   "veredicto": "origen_agotado",
+   "nota": "Exención de software del 207-2, numeral 8: plazo vencido."
+  },
+  {
+   "caso": 89,
+   "veredicto": "origen_agotado",
+   "nota": "La exención societaria que menciona ya no opera; la remisión al 36-3 cae con ella."
+  },
+  {
+   "caso": 90,
+   "veredicto": "historica_valida",
+   "nota": "Renovación urbana: derogada con respeto del término ya otorgado (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 91,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 92,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 93,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 94,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 95,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 96,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 97,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 98,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 99,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 100,
+   "veredicto": "historica_valida",
+   "nota": "Economía naranja: derogada, sigue para quienes acreditaron condiciones (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 101,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 102,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 103,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 104,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 105,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 106,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 107,
+   "veredicto": "salvada",
+   "nota": "La cita al Decreto 4048/2008 incluye «o la norma que lo modifique, adicione o sustituya»."
+  },
+  {
+   "caso": 108,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 109,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 110,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 111,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 112,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 113,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 114,
+   "veredicto": "historica_valida",
+   "nota": "Renta exenta del campo: derogada, pero los proyectos aprobados conservan su término (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 115,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 116,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 117,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 118,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 119,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 120,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 121,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 122,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010: beneficio derogado por Ley 1819/2016 y períodos agotados."
+  },
+  {
+   "caso": 123,
+   "veredicto": "error_extractor",
+   "nota": "Cita correcta a la Ley 1819/2016, artículo 237; el enlace oficial es el errado."
+  },
+  {
+   "caso": 124,
+   "veredicto": "problema",
+   "nota": "El artículo citado fue anulado; la regla útil está en el numeral 3 del artículo 32 ET."
+  },
+  {
+   "caso": 125,
+   "veredicto": "problema",
+   "nota": "El artículo citado fue anulado; la regla útil está en el numeral 3 del artículo 32 ET."
+  },
+  {
+   "caso": 126,
+   "veredicto": "problema",
+   "nota": "El parágrafo 4 del 23-1 fue derogado por Ley 2155/2021; el concepto sigue usándose en el 90-3."
+  },
+  {
+   "caso": 127,
+   "veredicto": "salvada",
+   "nota": "La cita a la Resolución 57/2016 cubre la que la modifique, adicione o sustituya."
+  },
+  {
+   "caso": 128,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 129,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 130,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 131,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 132,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 133,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 134,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 135,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 136,
+   "veredicto": "problema",
+   "nota": "Errata: el Decreto 535/2020 no tiene artículo 11; corresponde al 575/2020."
+  },
+  {
+   "caso": 137,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 138,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 139,
+   "veredicto": "salvada",
+   "nota": "El origen extiende la regla a tributos creados con posterioridad; cubre el sustituto del 292-2."
+  },
+  {
+   "caso": 140,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 141,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 142,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 143,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 144,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 145,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 146,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 147,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 148,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 149,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 150,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 151,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 152,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 153,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 154,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 155,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 156,
+   "veredicto": "problema",
+   "nota": "Errata: el Decreto 535/2020 no tiene artículo 11; corresponde al 575/2020."
+  },
+  {
+   "caso": 157,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 158,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 159,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 160,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: derogado el régimen, continúa para quienes acreditaron condiciones o firmaron estabilidad (Ley 2277/2022, art. 96)."
+  },
+  {
+   "caso": 161,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 162,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 163,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 164,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 165,
+   "veredicto": "problema",
+   "nota": "Remite a literales del parágrafo 5 del 240 que la Ley 2277/2022 eliminó; tarifa pasó de 9 % a 15 %."
+  },
+  {
+   "caso": 166,
+   "veredicto": "salvada",
+   "nota": "El mismo artículo da la equivalencia: «hoy artículo 518 del Código General del Proceso»."
+  },
+  {
+   "caso": 167,
+   "veredicto": "problema",
+   "nota": "Las normas citadas y parte de su equivalencia están derogadas; hoy rige el Estatuto (302, 314)."
+  },
+  {
+   "caso": 168,
+   "veredicto": "problema",
+   "nota": "Las normas citadas y parte de su equivalencia están derogadas; hoy rige el Estatuto (302, 314)."
+  },
+  {
+   "caso": 169,
+   "veredicto": "problema",
+   "nota": "Las normas citadas y parte de su equivalencia están derogadas; hoy rige el Estatuto (302, 314)."
+  },
+  {
+   "caso": 170,
+   "veredicto": "problema",
+   "nota": "El 2.14.2.2.2 no existe en el Decreto 2555 vigente; títulos globales está en 2.14.3.1.6."
+  }
+ ],
+ "tema": [
+  {
+   "id": 2933,
+   "veredicto": "problema",
+   "nota": "El artículo 19 ya no tiene numeral 4; las cooperativas están en el 19-4 (cooperativas-19-4)."
+  },
+  {
+   "id": 2934,
+   "veredicto": "problema",
+   "nota": "El artículo 19 ya no tiene numeral 4; las cooperativas están en el 19-4 (cooperativas-19-4)."
+  },
+  {
+   "id": 2935,
+   "veredicto": "problema",
+   "nota": "El artículo 19 ya no tiene numeral 4; las cooperativas están en el 19-4 (cooperativas-19-4)."
+  },
+  {
+   "id": 2940,
+   "veredicto": "problema",
+   "nota": "El artículo 19 ya no tiene numeral 4; las cooperativas están en el 19-4 (cooperativas-19-4)."
+  },
+  {
+   "id": 2540,
+   "veredicto": "problema",
+   "nota": "Mismo problema de hoteles: el parágrafo 5 del 240 cambió (hoteles-9-vs-15)."
+  },
+  {
+   "id": 1576,
+   "veredicto": "problema",
+   "nota": "El 93 hoy regula activos biológicos productores (ganaderia-276-93)."
+  },
+  {
+   "id": 4916,
+   "veredicto": "problema",
+   "nota": "«Artículo cuarto» es numeración antigua; corresponde al 2.1.4.4 (erratas-de-numero)."
+  },
+  {
+   "id": 3201,
+   "veredicto": "problema",
+   "nota": "El 424 vigente no menciona armas de guerra; están en el 477 (armas-guerra-424-477)."
+  },
+  {
+   "id": 4415,
+   "veredicto": "salvada",
+   "nota": "El texto oficial ya corrige: <sic 1.6.1.24.4>."
+  },
+  {
+   "id": 3778,
+   "veredicto": "historica_valida",
+   "nota": "La norma limita expresamente la remisión a los años 2013 a 2017."
+  },
+  {
+   "id": 3632,
+   "veredicto": "origen_agotado",
+   "nota": "512-22 original declarado inexequible (C-593/2019); el número se reutilizó en 2026 para juegos por internet."
+  },
+  {
+   "id": 2171,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010, ya terminada."
+  },
+  {
+   "id": 2194,
+   "veredicto": "origen_agotado",
+   "nota": "Progresividad de la Ley 1429/2010, ya terminada."
+  },
+  {
+   "id": 1647,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 3674,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4752,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4751,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4754,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 1959,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 1956,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 1583,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 3663,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 3662,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 3668,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4539,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4531,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4532,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  },
+  {
+   "id": 1637,
+   "veredicto": "error_extractor",
+   "nota": "El artículo es de otra norma citada en el mismo texto, no del Estatuto Tributario."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "hoteles-9-vs-15",
+   "titulo": "El reglamento de hoteles sigue en la tarifa del 9 % que la ley cambió por 15 %",
+   "casos": [
+    158,
+    159,
+    161,
+    162,
+    163,
+    164,
+    165
+   ],
+   "ids": [
+    2498,
+    2500,
+    2503,
+    2508,
+    2511,
+    2516,
+    2519,
+    2520,
+    2521,
+    2522,
+    2529,
+    2534,
+    2535,
+    2540,
+    2545
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.28.2.1 a 1.2.1.28.3.8 (Decreto 1652 de 2021)",
+   "destino": "Estatuto Tributario, art. 240, parágrafo 5",
+   "que_pasa": "El reglamento remite a los literales a) a i) del parágrafo 5 del artículo 240 y desarrolla la tarifa del 9 %. El artículo 10 de la Ley 2277 de 2022 reemplazó ese parágrafo: hoy fija 15 % por diez años, limita los municipios y ya no tiene esos literales. En la compilación consultada no aparece un reglamento adaptado al nuevo parágrafo.",
+   "como_te_afecta": "Una sociedad que construye un hotel nuevo en 2026 lee en el decreto que cuentan los hoteles construidos hasta 2030 y que la tarifa es del 9 %. Según la ley vigente, si cumple los requisitos paga 15 %, y la obra debe terminar dentro de los cinco años siguientes a la Ley 2277.",
+   "impacto": "alto",
+   "vigencia_y_transicion": "Quien acreditó las condiciones del régimen anterior conserva el 9 % por el término otorgado (Ley 2277 de 2022, art. 96); para esa persona el reglamento sigue siendo útil. El problema afecta a los proyectos nuevos.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.28.3.1",
+     "cita": "de que tratan los literales f), g) e i) del parágrafo 5 del artículo 240 del Estatuto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.28.2.1",
+     "cita": "hoteles construidos a partir del treinta y uno (31) de diciembre del 2020 y hasta el treinta (31) de diciembre del 2030"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "240",
+     "cita": "tendrán una tarifa del quince por ciento (15%) sobre los ingresos percibidos en la prestación de servicios hoteleros"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "240",
+     "cita": "se realice en su totalidad dentro de los cinco (5) años siguientes a partir de la entrada en vigencia de la presente ley"
+    },
+    {
+     "norma": "ley_2277_2022",
+     "articulo": "96",
+     "cita": "Los contribuyentes que hubieren acreditado las condiciones para acceder a las tarifas diferenciales y demás beneficios"
+    }
+   ],
+   "correccion": "Limitar expresamente los arts. 1.2.1.28.2.1 a 1.2.1.28.3.8 a los contribuyentes con derecho consolidado y expedir la reglamentación del parágrafo 5 vigente (15 %, requisitos 1 a 5).",
+   "confianza": "alta"
+  },
+  {
+   "clave": "capitalizaciones-36-3",
+   "titulo": "El reglamento aún dice que capitalizar utilidades no paga impuesto, pero la norma legal fue derogada",
+   "casos": [
+    65,
+    66
+   ],
+   "ids": [
+    1503,
+    1504,
+    1506
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.12.1",
+   "destino": "Estatuto Tributario, arts. 36-3 y 130",
+   "que_pasa": "El artículo reglamentario trata como ingreso no gravado la capitalización de la revalorización del patrimonio, la reserva del artículo 130 y ciertas utilidades. El artículo 36-3, que daba ese beneficio, está derogado desde el 1 de enero de 2023, y el artículo 130 desde la Ley 1819 de 2016. El reglamento no puede mantener por sí solo un beneficio sin ley.",
+   "como_te_afecta": "Un socio recibe en 2026 acciones por capitalización de utilidades que no pasaron por los artículos 48 y 49. Si se apoya solo en el decreto las declara como no gravadas y se expone a una corrección con sanción.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Las capitalizaciones hechas hasta el 31 de diciembre de 2022 se rigen por el artículo 36-3 entonces vigente. La compilación oficial advierte el cambio en notas del editor, pero el texto reglamentario sigue sin ajuste.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.12.1",
+     "cita": "Dicha distribución o capitalización, es un ingreso no constitutivo de renta ni de ganancia ocasional"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "36-3",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "130",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.12.1 o limitarlo a capitalizaciones realizadas antes del 1 de enero de 2023.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "cooperativas-19-4",
+   "titulo": "La retención sobre rendimientos de cooperativas cita un numeral que ya no existe",
+   "casos": [],
+   "ids": [
+    2928,
+    2933,
+    2934,
+    2935,
+    2940,
+    2941
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.4.2.50 a 1.2.4.2.54",
+   "destino": "Estatuto Tributario, art. 19, numeral 4 (hoy art. 19-4)",
+   "que_pasa": "Cinco artículos definen a sus destinatarios como las cooperativas del numeral 4 del artículo 19. Desde la Ley 1819 de 2016 el artículo 19 no tiene numeral 4 y las cooperativas están en el artículo 19-4. Ese artículo 19-4 remite, a su vez, a lo que diga el reglamento sobre esta retención.",
+   "como_te_afecta": "Una cooperativa pide a su fiduciaria que no le retenga sobre los rendimientos de un fondo y cita el artículo 1.2.4.2.54. El pagador busca el numeral 4 del artículo 19, no lo encuentra y puede retener por precaución, lo que obliga a reclamar o a esperar la declaración.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La regla de no retención del 1.2.4.2.54 no figura derogada. La lectura razonable es trasladar la remisión al artículo 19-4, porque regula al mismo grupo. Los arts. 1.2.4.2.51 a 1.2.4.2.53 tienen sobre todo contenido transitorio de 1998.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.2.54",
+     "cita": "a favor de las entidades cooperativas a las que se refiere el numeral 4 del artículo 19 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19-4",
+     "cita": "solo estarán sujetas a retención en la fuente por concepto de rendimientos financieros, en los términos que señale el reglamento"
+    }
+   ],
+   "correccion": "Cambiar «numeral 4 del artículo 19» por «artículo 19-4» en los arts. 1.2.4.2.50 a 1.2.4.2.54.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "becas-158-1-256",
+   "titulo": "Las donaciones para becas remiten a un artículo derogado y a un parágrafo que hoy trata de otra cosa",
+   "casos": [
+    51
+   ],
+   "ids": [
+    975,
+    976,
+    977
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.4.1, parágrafo",
+   "destino": "Estatuto Tributario, arts. 158-1 y 256, parágrafo 3",
+   "que_pasa": "Para las donaciones a programas de becas, el reglamento remite al inciso segundo del artículo 158-1 y al parágrafo 3 del artículo 256. El 158-1 está derogado desde 2023. El parágrafo 3 del 256 ahora trata de la remuneración de personal con doctorado; las becas están en el parágrafo 2.",
+   "como_te_afecta": "Una empresa dona a un programa de becas en 2026 y busca su soporte en el decreto. Si sigue la cita cree que aún puede deducir la donación por el 158-1, o no encuentra la regla de becas en el parágrafo 3. Lo vigente es el descuento del artículo 256, parágrafo 2, con sus requisitos.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La deducción del 158-1 vale para donaciones hechas hasta el año gravable 2022. Desde 2023 solo opera el descuento del 256, modificado por el artículo 21 de la Ley 2277 de 2022.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.4.1",
+     "cita": "les resulta aplicable el inciso segundo del artículo 158-1* y el parágrafo 3 del artículo 256 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158-1",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "256",
+     "cita": "El descuento previsto por la remuneración de personal con título de doctorado se causará cuando dicho personal no esté vinculado"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "256",
+     "cita": "El mismo tratamiento previsto en este artículo será aplicable en los siguientes casos: i) a las donaciones hechas a programas creados"
+    }
+   ],
+   "correccion": "Suprimir la mención al 158-1 y remitir al parágrafo 2 del artículo 256 del Estatuto Tributario.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "concesiones-nulo-1-2-1-25-6",
+   "titulo": "Dos reglas de concesiones dependen de un artículo anulado por el Consejo de Estado",
+   "casos": [
+    124,
+    125
+   ],
+   "ids": [
+    2362,
+    2369
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.25.7 y 1.2.1.25.14",
+   "destino": "Decreto 1625 de 2016, art. 1.2.1.25.6",
+   "que_pasa": "El artículo 1.2.1.25.6 decía qué ingresos eran de la etapa de construcción y figura como nulo. Los artículos 1.2.1.25.7 y 1.2.1.25.14 siguen vigentes y remiten a él para saber qué ingresos se difieren. La definición debe buscarse ahora en el artículo 32 del Estatuto.",
+   "como_te_afecta": "Un concesionario vial que calcula en 2026 su pasivo por ingreso diferido llega a un artículo sin texto. Debe acudir al numeral 3 del artículo 32 del Estatuto y sostener qué ingresos entran, algo que la DIAN puede discutir.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La nulidad no afecta al artículo 32 del Estatuto, que conserva la regla de acumulación. Afecta a contratos de concesión y APP en etapa de construcción.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.25.6",
+     "cita": "INGRESOS ASOCIADOS A LA ETAPA DE CONSTRUCCIÓN. <Artículo NULO>"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.25.7",
+     "cita": "asociados a la etapa de construcción de que trata el artículo 1.2.1.25.6. de este Capítulo"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "32",
+     "cita": "Todos los ingresos devengados por el concesionario, asociados a la etapa de construcción, hasta su finalización y aprobación"
+    }
+   ],
+   "correccion": "Cambiar la remisión al 1.2.1.25.6 por «numeral 3 del artículo 32 del Estatuto Tributario».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "beneficiario-real-23-1",
+   "titulo": "La definición de beneficiario real en enajenaciones indirectas apunta a un parágrafo derogado",
+   "casos": [
+    126
+   ],
+   "ids": [
+    2379
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.26.1",
+   "destino": "Estatuto Tributario, art. 23-1, parágrafo 4",
+   "que_pasa": "El reglamento de las enajenaciones indirectas define «beneficiario real» con el parágrafo 4 del artículo 23-1. La Ley 2155 de 2021 derogó ese parágrafo. El artículo 90-3 usa el concepto para excluir ciertas acciones cotizadas, y la definición legal cercana está ahora en el artículo 631-5, con el nombre de beneficiario final.",
+   "como_te_afecta": "Un inversionista extranjero vende acciones cotizadas de una matriz con activos en Colombia. Para saber si la concentración supera el 20 % en «un mismo beneficiario real», el decreto lo envía a una definición derogada. Debe argumentar si usa la del 631-5.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo 90-3 y su reglamento siguen vigentes. El artículo 631-5 ofrece una solución interpretativa, pero el reglamento no la adopta.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.26.1",
+     "cita": "la persona natural que cumpla con lo establecido en el parágrafo 4 del artículo 23-1 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "23-1",
+     "cita": "<Parágrafo derogado por el artículo 65 de la Ley 2155 de 2021>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "90-3",
+     "cita": "no estén concentradas en un mismo beneficiario real en más de un veinte por ciento (20%)"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "631-5",
+     "cita": "Entiéndase por beneficiario final la(s) persona(s) natural(es) que finalmente posee(n) o controla(n), directa o indirectamente"
+    }
+   ],
+   "correccion": "Remitir al artículo 631-5 del Estatuto Tributario o incluir la definición completa en el art. 1.2.1.26.1.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "inventarios-62",
+   "titulo": "El reglamento limita el costo de inventarios a los numerales 2 y 3, pero el 3 ya no existe",
+   "casos": [
+    73
+   ],
+   "ids": [
+    1597
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.17.8",
+   "destino": "Estatuto Tributario, art. 62",
+   "que_pasa": "El reglamento dice que quienes declaran con firma de contador o revisor fiscal solo pueden usar los sistemas de los numerales 2 y 3 del artículo 62. Desde la Ley 1819 de 2016 ese artículo tiene dos sistemas, incluido el juego de inventarios en el numeral 1, y no hay numeral 3. Leído al pie de la letra, el decreto prohíbe un sistema que la ley permite.",
+   "como_te_afecta": "Una empresa obligada a llevar contabilidad usa juego de inventarios. Al leer el decreto cree que lo tiene prohibido y que debe cambiar de sistema, aunque la ley actual se lo permite.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La limitación venía de la Ley 174 de 1994 y desapareció con la Ley 1819 de 2016. La nota del editor señala el decaimiento; prevalece el Estatuto.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.17.8",
+     "cita": "por alguno de los sistemas previstos en los numerales 2 y 3 del artículo 62 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "62",
+     "cita": "1. El de juego de inventarios o periódicos."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "62",
+     "cita": "2. El de inventarios permanentes o continuos."
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.17.8.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "diferencia-en-cambio-80",
+   "titulo": "Las reglas de diferencia en cambio remiten al artículo 80 derogado y contradicen el 288",
+   "casos": [
+    71,
+    75
+   ],
+   "ids": [
+    1584,
+    1631,
+    1632
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.17.2 y 1.2.1.18.9",
+   "destino": "Estatuto Tributario, arts. 80 y 120",
+   "que_pasa": "El reglamento suma las diferencias de cambio al costo de los bienes importados y ajusta las deudas según los artículos 80 y 120. El artículo 80 fue derogado y el 120 hoy trata de regalías. El artículo 288 dispone que se mida a la tasa del reconocimiento inicial y que las fluctuaciones no tengan efecto fiscal hasta la liquidación o el pago.",
+   "como_te_afecta": "Un importador compra a crédito en dólares y el dólar sube antes del cierre. Si aplica el decreto, aumenta el costo de su mercancía. Con el artículo 288 ese aumento no se reconoce todavía, y la declaración quedaría con un costo mayor al permitido.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El régimen cambió desde el año gravable 2017 con la Ley 1819 de 2016. Para las operaciones actuales prevalece el artículo 288.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.17.2",
+     "cita": "incluidas las diferencias de cambio cuando se trate de artículos importados"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "80",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "120",
+     "cita": "LIMITACIONES A PAGOS DE REGALÍAS POR CONCEPTO DE INTANGIBLES"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "288",
+     "cita": "no tendrán efectos fiscales sino hasta el momento de la enajenación o abono en el caso de los activos"
+    }
+   ],
+   "correccion": "Quitar «incluidas las diferencias de cambio» del 1.2.1.17.2, derogar el 1.2.1.18.9 y remitir al artículo 288.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "agro-158",
+   "titulo": "El reglamento conserva una deducción agropecuaria cuya ley fue derogada",
+   "casos": [
+    80
+   ],
+   "ids": [
+    1705
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.18.57",
+   "destino": "Estatuto Tributario, art. 158",
+   "que_pasa": "El reglamento permite deducir en cinco años ciertas inversiones en fincas, en cumplimiento del artículo 158. Ese artículo fue derogado por la Ley 1819 de 2016. El texto reglamentario no lo refleja.",
+   "como_te_afecta": "Una ganadera construye cercas y acueductos en 2026 y planea deducirlos en cinco partes iguales según el decreto. Sin el artículo 158 debe aplicar las reglas generales de costo, depreciación o amortización, que pueden dar plazos distintos.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Podían quedar saldos de inversiones anteriores a 2017, pero el plazo de cinco años ya terminó. Para inversiones nuevas rigen las normas generales.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.57",
+     "cita": "serán también deducibles de la renta bruta, en cinco (5) años por partes iguales"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.18.57.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "ganaderia-276-93",
+   "titulo": "Las reglas de ganadería remiten a artículos derogados o que hoy regulan otra cosa",
+   "casos": [
+    62
+   ],
+   "ids": [
+    1430,
+    1576
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.7.7 y 1.2.1.16.3",
+   "destino": "Estatuto Tributario, arts. 276 y 93",
+   "que_pasa": "El reglamento de la ganadería usa el artículo 276, derogado, para valorar semovientes, y el artículo 93 para la renta bruta. El artículo 93 actual trata de los activos biológicos productores de los obligados a llevar contabilidad. Las reglas nuevas están en los artículos 92 a 95.",
+   "como_te_afecta": "Dos personas tienen ganado en participación y buscan cómo calcular su utilidad. El decreto las lleva a una regla de valoración derogada y a un artículo sobre depreciación de animales productores, y deben reconstruir la regla con los artículos 92 a 95.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El cambio rige desde el año gravable 2017 (Ley 1819 de 2016). La nota del editor señala el decaimiento del art. 1.2.1.16.3.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.16.3",
+     "cita": "(hoy artículo 93 del Estatuto Tributario)"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "93",
+     "cita": "TRATAMIENTO DE LOS ACTIVOS BIOLÓGICOS PRODUCTORES"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "276",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    }
+   ],
+   "correccion": "Reescribir ambos artículos con remisión a los arts. 92 a 95 del Estatuto o derogarlos.",
+   "confianza": "media"
+  },
+  {
+   "clave": "depreciacion-autorizacion",
+   "titulo": "Se conserva un permiso previo de depreciación que la ley ya no prevé, y con la cita mal copiada",
+   "casos": [
+    74
+   ],
+   "ids": [
+    1624
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.18.2",
+   "destino": "Decreto 2053 de 1974, art. 5 (debía ser 59); Estatuto Tributario, art. 138",
+   "que_pasa": "El reglamento exige pedir con tres meses de anticipación autorización para usar otro sistema de depreciación u otra vida útil. Cita el artículo 5 del Decreto 2053 de 1974, que trata de sociedades limitadas; el texto de origen decía artículo 59. El artículo 138 del Estatuto, que preveía el permiso sobre vida útil, está derogado.",
+   "como_te_afecta": "Una empresa quiere depreciar una máquina con otro método contable y cree que necesita permiso previo de la DIAN. Para los obligados a llevar contabilidad, el Estatuto acepta los métodos de la técnica contable dentro de las tasas máximas.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Desde 2017 rigen los artículos 134 y 137 del Estatuto, modificados por la Ley 1819 de 2016.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.2",
+     "cita": "de conformidad con los numerales 1 y 6 del artículo 5 del Decreto 2053 de 1974"
+    },
+    {
+     "norma": "decreto_0187_1975",
+     "articulo": "34",
+     "cita": "de conformidad con los numerales 1 y 6 del artículo 59 del Decreto 2053 de 1974"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "138",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "134",
+     "cita": "los métodos de depreciación de los activos depreciables, serán los establecidos en la técnica contable"
+    }
+   ],
+   "correccion": "Derogar el art. 1.2.1.18.2.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "aportes-25-ley1607",
+   "titulo": "La deducción sin aportes parafiscales remite a una ley derogada",
+   "casos": [
+    76
+   ],
+   "ids": [
+    1634
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.18.15",
+   "destino": "Ley 1607 de 2012, art. 25 (hoy Estatuto Tributario, art. 114-1)",
+   "que_pasa": "El reglamento libera del requisito de paz y salvo del artículo 108 a los empleadores exonerados según el artículo 25 de la Ley 1607 de 2012. Ese artículo fue derogado y la exoneración pasó al artículo 114-1 del Estatuto. La remisión no se actualizó.",
+   "como_te_afecta": "Una persona natural con tres empleados, exonerada de SENA e ICBF, busca en el decreto por qué puede deducir los salarios sin esos aportes. La cita la lleva a un artículo derogado; su exoneración vigente está en el artículo 114-1.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exoneración continúa en el artículo 114-1 desde la Ley 1819 de 2016, de modo que el beneficio no se perdió.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.15",
+     "cita": "en los términos del artículo 25 de la Ley 1607 de 2012"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "114-1",
+     "cita": "Así mismo las personas naturales empleadoras estarán exoneradas de la obligación de pago de los aportes parafiscales"
+    }
+   ],
+   "correccion": "Cambiar la cita por «artículo 114-1 del Estatuto Tributario».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "dividendos-27-literal-b",
+   "titulo": "La realización de dividendos cita un literal que hoy es un numeral",
+   "casos": [
+    68,
+    69
+   ],
+   "ids": [
+    1553,
+    1555
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.14.8 y 1.2.1.14.9",
+   "destino": "Estatuto Tributario, art. 27, literal b)",
+   "que_pasa": "El reglamento fija cuándo se realiza el ingreso por dividendos de sucursales con base en el literal b) del artículo 27. Tras la Ley 1819 de 2016 la regla está en el numeral 1 de ese artículo.",
+   "como_te_afecta": "Una empresa extranjera con sucursal en Colombia busca cuándo se entiende realizado el dividendo y no encuentra el literal citado. La regla existe en el numeral 1, así que el efecto es de búsqueda y no de tarifa.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La regla de fondo sobre la transferencia de utilidades al exterior se conserva en el texto actual.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.14.8",
+     "cita": "para efectos de lo previsto en el literal b) del artículo 27 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "27",
+     "cita": "1. Los ingresos por concepto de dividendos o participaciones en utilidades, se entienden realizados por los respectivos accionistas"
+    }
+   ],
+   "correccion": "Cambiar «literal b)» por «numeral 1».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "particion-adicional",
+   "titulo": "El impuesto en la partición adicional de una herencia se calcula con normas derogadas",
+   "casos": [
+    167,
+    168,
+    169
+   ],
+   "ids": [
+    2667,
+    2668,
+    2670
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.3.2",
+   "destino": "Decreto 2053 de 1974, arts. 103 y 104; Ley 20 de 1979, art. 7",
+   "que_pasa": "Para liquidar la ganancia ocasional en una partición adicional, el reglamento remite a los artículos 103 y 104 del Decreto 2053 de 1974 y da como equivalencia los artículos 6 y 7 de la Ley 20 de 1979. El artículo 7 también está derogado. La tarifa vigente para residentes está en el artículo 314 del Estatuto.",
+   "como_te_afecta": "Aparece un lote después de repartir una herencia y se hace una partición adicional otro año. El heredero sigue el decreto y llega a normas derogadas; debe usar las reglas de ganancia ocasional del Estatuto.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El procedimiento de sumar y restar lo ya liquidado sigue siendo entendible con las normas del Estatuto; por eso el efecto práctico es limitado.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.3.2",
+     "cita": "(hoy artículos 6o y 7o de la Ley 20 de 1979)"
+    },
+    {
+     "norma": "ley_0020_1979",
+     "articulo": "7",
+     "cita": "<Artículo derogado por el artículo 108 de la Ley 75 de 1986>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "314",
+     "cita": "La tarifa única del impuesto correspondiente a las ganancias ocasionales de las personas naturales residentes en el país"
+    }
+   ],
+   "correccion": "Remitir a los artículos 302 y 314 del Estatuto Tributario.",
+   "confianza": "media"
+  },
+  {
+   "clave": "megainversion-535-575",
+   "titulo": "Las reglas de megainversión citan el decreto legislativo equivocado",
+   "casos": [
+    136,
+    156
+   ],
+   "ids": [
+    2444,
+    2492
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.28.1.9 y 1.2.1.28.1.30",
+   "destino": "Decreto Legislativo 535 de 2020, art. 11 (debía ser Decreto Legislativo 575 de 2020)",
+   "que_pasa": "Dos artículos sobre verificación e inaplicación de las megainversiones citan el artículo 11 del Decreto Legislativo 535 de 2020. Ese decreto no tiene artículo 11. La norma que adicionó el artículo 235-3 es el artículo 11 del Decreto Legislativo 575 de 2020.",
+   "como_te_afecta": "Una empresa aeronáutica con megainversión calificada recibe un requerimiento basado en estas reglas y no encuentra la norma citada. El requisito real está en el Decreto Legislativo 575.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El régimen fue derogado por la Ley 2277 de 2022, pero sigue para quienes acreditaron las condiciones. La errata solo les interesa a ellos.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.28.1.30",
+     "cita": "el artículo 11 del Decreto Legislativo 535 de 2020"
+    },
+    {
+     "norma": "decreto_0575_2020",
+     "articulo": "11",
+     "cita": "Adiciónese un parágrafo al artículo 235-3 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Cambiar «535» por «575» en ambos artículos.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "erratas-de-numero",
+   "titulo": "Números de artículo mal escritos o sin convertir a la numeración del decreto único",
+   "casos": [
+    79,
+    83
+   ],
+   "ids": [
+    1664,
+    1920,
+    4916
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.1.18.43, 1.2.1.20.4 y 2.1.4.7",
+   "destino": "Artículos «12.1.18.40», «3.32» y «cuarto», inexistentes con esa numeración",
+   "que_pasa": "Tres citas llevan a números inexistentes. «12.1.18.40» debe ser 1.2.1.18.40. «Artículo 3.32 del Estatuto» debe ser 332. «Artículo cuarto del presente decreto» conserva la numeración del decreto compilado y corresponde al 2.1.4.4.",
+   "como_te_afecta": "Quien prepara su declaración y busca el «artículo 3.32» para saber si puede usar una misma deducción en dos cédulas no lo encuentra. La prohibición está en el artículo 332.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "Los tres destinos correctos existen y el contexto permite identificarlos.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.18.43",
+     "cita": "de los productos indicados en el artículo 12.1.18.40 de este decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.20.4",
+     "cita": "de conformidad con lo establecido en el artículo 3.32 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "332",
+     "cita": "No se podrá imputar en más de una cédula una misma renta exenta o deducción"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "2.1.4.7",
+     "cita": "conforme a los criterios señalados en el artículo cuarto del presente decreto"
+    }
+   ],
+   "correccion": "Corregir a «1.2.1.18.40», «332» y «2.1.4.4».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "rut-propiedad-horizontal",
+   "titulo": "El registro de la propiedad horizontal en el RUT cita un numeral reorganizado",
+   "casos": [
+    61
+   ],
+   "ids": [
+    1376
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.5.4.10",
+   "destino": "Decreto 1625 de 2016, art. 1.6.1.2.11, literal a), numeral 3",
+   "que_pasa": "El artículo remite al numeral 3 del literal a) del 1.6.1.2.11 para los documentos del RUT de la propiedad horizontal. El Decreto 678 de 2022 reorganizó ese artículo. Los documentos están ahora en los numerales 1.3 y 1.4.",
+   "como_te_afecta": "La administradora de un edificio con locales comerciales busca qué documentos llevar para el RUT y no encuentra el literal citado. Debe leer el numeral 1.3, o el 1.4 si el uso es residencial.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El requisito existe en el artículo vigente con otra numeración.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.5.4.10",
+     "cita": "numeral 3 del literal a) del artículo 1.6.1.2.11. de este decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.2.11",
+     "cita": "1.3. En el caso de las personas jurídicas originadas en la constitución de propiedad horizontal para uso comercial, industrial o mixto"
+    }
+   ],
+   "correccion": "Cambiar la remisión por «numerales 1.3 y 1.4 del artículo 1.6.1.2.11».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "titulos-globales-2555",
+   "titulo": "La cita sobre títulos globales lleva a un artículo que ya no existe en el Decreto 2555",
+   "casos": [
+    170
+   ],
+   "ids": [
+    2913
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.4.2.29",
+   "destino": "Decreto 2555 de 2010, art. 2.14.2.2.2",
+   "que_pasa": "El artículo sobre retención en títulos globales da como equivalencia el artículo 2.14.2.2.2 del Decreto 2555 de 2010. En el texto vigente ese título solo llega al 2.14.2.1.5. Los títulos globales se regulan en el artículo 2.14.3.1.6, según el Decreto 3960 de 2010.",
+   "como_te_afecta": "Un depósito de valores que revisa cómo dejar constancia de la retención busca la norma citada y no la encuentra. La regla de retención sigue siendo comprensible, así que el efecto es de búsqueda.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La regla tributaria del 1.2.4.2.29 no cambia. El Decreto 3960 de 2010 ya había modificado esos artículos cuando se expidió el decreto único.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.2.29",
+     "cita": "(hoy Libro 14, Título 2, Capítulo 2, artículo 2.14.2.2.2 del Decreto 2555 de 2010)"
+    },
+    {
+     "norma": "decreto_2555_2010",
+     "articulo": "2.14.3.1.6",
+     "cita": "TÍTULOS GLOBALES. <Artículo modificado por el artículo 1 del Decreto 3960 de 2010."
+    }
+   ],
+   "correccion": "Cambiar la equivalencia por «artículo 2.14.3.1.6 del Decreto 2555 de 2010».",
+   "confianza": "media"
+  },
+  {
+   "clave": "armas-guerra-424-477",
+   "titulo": "La definición de armas de guerra para el IVA apunta al artículo equivocado",
+   "casos": [],
+   "ids": [
+    3201
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.2.3",
+   "destino": "Estatuto Tributario, art. 424 (hoy art. 477)",
+   "que_pasa": "El reglamento define «armas de guerra» para efectos del artículo 424, que lista bienes excluidos de IVA. El texto vigente del 424 no menciona armas de guerra. La partida 93.01 está en el artículo 477, que lista bienes exentos.",
+   "como_te_afecta": "Un proveedor de repuestos navales para la defensa lee el decreto y clasifica su venta como excluida. Si el bien está en el artículo 477 es exento, y eso cambia si puede pedir la devolución del IVA pagado.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El artículo 477 vigente trae su propia lista de material de guerra, lo que resuelve la mayoría de los casos sin usar la definición reglamentaria.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.2.3",
+     "cita": "Para efectos de lo previsto en el artículo 424 del Estatuto Tributario, se consideran armas de guerra las naves, artefactos navales y aeronaves"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "477",
+     "cita": "93.01 Armas de guerra, excepto los revólveres, pistolas y armas blancas, de uso privativo de"
+    }
+   ],
+   "correccion": "Cambiar la remisión al artículo 424 por el artículo 477.",
+   "confianza": "media"
+  }
+ ]
+}

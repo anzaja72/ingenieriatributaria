@@ -1,0 +1,51 @@
+0.3318	0.0727	0.0755	0.0189	1.00	2646
+0.1600	0.1027	0.6960	0.0182	1.00	suelo, combio de uso del suelo y silvicultura, expresada en puntos porcentuales
+0.1647	0.1175	0.6912	0.0138	1.00	con dos decimales. Para los bienes fabricados en Colombia se aplicará el FPE
+0.1648	0.1320	0.6911	0.0120	1.00	de Colombia, calculado con la misma fórmula y la misma fuente. Su fórmula y
+0.1602	0.1480	0.2426	0.0133	1.00	su fuente son las siguientes:
+0.1715	0.1733	0.6844	0.0157	1.00	a) Fórmula. FPE = (Emisiones totales de GEl del país de origen + Emisiones totales
+0.1967	0.1873	0.6569	0.0140	1.00	mundiales de GEI) × 100, redondeado a dos decimales. Ambas cifras se
+0.1968	0.2020	0.6568	0.0133	1.00	tomarán en toneladas de CO¿eq, del mismo año y de la misma edición de
+0.1943	0.2175	0.0897	0.0114	1.00	la fuente.
+0.1715	0.2432	0.6844	0.0159	1.00	b) Fuente. Lo edición más reciente disponible al treinta (30) de septiembre de
+0.1968	0.2587	0.6590	0.0120	1.00	cada año de la Base de Datos de Emisiones para la Investigación
+0.1990	0.2715	0.6569	0.0156	1.00	Atmosférica Global (EDGAR), publicada por el Centro Común de
+0.1967	0.2853	0.6569	0.0143	1.00	Investigación de la Comisión Europea, con los datos del último año que
+0.1944	0.2981	0.6616	0.0177	1.00	reporte. Si EDGAR dejare de publicarse, se usará la último edición disponible
+0.1944	0.3148	0.3252	0.0164	1.00	hasta que la ley designe otra fuente.
+0.1739	0.3410	0.6820	0.0152	1.00	c) Estados miembros de una unión aduanera. El FPE será el del Estado de origen
+0.1991	0.3573	0.2403	0.0120	1.00	del bien y no el del bloque.
+0.1715	0.3828	0.4488	0.0171	1.00	d) Actualización automática y publicación.
+0.6178	0.3837	0.2380	0.0116	1.00	El FPE se actualizará
+0.1968	0.3980	0.6590	0.0120	1.00	automáticamente cada año por la sola aplicación de la fórmula y la fuente
+0.1991	0.4127	0.6568	0.0120	1.00	aquí previstas. El Ministerio de Ambiente y Desarrollo Sostenible se limitará a
+0.1967	0.4260	0.6569	0.0132	1.00	publicar, mediante resolución de carácter declarativo expedida antes del
+0.1967	0.4388	0.6569	0.0156	1.00	primero (1) de diciembre, el resultado de esa aplicación, que regirá durante
+0.1991	0.4547	0.6568	0.0134	1.00	el año siguiente. Para el año 2028 se publicará el resultado calculado con
+0.1968	0.4693	0.4462	0.0103	1.00	la edición disponible al treinta (30) de septiembre
+0.6406	0.4678	0.2154	0.0139	1.00	de 2027. La publicación
+0.1966	0.4811	0.3596	0.0149	1.00	no podrá modificar la fórmula, la fuente n
+0.6908	0.4814	0.1653	0.0139	1.00	encia, y la falta de
+0.1968	0.4971	0.5881	0.0116	1.00	publicación no impedirá la aplicación del FPE que resulte de la ley.
+0.1648	0.5247	0.6911	0.0120	1.00	Descuentos. Del impuesto así liquidodo podrán descontarse, sin que el resultado
+0.1625	0.5392	0.1670	0.0116	1.00	sea inferior a cero:
+0.1739	0.5667	0.6819	0.0133	1.00	a) En la importación, el precio explícito al carbono pagado de manera
+0.1991	0.5813	0.6568	0.0120	1.00	efectiva y definitiva en el pais de origen por las mismas emisiones
+0.1968	0.5945	0.6590	0.0116	1.00	incorporadas, mediante impuesto o sistema de comercio de emisiones, que
+0.1968	0.6090	0.6590	0.0117	1.00	no haya sido objeto de devolución, exención o compensación, acreditado
+0.1991	0.6233	0.4439	0.0120	1.00	con certificación de un verificador independiente.
+0.1739	0.6489	0.6820	0.0154	1.00	b) En los bienes fabricados en Colombio, incluidos los producidos por usuarios
+0.1945	0.6657	0.6590	0.0116	1.00	industriales de zona franca, el impuesto nacional al carbono de que trata e
+0.1991	0.6787	0.4645	0.0120	1.00	artículo 221 de esta ley efectivamente pagado o sopo
+0.6726	0.6785	0.1812	0.0128	1.00	tado via precio sobre
+0.1945	0.6933	0.6568	0.0134	1.00	los combustibles consumidos en l producción de esos bienes, así como e
+0.1968	0.7078	0.6590	0.0102	1.00	valor de los cupos transables de emisión entregados por las mismas
+0.1968	0.7207	0.6590	0.0148	1.00	emisiones en el Programo Nacional de Cupos Transables de Emisión de GEI.
+0.1716	0.7485	0.6819	0.0148	1.00	c) En los bienes fabricados en Colombia, el impuesto de que trata el ortículo
+0.1945	0.7613	0.6613	0.0148	1.00	221-1 de esta ley efectivamente pagado en la importación o en la
+0.1967	0.7759	0.6592	0.0157	1.00	adquisición nacional de los bienes gravados utilizados como insumos o
+0.1990	0.7879	0.6569	0.0159	1.00	precursores en su producción, en la proporción que corresponda a los
+0.1991	0.8038	0.4943	0.0131	1.00	emisiones de esos insumos incluidas en la base gravable.
+0.1601	0.8292	0.6958	0.0183	1.00	Parágrafo 1. La tarifa se aplicará en UVT y el impuesto se pagará en pesos, al
+0.1601	0.8458	0.4418	0.0155	1.00	valor de la UVT vigente en lo fecha de causación.
+0.8284	0.8692	0.0275	0.0131	0.50	66

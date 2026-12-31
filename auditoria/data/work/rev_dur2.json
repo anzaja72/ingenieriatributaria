@@ -1,0 +1,1532 @@
+{
+ "casos": [
+  {
+   "caso": 171,
+   "veredicto": "problema",
+   "nota": "El numeral 4 del ET 19 ya no existe; las cooperativas están en el ET 19-4."
+  },
+  {
+   "caso": 172,
+   "veredicto": "problema",
+   "nota": "El numeral 4 del ET 19 ya no existe; las cooperativas están en el ET 19-4."
+  },
+  {
+   "caso": 173,
+   "veredicto": "problema",
+   "nota": "El numeral 4 del ET 19 ya no existe; las cooperativas están en el ET 19-4."
+  },
+  {
+   "caso": 174,
+   "veredicto": "problema",
+   "nota": "El numeral 4 del ET 19 ya no existe; las cooperativas están en el ET 19-4."
+  },
+  {
+   "caso": 175,
+   "veredicto": "problema",
+   "nota": "El numeral 4 del ET 19 ya no existe; las cooperativas están en el ET 19-4."
+  },
+  {
+   "caso": 176,
+   "veredicto": "error_extractor",
+   "nota": "El inciso segundo del parágrafo del 1.2.4.2.47 existe («En ningún caso, se podrá descontar…»); el extractor no contó incisos dentro del parágrafo."
+  },
+  {
+   "caso": 177,
+   "veredicto": "problema",
+   "nota": "ET 411 derogado; las tarifas de pagos al exterior están en el 408."
+  },
+  {
+   "caso": 178,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: rige para contratos de estabilidad ya firmados; la derogatoria respeta situaciones consolidadas (Ley 2277, art. 96)."
+  },
+  {
+   "caso": 179,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: rige para contratos de estabilidad ya firmados; la derogatoria respeta situaciones consolidadas (Ley 2277, art. 96)."
+  },
+  {
+   "caso": 180,
+   "veredicto": "historica_valida",
+   "nota": "Megainversiones: rige para contratos de estabilidad ya firmados; la derogatoria respeta situaciones consolidadas (Ley 2277, art. 96)."
+  },
+  {
+   "caso": 181,
+   "veredicto": "problema",
+   "nota": "La base legal de la retención del 10% está derogada desde la Ley 2277 de 2022."
+  },
+  {
+   "caso": 182,
+   "veredicto": "problema",
+   "nota": "Remite a la autorretención del CREE, eliminada; hoy rige el 1.2.6.8."
+  },
+  {
+   "caso": 183,
+   "veredicto": "historica_valida",
+   "nota": "Regula pagos provisionales de 2018 y 2019."
+  },
+  {
+   "caso": 184,
+   "veredicto": "problema",
+   "nota": "Artículos desaparecidos al sustituirse el capítulo de facturación por el Decreto 358 de 2020."
+  },
+  {
+   "caso": 185,
+   "veredicto": "problema",
+   "nota": "Artículos desaparecidos al sustituirse el capítulo de facturación por el Decreto 358 de 2020."
+  },
+  {
+   "caso": 186,
+   "veredicto": "problema",
+   "nota": "El parágrafo 3 del ET 420 ya no tiene numerales; el tema subsiste."
+  },
+  {
+   "caso": 187,
+   "veredicto": "error_extractor",
+   "nota": "«Mencionada Ley» es la Ley 643 de 2001, art. 5; se leyó como Decreto 380 de 1996."
+  },
+  {
+   "caso": 188,
+   "veredicto": "problema",
+   "nota": "La exclusión de IVA residencial se funda en una norma derogada; el ET 462-2 no distingue."
+  },
+  {
+   "caso": 189,
+   "veredicto": "origen_agotado",
+   "nota": "El numeral venía de la Ley 1943 de 2018, inexequible; la Ley 2010 no lo repitió."
+  },
+  {
+   "caso": 190,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 191,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 192,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 193,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 194,
+   "veredicto": "origen_agotado",
+   "nota": "IVA descontable de gasolina: su base legal, Ley 1607 art. 176, está derogada."
+  },
+  {
+   "caso": 195,
+   "veredicto": "origen_agotado",
+   "nota": "IVA descontable de gasolina: su base legal, Ley 1607 art. 176, está derogada."
+  },
+  {
+   "caso": 196,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 197,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 198,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 199,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 200,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 201,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 202,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 203,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 204,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 205,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA: Ley 2155, arts. 37 a 39, derogados; la regla ya no produce efectos."
+  },
+  {
+   "caso": 206,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA, agotado; además «1.31.1017» es errata por 1.3.1.10.17."
+  },
+  {
+   "caso": 207,
+   "veredicto": "origen_agotado",
+   "nota": "Días sin IVA, agotado; además «1.3.1.16.17» es errata por 1.3.1.6.17."
+  },
+  {
+   "caso": 208,
+   "veredicto": "problema",
+   "nota": "La cláusula de sustitución no resuelve: no se halló norma que reemplace el artículo 36 lit. b)."
+  },
+  {
+   "caso": 209,
+   "veredicto": "problema",
+   "nota": "La cláusula de sustitución no resuelve: no se halló norma que reemplace el artículo 36 lit. b)."
+  },
+  {
+   "caso": 210,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 211,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 212,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 213,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 214,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 215,
+   "veredicto": "problema",
+   "nota": "La cláusula de sustitución no resuelve: no se halló norma que reemplace el artículo 36 lit. b)."
+  },
+  {
+   "caso": 216,
+   "veredicto": "problema",
+   "nota": "La cláusula de sustitución no resuelve: no se halló norma que reemplace el artículo 36 lit. b)."
+  },
+  {
+   "caso": 217,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 218,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 219,
+   "veredicto": "problema",
+   "nota": "La cláusula de sustitución no resuelve: no se halló norma que reemplace el artículo 36 lit. b)."
+  },
+  {
+   "caso": 220,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique o sustituya»; hoy rige el Decreto 1165 de 2019 y normas concordantes."
+  },
+  {
+   "caso": 221,
+   "veredicto": "salvada",
+   "nota": "Ley 2010 art. 20 traslada las menciones de régimen común y simplificado al régimen de responsabilidad."
+  },
+  {
+   "caso": 222,
+   "veredicto": "origen_agotado",
+   "nota": "Retención de IVA en chatarra a régimen simplificado: decaimiento parcial según Oficio DIAN 14930 de 2017."
+  },
+  {
+   "caso": 223,
+   "veredicto": "problema",
+   "nota": "El 512-22 original es inexequible; el número regula en 2026 juegos por internet."
+  },
+  {
+   "caso": 224,
+   "veredicto": "problema",
+   "nota": "El 512-22 original es inexequible; el número regula en 2026 juegos por internet."
+  },
+  {
+   "caso": 225,
+   "veredicto": "problema",
+   "nota": "El 512-22 original es inexequible; el número regula en 2026 juegos por internet."
+  },
+  {
+   "caso": 226,
+   "veredicto": "problema",
+   "nota": "El 512-22 original es inexequible; el número regula en 2026 juegos por internet."
+  },
+  {
+   "caso": 227,
+   "veredicto": "origen_agotado",
+   "nota": "El timbre por actuaciones en el exterior (ET 525) fue derogado por la Ley 2152 de 2021."
+  },
+  {
+   "caso": 228,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 229,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 230,
+   "veredicto": "origen_agotado",
+   "nota": "El timbre por actuaciones en el exterior (ET 525) fue derogado por la Ley 2152 de 2021."
+  },
+  {
+   "caso": 231,
+   "veredicto": "error_extractor",
+   "nota": "«Artículo 26 de la Ley que se reglamenta» es la Ley 2 de 1976, no la norma enlazada."
+  },
+  {
+   "caso": 232,
+   "veredicto": "error_extractor",
+   "nota": "«Artículo 26 de la Ley que se reglamenta» es la Ley 2 de 1976, no la norma enlazada."
+  },
+  {
+   "caso": 233,
+   "veredicto": "problema",
+   "nota": "Renumeración de 2022: las asimiladas pasaron al 2.2.1.1.1, fuera del rango citado."
+  },
+  {
+   "caso": 234,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 235,
+   "veredicto": "salvada",
+   "nota": "Incluye cláusula de normas que sustituyan o modifiquen."
+  },
+  {
+   "caso": 236,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 237,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 238,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 239,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 240,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 241,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 242,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 243,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 244,
+   "veredicto": "origen_agotado",
+   "nota": "Reglas del CREE, impuesto eliminado por la Ley 1819 de 2016."
+  },
+  {
+   "caso": 245,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 246,
+   "veredicto": "origen_agotado",
+   "nota": "Regla del monotributo, régimen ya eliminado."
+  },
+  {
+   "caso": 247,
+   "veredicto": "problema",
+   "nota": "Errata: el artículo 1.5.5.4.3 no existe; la restricción está en el 1.5.6.4.3 par. 1."
+  },
+  {
+   "caso": 248,
+   "veredicto": "problema",
+   "nota": "Numeral 4 inexequible; la regla del 8% está en el parágrafo 1 del ET 908."
+  },
+  {
+   "caso": 249,
+   "veredicto": "error_extractor",
+   "nota": "El inciso 2 del parágrafo 3 del ET 908 existe; se contó mal el inciso."
+  },
+  {
+   "caso": 250,
+   "veredicto": "problema",
+   "nota": "Sin cláusula de sustitución; la regla vigente es el artículo 84 de la Resolución 1 de 2018."
+  },
+  {
+   "caso": 251,
+   "veredicto": "historica_valida",
+   "nota": "Fija un plazo del RUT de 2004, ya cumplido."
+  },
+  {
+   "caso": 252,
+   "veredicto": "error_extractor",
+   "nota": "El inciso 4 pertenece al parágrafo 2 del ET 437 y existe; se contó mal."
+  },
+  {
+   "caso": 253,
+   "veredicto": "error_extractor",
+   "nota": "El inciso 2 del parágrafo del ET 600 existe; se contó mal."
+  },
+  {
+   "caso": 254,
+   "veredicto": "origen_agotado",
+   "nota": "Periodo anual de IVA eliminado por la Ley 1819 de 2016, art. 196."
+  },
+  {
+   "caso": 255,
+   "veredicto": "origen_agotado",
+   "nota": "Periodo anual de IVA eliminado por la Ley 1819 de 2016, art. 196."
+  },
+  {
+   "caso": 256,
+   "veredicto": "problema",
+   "nota": "ET 411 derogado; las tarifas de pagos al exterior están en el 408."
+  },
+  {
+   "caso": 257,
+   "veredicto": "historica_valida",
+   "nota": "Se refiere a concordatos y procesos concursales antiguos."
+  },
+  {
+   "caso": 258,
+   "veredicto": "historica_valida",
+   "nota": "Nota entre paréntesis sobre derogatorias, no remisión operativa."
+  },
+  {
+   "caso": 259,
+   "veredicto": "problema",
+   "nota": "El ET 689-1 está agotado; el 689-3 par. 3 contiene la regla vigente."
+  },
+  {
+   "caso": 260,
+   "veredicto": "problema",
+   "nota": "Ley 43 de 1993 derogada por la Ley 2332 de 2023; la regla consta en el decreto."
+  },
+  {
+   "caso": 261,
+   "veredicto": "problema",
+   "nota": "El artículo 27 es de la Ley 1437, según texto de la Ley 1755 art. 1."
+  },
+  {
+   "caso": 262,
+   "veredicto": "salvada",
+   "nota": "Incluye «o la norma que lo modifique, adicione o sustituya»; hoy Ley 2294 de 2023, art. 293."
+  },
+  {
+   "caso": 263,
+   "veredicto": "error_extractor",
+   "nota": "El inciso 3 del parágrafo 1 del ET 850 existe; se contó mal."
+  },
+  {
+   "caso": 264,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 265,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 266,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 267,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 268,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 269,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 270,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 271,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 272,
+   "veredicto": "historica_valida",
+   "nota": "Certificación de acuerdos de pago de periodos pasados."
+  },
+  {
+   "caso": 273,
+   "veredicto": "error_extractor",
+   "nota": "El texto cita bien; el enlace editorial apunta a otra norma con el mismo número de artículo."
+  },
+  {
+   "caso": 274,
+   "veredicto": "problema",
+   "nota": "Cita criterios o parágrafos de obras por impuestos derogados; los vigentes están en el 1.6.6.3.2."
+  },
+  {
+   "caso": 275,
+   "veredicto": "problema",
+   "nota": "Cita criterios o parágrafos de obras por impuestos derogados; los vigentes están en el 1.6.6.3.2."
+  },
+  {
+   "caso": 276,
+   "veredicto": "problema",
+   "nota": "Cita criterios o parágrafos de obras por impuestos derogados; los vigentes están en el 1.6.6.3.2."
+  },
+  {
+   "caso": 277,
+   "veredicto": "error_extractor",
+   "nota": "Los artículos 43 y 45 son de la Ley 715 de 2001; se atribuyeron a otra norma."
+  },
+  {
+   "caso": 278,
+   "veredicto": "problema",
+   "nota": "El artículo 179 de la Ley 1955 fue derogado; la Ley 2294 creó otra categoría con transición."
+  },
+  {
+   "caso": 279,
+   "veredicto": "problema",
+   "nota": "El artículo 179 de la Ley 1955 fue derogado; la Ley 2294 creó otra categoría con transición."
+  },
+  {
+   "caso": 280,
+   "veredicto": "problema",
+   "nota": "Cita criterios o parágrafos de obras por impuestos derogados; los vigentes están en el 1.6.6.3.2."
+  },
+  {
+   "caso": 281,
+   "veredicto": "problema",
+   "nota": "Cita criterios o parágrafos de obras por impuestos derogados; los vigentes están en el 1.6.6.3.2."
+  },
+  {
+   "caso": 282,
+   "veredicto": "problema",
+   "nota": "La deducción del ET 158-1 está derogada desde 2023; sigue el descuento del ET 256."
+  },
+  {
+   "caso": 283,
+   "veredicto": "origen_agotado",
+   "nota": "Renta exenta de software (ET 207-2 num. 8), término vencido."
+  },
+  {
+   "caso": 284,
+   "veredicto": "problema",
+   "nota": "La deducción del ET 158-1 está derogada desde 2023; sigue el descuento del ET 256."
+  },
+  {
+   "caso": 285,
+   "veredicto": "problema",
+   "nota": "La deducción del ET 158-1 está derogada desde 2023; sigue el descuento del ET 256."
+  },
+  {
+   "caso": 286,
+   "veredicto": "problema",
+   "nota": "La deducción del ET 158-1 está derogada desde 2023; sigue el descuento del ET 256."
+  },
+  {
+   "caso": 287,
+   "veredicto": "problema",
+   "nota": "La deducción del ET 158-1 está derogada desde 2023; sigue el descuento del ET 256."
+  },
+  {
+   "caso": 288,
+   "veredicto": "problema",
+   "nota": "La deducción del ET 158-1 está derogada desde 2023; sigue el descuento del ET 256."
+  },
+  {
+   "caso": 289,
+   "veredicto": "problema",
+   "nota": "Ley 1450 art. 90 derogado; el régimen posterior no repite el umbral de habitantes."
+  },
+  {
+   "caso": 290,
+   "veredicto": "origen_agotado",
+   "nota": "Regla transitoria sobre Ley 223 art. 205, ya sin objeto."
+  }
+ ],
+ "tema": [
+  {
+   "id": 1426,
+   "veredicto": "origen_agotado",
+   "nota": "Costos ganaderos de la Ley 20 de 1979; ET 93 y 94 fueron subrogados y tratan otra materia."
+  },
+  {
+   "id": 1427,
+   "veredicto": "origen_agotado",
+   "nota": "Costos ganaderos de la Ley 20 de 1979; ET 93 y 94 fueron subrogados y tratan otra materia."
+  },
+  {
+   "id": 1935,
+   "veredicto": "problema",
+   "nota": "Ver problema cesantias-336-inciso-segundo: el tope pasó al numeral 3."
+  },
+  {
+   "id": 2058,
+   "veredicto": "historica_valida",
+   "nota": "Numeral derogado; la Ley 2277 art. 96 respeta beneficios ya consolidados."
+  },
+  {
+   "id": 2124,
+   "veredicto": "historica_valida",
+   "nota": "Numeral derogado; la Ley 2277 art. 96 respeta beneficios ya consolidados."
+  },
+  {
+   "id": 2126,
+   "veredicto": "historica_valida",
+   "nota": "Numeral derogado; la Ley 2277 art. 96 respeta beneficios ya consolidados."
+  },
+  {
+   "id": 2129,
+   "veredicto": "historica_valida",
+   "nota": "Numeral derogado; la Ley 2277 art. 96 respeta beneficios ya consolidados."
+  },
+  {
+   "id": 2139,
+   "veredicto": "historica_valida",
+   "nota": "Numeral derogado; la Ley 2277 art. 96 respeta beneficios ya consolidados."
+  },
+  {
+   "id": 2154,
+   "veredicto": "historica_valida",
+   "nota": "Numeral derogado; la Ley 2277 art. 96 respeta beneficios ya consolidados."
+  },
+  {
+   "id": 2928,
+   "veredicto": "problema",
+   "nota": "Ya cubierta por el caso 171; ver problema cooperativas-19-num4."
+  },
+  {
+   "id": 3264,
+   "veredicto": "problema",
+   "nota": "Ver problema aseo-discapacidad-19-num1: el numeral 1 cambió de contenido."
+  },
+  {
+   "id": 3420,
+   "veredicto": "problema",
+   "nota": "Ver problema alimentos-donados-424-num10: la exclusión está en el numeral 9."
+  },
+  {
+   "id": 3464,
+   "veredicto": "problema",
+   "nota": "Ver problema comisionistas-476-num3: hoy es el numeral 23."
+  },
+  {
+   "id": 3631,
+   "veredicto": "problema",
+   "nota": "Ver problema 512-22-numero-reutilizado."
+  },
+  {
+   "id": 3762,
+   "veredicto": "origen_agotado",
+   "nota": "Base del CREE, impuesto eliminado."
+  },
+  {
+   "id": 4528,
+   "veredicto": "error_extractor",
+   "nota": "Es el artículo 36 del Estatuto Orgánico del Presupuesto, no del Estatuto Tributario."
+  },
+  {
+   "id": 4800,
+   "veredicto": "origen_agotado",
+   "nota": "Ya cubierta por el caso 283: renta exenta de software vencida."
+  }
+ ],
+ "problemas": [
+  {
+   "clave": "obras-impuestos-convenio",
+   "titulo": "Obras por impuestos: la aprobación de convenios remite a criterios de priorización derogados",
+   "casos": [
+    274,
+    275,
+    276,
+    280,
+    281
+   ],
+   "ids": [
+    4744,
+    4745,
+    4747,
+    4774,
+    4775
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.6.6.3.3 y 1.6.6.6.14",
+   "destino": "Decreto 1625 de 2016, arts. 1.6.6.6.11, 1.6.6.6.12, 1.6.6.6.9 y 1.6.6.3.1 par. 5; ET, art. 800-1 par. 7",
+   "que_pasa": "La ART aprueba los convenios según la priorización de los artículos 1.6.6.6.11 y 1.6.6.6.12, pero el Decreto 1458 de 2023 los derogó. También quedaron citas al 1.6.6.6.9, al parágrafo 5 del 1.6.6.3.1 y al parágrafo 7 del ET 800-1, todos derogados. El orden de prioridad vigente está en el 1.6.6.3.2, que el 1.6.6.3.3 no menciona.",
+   "como_te_afecta": "Una empresa que pide pagar su renta con una obra por convenio compite por un cupo limitado. Si le niegan el cupo, el artículo que regula la aprobación la envía a criterios que ya no existen y debe ubicar por su cuenta los del 1.6.6.3.2.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La opción convenio sigue vigente. El 1.6.6.3.2 modificado cubre fiducia y convenio cuando se excede el cupo y suple el vacío. La categoría de proyectos de importancia nacional del parágrafo 7 perdió su base legal con la Ley 2277 de 2022.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.3.3",
+     "cita": "conforme con la priorización de que tratan los artículos 1.6.6.6.11. y 1.6.6.6.12. del presente decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.6.11",
+     "cita": "<Artículo derogado por el artículo 7 del Decreto 1458 de 2023>"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.3.2",
+     "cita": "las manifestaciones de interés por la opción convenio para financiar proyectos, exceda el cupo máximo"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "800-1",
+     "cita": "PARÁGRAFO 7o. <Parágrafo derogado por el artículo 96 de la Ley 2277 de 2022>"
+    }
+   ],
+   "correccion": "En el 1.6.6.3.3, cambiar la cita por «la priorización de que trata el artículo 1.6.6.3.2» y suprimir su parágrafo; en el 1.6.6.6.14, suprimir las menciones a proyectos de importancia nacional.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "maquinaria-altex",
+   "titulo": "IVA en maquinaria importada: el requisito exportador vive en un artículo aduanero derogado",
+   "casos": [
+    208,
+    209,
+    215,
+    216,
+    219
+   ],
+   "ids": [
+    3505,
+    3513,
+    3514,
+    3515,
+    3524,
+    3525,
+    3533
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.3.1.14.11 a 1.3.1.14.14 y 1.3.1.14.17",
+   "destino": "Decreto 2685 de 1999, art. 36 lit. b)",
+   "que_pasa": "Los artículos exigen cumplir el literal b) del artículo 36 del Decreto 2685 de 1999 (exportar al menos el 30% de las ventas). Ese artículo está derogado desde el 22 de marzo de 2016. Aunque dicen «o la norma que lo modifique o sustituya», en el corpus no se halló una regla que reemplace la figura del usuario altamente exportador. La ley trasladó el beneficio a los operadores económicos autorizados, pero el decreto no se ajustó.",
+   "como_te_afecta": "Una fábrica exportadora que quiere importar maquinaria sin IVA encuentra que el decreto le pide inscribirse como usuario altamente exportador. Si ya es operador económico autorizado, no es claro si además debe certificar cada año el 30% de exportaciones.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El ET 428 lit. g) sigue vigente y sus parágrafos transitorios pasan el beneficio a los operadores económicos autorizados. El Decreto 1165 de 2019, art. 766, conservó la condición ALTEX solo durante la emergencia sanitaria.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.14.11",
+     "cita": "Los exportadores que cumplan con los requisitos previstos en el literal b) del artículo 36 del Decreto 2685 de 1999"
+    },
+    {
+     "norma": "decreto_2685_1999",
+     "articulo": "36",
+     "cita": "<Artículo derogado a partir del 22 de marzo de 2016, por el artículo 676 del Decreto 390 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "428",
+     "cita": "el beneficio de que trata el literal g) del presente artículo operará para los operadores económicos autorizados"
+    }
+   ],
+   "correccion": "Sustituir las menciones a usuarios altamente exportadores por operador económico autorizado, escribir el porcentaje exigido en el propio decreto y ajustar la inscripción y la certificación anual.",
+   "confianza": "media"
+  },
+  {
+   "clave": "cesantias-336-inciso-segundo",
+   "titulo": "Cesantías acumuladas a 2016: la excepción al tope apunta a un inciso que cambió de contenido",
+   "casos": [],
+   "ids": [
+    1935
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.1.20.7 par. 3",
+   "destino": "ET, art. 336 inciso segundo",
+   "que_pasa": "El decreto dice que a las cesantías acumuladas a 31 de diciembre de 2016 no se les aplica «el inciso segundo del artículo 336», que entonces fijaba el tope a rentas exentas y deducciones. La Ley 2277 de 2022 reescribió el 336. El tope está ahora en el numeral 3 (40%, máximo 1.340 UVT) y el decreto no se actualizó.",
+   "como_te_afecta": "Un trabajador que retira en 2026 cesantías acumuladas antes de 2017 debe definir si ese retiro queda fuera del tope de 1.340 UVT. El decreto dice que sí, pero cita un inciso que ya no contiene el tope, y eso abre una discusión al declarar.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La excepción cubre saldos anteriores a 2017 que aún pueden retirarse. La lectura razonable traslada la cita al numeral 3 vigente. Queda por resolver si el decreto puede exceptuar un tope que la ley reescribió después.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.1.20.7",
+     "cita": "sin que sea aplicable lo dispuesto en el inciso segundo del artículo 336 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "336",
+     "cita": "siempre que no excedan el cuarenta (40%) del resultado del numeral anterior"
+    }
+   ],
+   "correccion": "Cambiar «inciso segundo del artículo 336» por «numeral 3 del artículo 336».",
+   "confianza": "media"
+  },
+  {
+   "clave": "premios-caballos-306-1",
+   "titulo": "Premios a dueños de caballos o canes: retención del 10% sobre un artículo derogado",
+   "casos": [
+    181
+   ],
+   "ids": [
+    3152
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.5.4",
+   "destino": "ET, art. 306-1 inciso segundo",
+   "que_pasa": "El decreto fija una retención del 10% para la retención «consagrada» en el ET 306-1. La Ley 2277 de 2022 derogó ese artículo, que trataba el premio del propietario como renta ordinaria y ordenaba al Gobierno fijar la tarifa. Ya no hay regla especial, y los artículos 306 y 317 regulan loterías, rifas, apuestas «y similares» con tarifa del 20%.",
+   "como_te_afecta": "El dueño de un caballo que gana una carrera, y el hipódromo que le paga, no tienen una regla clara: retener el 10% del decreto, aplicar las reglas ordinarias de renta o tratar el premio como ganancia ocasional al 20%.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La derogatoria rige desde la reforma de 2022 y no se halló transición específica para estos premios. El artículo 1.2.5.4 no figura como derogado, pero perdió su fundamento expreso.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.5.4",
+     "cita": "Para efectos de la retención en la fuente consagrada en el inciso segundo del artículo 306-1 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "306-1",
+     "cita": "<Artículo derogado por el artículo 96 de la Ley 2277 de 2022>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "317",
+     "cita": "la tarifa del impuesto de ganancias ocasionales provenientes de loterías, rifas, apuestas y similares"
+    }
+   ],
+   "correccion": "Derogar el 1.2.5.4 o reexpedirlo con una base legal vigente que diga si el premio es renta ordinaria o ganancia ocasional.",
+   "confianza": "media"
+  },
+  {
+   "clave": "plasticos-cec-errata",
+   "titulo": "Plásticos de un solo uso: la regla que permite la devolución cita un artículo inexistente",
+   "casos": [
+    247
+   ],
+   "ids": [
+    3867
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.5.6.4.7 num. 1",
+   "destino": "Decreto 1625 de 2016, art. 1.5.5.4.3 par. 1 (inexistente)",
+   "que_pasa": "El Decreto 509 de 2026 permite corregir declaraciones de 2022 a 2025 y pedir la devolución. Para ello levanta la restricción del «parágrafo 1 del artículo 1.5.5.4.3», que no existe. La restricción está en el parágrafo 1 del artículo 1.5.6.4.3.",
+   "como_te_afecta": "Una empresa que pagó de más en 2023 y obtuvo su certificación de economía circular pide la devolución. El artículo que levanta la prohibición cita mal el número, y el 1.5.6.4.3 sigue diciendo que la certificación no da lugar a devolución.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "Regla vigente para el periodo del 13 de diciembre de 2022 al 31 de diciembre de 2025. El contexto deja claro que es una errata, por lo que hay solución interpretativa.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.6.4.7",
+     "cita": "prevista en el parágrafo 1 del artículo 1.5.5.4.3 del presente decreto"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.6.4.3",
+     "cita": "sin dar lugar a la devolución del impuesto"
+    }
+   ],
+   "correccion": "Corregir la cita: «parágrafo 1 del artículo 1.5.6.4.3».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "parqueadero-ph-residencial",
+   "titulo": "Parqueaderos de conjuntos residenciales: la no responsabilidad de IVA se apoya en una norma derogada",
+   "casos": [
+    188
+   ],
+   "ids": [
+    3211,
+    3213
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.4.6",
+   "destino": "Ley 1607 de 2012, art. 186 y su parágrafo 2",
+   "que_pasa": "El decreto dice que los conjuntos residenciales no son responsables de IVA por el parqueadero «con fundamento» en el parágrafo 2 del artículo 186 de la Ley 1607. La Ley 1819 de 2016 derogó ese artículo. El ET 19-5 repite la exclusión residencial, pero para renta e ICA. El ET 462-2, que regula el IVA de parqueaderos, no distingue el uso residencial.",
+   "como_te_afecta": "Un conjunto residencial que cobra parqueadero a visitantes no factura IVA porque así lo dice el decreto. Si se discute, la ley que el decreto invoca ya no existe y el ET 462-2 no lo excluye en forma expresa.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "El artículo reglamentario no figura como derogado y puede seguirse invocando. El riesgo es de fundamento legal, no de cobro automático.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.4.6",
+     "cita": "con fundamento en lo dispuesto por el parágrafo 2o del artículo 186 de la Ley 1607 de 2012"
+    },
+    {
+     "norma": "ley_1607_2012",
+     "articulo": "186",
+     "cita": "<Artículo derogado por el artículo 376 de la Ley 1819 de 2016>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19-5",
+     "cita": "Se excluirán de lo dispuesto en este artículo las propiedades horizontales de uso residencial"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "462-2",
+     "cita": "son responsables del impuesto la persona jurídica constituida como propiedad horizontal"
+    }
+   ],
+   "correccion": "Precisar en el ET 462-2 si se excluye el uso residencial y actualizar el fundamento del 1.3.1.4.6.",
+   "confianza": "media"
+  },
+  {
+   "clave": "aseo-discapacidad-19-num1",
+   "titulo": "IVA del 5% en aseo con personas con discapacidad: remite a un numeral que cambió de tema",
+   "casos": [],
+   "ids": [
+    3264
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.8.2 lit. a)",
+   "destino": "ET, art. 19 num. 1",
+   "que_pasa": "El literal exige que el prestador tenga una naturaleza jurídica «de las previstas en el numeral 1 del artículo 19». Desde la Ley 1819 de 2016 ese numeral ya no enumera entidades: solo dice «Que estén legalmente constituidas». La misma cita quedó en el ET 468-3 num. 4. El decreto conserva además el «ánimo de alteridad», que la ley ya no menciona.",
+   "como_te_afecta": "Una fundación que presta aseo con trabajadores con discapacidad y factura al 5% no puede comprobar, leyendo la norma citada, qué tipos de entidad caben en la tarifa reducida.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La tarifa del 5% sigue vigente en el ET 468-3 num. 4. El origen principal del defecto es legal, por el cambio simultáneo de los artículos 19 y 468-3 en la Ley 1819.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.8.2",
+     "cita": "bajo cualquier naturaleza jurídica de las previstas en el numeral 1 del artículo 19 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19",
+     "cita": "1. Que estén legalmente constituidas."
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "468-3",
+     "cita": "bajo cualquier naturaleza jurídica de las previstas en el numeral 1 del artículo 19 del Estatuto Tributario"
+    }
+   ],
+   "correccion": "Enumerar en el ET 468-3 num. 4 las entidades beneficiadas y ajustar el 1.3.1.8.2 a ese texto.",
+   "confianza": "media"
+  },
+  {
+   "clave": "alimentos-donados-424-num10",
+   "titulo": "Alimentos donados: la leyenda obligatoria de la factura cita el numeral equivocado",
+   "casos": [],
+   "ids": [
+    3420
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.12.13",
+   "destino": "ET, art. 424 num. 10",
+   "que_pasa": "El decreto exige que la factura de alimentos donados a bancos de alimentos diga «artículo 424, numeral 10». Ese numeral trata hoy de vehículos de transporte público. La exclusión de alimentos donados está en el numeral 9, modificado por la Ley 2380 de 2024.",
+   "como_te_afecta": "Un supermercado que dona alimentos debe estampar en la factura una leyenda que remite a la exclusión de vehículos. Si pone el numeral correcto, se aparta de la letra del decreto.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exclusión sigue vigente en el numeral 9. El defecto es formal y no elimina el beneficio.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.12.13",
+     "cita": "conforme con lo dispuesto en el artículo 424, numeral 10 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "10. Los vehículos, automotores, destinados al transporte público de pasajeros"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "424",
+     "cita": "donados a favor de los bancos de alimentos"
+    }
+   ],
+   "correccion": "Cambiar «numeral 10» por «numeral 9» en el texto y en la leyenda.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "cooperativas-19-num4",
+   "titulo": "Retención a cooperativas: la cita al numeral 4 del artículo 19 quedó vacía",
+   "casos": [
+    171,
+    172,
+    173,
+    174,
+    175
+   ],
+   "ids": [
+    2928,
+    2933,
+    2934,
+    2935,
+    2940,
+    2941
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.4.2.50 a 1.2.4.2.54",
+   "destino": "ET, art. 19 num. 4",
+   "que_pasa": "Cinco artículos identifican a las cooperativas por el numeral 4 del ET 19. La Ley 1819 de 2016 suprimió ese numeral y pasó las cooperativas al artículo 19-4. El parágrafo 1 del 19-4 mantiene la retención sobre rendimientos financieros «en los términos que señale el reglamento».",
+   "como_te_afecta": "Un banco que paga rendimientos a una cooperativa debe retener, pero el decreto la identifica con un numeral inexistente. La solución es leer la cita como artículo 19-4.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La obligación sigue viva por el ET 19-4 par. 1; el reglamento solo necesita actualizar la cita.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.2.50",
+     "cita": "las entidades cooperativas a las que se refiere el numeral 4 del artículo 19 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "19-4",
+     "cita": "solo estarán sujetas a retención en la fuente por concepto de rendimientos financieros, en los términos que señale el reglamento"
+    }
+   ],
+   "correccion": "Sustituir «numeral 4 del artículo 19» por «artículo 19-4».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "autorretencion-agricola",
+   "titulo": "Autorretención agrícola: la regla para otros ingresos remite a un artículo eliminado",
+   "casos": [
+    182
+   ],
+   "ids": [
+    3173
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.2.6.7 num. 9",
+   "destino": "Decreto 1625 de 2016, art. 1.5.1.5.2",
+   "que_pasa": "El numeral 9 envía los ingresos no agrícolas de estas empresas al artículo 1.5.1.5.2, de la autorretención del CREE. El mismo Decreto 2201 de 2016 que adicionó el 1.2.6.7 eliminó ese artículo. Las tarifas vigentes están en el 1.2.6.8.",
+   "como_te_afecta": "Una comercializadora de café que también arrienda bodegas busca la regla de autorretención de ese arriendo y llega a un artículo eliminado. Debe aplicar el 1.2.6.8.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La autorretención de renta sigue vigente; el 1.2.6.8 fue sustituido por el Decreto 572 de 2025.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.6.7",
+     "cita": "se regirá por lo previsto en el artículo 1.5.1.5.2. del Decreto 1625 de 2016"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.1.5.2",
+     "cita": "<Artículo eliminado por el artículo 3 del Decreto 2201 de 2016>"
+    }
+   ],
+   "correccion": "Cambiar la cita por «artículo 1.2.6.8».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "beneficio-auditoria-689",
+   "titulo": "Beneficio de auditoría: el plazo de devolución cita el artículo agotado",
+   "casos": [
+    259
+   ],
+   "ids": [
+    4384
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.21.18",
+   "destino": "ET, art. 689-1",
+   "que_pasa": "El plazo para pedir devoluciones de declaraciones con beneficio de auditoría remite al ET 689-1, que agotó su objeto. El beneficio vigente está en el 689-3, cuyo parágrafo 3 trae la misma regla.",
+   "como_te_afecta": "Quien declara con beneficio de auditoría y saldo a favor puede creer que tiene los dos años generales. El ET 689-3 le fija un plazo menor, igual al de firmeza.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El 689-3 se aplica a 2022 y 2023 y fue prorrogado para 2024, 2025 y 2026. Su parágrafo 3 cubre el vacío.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.21.18",
+     "cita": "será el previsto en el artículo 689-1 del Estatuto para la firmeza de la declaración"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "689-1",
+     "cita": "<Agotó su objeto por cumplimiento del término para el cual fue expedido>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "689-3",
+     "cita": "el término para solicitar la devolución y/o compensación será el previsto en este artículo, para la firmeza de la declaración"
+    }
+   ],
+   "correccion": "Citar el artículo 689-3 o «la norma que regule el beneficio de auditoría».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "cnbt-158-1",
+   "titulo": "Ciencia y tecnología: el reglamento aún ofrece una deducción derogada",
+   "casos": [
+    282,
+    284,
+    285,
+    286,
+    287,
+    288
+   ],
+   "ids": [
+    4793,
+    4794,
+    4796,
+    4804,
+    4808,
+    4814,
+    4816,
+    4843,
+    4847
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.8.2.1.2, 1.8.2.3.1, 1.8.2.3.3, 1.8.2.3.6, 1.8.2.4.10 y 1.8.2.4.13",
+   "destino": "ET, art. 158-1",
+   "que_pasa": "Estos artículos regulan la deducción del ET 158-1 junto con el descuento del 256. La Ley 2277 de 2022 derogó la deducción desde el 1 de enero de 2023. El 1.8.2.4.13 todavía permite escoger el «esquema de deducción y descuento».",
+   "como_te_afecta": "Una pyme que presenta un proyecto de innovación puede leer que tendrá deducción y descuento. Hoy solo puede contar con el descuento del ET 256 o el crédito fiscal.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El descuento del ET 256 sigue vigente. Los beneficios consolidados antes de la derogatoria se respetan según la Ley 2277, art. 96.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.8.2.4.13",
+     "cita": "crédito fiscal o bajo el esquema de deducción y descuento"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "158-1",
+     "cita": "<Artículo derogado a partir del 1 de enero de 2023 por el artículo 96 de la Ley 2277 de 20"
+    }
+   ],
+   "correccion": "Suprimir las menciones a la deducción y al artículo 158-1, y conservar el descuento del 256.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "adn-tccs",
+   "titulo": "Obras por impuestos: las Áreas de Desarrollo Naranja perdieron su artículo de base",
+   "casos": [
+    278,
+    279
+   ],
+   "ids": [
+    4768,
+    4769,
+    4772
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.6.6.6.6 y 1.6.6.6.14",
+   "destino": "Ley 1955 de 2019, art. 179",
+   "que_pasa": "El decreto define las Áreas de Desarrollo Naranja con el artículo 179 de la Ley 1955, derogado por la Ley 2294 de 2023. Esta ley creó los Territorios Culturales, Creativos y de los Saberes y ordenó una transición. Solo una de las citas dice «o las normas que los modifiquen, adicionen o sustituyan».",
+   "como_te_afecta": "Un municipio con un área naranja que busca financiar un proyecto por esta vía debe probar una categoría cuya ley de base fue derogada y revisar si ya pasó a la nueva.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La Ley 2294, art. 187, prevé un régimen de transición que debía reglamentar el Gobierno. No se verificó si ese reglamento se expidió.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.6.6.6",
+     "cita": "de conformidad con lo previsto en el artículo 179 de la Ley 1955 de 2019"
+    },
+    {
+     "norma": "ley_1955_2019",
+     "articulo": "179",
+     "cita": "<Artículo derogado por el artículo 372 de la Ley 2294 de 2023>"
+    },
+    {
+     "norma": "ley_2294_2023",
+     "articulo": "187",
+     "cita": "establecerá un régimen de transición para que las Áreas de Desarrollo Naranja (ADN)"
+    }
+   ],
+   "correccion": "Referir a los Territorios Culturales, Creativos y de los Saberes de la Ley 2294, art. 187, con su transición.",
+   "confianza": "media"
+  },
+  {
+   "clave": "512-22-numero-reutilizado",
+   "titulo": "El reglamento del consumo de inmuebles apunta a un 512-22 que hoy trata de juegos por internet",
+   "casos": [
+    223,
+    224,
+    225,
+    226
+   ],
+   "ids": [
+    3626,
+    3627,
+    3629,
+    3635,
+    3637,
+    3631
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.3.3.13, 1.3.3.14, 1.3.3.18, 1.3.3.25 y 1.3.3.26",
+   "destino": "ET, art. 512-22",
+   "que_pasa": "Estos artículos reglamentan el impuesto al consumo de bienes inmuebles, que fue declarado inexequible. En 2026 el número 512-22 se reutilizó para la tarifa de los juegos de suerte y azar por internet. La remisión llega a un artículo existente, pero de otro impuesto.",
+   "como_te_afecta": "Quien vende un inmueble y consulta el decreto encuentra requisitos de un impuesto que ya no se cobra, y al buscar el 512-22 llega a una norma sobre apuestas en línea.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El impuesto a inmuebles no se cobra. El 512-22 actual fue adicionado solo por el año 2026.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.3.13",
+     "cita": "Para efectos de la exención del impuesto nacional al consumo de bienes inmuebles de que trata el parágrafo 4 del artículo 512-22"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "512-22",
+     "cita": "Los juegos de suerte y azar operados exclusivamente por internet estarán gravados con la tarifa del dieciséis por ciento (16%)"
+    }
+   ],
+   "correccion": "Derogar expresamente los artículos reglamentarios del impuesto al consumo de bienes inmuebles.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "simple-908-num4",
+   "titulo": "SIMPLE para restaurantes: la tarifa del 8% cita un numeral inexequible",
+   "casos": [
+    248
+   ],
+   "ids": [
+    3920
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.5.8.3.7 num. 3",
+   "destino": "ET, art. 908 par. 4 num. 4",
+   "que_pasa": "El decreto apoya el 8% del impuesto al consumo en el numeral 4 del parágrafo 4 del ET 908, que hoy figura inexequible. Las comidas y bebidas están en el numeral 3 y la adición del 8% consta en el parágrafo 1.",
+   "como_te_afecta": "Un restaurante del SIMPLE que revisa por qué suma el 8% en su anticipo llega a un numeral inexequible. La tarifa no cambia.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La tarifa del 8% sigue vigente por el ET 908 par. 1.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.5.8.3.7",
+     "cita": "de conformidad con el numeral 4 del parágrafo 4 del artículo 908 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "908",
+     "cita": "4. <Numeral INEXEQUIBLE>"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "908",
+     "cita": "se adicionará la tarifa del ocho por ciento (8%) por concepto del impuesto de consumo a la tarifa SIMPLE consolidada"
+    }
+   ],
+   "correccion": "Citar el parágrafo 1 y el numeral 3 del parágrafo 4 del artículo 908.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "iva-exterior-420",
+   "titulo": "IVA de servicios desde el exterior: cita un numeral que el parágrafo ya no tiene",
+   "casos": [
+    186
+   ],
+   "ids": [
+    3206
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.3.2",
+   "destino": "ET, art. 420 par. 3 num. 3",
+   "que_pasa": "El decreto cita el numeral 3 del parágrafo 3 del ET 420. Desde la Ley 1819 de 2016 ese parágrafo no tiene numerales, aunque sigue tratando los servicios prestados desde el exterior.",
+   "como_te_afecta": "Una empresa que contrata software en el exterior debe retener el IVA. La cita está desactualizada, pero la obligación consta en el ET 437-2 num. 3.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La regla sustancial sigue vigente en el ET 420 par. 3 y 437-2 num. 3.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.3.2",
+     "cita": "Para efectos de lo dispuesto en el numeral 3 del parágrafo 3o del artículo 420 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "420",
+     "cita": "los servicios prestados y los intangibles adquiridos o licenciados desde el exterior se entenderán prestados, licenciados o adquiridos en el territorio nacional"
+    }
+   ],
+   "correccion": "Citar «el parágrafo 3 del artículo 420».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "software-411",
+   "titulo": "Pagos al exterior por software: se cita un artículo derogado",
+   "casos": [
+    177,
+    256
+   ],
+   "ids": [
+    3021,
+    4156
+   ],
+   "origen": "Decreto 1625 de 2016, arts. 1.2.4.3.1 y 1.6.1.11.7",
+   "destino": "ET, art. 411",
+   "que_pasa": "Dos artículos incluyen el ET 411, sobre explotación de programas de computador, entre las reglas de retención al exterior. Fue derogado por la Ley 2010 de 2019. Las tarifas de pagos al exterior están en el ET 408.",
+   "como_te_afecta": "Quien paga una licencia de software a un proveedor extranjero no encontrará la tarifa en el 411 y debe consultar el 408.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La retención por pagos al exterior sigue vigente en los demás artículos citados.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.2.4.3.1",
+     "cita": "sin perjuicio de lo establecido en los artículos 406 y 411 del Estatuto"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "411",
+     "cita": "<Artículo derogado por el artículo 122 de la Ley 1943 de 2018 y el artículo 160 de la Ley 2010 de 2019>"
+    }
+   ],
+   "correccion": "Cambiar 411 por 408 y ajustar el rango en el 1.6.1.11.7.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "arrendamiento-intermediacion",
+   "titulo": "Arriendos por inmobiliaria: las citas de facturación apuntan a artículos desaparecidos",
+   "casos": [
+    184,
+    185
+   ],
+   "ids": [
+    3191,
+    3192
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.1.5 num. 3",
+   "destino": "Decreto 1625 de 2016, arts. 1.6.1.4.40 y 1.6.1.4.41",
+   "que_pasa": "El artículo obliga a la inmobiliaria a facturar según los artículos 1.6.1.4.3, 1.6.1.4.40 y 1.6.1.4.41. El Decreto 358 de 2020 sustituyó el capítulo: los dos últimos ya no existen y el 1.6.1.4.3 trata de los sujetos no obligados a facturar.",
+   "como_te_afecta": "Una inmobiliaria que busca cómo facturar el arriendo de un local llega a una lista de quienes no deben facturar. La regla útil está en el 1.6.1.4.9, sobre mandato.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El deber de facturar sigue vigente y el 1.6.1.4.9 regula la facturación en mandato.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.1.5",
+     "cita": "deberá expedir las facturas y cumplir las demás obligaciones señaladas en el artículo 1.6.1.4.3 del presente decreto y en los artículos 1.6.1.4.40, 1.6.1.4.41."
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.4.3",
+     "cita": "SUJETOS NO OBLIGADOS A EXPEDIR FACTURA DE VENTA Y/O DOCUMENTO EQUIVALENTE"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.4.9",
+     "cita": "las facturas de venta y/o documentos equivalentes deberán ser expedidas en todos los casos por el mandatario"
+    }
+   ],
+   "correccion": "Remitir al 1.6.1.4.9 y a las reglas vigentes del capítulo de facturación.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "timbre-credito-publico-asimiladas",
+   "titulo": "Timbre: el rango de operaciones de crédito público dejó fuera las asimiladas",
+   "casos": [
+    233
+   ],
+   "ids": [
+    3680
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.4.1.7.10",
+   "destino": "Decreto 1068 de 2015, arts. 2.2.1.1.2 a 2.2.1.1.4",
+   "que_pasa": "El artículo define las operaciones asimiladas, de manejo y conexas con el rango 2.2.1.1.2 a 2.2.1.1.4. El Decreto 1575 de 2022 renumeró esas reglas. Las asimiladas están ahora en el 2.2.1.1.1, fuera del rango, y el 2.2.1.1.4 fue eliminado.",
+   "como_te_afecta": "Una entidad estatal que firma un leasing financiero y revisa la exención de timbre no encuentra las operaciones asimiladas en el rango citado. La exención legal del ET 530 las cubre de todos modos.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "El ET 530 num. 14 exime directamente las operaciones asimiladas. La tarifa transitoria de timbre del 1% rigió hasta el 31 de diciembre de 2025.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.4.1.7.10",
+     "cita": "las previstas en los artículos 2.2.1.1.2. al 2.2.1.1.4 y 2.2.2.1.1 del Decreto 1068 de 2015"
+    },
+    {
+     "norma": "decreto_1068_2015",
+     "articulo": "2.2.1.1.4",
+     "cita": "<numeración eliminada por el artículo 5 del Decreto 1575 de 2022>"
+    },
+    {
+     "norma": "decreto_1068_2015",
+     "articulo": "2.2.1.1.1",
+     "cita": "Son operaciones asimiladas a las operaciones de crédito público"
+    }
+   ],
+   "correccion": "Cambiar el rango por «artículos 2.2.1.1.1 a 2.2.1.1.3».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "divisas-res8-2000",
+   "titulo": "Cambistas: la autorización de la DIAN cita una resolución derogada",
+   "casos": [
+    250
+   ],
+   "ids": [
+    4012
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.2.1 par. 2",
+   "destino": "Resolución Externa 8 de 2000 del Banco de la República, art. 75 num. 2",
+   "que_pasa": "El parágrafo, reescrito en 2022, exige a los cambistas una autorización según el artículo 75 de la Resolución Externa 8 de 2000. Esa resolución ya había sido reemplazada en 2018. La actividad se regula hoy en el artículo 84 de la Resolución Externa 1 de 2018.",
+   "como_te_afecta": "Quien quiere abrir una casa de cambio y busca los requisitos en la norma citada encuentra un texto derogado. Debe consultar el artículo 84 vigente y las reglas de la DIAN.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exigencia de registro ante la DIAN subsiste en la norma cambiaria vigente.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.2.1",
+     "cita": "de acuerdo con lo dispuesto por el numeral 2 del artículo 75 de la Resolución Externa número 8 de 2000"
+    },
+    {
+     "norma": "resolucion_banrepublica_jd-0001_2018",
+     "articulo": "84",
+     "cita": "Los residentes podrán comprar y vender de manera profesional divisas y cheques de viajero, previa inscripción en el registro mercantil"
+    }
+   ],
+   "correccion": "Citar el artículo 84 de la Resolución Externa 1 de 2018 «o la norma que la modifique o sustituya».",
+   "confianza": "alta"
+  },
+  {
+   "clave": "registros-migratorios-1755",
+   "titulo": "Devolución de IVA a visitantes: cita mal la ley que permite pedir registros migratorios",
+   "casos": [
+    261
+   ],
+   "ids": [
+    4419
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.24.6 par. 3",
+   "destino": "Ley 1755 de 2015, art. 27 (inexistente)",
+   "que_pasa": "El parágrafo cita el «artículo 27 de la Ley 1755 de 2015», que no existe como tal. Es el artículo 27 de la Ley 1437 de 2011, modificado por el artículo 1 de la Ley 1755. El 1.6.1.23.5 del mismo decreto lo cita bien.",
+   "como_te_afecta": "Un visitante extranjero que pide la devolución no pierde nada. La DIAN conserva la facultad de verificar su estatus, aunque la cita sea incorrecta.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La facultad está vigente en la Ley 1437, art. 27.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.24.6",
+     "cita": "en virtud de la autorización legal conferida por el artículo 27 de la Ley 1755 de 2015"
+    },
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.23.5",
+     "cita": "el artículo 27 de la Ley 1437 de 2011, modificado por el artículo 1o de la Ley 1755 de 2015"
+    }
+   ],
+   "correccion": "Usar la misma cita del 1.6.1.23.5.",
+   "confianza": "alta"
+  },
+  {
+   "clave": "doble-nacionalidad-ley43",
+   "titulo": "Devolución de IVA: la regla de doble nacionalidad cita una ley derogada",
+   "casos": [
+    260
+   ],
+   "ids": [
+    4414
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.6.1.24.2 par.",
+   "destino": "Ley 43 de 1993, art. 22",
+   "que_pasa": "El parágrafo niega la devolución de IVA a colombianos con doble nacionalidad y se apoya en la Ley 43 de 1993. Esa ley fue derogada por la Ley 2332 de 2023.",
+   "como_te_afecta": "Un colombiano con otro pasaporte que compra durante una visita sigue excluido por el texto del decreto, pero la ley citada como apoyo ya no rige.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exclusión está escrita en el propio decreto. No se contrastó la Ley 2332 de 2023, que no está en el corpus.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.6.1.24.2",
+     "cita": "conforme con lo previsto en el artículo 22 de la Ley 43 de 1993"
+    },
+    {
+     "norma": "ley_0043_1993",
+     "articulo": "22",
+     "cita": "<Ley derogada por el artículo 54 de la Ley 2332 de 2023>"
+    }
+   ],
+   "correccion": "Actualizar la cita a la norma equivalente de la Ley 2332 de 2023, previa verificación.",
+   "confianza": "media"
+  },
+  {
+   "clave": "tasa-congestion-1450",
+   "titulo": "Cobros por congestión: los criterios remiten a una ley derogada",
+   "casos": [
+    289
+   ],
+   "ids": [
+    4918,
+    4919
+   ],
+   "origen": "Decreto 1625 de 2016, art. 2.1.5.1",
+   "destino": "Ley 1450 de 2011, art. 90 pars. 1 y 2",
+   "que_pasa": "El decreto fija criterios para cobrar por áreas de congestión según la Ley 1450, art. 90, derogado por la Ley 1955 de 2019. El régimen actual, en la Ley 1753 art. 33 modificada por la Ley 1955 art. 97, permite precios públicos y no menciona el umbral de 300.000 habitantes que conserva el decreto.",
+   "como_te_afecta": "Un municipio de 200.000 habitantes que estudia cobrar por entrar al centro encuentra un decreto que se lo reserva a ciudades mayores y una ley posterior que no pone ese límite.",
+   "impacto": "medio",
+   "vigencia_y_transicion": "La facultad legal vigente es distinta de la reglamentada. No se verificó si hay otro reglamento posterior ni qué cobros locales siguen apoyados en la norma anterior.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "2.1.5.1",
+     "cita": "los Municipios o Distritos con poblaciones mayores a 300.000 habitantes, podrán establecer tasas por uso de áreas de alta congestión"
+    },
+    {
+     "norma": "ley_1450_2011",
+     "articulo": "90",
+     "cita": "<Artículo derogado por el artículo 336 de la Ley 1955 de 2019>"
+    },
+    {
+     "norma": "ley_1955_2019",
+     "articulo": "97",
+     "cita": "Las autoridades territoriales podrán definir áreas de congestión en las que sea necesario condicionar o restringir"
+    }
+   ],
+   "correccion": "Derogar el 2.1.5.1 o reexpedirlo con base en el artículo 33 de la Ley 1753 de 2015 vigente.",
+   "confianza": "media"
+  },
+  {
+   "clave": "comisionistas-476-num3",
+   "titulo": "Comisionistas de bolsa: la exclusión de IVA cambió de numeral",
+   "casos": [],
+   "ids": [
+    3464
+   ],
+   "origen": "Decreto 1625 de 2016, art. 1.3.1.13.2",
+   "destino": "ET, art. 476 num. 3",
+   "que_pasa": "El decreto define las comisiones de los comisionistas de bolsa para el numeral 3 del ET 476. Ese numeral trata hoy de planes de salud, pensiones y riesgos laborales. La mención a comisionistas está en el numeral 23, limitada a la administración de fondos de inversión colectiva.",
+   "como_te_afecta": "Una firma comisionista que revisa si su comisión está excluida de IVA llega a un numeral sobre salud. Debe consultar el 23, cuyo alcance es la administración de fondos.",
+   "impacto": "bajo",
+   "vigencia_y_transicion": "La exclusión vigente está en el numeral 23, y la nota editorial del corpus hace esa misma equivalencia.",
+   "evidencia": [
+    {
+     "norma": "decreto_1625_2016",
+     "articulo": "1.3.1.13.2",
+     "cita": "Para efectos de lo dispuesto en el numeral 3 del artículo 476 del Estatuto Tributario"
+    },
+    {
+     "norma": "estatuto_tributario",
+     "articulo": "476",
+     "cita": "comisionistas de bolsa por la administración de fondos de inversión colectiva"
+    }
+   ],
+   "correccion": "Citar el numeral 23 y ajustar la definición a su alcance.",
+   "confianza": "alta"
+  }
+ ]
+}

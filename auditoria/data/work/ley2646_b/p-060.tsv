@@ -1,0 +1,93 @@
+0.3201	0.0650	0.0737	0.0197	1.00	2646
+0.3387	0.1076	0.0503	0.0116	0.50	Tarifa
+0.3432	0.1206	0.0732	0.0102	1.00	marginal
+0.1716	0.1147	0.0939	0.0118	0.30	R1ngos UVT
+0.1692	0.1393	0.0528	0.0106	1.00	Desde
+0.2494	0.1394	0.0481	0.0089	1.00	Hasta
+0.2494	0.1570	0.0229	0.0116	1.00	65
+0.4322	0.1379	0.0786	0.0133	1.00	Impuesto
+0.3410	0.1570	0.0252	0.0116	1.00	0%
+0.1670	0.1831	0.0389	0.0102	1.00	> 65
+0.2471	0.1817	0.0252	0.0116	1.00	95
+0.3387	0.1817	0.0275	0.0116	1.00	9%
+0.1693	0.2133	0.0366	0.0107	1.00	> 95
+0.2471	0.2137	0.0343	0.0102	1.00	150
+0.3410	0.2122	0.0343	0.0131	1.00	19%
+0.1693	0.2453	0.0458	0.0093	1.00	> 150
+0.2471	0.2442	0.0343	0.0116	1.00	360
+0.3410	0.2442	0.0343	0.0116	1.00	28%
+0.1670	0.2760	0.0482	0.0119	1.00	> 360
+0.2494	0.2762	0.0320	0.0116	1.00	640
+0.3410	0.2762	0.0343	0.0116	1.00	33%
+0.1661	0.3058	0.0501	0.0145	1.00	> 640
+0.2471	0.3067	0.0343	0.0116	1.00	945
+0.3387	0.3067	0.0366	0.0116	1.00	35%
+0.1670	0.3387	0.0481	0.0116	1.00	> 945
+0.2494	0.3387	0.0458	0.0102	1.00	2.300
+0.3387	0.3372	0.0366	0.0131	1.00	37%
+0.1669	0.3688	0.0621	0.0124	1.00	> 2.300
+0.2494	0.3634	0.0252	0.0116	1.00	En
+0.3410	0.3692	0.0343	0.0116	1.00	39%
+0.2517	0.3765	0.0755	0.0087	1.00	adelante
+0.4322	0.1717	0.4146	0.0176	1.00	(ingreso laborol gravable expresado en UVT menos
+0.4325	0.1874	0.1030	0.0133	0.50	65 UVT) x 9%
+0.4324	0.2045	0.4167	0.0156	1.00	(ingreso loborol gravable expresado en UVT menos
+0.4325	0.2180	0.1693	0.0133	0.50	95 UVT) x 19% + 3 UVT
+0.4324	0.2356	0.4167	0.0152	1.00	(ingreso laboral gravable expresado en UVT menos
+0.4325	0.2485	0.1899	0.0131	0.50	150 UVT) x 28% + 13 UVT
+0.4324	0.2670	0.4167	0.0156	1.00	(ingreso laborol gravable expresado en UVT menos
+0.4325	0.2805	0.1876	0.0131	0.50	360 UVT) x 33% + 72 UVT
+0.4346	0.2981	0.4122	0.0137	1.00	(ingreso loboral gravable expresado en UVT menos
+0.4325	0.3125	0.1968	0.0116	0.50	640 UVT) x 35% + 164 UVT
+0.4348	0.3313	0.4119	0.0120	1.00	(ingreso loboral gravable expresado en UVT menos
+0.4322	0.3417	0.1997	0.0152	0.50	945 UVT) x 37% + 271 UVT
+0.4347	0.3605	0.4144	0.0138	1.00	(ingreso loboral gravable expresado en UVT menos
+0.4325	0.3750	0.2105	0.0117	0.50	2.300 UVT) x 39% + 772 UVT
+0.1619	0.4046	0.1520	0.0165	1.00	Parágrafo 1. La re
+0.3181	0.4040	0.5378	0.0133	1.00	tención en la fuente establecida en este artículo se aplicará a
+0.1621	0.4213	0.1013	0.0115	1.00	los pagos o
+0.4073	0.4185	0.4464	0.0142	1.00	tas de trabajo que no provengan de una relación
+0.1648	0.4346	0.0847	0.0102	0.50	aboral o
+0.2471	0.4360	0.0526	0.0087	0.50	legal
+0.3158	0.4346	0.5400	0.0116	1.00	reglamentaria, cuando no opte por tomarse costos y gastos.
+0.1647	0.4466	0.6912	0.0147	1.00	De tomarse costos y gastos, la retención aplicable será la prevista por pagos por
+0.1622	0.4621	0.1377	0.0124	1.00	honorarios, serv
+0.3021	0.4607	0.5515	0.0133	1.00	cios y comisiones prevista en el artículo 392 del mismo estatuto.
+0.1598	0.4894	0.1243	0.0149	1.00	La retención
+0.2809	0.4902	0.0743	0.0123	0.30	a la
+0.3501	0.4867	0.5057	0.0162	1.00	que se refiere este parágrafo se horá porạỊpagos
+0.1648	0.5027	0.6911	0.0120	1.00	mensualizados". Para ello se tomará el monto total del valor del contrato menos
+0.1648	0.5187	0.1739	0.0107	1.00	los respectivos apo
+0.3455	0.5173	0.5103	0.0120	1.00	tes obligatorios o solud y pensiones, y se dividirá por el
+0.1625	0.5320	0.3066	0.0116	1.00	número de meses de vigencia del
+0.4736	0.5305	0.3823	0.0134	1.00	mismo. Ese valor mensual corresponde a la
+0.1646	0.5461	0.0781	0.0110	1.00	base de
+0.2860	0.5451	0.5698	0.0116	1.00	ción en la fuente que debe ubicarse en lo tabla. En el caso en el
+0.1648	0.5625	0.2906	0.0088	1.00	cual los pagos corresponalentes o
+0.4553	0.5584	0.4008	0.0144	1.00	l contrato no sean efectuados mensualmente,
+0.1647	0.5726	0.6889	0.0133	1.00	el pagador deberá efectuar la retención en la fuente de acuerdo con el cálculo
+0.2174	0.5900	0.1442	0.0088	1.00	onado en este
+0.3660	0.5865	0.4877	0.0157	1.00	parágrafo, independientemente de la periodicidad
+0.1648	0.6032	0.2540	0.0102	1.00	pactada para los pagos del
+0.4165	0.6017	0.4394	0.0116	1.00	contrato; cuando realice el pago deberá retener
+0.1648	0.6177	0.1831	0.0103	1.00	el equivalente a la su
+0.3500	0.6139	0.3435	0.0140	1.00	ma total de la retención mensualizada.
+0.1601	0.6411	0.6936	0.0172	1.00	Parágrafo 2. Las personas naturales podrán solicitar la aplicación de una tarifa
+0.1624	0.6566	0.6935	0.0158	1.00	de retención en la fuente superior a la determinada de conformidad con el
+0.1648	0.6700	0.4691	0.0133	1.00	presente artículo, para la cual deberá indicar por escri
+0.6773	0.6713	0.1785	0.0120	1.00	respectivo pagador.
+0.1648	0.6873	0.2975	0.0107	1.00	El incremento en la tarifa de reter
+0.4645	0.6860	0.1854	0.0102	1.00	ación en la fuente ser
+0.6475	0.6855	0.2086	0.0135	1.00	a aplicable a partir del
+0.1648	0.7006	0.6911	0.0116	1.00	mes siguiente a la presentación de la solicitud. El gobierno podrá reglamentar
+0.1625	0.7151	0.2151	0.0116	1.00	una retención diferente.
+0.1602	0.7413	0.6934	0.0147	1.00	Parágrafo 3. La retención en la fuente de que trata el presente artículo no será
+0.1647	0.7557	0.6912	0.0137	1.00	aplicable o los pagos recibidos por concepto de pensiones de jubilación,
+0.1648	0.7703	0.4233	0.0117	1.00	invalidez, vejez, de sobrevivientes y sobre riesgos
+0.5858	0.7703	0.2700	0.0117	1.00	laborales que correspondan a
+0.1625	0.7833	0.5538	0.0133	1.00	rentas exentas, en los términos del artículo 206 de este Estatuto.
+0.1624	0.8107	0.6935	0.0148	1.00	Parágrafo 4. La retención en la fuente aplicable a los pagos de que trata el
+0.1624	0.8241	0.6912	0.0161	1.00	presente artículo efectuado a los Miembros de las Fuerzas Militares y de lo Policía
+0.1625	0.8400	0.6911	0.0120	1.00	Nacional será la que resulte de aplicar a dichos pagos la siguiente tabla de
+0.1625	0.8547	0.1991	0.0116	1.00	retención en la fuente:
+0.8284	0.8692	0.0275	0.0131	1.00	60
