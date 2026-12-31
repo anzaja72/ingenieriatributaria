@@ -21,4 +21,36 @@ GitHub muestra el código de los informes. Para leerlos, descargá el archivo y 
 - No se pudo comprobar la promulgación de la Ley 2646, de la que dependen algunos efectos.
 - Es una revisión de textos, no asesoría jurídica ni tributaria.
 
-Los informes describen también los programas, las fuentes guardadas y la prueba en Lean. Esos archivos todavía no están en este repositorio.
+## Qué hay en cada carpeta
+
+| Carpeta | Contenido |
+|---|---|
+| [`auditoria/`](auditoria) | Auditoría de las normas tributarias |
+| [`auditoria-cgp/`](auditoria-cgp) | Auditoría del Código General del Proceso y sus leyes complementarias |
+| [`guiones-reels/`](guiones-reels) | Guiones de video: [siete tributarios](guiones-reels/guiones.md) y [seis procesales](guiones-reels/guiones-cgp.md) |
+
+Las dos auditorías tienen la misma estructura:
+
+- `informe/index.html`: el informe.
+- `data/raw/`: los textos descargados de sitios oficiales `.gov.co`. En la tributaria está también el PDF de la Ley 2646, aportado por el autor del repositorio.
+- `data/manifiesto.jsonl`: dirección, fecha y huella SHA-256 de cada descarga.
+- `data/hallazgos.json` y `data/tramites.json`: los problemas encontrados, con sus citas.
+- `data/work/`: las remisiones y los demás datos intermedios.
+- `scripts/`: los programas en Python.
+- `lean/`: los datos y la prueba en Lean 4, con sus archivos compilados (`.olean`).
+
+## Repetir la corrida
+
+Hacen falta Python 3, macOS o Linux, y [Lean 4.37.1](https://github.com/leanprover/lean4/releases/tag/v4.37.1). Entrá a `auditoria` o a `auditoria-cgp` y poné la ruta de tu Lean:
+
+```bash
+LEAN=/ruta/a/lean bash run.sh
+```
+
+La tributaria tarda unos 3 minutos y la del Código, unos 15 segundos. Usan los textos guardados y los veredictos de la revisión, que no se vuelven a razonar.
+
+## Antes de clonar
+
+- **Tamaño:** son unos 950 MB en disco.
+- **Windows:** 956 archivos tienen dos puntos (`:`) en el nombre y Windows no los admite. Cloná en Mac, en Linux o dentro de WSL.
+- **Páginas modificadas:** en 27 páginas de Función Pública se reemplazó por `0.0.0.0` la IP del equipo que las descargó. El manifiesto conserva la huella original (`sha256`) y agrega la del archivo publicado (`sha256_publicado`). El texto legal no cambió.
