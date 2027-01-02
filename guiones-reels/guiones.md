@@ -4,7 +4,7 @@ Formato vertical, cerca de un minuto cada uno. Lo que va después de **Voz** se 
 
 **Orden para publicar:** el 1 y el 7 van primero, antes del 1 de enero. Después, 2, 3, 4, 5 y 6.
 
-**Antes de grabar los reels 1 y 7:** confirma que la Ley 2646 ya salió en el Diario Oficial.
+**Ley 2646:** salió en el Diario Oficial 53.733 del 24 de diciembre de 2026. Los reels 1 y 7 se pueden grabar.
 
 ---
 

@@ -11,7 +11,7 @@ paso "1. Leer las normas";            python3 scripts/parse.py > data/work/parse
 paso "2. Extraer las remisiones";     python3 scripts/extract.py | tail -1
 paso "3. Resolver los destinos";      python3 scripts/resolve.py | tail -1
 paso "4. Agrupar los casos";          python3 scripts/casos.py | tail -1
-paso "5. Integrar los hallazgos";     python3 scripts/integrar.py; python3 scripts/ley_2646.py; python3 scripts/veredictos.py | tail -2
+paso "5. Integrar los hallazgos";     python3 scripts/integrar.py; python3 scripts/ajustes.py; python3 scripts/ley_2646.py; python3 scripts/veredictos.py | tail -2
 paso "6. Verificar citas y textos, y compilar en Lean (a la vez)"
 python3 scripts/export_lean.py
 python3 scripts/verificar_citas.py data/hallazgos.json data/tramites.json data/ley_2646.json & a=$!

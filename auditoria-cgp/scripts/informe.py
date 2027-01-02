@@ -27,15 +27,17 @@ def fuentes(p):
         if k in vistos: continue
         vistos.add(k); a = '' if x['articulo'].startswith('_') else ', art. '+x['articulo']
 
-        L.append(f"<li><a href=\"{e(URL[x['norma']] or '#')}\">{e(nom(x['norma']))}{e(a)}</a>: «{e(x['cita'])}»</li>")
+        nombre, url = x.get('mostrar') or (nom(x['norma'])+a, URL[x['norma']] or '#'); rot = f" ({x['rotulo']})" if x.get('rotulo') else ''
+        L.append(f"<li><a href=\"{e(url)}\">{e(nombre)}</a>{e(rot)}: «{e(x['cita'])}»</li>")
     for t, u in p.get('enlaces', []): L.append(f'<li><a href="{e(u)}">{e(t)}</a></li>')
     for q in ([p] if 'url' in p else [])+p.get('otras_paginas', []): L.append(f'<li><a href="{e(q["url"])}">Página oficial</a>: «{e(q["que_dice"])}»</li>')
+    for t, u, c in p.get('otras_fuentes', []): L.append(f'<li><a href="{e(u)}">{e(t)}</a>: «{e(c)}»</li>')
     return '<ul class="src">'+''.join(L)+'</ul>'
 def tarjeta(p, ab=False):
     ruta = f"<p class=\"ruta\"><span>{e(p['origen'])}</span> <b aria-hidden=\"true\">→</b><span class=\"vh\"> remite a </span> <span>{e(p['destino'])}</span></p>" if 'origen' in p else f'<p class="ruta">{e(p["entidad"])}</p>' if 'entidad' in p else ''
     vig = f"<h4>Vigencia y transición</h4><p>{e(p['vigencia_y_transicion'])}</p>" if p.get('vigencia_y_transicion') else ''
 
-    conf = '' if p.get('confianza', 'alta') == 'alta' else '<p class="nota">Confianza media: hay margen de interpretación.</p>'
+    conf = '' if p.get('confianza', 'alta') == 'alta' else f"<p class=\"nota\">Confianza media: {e(p.get('duda', 'hay margen de interpretación'))}.</p>"
     return f"""<details class="h" id="{e(p['clave'])}" data-i="{p['impacto']}"{' open' if ab else ''}><summary><span class="t">{e(p['titulo'])}</span><span class="i {p['impacto']}">{p['impacto']}</span></summary>
 <div class="cu">{ruta}<div class="af"><h4>Cómo te afecta</h4><p>{e(p['como_te_afecta'])}</p></div><div class="dos"><div><h4>Qué pasa</h4><p>{e(p['que_pasa'])}</p>{vig}</div><div><h4>Corrección posible</h4><p>{e(p['correccion'])}</p>{conf}<h4>Fuentes</h4>{fuentes(p)}</div></div></div></details>"""
 ENTN = ', '.join(e(nom(s)) for s in ENT)
@@ -84,6 +86,7 @@ nav{{display:flex;gap:20px;overflow-x:auto;padding:12px max(5vw,16px);border-blo
 .dos{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;font-size:15px}}.src{{margin:0;padding-left:18px;font-size:14px}}.src li{{margin-bottom:6px;overflow-wrap:anywhere}}.nota{{font-size:14px}}.vh{{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}}
 ol,ul{{max-width:75ch}}li{{margin-bottom:8px}}.scroll,pre{{overflow-x:auto}}table.pri{{min-width:760px}}table{{border-collapse:collapse;width:100%;font-size:14px}}th,td{{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--l)}}pre{{background:#06222e;color:#dff1f7;padding:16px;margin:8px 0}}code{{overflow-wrap:anywhere;font-size:14px}}
 @media(max-width:800px){{.hero,.dos{{grid-template-columns:minmax(0,1fr)}}.fig{{grid-template-columns:repeat(2,minmax(0,1fr))}}.b{{grid-template-columns:118px minmax(0,1fr) 38px}}}}
+p,li{{overflow-wrap:anywhere}}@media(max-width:380px){{summary{{flex-wrap:wrap}}.t{{overflow-wrap:anywhere}}}}@media print{{nav,.fil,#copiar{{display:none}}.h{{break-inside:auto}}summary{{break-after:avoid}}}}
 </style></head><body>
 <header class="band"><div class="in"><div class="hero"><div><h1>{len(P)} problemas en las citas del Código General del Proceso y sus leyes hermanas</h1>
 <p>Revisamos {n(len(R))} remisiones con corte al 27 de diciembre de 2026: las que hacen el Código y nueve leyes que lo reforman o lo completan, y las que otros códigos le hacen a él o al viejo Código de Procedimiento Civil. El {llegan/len(R)*100:.0f} % llega a un artículo vigente, en todo o en parte. Muchas de las demás son órdenes de derogar ya cumplidas y no causan daño.</p>
@@ -120,9 +123,10 @@ ol,ul{{max-width:75ch}}li{{margin-bottom:8px}}.scroll,pre{{overflow-x:auto}}tabl
 <section class="band" id="archivos"><div class="in"><h2>Archivos y comando</h2><p>Desde la carpeta <code>auditoria-cgp</code>, con Python 3 y Lean 4.37.1:</p><pre id="cmd">{CMD}</pre><button id="copiar">Copiar comando</button>
 <p style="margin-top:12px">Repite la corrida sobre los textos guardados en unos segundos. Con <code>--comparar</code> también vuelve a pedir cada URL y avisa cuáles cambiaron. Los veredictos de la revisión están guardados como datos: el comando los reutiliza, no los vuelve a razonar.</p>
 <div class="scroll"><table><thead><tr><th>Archivo</th><th>Contenido</th><th>SHA-256 (inicio)</th></tr></thead><tbody>{arc}</tbody></table></div><p class="nota">Los archivos están en el equipo donde se hizo la auditoría; esta página no los incluye.</p></div></section></main>
-<script>{{const L=[...document.querySelectorAll('#lista .h')],B=[...document.querySelectorAll('[data-f]')],q=document.getElementById('buscar'),c=document.getElementById('cuantos');let f='';const s=x=>x.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase(),X=L.map(x=>s(x.textContent));
-const go=()=>{{let k=0;const w=s(q.value.trim());L.forEach((x,i)=>{{const v=(!f||x.dataset.i===f)&&X[i].includes(w);x.hidden=!v;k+=v}});c.textContent=k?'':'Ningún hallazgo coincide. Probá con otra palabra o elegí «Todos».'}};
+<script>{{const L=[...document.querySelectorAll('#lista .h')],B=[...document.querySelectorAll('[data-f]')],q=document.getElementById('buscar'),c=document.getElementById('cuantos');let f='';const s=x=>x.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/\\barts?\\.(?=\\s|$)|\\barticulos?\\b/g,'art').replace(/\\s+/g,' '),X=L.map(x=>' '+s(x.innerHTML.replace(/<[^>]+>/g,' ')).replace(/[^\\p{{L}}\\p{{N}}.]+/gu,' '));
+const go=()=>{{let k=0;const w=s(q.value).split(/[^\\p{{L}}\\p{{N}}.]+/u).map(t=>t.replace(/^\\.+|\\.+$/g,'')).filter(Boolean);L.forEach((x,i)=>{{const v=(!f||x.dataset.i===f)&&w.every(t=>X[i].includes(' '+t));x.hidden=!v;k+=v}});c.textContent=k?'':'Ningún hallazgo coincide. Probá con otra palabra o elegí «Todos».'}};
 B.forEach(b=>b.onclick=()=>{{f=b.dataset.f;B.forEach(o=>o.setAttribute('aria-pressed',o===b));go()}});q.oninput=go;
-const ab=()=>{{const d=document.getElementById(location.hash.slice(1));if(d&&d.matches('details')){{d.hidden=false;d.open=true;d.scrollIntoView()}}}};addEventListener('hashchange',ab);ab();
-document.getElementById('copiar').onclick=async ev=>{{try{{await navigator.clipboard.writeText(document.getElementById('cmd').textContent);ev.target.textContent='Copiado'}}catch{{ev.target.textContent='Seleccioná el comando y copialo'}}}}}}</script></body></html>"""
+const ab=()=>{{const d=document.getElementById(location.hash.slice(1));if(d&&d.matches('details')){{if(d.hidden){{q.value='';B.find(b=>!b.dataset.f).click()}}d.open=true;d.scrollIntoView()}}}};addEventListener('hashchange',ab);ab();
+document.getElementById('copiar').onclick=async ev=>{{const b=ev.target,m=document.getElementById('cmd');let ok=true;try{{await navigator.clipboard.writeText(m.textContent)}}catch{{getSelection().selectAllChildren(m);ok=document.execCommand('copy')}}b.textContent=ok?'Copiado':'Seleccioná el comando y copialo';setTimeout(()=>b.textContent='Copiar comando',2500)}};
+let cerrados=[];addEventListener('beforeprint',()=>{{cerrados=[...document.querySelectorAll('details:not([open])')];cerrados.forEach(d=>d.open=true)}});addEventListener('afterprint',()=>cerrados.forEach(d=>d.open=false))}}</script></body></html>"""
 (ROOT/'informe').mkdir(exist_ok=True); (ROOT/'informe/index.html').write_text(H); print('informe', len(H), 'bytes;', len(P), 'problemas;', len(T), 'de páginas; sin URL:', [k for k, v in URL.items() if not v])

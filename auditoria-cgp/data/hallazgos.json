@@ -137,7 +137,8 @@
     {
      "norma": "ley_1564_2012",
      "articulo": "562",
-     "cita": "impedirá que el deudor presente una nueva solicitud de convalidación durante el término previsto en el artículo 544"
+     "cita": "impedirá que el deudor presente una nueva solicitud de convalidación durante el término previsto en el artículo 544",
+     "rotulo": "texto anterior a la Ley 2445 de 2025"
     },
     {
      "norma": "ley_1564_2012",
@@ -184,7 +185,8 @@
     {
      "norma": "ley_1564_2012",
      "articulo": "545",
-     "cita": "5. Se interrumpirá el término de prescripción y no operará la caducidad de las acciones respecto de los créditos que contra el deudor se hubieren hecho exigibles antes de la iniciación de dicho trámite. 6. El pago de impuestos prediales"
+     "cita": "5. Se interrumpirá el término de prescripción y no operará la caducidad de las acciones respecto de los créditos que contra el deudor se hubieren hecho exigibles antes de la iniciación de dicho trámite. 6. El pago de impuestos prediales",
+     "rotulo": "texto anterior a la Ley 2445 de 2025"
     }
    ]
   },
@@ -959,7 +961,8 @@
     {
      "norma": "ley_1564_2012",
      "articulo": "563",
-     "cita": "excepto su numeral 2, y 539A , excepto su PARÁGRAFO 1o."
+     "cita": "excepto su numeral 2, y 539A , excepto su PARÁGRAFO 1o.",
+     "rotulo": "texto de la Ley 2445 antes del Decreto 1136 de 2025"
     },
     {
      "norma": "ley_1564_2012",
@@ -1136,15 +1139,15 @@
   },
   {
    "clave": "ley-2220-art-70-cita-cgp-37",
-   "titulo": "La ley de conciliación cita el artículo 37 del CGP, que trata de comisiones, y no el 372",
+   "titulo": "La copia del Senado de la ley de conciliación cita el artículo 37 del CGP y no el 372",
    "impacto": "bajo",
    "origen": "Ley 2220 de 2022 art. 70",
-   "destino": "CGP art. 37 (debió ser art. 372)",
-   "que_pasa": "El art. 70 dice que, si ya hubo audiencia de conciliación sin acuerdo, se prescinde de la conciliación «prevista en el artículo 37» del CGP. Ese artículo trata de los encargos de un juez a otro. La conciliación dentro del proceso civil está en la audiencia inicial del art. 372. Parece que se perdió el último dígito.",
+   "destino": "CGP art. 37 en la copia del Senado; art. 372 en la de Función Pública",
+   "que_pasa": "En la copia del Senado, el art. 70 dice que, si ya hubo audiencia de conciliación sin acuerdo, se prescinde de la conciliación «prevista en el artículo 37» del CGP. Ese artículo trata de los encargos de un juez a otro. La conciliación dentro del proceso civil está en la audiencia inicial del art. 372. La copia de Función Pública sí dice «artículo 372». Las dos copias oficiales no coinciden, así que el error puede ser solo de transcripción y no de la ley. Falta comprobarlo en el Diario Oficial.",
    "como_te_afecta": "Intentaste conciliar antes de demandar y no hubo acuerdo. Pedís al juez civil que no repita esa etapa y, al leer la norma citada, encontrás un artículo que no habla de conciliación.",
    "vigencia_y_transicion": "Vigente desde el 30 de diciembre de 2022. El mismo art. 70 salva el error, porque también ordena prescindir de «la oportunidad de conciliación que las normas aplicables contemplen como obligatoria».",
-   "correccion": "Cambiar «artículo 37» por «artículo 372».",
-   "confianza": "alta",
+   "correccion": "Comprobar el texto en el Diario Oficial. Si la ley dice 372, corregir la copia del Senado; si dice 37, corregir la ley.",
+   "confianza": "media",
    "ids": [
     605
    ],
@@ -1152,7 +1155,8 @@
     {
      "norma": "ley_2220_2022",
      "articulo": "70",
-     "cita": "se prescindirá de la conciliación prevista en el artículo 37 del Código General del Proceso"
+     "cita": "se prescindirá de la conciliación prevista en el artículo 37 del Código General del Proceso",
+     "rotulo": "copia del Senado"
     },
     {
      "norma": "ley_1564_2012",
@@ -1164,6 +1168,14 @@
      "articulo": "372",
      "cita": "el juez citará a las partes para que concurran personalmente a rendir interrogatorio, a la conciliación, y los demás asuntos relacionados con la audiencia"
     }
+   ],
+   "duda": "las copias oficiales se contradicen",
+   "otras_fuentes": [
+    [
+     "Ley 2220 de 2022, art. 70 (copia de Función Pública)",
+     "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=188766",
+     "se prescindirá de la conciliación prevista en el artículo 372 del Código General del Proceso"
+    ]
    ]
   },
   {
@@ -1470,7 +1482,8 @@
     {
      "norma": "ley_1437_2011",
      "articulo": "203",
-     "cita": "La notificación por edicto a que hacía referencia el artículo 323 del CPC no fue incluida como medio de notificación en el nuevo Código."
+     "cita": "La notificación por edicto a que hacía referencia el artículo 323 del CPC no fue incluida como medio de notificación en el nuevo Código.",
+     "rotulo": "nota del editor, no es texto de la ley"
     },
     {
      "norma": "decreto_1400_1970",
@@ -1556,7 +1569,8 @@
     {
      "norma": "ley_1116_2006",
      "articulo": "71",
-     "cita": "El último inciso de la modificación introducida por el artículo 30 de la Ley 1429 de 2010 trata la materia que anteriormente estaba contemplada en el parágrafo del texto original del artículo 10 de esta ley."
+     "cita": "El último inciso de la modificación introducida por el artículo 30 de la Ley 1429 de 2010 trata la materia que anteriormente estaba contemplada en el parágrafo del texto original del artículo 10 de esta ley.",
+     "rotulo": "nota del editor, no es texto de la ley"
     },
     {
      "norma": "ley_1116_2006",

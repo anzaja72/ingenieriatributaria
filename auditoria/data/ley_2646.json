@@ -8,7 +8,7 @@
    "destino": "Estatuto Tributario, art. 476, numerales 20 y 21",
    "que_pasa": "El artículo 166 deroga los numerales 20 y 21 del artículo 476 desde el 1 de enero de 2027. El parágrafo transitorio del artículo 42 dice que esa misma derogatoria surte efectos desde el 1 de enero de 2028. La tarifa nueva del 5 % también empieza en 2028.",
    "como_te_afecta": "Vendés alojamiento web o servicios en la nube y facturás en marzo de 2027. Con el artículo 42 seguís sin cobrar IVA. Con el artículo 166 tendrías que cobrarlo, y a la tarifa general, porque la del 5 % arranca en 2028.",
-   "vigencia_y_transicion": "El parágrafo del artículo 42 es la regla específica y nombra la derogatoria del artículo 166. Eso favorece leer 2028, y así no queda un año intermedio a tarifa general. Es nuestra lectura: no hallamos una posición oficial.",
+   "vigencia_y_transicion": "El parágrafo del artículo 42 es la regla específica y nombra la derogatoria del artículo 166. Eso favorece leer 2028, y así no queda un año intermedio a tarifa general. Es nuestra lectura: no hallamos una posición oficial. Si el cliente es un establecimiento de educación y usa el servicio en sus actividades, el artículo 43 mantiene la exclusión, sin importar cuál fecha valga.",
    "correccion": "Sacar los numerales 20 y 21 del literal a) del artículo 166 y ponerlos en el literal b), que empieza en 2028.",
    "confianza": "alta",
    "ids": [
@@ -32,6 +32,12 @@
      "norma": "ley_2646_2026",
      "articulo": "42",
      "cita": "servidores (hosting), computación en",
+     "pagina": 53
+    },
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "43",
+     "cita": "cuando sean contratados por los establecimientos de educación",
      "pagina": 53
     },
     {
@@ -172,7 +178,7 @@
    "destino": "Estatuto Tributario, art. 657, numerales 1, 2 y 3, con el texto de la Ley 2646",
    "que_pasa": "El artículo 640 impide graduar el cierre por los numerales 1, 2 y 3 del artículo 657. La ley quita el antiguo numeral 1, sobre no facturar, y los demás suben un puesto. El numeral 3 ahora trata de quien no declaró o está en mora de más de tres meses, que antes era el 4 y no estaba en esa lista.",
    "como_te_afecta": "Tenés un restaurante y debés el impuesto al consumo hace cuatro meses. Hasta ahora podías pedir que la sanción de cierre se graduara. Con los números nuevos, el artículo 640 te lo niega, aunque ese artículo no se tocó.",
-   "vigencia_y_transicion": "El artículo 131 no fija fecha propia, así que rige desde la promulgación. El cierre por mora no se aplica si declarás y pagás. Se puede discutir si el cambio fue deliberado; la ley no lo dice.",
+   "vigencia_y_transicion": "El artículo 131 no fija fecha propia, así que rige desde la promulgación, el 24 de diciembre de 2026. El cierre por mora no se aplica si declarás y pagás. Se puede discutir si el cambio fue deliberado; la ley no lo dice.",
    "correccion": "Cambiar en el artículo 640 «numerales 1, 2 y 3 del 657» por «numerales 1 y 2 del 657», si no se quiso endurecer la sanción por mora.",
    "confianza": "media",
    "ids": [
@@ -202,6 +208,32 @@
      "pagina": 163
     }
    ]
+  },
+  {
+   "clave": "iva-476-renumerado",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "166",
+     "cita": "los numerales 20 y 21 del artículo 476",
+     "pagina": 206
+    }
+   ],
+   "cambio": "Cambia",
+   "nota": "La ley deroga el numeral 20, sobre licencias de software, que el reglamento cita para los tiquetes aéreos. Para la fecha da dos respuestas: 2027 y 2028. La exclusión aérea sigue en el numeral 10, que la ley no toca."
+  },
+  {
+   "clave": "hoteles-9-vs-15",
+   "evidencia": [
+    {
+     "norma": "ley_2646_2026",
+     "articulo": "70",
+     "cita": "deberán adicionar cinco (5) puntos porcentuales a la tarifa del impuesto sobre la renta que les resulte aplicable",
+     "pagina": 84
+    }
+   ],
+   "cambio": "Cambia",
+   "nota": "Entre 2027 y 2030, el nuevo parágrafo 8 del artículo 240 suma cinco puntos a la tarifa que corresponda, si la renta líquida gravable es de 38.000 UVT o más. En 2029 y 2030 los puntos pueden bajar según el crecimiento de la economía. Un hotel nuevo que llegue a ese monto no pagaría solo el 15 %."
   },
   {
    "clave": "navieras-240-par8",
@@ -363,7 +395,7 @@
   [
    "Impuesto a plásticos de un solo uso",
    "Ley 2277 de 2022, arts. 50 a 53",
-   "Promulgación",
+   "24 de diciembre de 2026 (promulgación)",
    "Decreto 1625, arts. 1.5.6.4.1, 1.5.6.4.2, 1.5.6.4.6 y 1.6.1.13.2.54",
    "El reglamento queda sin impuesto. Puede servir para períodos anteriores.",
    [
@@ -376,7 +408,7 @@
   [
    "Tiquetes de máquina registradora POS",
    "Estatuto, art. 616-1, par. 2",
-   "Promulgación",
+   "24 de diciembre de 2026 (promulgación)",
    "Decreto 1625, art. 1.6.1.4.26; Resolución DIAN 227, art. 1.5.3.6.2",
    "La regla que niega costos y descuentos al comprador pierde esta base legal.",
    [
@@ -388,7 +420,7 @@
   [
    "Ajuste anual del impuesto al carbono",
    "Ley 1819 de 2016, art. 222, par. 1",
-   "Promulgación",
+   "24 de diciembre de 2026 (promulgación)",
    "Resolución DIAN 227, art. 1.2.1.1.2",
    "La ley fija tarifas en UVT desde 2027.",
    [
@@ -397,7 +429,7 @@
   ],
   [
    "Impuesto al patrimonio",
-   "Estatuto, arts. 292-3 a 298-8",
+   "Estatuto, arts. 292-3, 294-3 a 297-3 y 298-8",
    "1 de enero de 2027",
    "Decreto 1625, art. 1.6.1.13.2.53; Resolución DIAN 227, art. 1.3.5.10.4; Decreto 173 de 2026, arts. 4 y 5",
    "Las citas valen para lo causado antes de 2027.",

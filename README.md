@@ -18,7 +18,7 @@ GitHub muestra el código de los informes. Para leerlos, descargá el archivo y 
 
 - La lectura de los casos y los hallazgos los hizo una inteligencia artificial (Claude). Ningún abogado los ha revisado.
 - Lean 4 comprueba la coherencia de los datos guardados. No prueba que una interpretación jurídica sea correcta.
-- No se pudo comprobar la promulgación de la Ley 2646, de la que dependen algunos efectos.
+- La Ley 2646 se publicó en el Diario Oficial 53.733 del 24 de diciembre de 2026, según el catálogo de la Rama Judicial. La auditoría usó el PDF firmado, no el ejemplar del Diario Oficial.
 - Es una revisión de textos, no asesoría jurídica ni tributaria.
 
 ## Qué hay en cada carpeta

@@ -128,7 +128,11 @@
     {
      "norma": "estatuto_tributario",
      "articulo": "273",
-     "cita": "dicha remisión no implica la subsistencia del tratamiento fiscal especial allí previsto"
+     "cita": "dicha remisión no implica la subsistencia del tratamiento fiscal especial allí previsto",
+     "mostrar": [
+      "Concepto DIAN 2769 de 2026",
+      "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_2769_2026.htm"
+     ]
     },
     {
      "norma": "decreto_1625_2016",
@@ -566,7 +570,7 @@
    "destino": "Decreto 2685 de 1999, art. 36, literal b); Decreto 390 de 2016, art. 675",
    "que_pasa": "La exclusión del literal g) es para «usuarios altamente exportadores» y remite al artículo 36 del Decreto 2685 de 1999, derogado. Cinco artículos del reglamento repiten esa condición. Los parágrafos transitorios pasan el beneficio al operador económico autorizado con citas del Decreto 390 de 2016, también derogado.",
    "como_te_afecta": "Exportás buena parte de tu producción y querés importar una máquina sin IVA. La ley y el reglamento te piden inscribirte como usuario altamente exportador, una calidad que desapareció. Según la DIAN, desde el 22 de marzo de 2020 solo accedés si sos operador económico autorizado, tipo exportador.",
-   "vigencia_y_transicion": "El beneficio subsiste con otra condición: la DIAN lo confirmó en el Oficio 23306 de 2019. Quien importó antes de esa fecha como altamente exportador conserva el beneficio si mantiene los requisitos.",
+   "vigencia_y_transicion": "El beneficio subsiste con otra condición: la DIAN lo confirmó en el Oficio 23306 de 2019. Quien importó hasta el 22 de marzo de 2020 como altamente exportador conserva el beneficio si mantiene los requisitos.",
    "correccion": "Reescribir el literal g) y los artículos reglamentarios con el operador económico autorizado como único destinatario y escribir allí el porcentaje de exportaciones exigido.",
    "confianza": "alta",
    "evidencia": [
@@ -2486,9 +2490,9 @@
    "impacto": "bajo",
    "origen": "Decreto 1625 de 2016, art. 1.4.2.1.1, inciso 3",
    "destino": "Ley 21 de 1932, art. 27 (no existe)",
-   "que_pasa": "El inciso trata como una sola operación el traslado de utilidades del Banco de la República «de conformidad con el artículo 27 de la Ley 21 de 1932». Esa ley tiene cinco artículos y trata de correos y telégrafos. La cita correcta es el artículo 27 de la Ley 31 de 1992. El Decreto 522 de 2003 ya lo había aclarado, pero el decreto único de 2016 copió la versión equivocada.",
-   "como_te_afecta": "Trabajás en una tesorería pública o en un banco que registra ese traslado y tenés que justificar por qué no cobrás el gravamen dos veces. La norma citada no te sirve de soporte: tenés que usar la aclaración de 2003.",
-   "vigencia_y_transicion": "La regla sigue vigente. La nota oficial de vigencia del propio artículo recoge la aclaración, así que hay solución interpretativa.",
+   "que_pasa": "El inciso trata como una sola operación el traslado de utilidades del Banco de la República «de conformidad con el artículo 27 de la Ley 21 de 1932». Esa ley tiene cinco artículos y trata de correos y telégrafos. La cita correcta es el artículo 27 de la Ley 31 de 1992. El Decreto 522 de 2003 ya lo había aclarado, pero el decreto único de 2016 copió la versión equivocada y dejó la aclaración aparte, en el artículo 1.4.2.1.2.",
+   "como_te_afecta": "Trabajás en una tesorería pública o en un banco que registra ese traslado y tenés que justificar por qué no cobrás el gravamen dos veces. La norma citada no te sirve de soporte: tenés que usar la aclaración que trae el artículo siguiente, el 1.4.2.1.2.",
+   "vigencia_y_transicion": "La regla sigue vigente. El artículo 1.4.2.1.2 del mismo decreto aclara la cita de forma expresa, así que el error ya tiene solución en la norma; el problema es que quien lee solo el 1.4.2.1.1 no se entera.",
    "correccion": "Cambiar «Ley 21 de 1932» por «Ley 31 de 1992».",
    "confianza": "alta",
    "ids": [
@@ -2502,7 +2506,7 @@
     },
     {
      "norma": "decreto_1625_2016",
-     "articulo": "1.4.2.1.1",
+     "articulo": "1.4.2.1.2",
      "cita": "se efectúa de conformidad con el artículo 27 de la Ley 31 de 1992 y no como allí aparece"
     }
    ]
